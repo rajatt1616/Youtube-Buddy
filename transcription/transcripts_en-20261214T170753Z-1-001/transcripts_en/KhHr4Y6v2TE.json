@@ -1,0 +1,4300 @@
+{
+  "lecture": 23,
+  "video_id": "KhHr4Y6v2TE",
+  "title": "RAG Evaluation | The Most Imp AI Interview Question",
+  "playlist_id": "PLW4OpyGE0RdY",
+  "model": "large-v3",
+  "source_language": "hi",
+  "language": "en",
+  "task": "translate",
+  "sample_only": false,
+  "duration": 2592.32,
+  "segments": [
+    {
+      "start": 0.34,
+      "end": 5.34,
+      "text": "Hello guys, what we will talk about today is very important from the perspective of the interview"
+    },
+    {
+      "start": 5.34,
+      "end": 10.34,
+      "text": "because you have read the rag but in the interview you will not be asked about the rag"
+    },
+    {
+      "start": 10.34,
+      "end": 14.34,
+      "text": "you will not be asked to make the rag, you are asked about the things inside the rag"
+    },
+    {
+      "start": 14.34,
+      "end": 18.34,
+      "text": "that what is the rag, what are the things in the rag, that is asked by digging"
+    },
+    {
+      "start": 18.34,
+      "end": 25.34,
+      "text": "no one says that write the rag code, no, but this part evaluation of the rag"
+    },
+    {
+      "start": 25.34,
+      "end": 30.34,
+      "text": "This is a very important topic and it is not as simple as it seems to be."
+    },
+    {
+      "start": 30.34,
+      "end": 35.34,
+      "text": "It seems simple in the sense that we will see the evaluation and see whether it is giving the correct answer or not."
+    },
+    {
+      "start": 35.34,
+      "end": 39.34,
+      "text": "But it is not that simple. We will tell you why it is not that simple. There is a lot of layer in it."
+    },
+    {
+      "start": 39.34,
+      "end": 43.34,
+      "text": "So listen to the evaluation very carefully and keep it in your mind very carefully."
+    },
+    {
+      "start": 43.34,
+      "end": 48.34,
+      "text": "Now see, we have made how the rag is made. We have done a lot of things in the rag."
+    },
+    {
+      "start": 48.34,
+      "end": 50.34,
+      "text": "We have done this, we have done that, we have done the quadrant, we have done everything."
+    },
+    {
+      "start": 50.34,
+      "end": 56.34,
+      "text": "but is your RAG working properly or not?"
+    },
+    {
+      "start": 56.34,
+      "end": 60.34,
+      "text": "is your RAG working properly or not?"
+    },
+    {
+      "start": 60.34,
+      "end": 62.34,
+      "text": "to find the answer to this question"
+    },
+    {
+      "start": 62.34,
+      "end": 64.34,
+      "text": "evaluation is called"
+    },
+    {
+      "start": 64.34,
+      "end": 65.34,
+      "text": "what is it called?"
+    },
+    {
+      "start": 65.34,
+      "end": 66.34,
+      "text": "evaluation"
+    },
+    {
+      "start": 66.34,
+      "end": 67.34,
+      "text": "like"
+    },
+    {
+      "start": 67.34,
+      "end": 70.34,
+      "text": "when we solve DSA on leetcode"
+    },
+    {
+      "start": 70.34,
+      "end": 72.34,
+      "text": "you write a DSA program"
+    },
+    {
+      "start": 72.34,
+      "end": 74.34,
+      "text": "you write a program for any problem"
+    },
+    {
+      "start": 74.34,
+      "end": 76.34,
+      "text": "you write a DSA program"
+    },
+    {
+      "start": 76.34,
+      "end": 78.34,
+      "text": "is that program correct or not?"
+    },
+    {
+      "start": 78.34,
+      "end": 79.34,
+      "text": "how is it checked?"
+    },
+    {
+      "start": 79.34,
+      "end": 87.34,
+      "text": "Leetcode gives you a test case. If you pass the entire test case of the leetcode, then the leetcode says that it is correct and the problem is submitted."
+    },
+    {
+      "start": 87.34,
+      "end": 93.34,
+      "text": "If you don't pass the entire test case, then the leetcode says that no, incorrect answer or time limit exceeded."
+    },
+    {
+      "start": 93.34,
+      "end": 96.34,
+      "text": "What is that? It is an evaluation whether what you have made is correct or not."
+    },
+    {
+      "start": 96.34,
+      "end": 105.34,
+      "text": "So in the same way, when you make a rag in a company or in a project, then how will you know whether your rag is working properly or not?"
+    },
+    {
+      "start": 105.34,
+      "end": 109.34,
+      "text": "What will you do in this? What is the work of RAC?"
+    },
+    {
+      "start": 109.34,
+      "end": 114.84,
+      "text": "The work of RAC is to give the answer to the question or query you ask."
+    },
+    {
+      "start": 114.84,
+      "end": 119.34,
+      "text": "Now, who will tell whether the answer is right or wrong, this will be known by evaluation."
+    },
+    {
+      "start": 119.34,
+      "end": 121.84,
+      "text": "So, there are 2-3 types of things in this."
+    },
+    {
+      "start": 121.84,
+      "end": 125.34,
+      "text": "Now, for example, what is the work of RAC? To write the answer to the question."
+    },
+    {
+      "start": 125.34,
+      "end": 130.34,
+      "text": "So, suppose you are a student and you fail in the exam."
+    },
+    {
+      "start": 130.34,
+      "end": 137.34,
+      "text": "so the meaning of fail is that people assume that the kid was not smart"
+    },
+    {
+      "start": 137.34,
+      "end": 144.34,
+      "text": "but it is also possible that the teacher who taught him was not smart"
+    },
+    {
+      "start": 144.34,
+      "end": 148.34,
+      "text": "it is also possible that the kid failed in the exam"
+    },
+    {
+      "start": 148.34,
+      "end": 151.34,
+      "text": "so there is a possibility that the kid was not smart and failed"
+    },
+    {
+      "start": 151.34,
+      "end": 156.34,
+      "text": "but it is also possible that the kid was very fast"
+    },
+    {
+      "start": 156.34,
+      "end": 158.34,
+      "text": "but the teacher who taught it was stupid"
+    },
+    {
+      "start": 158.34,
+      "end": 160.34,
+      "text": "the teacher who taught it wrote the wrong notes"
+    },
+    {
+      "start": 160.34,
+      "end": 162.34,
+      "text": "this can also happen"
+    },
+    {
+      "start": 162.34,
+      "end": 164.34,
+      "text": "that's why it is not so simple"
+    },
+    {
+      "start": 164.34,
+      "end": 166.34,
+      "text": "that you will say that the answer is wrong"
+    },
+    {
+      "start": 166.34,
+      "end": 168.34,
+      "text": "the answer is not coming"
+    },
+    {
+      "start": 168.34,
+      "end": 170.34,
+      "text": "why is the answer coming wrong? why did the child fail?"
+    },
+    {
+      "start": 170.34,
+      "end": 172.34,
+      "text": "by whose mistake did the child fail?"
+    },
+    {
+      "start": 172.34,
+      "end": 174.34,
+      "text": "this whole process is called evaluation"
+    },
+    {
+      "start": 174.34,
+      "end": 176.34,
+      "text": "so see what rag does in simple"
+    },
+    {
+      "start": 176.34,
+      "end": 178.34,
+      "text": "first of all in rag"
+    },
+    {
+      "start": 178.34,
+      "end": 180.34,
+      "text": "you have a knowledge base"
+    },
+    {
+      "start": 180.34,
+      "end": 182.34,
+      "text": "first of all you have a knowledge base"
+    },
+    {
+      "start": 182.34,
+      "end": 184.34,
+      "text": "good thing"
+    },
+    {
+      "start": 184.34,
+      "end": 188.34,
+      "text": "we convert knowledge base into vector which is called embedding"
+    },
+    {
+      "start": 188.34,
+      "end": 192.34,
+      "text": "we repeat these things so that it sits deep in your mind"
+    },
+    {
+      "start": 192.34,
+      "end": 195.34,
+      "text": "that's why we repeat in every lecture that what is rag"
+    },
+    {
+      "start": 195.34,
+      "end": 200.34,
+      "text": "we convert knowledge into vector by using embedding"
+    },
+    {
+      "start": 200.34,
+      "end": 202.34,
+      "text": "where does this vector reach?"
+    },
+    {
+      "start": 202.34,
+      "end": 206.34,
+      "text": "this vector reaches some vector in db like in quadrant"
+    },
+    {
+      "start": 206.34,
+      "end": 211.34,
+      "text": "now whenever you ask any query"
+    },
+    {
+      "start": 211.34,
+      "end": 215.34,
+      "text": "then that query is also converted into a vector by embedding."
+    },
+    {
+      "start": 215.34,
+      "end": 219.34,
+      "text": "The relevant chunks in this query vector and in this vector db,"
+    },
+    {
+      "start": 219.34,
+      "end": 222.34,
+      "text": "whose high match and cosine similarity is very high,"
+    },
+    {
+      "start": 222.34,
+      "end": 226.34,
+      "text": "those vectors become your context."
+    },
+    {
+      "start": 226.34,
+      "end": 228.34,
+      "text": "For example, if you ask a query,"
+    },
+    {
+      "start": 228.34,
+      "end": 230.34,
+      "text": "which vectors are similar to that query?"
+    },
+    {
+      "start": 230.34,
+      "end": 233.34,
+      "text": "Suppose these are three vectors, then that becomes your context."
+    },
+    {
+      "start": 233.34,
+      "end": 236.34,
+      "text": "Where does this context go? It goes to your LLM."
+    },
+    {
+      "start": 236.34,
+      "end": 241.34,
+      "text": "Your LLM reads this context and gives you the final answer."
+    },
+    {
+      "start": 241.34,
+      "end": 244.34,
+      "text": "So, what is this? This is your basic rag."
+    },
+    {
+      "start": 244.34,
+      "end": 249.34,
+      "text": "Now, suppose someone knows that my answer is wrong."
+    },
+    {
+      "start": 249.34,
+      "end": 254.34,
+      "text": "Someone reads your answer and knows that the answer is wrong."
+    },
+    {
+      "start": 254.34,
+      "end": 258.34,
+      "text": "Suppose someone is asking that how many days leave do you get in Akamai?"
+    },
+    {
+      "start": 258.34,
+      "end": 261.34,
+      "text": "Your answer is that you get 15 days leave in Akamai."
+    },
+    {
+      "start": 261.34,
+      "end": 265.34,
+      "text": "But the HR who is reading this knows that you get 12 days leave in Akamai."
+    },
+    {
+      "start": 265.34,
+      "end": 295.32,
+      "text": "15 is wrong, now this answer is wrong, now we know that the answer is wrong, but in this whole system, which person is at fault, there are many failure cases, see, first of all, it is possible that your knowledge is wrong, it is written in your knowledge that you get a 15 days leave, although it should not happen, it should be written in the knowledge, it is possible that the knowledge is wrong, so if the knowledge is wrong, obviously the answer is wrong, then it is possible that the syllabus of the exam is wrong, you are reading the wrong book for the exam, read that book in a good way,"
+    },
+    {
+      "start": 295.32,
+      "end": 298.32,
+      "text": "you are going to fail in the exam because the exam was of physics"
+    },
+    {
+      "start": 298.32,
+      "end": 301.32,
+      "text": "now you are going to study math, obviously you will fail"
+    },
+    {
+      "start": 301.32,
+      "end": 304.32,
+      "text": "so one thing is that knowledge can be wrong"
+    },
+    {
+      "start": 304.32,
+      "end": 307.32,
+      "text": "knowledge can be wrong, ok"
+    },
+    {
+      "start": 307.32,
+      "end": 310.32,
+      "text": "second thing is that your vector"
+    },
+    {
+      "start": 310.32,
+      "end": 313.32,
+      "text": "your knowledge is becoming a vector and"
+    },
+    {
+      "start": 313.32,
+      "end": 316.32,
+      "text": "your similarity is coming out of your vector"
+    },
+    {
+      "start": 316.32,
+      "end": 319.32,
+      "text": "your similarity is coming out of your vector, there should be some issue"
+    },
+    {
+      "start": 319.32,
+      "end": 322.32,
+      "text": "now what will happen because of this, your context"
+    },
+    {
+      "start": 322.32,
+      "end": 325.32,
+      "text": "Your context is getting wrong."
+    },
+    {
+      "start": 325.32,
+      "end": 328.32,
+      "text": "For example,"
+    },
+    {
+      "start": 328.32,
+      "end": 331.32,
+      "text": "your question was how many days leave you get in Akamai?"
+    },
+    {
+      "start": 331.32,
+      "end": 334.32,
+      "text": "Your context is saying that you get salary of 50,000 every month in Akamai."
+    },
+    {
+      "start": 334.32,
+      "end": 337.32,
+      "text": "What kind of context is this?"
+    },
+    {
+      "start": 337.32,
+      "end": 340.32,
+      "text": "This is not a context."
+    },
+    {
+      "start": 340.32,
+      "end": 343.32,
+      "text": "Your question is about leave and context is about salary."
+    },
+    {
+      "start": 343.32,
+      "end": 346.32,
+      "text": "So, it is possible that the context is wrong."
+    },
+    {
+      "start": 346.32,
+      "end": 349.32,
+      "text": "So, this can be the second point of failure."
+    },
+    {
+      "start": 349.32,
+      "end": 359.32,
+      "text": "If LLM is getting the right context, then it is possible that it is LLM's mistake to read and understand the context."
+    },
+    {
+      "start": 359.32,
+      "end": 362.32,
+      "text": "If it is LLM's mistake, then the third failure mode is here."
+    },
+    {
+      "start": 362.32,
+      "end": 364.32,
+      "text": "How many failure modes? There will be three failure modes, right?"
+    },
+    {
+      "start": 364.32,
+      "end": 369.32,
+      "text": "First of all, your knowledge is completely wrong. Your knowledge is useless. The book is upside down. The book is wrong."
+    },
+    {
+      "start": 369.32,
+      "end": 374.32,
+      "text": "After that, the context that is coming out of the query may be wrong."
+    },
+    {
+      "start": 374.32,
+      "end": 376.32,
+      "text": "If the context is wrong, then what will LLM do?"
+    },
+    {
+      "start": 376.32,
+      "end": 382.32,
+      "text": "So what will you do? If we as a teacher teach you something wrong and you read it well, then what will be the benefit?"
+    },
+    {
+      "start": 382.32,
+      "end": 388.32,
+      "text": "You will fail in the interview, right? We taught you wrong, we told you that RAC is not there, RAC is something else."
+    },
+    {
+      "start": 388.32,
+      "end": 396.32,
+      "text": "Even if you read it, no matter how well you read it, you think that LLM is this kid who is giving the exam, who is writing the actual answer in the exam paper."
+    },
+    {
+      "start": 396.32,
+      "end": 402.32,
+      "text": "What is the context? The context is that the notes that your teacher has given you to read this PDF, this will be the question."
+    },
+    {
+      "start": 402.32,
+      "end": 404.32,
+      "text": "and knowledge base is the whole subject"
+    },
+    {
+      "start": 404.32,
+      "end": 406.32,
+      "text": "knowledge base is wrong means the whole subject is wrong"
+    },
+    {
+      "start": 406.32,
+      "end": 408.32,
+      "text": "so teacher is good, child is good"
+    },
+    {
+      "start": 408.32,
+      "end": 410.32,
+      "text": "subject is wrong"
+    },
+    {
+      "start": 410.32,
+      "end": 412.32,
+      "text": "teacher is very good in maths, child is very good"
+    },
+    {
+      "start": 412.32,
+      "end": 414.32,
+      "text": "in reading, he got an exam in social studies"
+    },
+    {
+      "start": 414.32,
+      "end": 416.32,
+      "text": "failed"
+    },
+    {
+      "start": 416.32,
+      "end": 418.32,
+      "text": "so there are 3 points of failure"
+    },
+    {
+      "start": 418.32,
+      "end": 420.32,
+      "text": "so these 3 points of failure"
+    },
+    {
+      "start": 420.32,
+      "end": 422.32,
+      "text": "how will we know whether it is right or wrong"
+    },
+    {
+      "start": 422.32,
+      "end": 424.32,
+      "text": "and if it is wrong then"
+    },
+    {
+      "start": 424.32,
+      "end": 426.32,
+      "text": "who is at fault"
+    },
+    {
+      "start": 426.32,
+      "end": 428.32,
+      "text": "in this whole process of evaluation"
+    },
+    {
+      "start": 428.32,
+      "end": 430.32,
+      "text": "so you can see that it is a little complex process"
+    },
+    {
+      "start": 430.32,
+      "end": 434.32,
+      "text": "It is not that simple. When you do lead code, it is simple. Test case pass or fail."
+    },
+    {
+      "start": 434.32,
+      "end": 438.32,
+      "text": "But it is not that simple here. If the answer is correct, then it is a good thing."
+    },
+    {
+      "start": 438.32,
+      "end": 442.32,
+      "text": "If the answer is wrong, who is at fault? Who will be corrected?"
+    },
+    {
+      "start": 442.32,
+      "end": 446.32,
+      "text": "It is also possible that your context is broken."
+    },
+    {
+      "start": 446.32,
+      "end": 448.32,
+      "text": "And you are focusing on strengthening your LLM."
+    },
+    {
+      "start": 448.32,
+      "end": 451.32,
+      "text": "That do one thing, buy the paid model of LLM."
+    },
+    {
+      "start": 451.32,
+      "end": 454.32,
+      "text": "Make LLM better. No, nothing will happen with LLM."
+    },
+    {
+      "start": 454.32,
+      "end": 456.32,
+      "text": "LLM is giving the answer by reading the context."
+    },
+    {
+      "start": 456.32,
+      "end": 460.32,
+      "text": "If the context is bad, then no matter how good the LLM is, it will not be able to do anything."
+    },
+    {
+      "start": 460.32,
+      "end": 464.32,
+      "text": "If your teacher is bad, then no matter how fast you are, you are going to fail in the exam."
+    },
+    {
+      "start": 464.32,
+      "end": 466.32,
+      "text": "Does everyone understand or not?"
+    },
+    {
+      "start": 466.32,
+      "end": 469.32,
+      "text": "Now for this, what do we do?"
+    },
+    {
+      "start": 469.32,
+      "end": 471.32,
+      "text": "Now let's see its evaluation process."
+    },
+    {
+      "start": 471.32,
+      "end": 473.32,
+      "text": "It is a very interesting process."
+    },
+    {
+      "start": 473.32,
+      "end": 475.32,
+      "text": "First of all, we make our rag."
+    },
+    {
+      "start": 475.32,
+      "end": 477.32,
+      "text": "First of all, any person makes his rag."
+    },
+    {
+      "start": 477.32,
+      "end": 479.32,
+      "text": "The meaning of making a rag is that everything works."
+    },
+    {
+      "start": 479.32,
+      "end": 480.32,
+      "text": "Knowledge is done by vector."
+    },
+    {
+      "start": 480.32,
+      "end": 481.32,
+      "text": "Vector goes to vector db."
+    },
+    {
+      "start": 481.32,
+      "end": 483.32,
+      "text": "It writes its entire function that ask LLM etc."
+    },
+    {
+      "start": 483.32,
+      "end": 484.32,
+      "text": "It does everything."
+    },
+    {
+      "start": 484.32,
+      "end": 485.32,
+      "text": "Okay, very good."
+    },
+    {
+      "start": 485.32,
+      "end": 490.32,
+      "text": "now for evaluation we make a golden data set"
+    },
+    {
+      "start": 490.32,
+      "end": 493.32,
+      "text": "what we do is we make a golden data set"
+    },
+    {
+      "start": 493.32,
+      "end": 499.32,
+      "text": "you can understand golden data set like test cases in leetcode"
+    },
+    {
+      "start": 499.32,
+      "end": 501.32,
+      "text": "what is written in test cases?"
+    },
+    {
+      "start": 501.32,
+      "end": 505.32,
+      "text": "for a particular input, a particular output should come"
+    },
+    {
+      "start": 505.32,
+      "end": 507.32,
+      "text": "for a particular input, a particular output should come"
+    },
+    {
+      "start": 507.32,
+      "end": 509.32,
+      "text": "in leetcode this is what happens in test"
+    },
+    {
+      "start": 509.32,
+      "end": 513.32,
+      "text": "suppose there is an array, for this array the answer should be 4"
+    },
+    {
+      "start": 513.32,
+      "end": 515.32,
+      "text": "This is the test case for input and output."
+    },
+    {
+      "start": 515.32,
+      "end": 517.32,
+      "text": "This is also the golden data set."
+    },
+    {
+      "start": 517.32,
+      "end": 519.32,
+      "text": "What is the golden data set?"
+    },
+    {
+      "start": 519.32,
+      "end": 521.32,
+      "text": "You write two things in it."
+    },
+    {
+      "start": 521.32,
+      "end": 523.32,
+      "text": "First you write the question."
+    },
+    {
+      "start": 523.32,
+      "end": 525.32,
+      "text": "You make this question from your side."
+    },
+    {
+      "start": 525.32,
+      "end": 527.32,
+      "text": "You read the knowledge base and"
+    },
+    {
+      "start": 527.32,
+      "end": 529.32,
+      "text": "you think that we will select these five questions."
+    },
+    {
+      "start": 529.32,
+      "end": 531.32,
+      "text": "One is the question."
+    },
+    {
+      "start": 531.32,
+      "end": 533.32,
+      "text": "What question should be asked"
+    },
+    {
+      "start": 533.32,
+      "end": 535.32,
+      "text": "and its ground truth."
+    },
+    {
+      "start": 535.32,
+      "end": 537.32,
+      "text": "Its ground truth means"
+    },
+    {
+      "start": 537.32,
+      "end": 539.32,
+      "text": "what is the answer for that question"
+    },
+    {
+      "start": 539.32,
+      "end": 541.32,
+      "text": "according to you."
+    },
+    {
+      "start": 541.32,
+      "end": 545.32,
+      "text": "According to you, what should be the answer of the program you are writing?"
+    },
+    {
+      "start": 545.32,
+      "end": 547.32,
+      "text": "And on whom is this based?"
+    },
+    {
+      "start": 547.32,
+      "end": 549.32,
+      "text": "This is based on your knowledge."
+    },
+    {
+      "start": 549.32,
+      "end": 551.32,
+      "text": "The knowledge text is the golden data set."
+    },
+    {
+      "start": 551.32,
+      "end": 553.32,
+      "text": "A person makes a person by reading that knowledge."
+    },
+    {
+      "start": 553.32,
+      "end": 555.32,
+      "text": "No one can make it in LLM."
+    },
+    {
+      "start": 555.32,
+      "end": 557.32,
+      "text": "But what is the main work of that?"
+    },
+    {
+      "start": 557.32,
+      "end": 561.32,
+      "text": "What is the ground truth for this question?"
+    },
+    {
+      "start": 561.32,
+      "end": 565.32,
+      "text": "If someone is asking a question that how much is the paid leave?"
+    },
+    {
+      "start": 565.32,
+      "end": 567.32,
+      "text": "Then the answer should be the ground truth that"
+    },
+    {
+      "start": 567.32,
+      "end": 569.32,
+      "text": "In Akamai, there is a paid leave of 12 days."
+    },
+    {
+      "start": 569.32,
+      "end": 572.32,
+      "text": "This is the answer. This is Ram Bane Satt."
+    },
+    {
+      "start": 572.32,
+      "end": 574.32,
+      "text": "This is called the truth."
+    },
+    {
+      "start": 574.32,
+      "end": 576.32,
+      "text": "Ground truth means this should happen."
+    },
+    {
+      "start": 576.32,
+      "end": 579.32,
+      "text": "How many days of paid leave do you get in Akamai?"
+    },
+    {
+      "start": 579.32,
+      "end": 581.32,
+      "text": "That the answer should be 12 days."
+    },
+    {
+      "start": 581.32,
+      "end": 582.32,
+      "text": "What is this called?"
+    },
+    {
+      "start": 582.32,
+      "end": 584.32,
+      "text": "It is called the golden data set."
+    },
+    {
+      "start": 584.32,
+      "end": 586.32,
+      "text": "First of all, this is made."
+    },
+    {
+      "start": 586.32,
+      "end": 587.32,
+      "text": "How many questions can be in this?"
+    },
+    {
+      "start": 587.32,
+      "end": 589.32,
+      "text": "According to your merging."
+    },
+    {
+      "start": 589.32,
+      "end": 593.32,
+      "text": "5 questions, 10 questions, 15 questions, 20 questions."
+    },
+    {
+      "start": 593.32,
+      "end": 595.32,
+      "text": "As we made our YouTube,"
+    },
+    {
+      "start": 595.32,
+      "end": 597.32,
+      "text": "it seems that there were 30 questions in total."
+    },
+    {
+      "start": 597.32,
+      "end": 598.32,
+      "text": "Now according to you."
+    },
+    {
+      "start": 598.32,
+      "end": 602.32,
+      "text": "If your knowledge base is very big, then you will have to make more questions."
+    },
+    {
+      "start": 602.32,
+      "end": 606.32,
+      "text": "If your knowledge base is of 5 lines, then you can make one question and do it."
+    },
+    {
+      "start": 606.32,
+      "end": 608.32,
+      "text": "It happens in leetcode also. How many test cases?"
+    },
+    {
+      "start": 608.32,
+      "end": 611.32,
+      "text": "For easy programs, there are less test cases, 20 test cases."
+    },
+    {
+      "start": 611.32,
+      "end": 615.32,
+      "text": "For big dynamic programming, there are 142 test cases, 200 test cases."
+    },
+    {
+      "start": 615.32,
+      "end": 618.32,
+      "text": "So it happens that how much to cover, we should cover all the cases."
+    },
+    {
+      "start": 618.32,
+      "end": 620.32,
+      "text": "That is according to you."
+    },
+    {
+      "start": 620.32,
+      "end": 625.32,
+      "text": "Now once the golden data set is made, then its work is not like what leetcode does."
+    },
+    {
+      "start": 625.32,
+      "end": 627.32,
+      "text": "In leetcode, we have to check whether the input or output has come or not."
+    },
+    {
+      "start": 627.32,
+      "end": 631.32,
+      "text": "Not now, we have to check whether the answer for this question has come or not."
+    },
+    {
+      "start": 631.32,
+      "end": 633.32,
+      "text": "We have created a golden data set."
+    },
+    {
+      "start": 633.32,
+      "end": 637.32,
+      "text": "Now we will start layer by layer checking."
+    },
+    {
+      "start": 637.32,
+      "end": 640.32,
+      "text": "The first checking is of context."
+    },
+    {
+      "start": 640.32,
+      "end": 646.32,
+      "text": "Context checking means the context that is being retrieved for your query."
+    },
+    {
+      "start": 646.32,
+      "end": 647.32,
+      "text": "You have written a query, right?"
+    },
+    {
+      "start": 647.32,
+      "end": 648.32,
+      "text": "You have written a query, right?"
+    },
+    {
+      "start": 648.32,
+      "end": 652.32,
+      "text": "For that quadrant, let's say you have given top 3."
+    },
+    {
+      "start": 652.32,
+      "end": 654.32,
+      "text": "Top 3 vectors."
+    },
+    {
+      "start": 654.32,
+      "end": 658.76,
+      "text": "for the query you write, the quadrant gives you the top 3 vector"
+    },
+    {
+      "start": 658.76,
+      "end": 660.16,
+      "text": "this is the context"
+    },
+    {
+      "start": 660.16,
+      "end": 662.36,
+      "text": "so the first check is done on the context"
+    },
+    {
+      "start": 662.36,
+      "end": 664.16,
+      "text": "that according to my question"
+    },
+    {
+      "start": 664.16,
+      "end": 667.16,
+      "text": "is the correct context coming or not"
+    },
+    {
+      "start": 667.16,
+      "end": 669.56,
+      "text": "so the first thing that is checked in this"
+    },
+    {
+      "start": 669.56,
+      "end": 672.88,
+      "text": "is called precision"
+    },
+    {
+      "start": 672.88,
+      "end": 674.96,
+      "text": "what does precision mean?"
+    },
+    {
+      "start": 674.96,
+      "end": 677.46,
+      "text": "precision means accuracy"
+    },
+    {
+      "start": 677.46,
+      "end": 679.88,
+      "text": "precision means accuracy"
+    },
+    {
+      "start": 679.88,
+      "end": 681.58,
+      "text": "okay, then what does it mean?"
+    },
+    {
+      "start": 681.58,
+      "end": 683.08,
+      "text": "now assume"
+    },
+    {
+      "start": 683.08,
+      "end": 685.58,
+      "text": "Your query was like a paid leave."
+    },
+    {
+      "start": 685.58,
+      "end": 691.38,
+      "text": "Your quadrant gave you a total of 3 vectors or 3 lines of information."
+    },
+    {
+      "start": 691.38,
+      "end": 699.28,
+      "text": "Your first information was that you get 12 days of paid leave."
+    },
+    {
+      "start": 699.28,
+      "end": 706.88,
+      "text": "The second line was that you can get additional 3 days in some cases."
+    },
+    {
+      "start": 706.88,
+      "end": 711.88,
+      "text": "And the third line of information was that you get a salary of Rs 50,000 every month."
+    },
+    {
+      "start": 711.88,
+      "end": 719.88,
+      "text": "For example, your question was how many paid leaves you get."
+    },
+    {
+      "start": 719.88,
+      "end": 724.88,
+      "text": "For this, Quadrant gave you 3 lines of vector to match these 3."
+    },
+    {
+      "start": 724.88,
+      "end": 727.88,
+      "text": "The first line was 12 days of paid leave."
+    },
+    {
+      "start": 727.88,
+      "end": 731.88,
+      "text": "The second line is that you can get additional 3 days."
+    },
+    {
+      "start": 731.88,
+      "end": 734.88,
+      "text": "The third line is that you get Rs 50,000 salary."
+    },
+    {
+      "start": 734.88,
+      "end": 737.88,
+      "text": "Now, what is precision?"
+    },
+    {
+      "start": 737.88,
+      "end": 741.88,
+      "text": "How many total vectors did you get from the quadrant?"
+    },
+    {
+      "start": 741.88,
+      "end": 743.88,
+      "text": "3. How many total vectors did you get? 3."
+    },
+    {
+      "start": 743.88,
+      "end": 746.88,
+      "text": "From that, how many are relevant?"
+    },
+    {
+      "start": 746.88,
+      "end": 749.88,
+      "text": "How many are relevant to your question?"
+    },
+    {
+      "start": 749.88,
+      "end": 751.88,
+      "text": "2. Why?"
+    },
+    {
+      "start": 751.88,
+      "end": 752.88,
+      "text": "This one is relevant."
+    },
+    {
+      "start": 752.88,
+      "end": 754.88,
+      "text": "You get 12 days of paid leave."
+    },
+    {
+      "start": 754.88,
+      "end": 756.88,
+      "text": "This one is also relevant to some extent."
+    },
+    {
+      "start": 756.88,
+      "end": 758.88,
+      "text": "You get additional 3 days."
+    },
+    {
+      "start": 758.88,
+      "end": 761.88,
+      "text": "But why did we get this 50,000 salary line?"
+    },
+    {
+      "start": 761.88,
+      "end": 762.88,
+      "text": "We didn't ask this."
+    },
+    {
+      "start": 762.88,
+      "end": 764.88,
+      "text": "We wanted to ask about paid leaves."
+    },
+    {
+      "start": 764.88,
+      "end": 768.88,
+      "text": "50,000 salary or 35,000 salary, we didn't ask this."
+    },
+    {
+      "start": 768.88,
+      "end": 772.88,
+      "text": "So, how relevant are you from these 3 lines?"
+    },
+    {
+      "start": 772.88,
+      "end": 775.88,
+      "text": "2. How relevant are you? 2."
+    },
+    {
+      "start": 775.88,
+      "end": 777.88,
+      "text": "How much will be your precision?"
+    },
+    {
+      "start": 777.88,
+      "end": 781.88,
+      "text": "Your precision will be 66% precision."
+    },
+    {
+      "start": 781.88,
+      "end": 784.88,
+      "text": "Why? Because how many context lines did you get in total?"
+    },
+    {
+      "start": 784.88,
+      "end": 785.88,
+      "text": "3 context lines."
+    },
+    {
+      "start": 785.88,
+      "end": 788.88,
+      "text": "How relevant was it from your question?"
+    },
+    {
+      "start": 788.88,
+      "end": 790.88,
+      "text": "Only 2. How much was the precision?"
+    },
+    {
+      "start": 790.88,
+      "end": 792.88,
+      "text": "2 by 3, 66% precision."
+    },
+    {
+      "start": 792.88,
+      "end": 799.88,
+      "text": "Precision means how much is the total and how much is the relevant out of it."
+    },
+    {
+      "start": 799.88,
+      "end": 802.88,
+      "text": "This is simple math. How much is the relevant and how much is the total."
+    },
+    {
+      "start": 802.88,
+      "end": 805.88,
+      "text": "Precision means accuracy. What is the accuracy of your Quadrant DB?"
+    },
+    {
+      "start": 805.88,
+      "end": 807.88,
+      "text": "It is 66% accuracy."
+    },
+    {
+      "start": 807.88,
+      "end": 811.88,
+      "text": "Now once the precision is out, what is the second one?"
+    },
+    {
+      "start": 811.88,
+      "end": 813.88,
+      "text": "Recall. What is the second one?"
+    },
+    {
+      "start": 813.88,
+      "end": 816.88,
+      "text": "Recall. Recall is just opposite."
+    },
+    {
+      "start": 816.88,
+      "end": 819.88,
+      "text": "Recall and precision is very small but there is a minute difference."
+    },
+    {
+      "start": 819.88,
+      "end": 824.28,
+      "text": "Precision is the number of relevant days in the given context."
+    },
+    {
+      "start": 824.28,
+      "end": 829.48,
+      "text": "Assume that in your knowledge, there were 2 lines written."
+    },
+    {
+      "start": 829.48,
+      "end": 841.08,
+      "text": "12 days of paid leave and 3 additional days of leave."
+    },
+    {
+      "start": 841.08,
+      "end": 844.08,
+      "text": "Both of them are relevant."
+    },
+    {
+      "start": 844.08,
+      "end": 852.58,
+      "text": "And what was your question? How many leaves? How many total leaves?"
+    },
+    {
+      "start": 852.58,
+      "end": 860.08,
+      "text": "Don't add this, make it 3 sick days. 3 days of sick leave."
+    },
+    {
+      "start": 860.08,
+      "end": 867.08,
+      "text": "Means what was written in your knowledge base that a person gets normal leaves for 12 days and sick leaves for 3 days."
+    },
+    {
+      "start": 867.08,
+      "end": 871.08,
+      "text": "So how much total leaves did you get? By law, total leaves took 15 days."
+    },
+    {
+      "start": 871.08,
+      "end": 872.58,
+      "text": "Your question was also the same."
+    },
+    {
+      "start": 872.58,
+      "end": 875.08,
+      "text": "How many total leaves does an employee get?"
+    },
+    {
+      "start": 875.08,
+      "end": 876.28,
+      "text": "Now tell me one thing,"
+    },
+    {
+      "start": 876.28,
+      "end": 877.58,
+      "text": "for this question,"
+    },
+    {
+      "start": 877.58,
+      "end": 879.28,
+      "text": "how many lines are relevant?"
+    },
+    {
+      "start": 879.28,
+      "end": 880.78,
+      "text": "How many actual lines are relevant?"
+    },
+    {
+      "start": 880.78,
+      "end": 881.38,
+      "text": "Two lines."
+    },
+    {
+      "start": 881.38,
+      "end": 882.88,
+      "text": "There are two actual relevant lines."
+    },
+    {
+      "start": 882.88,
+      "end": 883.78,
+      "text": "Both are relevant."
+    },
+    {
+      "start": 883.78,
+      "end": 884.78,
+      "text": "But,"
+    },
+    {
+      "start": 884.78,
+      "end": 886.08,
+      "text": "by mistake,"
+    },
+    {
+      "start": 886.08,
+      "end": 888.28,
+      "text": "the context generated by you,"
+    },
+    {
+      "start": 888.28,
+      "end": 889.98,
+      "text": "there was only one line in it."
+    },
+    {
+      "start": 889.98,
+      "end": 891.48,
+      "text": "The context you had,"
+    },
+    {
+      "start": 891.48,
+      "end": 893.28,
+      "text": "there was only one line in it"
+    },
+    {
+      "start": 893.28,
+      "end": 894.88,
+      "text": "that 12 days of leave."
+    },
+    {
+      "start": 894.88,
+      "end": 896.08,
+      "text": "12 days of leave."
+    },
+    {
+      "start": 896.08,
+      "end": 898.58,
+      "text": "The Quadrant DB that was given to you,"
+    },
+    {
+      "start": 898.58,
+      "end": 900.28,
+      "text": "there was only one line in it"
+    },
+    {
+      "start": 900.28,
+      "end": 907.28,
+      "text": "12 days of leave. If you wanted Quadrant DB, you could have taken both. But due to an error or any reason,"
+    },
+    {
+      "start": 907.28,
+      "end": 915.28,
+      "text": "Quadrant DB gave you only one line of context. This line of sick leave, Quadrant DB did not give you this when you asked for context."
+    },
+    {
+      "start": 915.28,
+      "end": 922.28,
+      "text": "Now in this case, the precision is 100%. What is precision? How much is the total? This is what precision means."
+    },
+    {
+      "start": 922.28,
+      "end": 925.28,
+      "text": "How much was the total and how much was relevant in that?"
+    },
+    {
+      "start": 925.28,
+      "end": 927.28,
+      "text": "So how many lines did QuadrantDB give you?"
+    },
+    {
+      "start": 927.28,
+      "end": 928.28,
+      "text": "One line."
+    },
+    {
+      "start": 928.28,
+      "end": 930.28,
+      "text": "And how much was relevant in that?"
+    },
+    {
+      "start": 930.28,
+      "end": 933.28,
+      "text": "Are these 12 days of leave relevant to your query?"
+    },
+    {
+      "start": 933.28,
+      "end": 934.28,
+      "text": "Absolutely relevant."
+    },
+    {
+      "start": 934.28,
+      "end": 937.28,
+      "text": "So one by one, your precision is 100%"
+    },
+    {
+      "start": 937.28,
+      "end": 939.28,
+      "text": "but your answer won't be correct."
+    },
+    {
+      "start": 939.28,
+      "end": 941.28,
+      "text": "What was your answer?"
+    },
+    {
+      "start": 941.28,
+      "end": 942.28,
+      "text": "15 days total."
+    },
+    {
+      "start": 942.28,
+      "end": 945.28,
+      "text": "You wanted the context of sick leave but you didn't get it."
+    },
+    {
+      "start": 945.28,
+      "end": 946.28,
+      "text": "So the precision is 100%."
+    },
+    {
+      "start": 946.28,
+      "end": 949.28,
+      "text": "Does this mean that there is no mistake in the context?"
+    },
+    {
+      "start": 949.28,
+      "end": 950.28,
+      "text": "There is a mistake in the context."
+    },
+    {
+      "start": 950.28,
+      "end": 954.28,
+      "text": "In this context, QuadrantDB is not giving you all the relevant lines."
+    },
+    {
+      "start": 954.28,
+      "end": 958.28,
+      "text": "Now recall measures this only. What does recall say?"
+    },
+    {
+      "start": 958.28,
+      "end": 961.28,
+      "text": "How many relevant lines are there for me in actual?"
+    },
+    {
+      "start": 961.28,
+      "end": 963.28,
+      "text": "I had two lines in actual."
+    },
+    {
+      "start": 963.28,
+      "end": 965.28,
+      "text": "How much did Quadrant give you?"
+    },
+    {
+      "start": 965.28,
+      "end": 967.28,
+      "text": "Means how much was retrieved?"
+    },
+    {
+      "start": 967.28,
+      "end": 969.28,
+      "text": "One was retrieved."
+    },
+    {
+      "start": 969.28,
+      "end": 971.28,
+      "text": "What was your recall?"
+    },
+    {
+      "start": 971.28,
+      "end": 973.28,
+      "text": "50%"
+    },
+    {
+      "start": 973.28,
+      "end": 974.28,
+      "text": "50% recall."
+    },
+    {
+      "start": 974.28,
+      "end": 976.28,
+      "text": "Recall means remember."
+    },
+    {
+      "start": 976.28,
+      "end": 978.28,
+      "text": "Recall means remember."
+    },
+    {
+      "start": 978.28,
+      "end": 982.28,
+      "text": "I can't recall that answer means we are not able to recall it."
+    },
+    {
+      "start": 982.28,
+      "end": 988.28,
+      "text": "So if your recall is 50%, it means that you have all the information in your knowledge base."
+    },
+    {
+      "start": 988.28,
+      "end": 993.28,
+      "text": "But due to some mistake, the quadrant is not retrieving all the information."
+    },
+    {
+      "start": 993.28,
+      "end": 998.28,
+      "text": "The quadrant should have retrieved both the answers."
+    },
+    {
+      "start": 998.28,
+      "end": 1002.28,
+      "text": "Only then LLM will tell you the final answer that 12 plus 3 is 15."
+    },
+    {
+      "start": 1002.28,
+      "end": 1007.28,
+      "text": "If you are retrieving only one answer, then LLM will obviously tell you that you will get 12 days leave."
+    },
+    {
+      "start": 1007.28,
+      "end": 1012.28,
+      "text": "But this is not right. You have 12 plus 3 sick days, 15 days of leave and that was also your question."
+    },
+    {
+      "start": 1012.28,
+      "end": 1017.28,
+      "text": "How many total leaves do you get? You didn't ask how many normal leaves do you get and how many sick leaves do you get?"
+    },
+    {
+      "start": 1017.28,
+      "end": 1023.28,
+      "text": "You asked total 15 leaves. So whose fault is it? It is the fault of the quadrant. You should have given both the lines."
+    },
+    {
+      "start": 1023.28,
+      "end": 1028.28,
+      "text": "So that's why two things are used for context. Precision and recall."
+    },
+    {
+      "start": 1028.28,
+      "end": 1036.28,
+      "text": "So it may be that in some case you have 100% precision like in this case, but your recall is 50%."
+    },
+    {
+      "start": 1036.28,
+      "end": 1038.28,
+      "text": "What is the meaning of this? Whose fault is it?"
+    },
+    {
+      "start": 1038.28,
+      "end": 1040.28,
+      "text": "It is the fault of the quadrant."
+    },
+    {
+      "start": 1040.28,
+      "end": 1045.28,
+      "text": "It is also possible that you have 50% precision and 100% recall."
+    },
+    {
+      "start": 1045.28,
+      "end": 1047.28,
+      "text": "What is the example of this?"
+    },
+    {
+      "start": 1047.28,
+      "end": 1053.28,
+      "text": "Assume that there is only one actual relevant line and that is your quadrant."
+    },
+    {
+      "start": 1053.28,
+      "end": 1056.28,
+      "text": "But your quadrant gave you an additional non-useful line."
+    },
+    {
+      "start": 1056.28,
+      "end": 1060.28,
+      "text": "Your quadrant gave you two lines that take 12 days of leave"
+    },
+    {
+      "start": 1060.28,
+      "end": 1064.28,
+      "text": "and one line that you get a salary of ₹50,000."
+    },
+    {
+      "start": 1064.28,
+      "end": 1068.28,
+      "text": "if this is the only line that was relevant, then how much will be your recall?"
+    },
+    {
+      "start": 1068.28,
+      "end": 1071.28,
+      "text": "total how many lines were actually relevant? 1"
+    },
+    {
+      "start": 1071.28,
+      "end": 1074.28,
+      "text": "and how many relevant lines came from the quadrant?"
+    },
+    {
+      "start": 1074.28,
+      "end": 1077.28,
+      "text": "1 relevant line, so 1 by 1 means recall is 100%"
+    },
+    {
+      "start": 1077.28,
+      "end": 1079.28,
+      "text": "but what is the precision?"
+    },
+    {
+      "start": 1079.28,
+      "end": 1081.28,
+      "text": "total how many lines did the quadrant send? 2 lines"
+    },
+    {
+      "start": 1081.28,
+      "end": 1083.28,
+      "text": "out of that how many were relevant?"
+    },
+    {
+      "start": 1083.28,
+      "end": 1085.28,
+      "text": "only one was relevant, this 50,000 line was not needed"
+    },
+    {
+      "start": 1085.28,
+      "end": 1088.28,
+      "text": "how much was the precision? 50%"
+    },
+    {
+      "start": 1088.28,
+      "end": 1090.28,
+      "text": "so precision 50%, recall 100%"
+    },
+    {
+      "start": 1090.28,
+      "end": 1093.28,
+      "text": "so you can see that both measure 2 things"
+    },
+    {
+      "start": 1093.28,
+      "end": 1097.78,
+      "text": "Precision measures the total number of lines and how many of them are relevant."
+    },
+    {
+      "start": 1097.78,
+      "end": 1098.78,
+      "text": "This is precision."
+    },
+    {
+      "start": 1098.78,
+      "end": 1099.78,
+      "text": "How much accuracy?"
+    },
+    {
+      "start": 1099.78,
+      "end": 1100.78,
+      "text": "What is recall?"
+    },
+    {
+      "start": 1100.78,
+      "end": 1103.78,
+      "text": "All the actual relevant lines, have they all come or not?"
+    },
+    {
+      "start": 1103.78,
+      "end": 1105.78,
+      "text": "Or has someone left the quadrant out of it?"
+    },
+    {
+      "start": 1105.78,
+      "end": 1107.28,
+      "text": "Is it remembering the quadrant or not?"
+    },
+    {
+      "start": 1107.28,
+      "end": 1108.28,
+      "text": "So recall."
+    },
+    {
+      "start": 1108.28,
+      "end": 1110.28,
+      "text": "So you got to know from two methods."
+    },
+    {
+      "start": 1110.28,
+      "end": 1111.28,
+      "text": "Precision and recall."
+    },
+    {
+      "start": 1111.28,
+      "end": 1115.28,
+      "text": "You must have heard that the precision of this model is this much and the recall of this model is this much."
+    },
+    {
+      "start": 1115.28,
+      "end": 1117.28,
+      "text": "It means this in simple language."
+    },
+    {
+      "start": 1117.28,
+      "end": 1119.28,
+      "text": "So for whom are these two checks used?"
+    },
+    {
+      "start": 1119.28,
+      "end": 1121.28,
+      "text": "Your context retrieval."
+    },
+    {
+      "start": 1121.28,
+      "end": 1123.28,
+      "text": "What is the R of RAP? Retrieval."
+    },
+    {
+      "start": 1123.28,
+      "end": 1127.28,
+      "text": "Is your retrieval working properly or not?"
+    },
+    {
+      "start": 1127.28,
+      "end": 1129.28,
+      "text": "If your precision is low,"
+    },
+    {
+      "start": 1129.28,
+      "end": 1131.28,
+      "text": "or your recall is low,"
+    },
+    {
+      "start": 1131.28,
+      "end": 1133.28,
+      "text": "or your both are low,"
+    },
+    {
+      "start": 1133.28,
+      "end": 1135.28,
+      "text": "it means that your retrieval,"
+    },
+    {
+      "start": 1135.28,
+      "end": 1137.28,
+      "text": "which you are asking from QuadrantDB,"
+    },
+    {
+      "start": 1137.28,
+      "end": 1139.28,
+      "text": "that give us the top results,"
+    },
+    {
+      "start": 1139.28,
+      "end": 1141.28,
+      "text": "is not working properly,"
+    },
+    {
+      "start": 1141.28,
+      "end": 1143.28,
+      "text": "go and see it, go and debug it."
+    },
+    {
+      "start": 1143.28,
+      "end": 1145.28,
+      "text": "If your precision is also high,"
+    },
+    {
+      "start": 1145.28,
+      "end": 1147.28,
+      "text": "recall is also high,"
+    },
+    {
+      "start": 1147.28,
+      "end": 1149.28,
+      "text": "even then the answer is wrong,"
+    },
+    {
+      "start": 1149.28,
+      "end": 1152.28,
+      "text": "in LLM, that is the next stage. Let's move on to it quickly."
+    },
+    {
+      "start": 1152.28,
+      "end": 1153.6,
+      "text": "I will explain it to you."
+    },
+    {
+      "start": 1154.2,
+      "end": 1156.9,
+      "text": "Now the next stage is that if your context is correct,"
+    },
+    {
+      "start": 1156.9,
+      "end": 1158.78,
+      "text": "your precision is good, your recall is good,"
+    },
+    {
+      "start": 1158.78,
+      "end": 1161.78,
+      "text": "still the answer is wrong, then who can be the problem?"
+    },
+    {
+      "start": 1161.78,
+      "end": 1165.28,
+      "text": "Your LLM can be the problem. Now how do you recognize the problem of LLM?"
+    },
+    {
+      "start": 1165.86,
+      "end": 1167.78,
+      "text": "There are three types of tests in this."
+    },
+    {
+      "start": 1168.44,
+      "end": 1171.4,
+      "text": "The first is faithfulness. We will explain everything."
+    },
+    {
+      "start": 1171.4,
+      "end": 1174.4,
+      "text": "I will tell you. The first is faithfulness."
+    },
+    {
+      "start": 1174.4,
+      "end": 1177.16,
+      "text": "The second is relevancy."
+    },
+    {
+      "start": 1177.16,
+      "end": 1181.16,
+      "text": "Then what? Relevancy. And the third one is correctness."
+    },
+    {
+      "start": 1181.16,
+      "end": 1183.16,
+      "text": "What is correctness?"
+    },
+    {
+      "start": 1183.16,
+      "end": 1187.16,
+      "text": "It is simple to understand relevancy, but"
+    },
+    {
+      "start": 1187.16,
+      "end": 1190.16,
+      "text": "the minute difference between precision and recall,"
+    },
+    {
+      "start": 1190.16,
+      "end": 1192.16,
+      "text": "that what both were measuring,"
+    },
+    {
+      "start": 1192.16,
+      "end": 1196.16,
+      "text": "in the same way, faithfulness and correctness also measure different things."
+    },
+    {
+      "start": 1196.16,
+      "end": 1198.16,
+      "text": "You will feel the same when you hear it,"
+    },
+    {
+      "start": 1198.16,
+      "end": 1200.16,
+      "text": "that it is the same, even I had doubts,"
+    },
+    {
+      "start": 1200.16,
+      "end": 1203.16,
+      "text": "but faithfulness and correctness measure different things."
+    },
+    {
+      "start": 1203.16,
+      "end": 1205.16,
+      "text": "What is faithfulness?"
+    },
+    {
+      "start": 1205.16,
+      "end": 1208.16,
+      "text": "Suppose your LLM got some context of one line."
+    },
+    {
+      "start": 1208.16,
+      "end": 1213.16,
+      "text": "You got LLM in some context that employees get 12 days of paid leave."
+    },
+    {
+      "start": 1213.16,
+      "end": 1215.16,
+      "text": "Employees get 12 days of paid leave."
+    },
+    {
+      "start": 1215.16,
+      "end": 1218.16,
+      "text": "What is this? This is your context which has come from QuadrantDB."
+    },
+    {
+      "start": 1218.16,
+      "end": 1222.16,
+      "text": "LLM theoretically has to read this context and give the answer."
+    },
+    {
+      "start": 1222.16,
+      "end": 1225.16,
+      "text": "LLM doesn't have to answer by itself by thinking."
+    },
+    {
+      "start": 1225.16,
+      "end": 1228.16,
+      "text": "If it had to answer by itself, then why would we make a rag?"
+    },
+    {
+      "start": 1228.16,
+      "end": 1233.16,
+      "text": "A rag is always made when you need customized knowledge in your knowledge base."
+    },
+    {
+      "start": 1233.16,
+      "end": 1238.32,
+      "text": "If you want a general answer which is on the internet, then you can ask ChatGPT why they make their own RAC."
+    },
+    {
+      "start": 1238.32,
+      "end": 1242.62,
+      "text": "So the purpose of RAC is to understand that you need customized knowledge."
+    },
+    {
+      "start": 1242.62,
+      "end": 1245.92,
+      "text": "We want the answer of Akamai's HR policy."
+    },
+    {
+      "start": 1245.92,
+      "end": 1250.08,
+      "text": "We don't want a general answer that what happens in a general company, we are Akamai's HR."
+    },
+    {
+      "start": 1250.08,
+      "end": 1253.5,
+      "text": "We want the answer according to Akamai's policy, the knowledge we have told you."
+    },
+    {
+      "start": 1253.5,
+      "end": 1256.42,
+      "text": "Don't give us a general answer that what happens in Google."
+    },
+    {
+      "start": 1256.42,
+      "end": 1258.7,
+      "text": "What happens in Google, we don't have any benefit from this."
+    },
+    {
+      "start": 1258.7,
+      "end": 1260.7,
+      "text": "So what is faithfulness?"
+    },
+    {
+      "start": 1260.7,
+      "end": 1264.2,
+      "text": "Suppose you got this context that there are 12 days of paid leave."
+    },
+    {
+      "start": 1264.2,
+      "end": 1265.9,
+      "text": "What was your question? It was simple."
+    },
+    {
+      "start": 1265.9,
+      "end": 1267.5,
+      "text": "How many days of paid leave do you get?"
+    },
+    {
+      "start": 1267.5,
+      "end": 1272.7,
+      "text": "Suppose your LLM tells you in the answer that you get 10 days of paid leave."
+    },
+    {
+      "start": 1272.7,
+      "end": 1275.5,
+      "text": "What do you get? 10 days of paid leave."
+    },
+    {
+      "start": 1275.5,
+      "end": 1278.1,
+      "text": "Is this answer correct? No, it is not correct."
+    },
+    {
+      "start": 1278.1,
+      "end": 1280.3,
+      "text": "HR knows that you don't get it for 10 days, you get it for 12 days."
+    },
+    {
+      "start": 1280.3,
+      "end": 1281.5,
+      "text": "It is written in the knowledge."
+    },
+    {
+      "start": 1281.5,
+      "end": 1284.5,
+      "text": "What is this issue? Your LLM is not faithful."
+    },
+    {
+      "start": 1284.5,
+      "end": 1288.9,
+      "text": "Your LLM was taught a context that you get 12 days of paid leave."
+    },
+    {
+      "start": 1288.9,
+      "end": 1315.28,
+      "text": "HR knows that this context is correct, this is the answer, this should have been the answer, but what did your LLM do, he went mad and said that he gets 10 days of paid leave, what does this show, that your LLM is hallucinating, your LLM is hallucinating, he is not giving the answer by reading the context, whose fault is this, this is the fault of your LLM, that your LLM is not faithful in context, he is not giving the answer according to the context,"
+    },
+    {
+      "start": 1315.28,
+      "end": 1321.28,
+      "text": "Did the teacher teach you any concept that Newton has 3 laws?"
+    },
+    {
+      "start": 1321.28,
+      "end": 1324.28,
+      "text": "Did you write in the exam that Newton has 4 laws?"
+    },
+    {
+      "start": 1324.28,
+      "end": 1326.28,
+      "text": "Whose fault is it? It is your fault."
+    },
+    {
+      "start": 1326.28,
+      "end": 1328.28,
+      "text": "Why are you not studying that Newton has 3 laws?"
+    },
+    {
+      "start": 1328.28,
+      "end": 1329.28,
+      "text": "Where is the fourth law from?"
+    },
+    {
+      "start": 1329.28,
+      "end": 1331.28,
+      "text": "Thinking from your mind, you are writing the fourth law."
+    },
+    {
+      "start": 1331.28,
+      "end": 1333.28,
+      "text": "It means you are not faithful."
+    },
+    {
+      "start": 1333.28,
+      "end": 1335.28,
+      "text": "It means you don't give the answer that you are taught."
+    },
+    {
+      "start": 1335.28,
+      "end": 1337.28,
+      "text": "You are a little unfaithful."
+    },
+    {
+      "start": 1337.28,
+      "end": 1339.28,
+      "text": "You are giving the answer by hallucinating."
+    },
+    {
+      "start": 1339.28,
+      "end": 1341.28,
+      "text": "So what is this? Faithful."
+    },
+    {
+      "start": 1341.28,
+      "end": 1344.28,
+      "text": "Is LLM giving the answer according to its context or not?"
+    },
+    {
+      "start": 1344.28,
+      "end": 1349.28,
+      "text": "Is he giving the correct answer according to the information in his context or not?"
+    },
+    {
+      "start": 1349.28,
+      "end": 1350.28,
+      "text": "This is called faithfulness."
+    },
+    {
+      "start": 1350.28,
+      "end": 1353.28,
+      "text": "Be faithful to your context."
+    },
+    {
+      "start": 1353.28,
+      "end": 1355.28,
+      "text": "Say whatever you are taught."
+    },
+    {
+      "start": 1355.28,
+      "end": 1357.28,
+      "text": "Now, what is the second one?"
+    },
+    {
+      "start": 1357.28,
+      "end": 1358.28,
+      "text": "Correctness."
+    },
+    {
+      "start": 1358.28,
+      "end": 1359.28,
+      "text": "What is correctness?"
+    },
+    {
+      "start": 1359.28,
+      "end": 1363.28,
+      "text": "Consider your same example."
+    },
+    {
+      "start": 1363.28,
+      "end": 1370.28,
+      "text": "Your context tells you that you get 12 days of paid leave."
+    },
+    {
+      "start": 1370.28,
+      "end": 1373.28,
+      "text": "And your LLM's answer is that yes, you have 12 days."
+    },
+    {
+      "start": 1373.28,
+      "end": 1376.28,
+      "text": "The answer is 12 days."
+    },
+    {
+      "start": 1376.28,
+      "end": 1382.28,
+      "text": "Now see here, is your LLM faithful to the context?"
+    },
+    {
+      "start": 1382.28,
+      "end": 1384.28,
+      "text": "It is absolutely faithful."
+    },
+    {
+      "start": 1384.28,
+      "end": 1387.28,
+      "text": "And according to your context, is your LLM giving the correct answer?"
+    },
+    {
+      "start": 1387.28,
+      "end": 1389.28,
+      "text": "It is giving the correct answer."
+    },
+    {
+      "start": 1389.28,
+      "end": 1391.28,
+      "text": "So what is this? Your LLM is correct."
+    },
+    {
+      "start": 1391.28,
+      "end": 1396.28,
+      "text": "But it is possible that you made a mistake in the context retrieval."
+    },
+    {
+      "start": 1396.28,
+      "end": 1401.28,
+      "text": "You made a mistake in the context that the employee gets a paid leave of 10 days."
+    },
+    {
+      "start": 1401.28,
+      "end": 1406.28,
+      "text": "And after reading your LLM context, you know that you get a 10-day paid leave."
+    },
+    {
+      "start": 1406.28,
+      "end": 1410.28,
+      "text": "But HR knows the final correct answer."
+    },
+    {
+      "start": 1410.28,
+      "end": 1414.28,
+      "text": "Assume that the ground truth that HR knows that this happens in my company."
+    },
+    {
+      "start": 1414.28,
+      "end": 1418.28,
+      "text": "The answer is 12 days."
+    },
+    {
+      "start": 1418.28,
+      "end": 1420.28,
+      "text": "But now see what happened."
+    },
+    {
+      "start": 1420.28,
+      "end": 1426.28,
+      "text": "Your LLM got a wrong context."
+    },
+    {
+      "start": 1426.28,
+      "end": 1432.28,
+      "text": "After reading that wrong context, your LLM is giving you the wrong answer that you get 10 days."
+    },
+    {
+      "start": 1432.28,
+      "end": 1441.28,
+      "text": "In this case, is this answer correct for the ground truth? No, this is a not correct or incorrect answer."
+    },
+    {
+      "start": 1441.28,
+      "end": 1452.28,
+      "text": "But, is your LLM faithful to its context? Yes, it is. The one who explained the context to it, gave you the answer."
+    },
+    {
+      "start": 1452.28,
+      "end": 1455.98,
+      "text": "If your teacher teaches you that Newton has 4 laws,"
+    },
+    {
+      "start": 1455.98,
+      "end": 1458.58,
+      "text": "and you write in the paper that Newton has 4 laws,"
+    },
+    {
+      "start": 1458.58,
+      "end": 1459.98,
+      "text": "is this answer correct?"
+    },
+    {
+      "start": 1459.98,
+      "end": 1461.48,
+      "text": "No, this answer is not correct."
+    },
+    {
+      "start": 1461.48,
+      "end": 1465.38,
+      "text": "But are you as a student faithful to your teacher?"
+    },
+    {
+      "start": 1465.38,
+      "end": 1466.88,
+      "text": "Absolutely faithful."
+    },
+    {
+      "start": 1466.88,
+      "end": 1470.18,
+      "text": "This is the distinction between faithfulness and correctness."
+    },
+    {
+      "start": 1470.18,
+      "end": 1471.68,
+      "text": "What does correctness say?"
+    },
+    {
+      "start": 1471.68,
+      "end": 1475.98,
+      "text": "Does your final answer match the ground truth or not?"
+    },
+    {
+      "start": 1475.98,
+      "end": 1478.18,
+      "text": "Correctness means your copy is being checked."
+    },
+    {
+      "start": 1478.18,
+      "end": 1480.48,
+      "text": "Everyone knows that Newton has 3 laws."
+    },
+    {
+      "start": 1480.48,
+      "end": 1483.48,
+      "text": "You have written in your copy that Newton has 4 rows."
+    },
+    {
+      "start": 1483.48,
+      "end": 1486.48,
+      "text": "You are obviously incorrect. You won't get the number."
+    },
+    {
+      "start": 1486.48,
+      "end": 1488.48,
+      "text": "But what does faithfulness say?"
+    },
+    {
+      "start": 1488.48,
+      "end": 1492.48,
+      "text": "The context that has been taught to you,"
+    },
+    {
+      "start": 1492.48,
+      "end": 1494.48,
+      "text": "are you faithful to that?"
+    },
+    {
+      "start": 1494.48,
+      "end": 1496.48,
+      "text": "This is faithfulness."
+    },
+    {
+      "start": 1496.48,
+      "end": 1500.48,
+      "text": "So it may happen that an LLM is faithful."
+    },
+    {
+      "start": 1500.48,
+      "end": 1502.48,
+      "text": "An LLM is faithful."
+    },
+    {
+      "start": 1502.48,
+      "end": 1504.48,
+      "text": "But it becomes incorrect."
+    },
+    {
+      "start": 1504.48,
+      "end": 1507.48,
+      "text": "When? When the context is wrong."
+    },
+    {
+      "start": 1507.48,
+      "end": 1514.88,
+      "text": "It is also possible that an LLM is unfaithful, unfaithful, but its answer is correct."
+    },
+    {
+      "start": 1514.88,
+      "end": 1520.88,
+      "text": "Meaning, you were taught, your teacher told you that Newton has four laws,"
+    },
+    {
+      "start": 1520.88,
+      "end": 1527.68,
+      "text": "but you used your own thinking and your own intellect to write in the exam that Newton has only three laws."
+    },
+    {
+      "start": 1527.68,
+      "end": 1530.28,
+      "text": "Are the three laws correct? Absolutely correct."
+    },
+    {
+      "start": 1530.28,
+      "end": 1533.28,
+      "text": "But is it faithful to write three laws according to you? No."
+    },
+    {
+      "start": 1533.28,
+      "end": 1538.04,
+      "text": "because you were taught 4 laws and you have to write 4 laws"
+    },
+    {
+      "start": 1538.04,
+      "end": 1539.84,
+      "text": "so you can see the distinction"
+    },
+    {
+      "start": 1539.84,
+      "end": 1542.34,
+      "text": "if your LLM is unfaithful"
+    },
+    {
+      "start": 1542.34,
+      "end": 1545.64,
+      "text": "if your LLM is unfaithful but its answer is correct"
+    },
+    {
+      "start": 1545.64,
+      "end": 1551.28,
+      "text": "means your LLM is hallucinating"
+    },
+    {
+      "start": 1551.28,
+      "end": 1554.94,
+      "text": "not just reading the context but also using your brain"
+    },
+    {
+      "start": 1554.94,
+      "end": 1558.28,
+      "text": "if your LLM is very good and faithful"
+    },
+    {
+      "start": 1558.28,
+      "end": 1560.04,
+      "text": "but the answer is incorrect"
+    },
+    {
+      "start": 1560.04,
+      "end": 1561.28,
+      "text": "then where is the problem?"
+    },
+    {
+      "start": 1561.28,
+      "end": 1563.28,
+      "text": "then there is a problem in the context itself"
+    },
+    {
+      "start": 1563.28,
+      "end": 1565.28,
+      "text": "the one who is being taught is having a problem"
+    },
+    {
+      "start": 1565.28,
+      "end": 1567.28,
+      "text": "LLM is doing the right thing, he is giving the correct answers in the context"
+    },
+    {
+      "start": 1567.28,
+      "end": 1569.28,
+      "text": "but if the answer is wrong"
+    },
+    {
+      "start": 1569.28,
+      "end": 1571.28,
+      "text": "then who is having a problem"
+    },
+    {
+      "start": 1571.28,
+      "end": 1573.28,
+      "text": "if you have a problem in the context"
+    },
+    {
+      "start": 1573.28,
+      "end": 1575.28,
+      "text": "then give the correct answer"
+    },
+    {
+      "start": 1575.28,
+      "end": 1577.28,
+      "text": "maybe your knowledge base is having a problem"
+    },
+    {
+      "start": 1577.28,
+      "end": 1579.28,
+      "text": "maybe your knowledge base is having a problem"
+    },
+    {
+      "start": 1579.28,
+      "end": 1581.28,
+      "text": "your knowledge base is misprinted"
+    },
+    {
+      "start": 1581.28,
+      "end": 1583.28,
+      "text": "and that's why it is written"
+    },
+    {
+      "start": 1583.28,
+      "end": 1585.28,
+      "text": "LLM is giving the answer by reading it"
+    },
+    {
+      "start": 1585.28,
+      "end": 1587.28,
+      "text": "so it is clear what is faithfulness and correctness"
+    },
+    {
+      "start": 1587.28,
+      "end": 1589.28,
+      "text": "we are giving so much emphasis in this"
+    },
+    {
+      "start": 1589.28,
+      "end": 1595.28,
+      "text": "because it will definitely be asked, if someone will ask you what is it, then it will be asked in a very good and deep way,"
+    },
+    {
+      "start": 1595.28,
+      "end": 1599.28,
+      "text": "tell me what is the difference between faithful and correct and for what both are used,"
+    },
+    {
+      "start": 1599.28,
+      "end": 1603.28,
+      "text": "what do you understand by looking at both of them that where is the mistake in my rag,"
+    },
+    {
+      "start": 1603.28,
+      "end": 1607.28,
+      "text": "so being faithful means that the answer should come according to the context,"
+    },
+    {
+      "start": 1607.28,
+      "end": 1612.28,
+      "text": "it is possible that the context is wrong, correct means that the answer should be correct no matter what,"
+    },
+    {
+      "start": 1612.28,
+      "end": 1618.28,
+      "text": "Relevancy, third is relevancy. This is very simple. What does relevancy mean?"
+    },
+    {
+      "start": 1618.28,
+      "end": 1622.28,
+      "text": "Suppose you ask when will I get promoted? When does promotion happen?"
+    },
+    {
+      "start": 1622.28,
+      "end": 1627.28,
+      "text": "Its correct answer was that promotion happens in November."
+    },
+    {
+      "start": 1627.28,
+      "end": 1631.28,
+      "text": "This was the correct answer. When is promotion? This was your question."
+    },
+    {
+      "start": 1631.28,
+      "end": 1638.28,
+      "text": "Your LLM didn't tell you this. Your LLM gave you the definition of promotion."
+    },
+    {
+      "start": 1638.28,
+      "end": 1640.28,
+      "text": "promotion refers to something something"
+    },
+    {
+      "start": 1640.28,
+      "end": 1642.28,
+      "text": "did your LLM give you"
+    },
+    {
+      "start": 1642.28,
+      "end": 1644.28,
+      "text": "the definition of promotion"
+    },
+    {
+      "start": 1644.28,
+      "end": 1646.28,
+      "text": "in the dictionary?"
+    },
+    {
+      "start": 1646.28,
+      "end": 1648.28,
+      "text": "was this your question? were you asking the definition of promotion?"
+    },
+    {
+      "start": 1648.28,
+      "end": 1650.28,
+      "text": "no, did we have an interest in knowing"
+    },
+    {
+      "start": 1650.28,
+      "end": 1652.28,
+      "text": "what promotion is?"
+    },
+    {
+      "start": 1652.28,
+      "end": 1654.28,
+      "text": "we know what promotion is"
+    },
+    {
+      "start": 1654.28,
+      "end": 1656.28,
+      "text": "what did we want to know from you?"
+    },
+    {
+      "start": 1656.28,
+      "end": 1658.28,
+      "text": "when is the promotion?"
+    },
+    {
+      "start": 1658.28,
+      "end": 1660.28,
+      "text": "when is the promotion in Akamai? in November"
+    },
+    {
+      "start": 1660.28,
+      "end": 1662.28,
+      "text": "what is your LLM telling you?"
+    },
+    {
+      "start": 1662.28,
+      "end": 1664.28,
+      "text": "that promotion refers to something something something"
+    },
+    {
+      "start": 1664.28,
+      "end": 1666.28,
+      "text": "this answer might be correct"
+    },
+    {
+      "start": 1666.28,
+      "end": 1673.28,
+      "text": "But do you care? Do you care for this answer? No. Is this answer relevant to your question?"
+    },
+    {
+      "start": 1673.28,
+      "end": 1679.28,
+      "text": "No, this is irrelevant to my question. We are asking when is the promotion? You tell us what is the promotion?"
+    },
+    {
+      "start": 1679.28,
+      "end": 1688.28,
+      "text": "Whose fault is this? LLM's fault. LLM is either not understanding the question or the context."
+    },
+    {
+      "start": 1688.28,
+      "end": 1694.28,
+      "text": "One of the two can happen. Either he is not knowing the meaning of the question or the context."
+    },
+    {
+      "start": 1694.28,
+      "end": 1696.28,
+      "text": "then only it will give a relevant answer"
+    },
+    {
+      "start": 1696.28,
+      "end": 1698.28,
+      "text": "so what are the three ways of LLM"
+    },
+    {
+      "start": 1698.28,
+      "end": 1700.28,
+      "text": "to judge whether LLM is working or not"
+    },
+    {
+      "start": 1700.28,
+      "end": 1702.28,
+      "text": "faithfulness, give the answer according to the context"
+    },
+    {
+      "start": 1702.28,
+      "end": 1704.28,
+      "text": "even if the context is wrong"
+    },
+    {
+      "start": 1704.28,
+      "end": 1706.28,
+      "text": "correctness, give the correct answer on the ground truth"
+    },
+    {
+      "start": 1706.28,
+      "end": 1708.28,
+      "text": "and relevant, give the relevant answer"
+    },
+    {
+      "start": 1708.28,
+      "end": 1710.28,
+      "text": "give the answer of what is being asked"
+    },
+    {
+      "start": 1710.28,
+      "end": 1712.28,
+      "text": "so these are the three ways"
+    },
+    {
+      "start": 1712.28,
+      "end": 1714.28,
+      "text": "so how many ways are there in total? 5 ways"
+    },
+    {
+      "start": 1714.28,
+      "end": 1716.28,
+      "text": "if we give you a summary"
+    },
+    {
+      "start": 1716.28,
+      "end": 1718.28,
+      "text": "then how many ways are there in total? 5 ways"
+    },
+    {
+      "start": 1718.28,
+      "end": 1720.28,
+      "text": "first, precision"
+    },
+    {
+      "start": 1720.28,
+      "end": 1722.28,
+      "text": "first, precision, what does precision mean?"
+    },
+    {
+      "start": 1722.28,
+      "end": 1727.78,
+      "text": "which means total context and relevant context"
+    },
+    {
+      "start": 1727.78,
+      "end": 1732.58,
+      "text": "if your precision is low, it means total context is 10"
+    },
+    {
+      "start": 1732.58,
+      "end": 1735.28,
+      "text": "and the relevant context is 2"
+    },
+    {
+      "start": 1735.28,
+      "end": 1737.28,
+      "text": "how much is your precision? 20%"
+    },
+    {
+      "start": 1737.28,
+      "end": 1738.78,
+      "text": "what will you do for this?"
+    },
+    {
+      "start": 1738.78,
+      "end": 1743.28,
+      "text": "you may reduce the top k"
+    },
+    {
+      "start": 1743.28,
+      "end": 1747.28,
+      "text": "for example, you are asking how much is paid leave"
+    },
+    {
+      "start": 1747.28,
+      "end": 1751.28,
+      "text": "and you are asking to give top 10 results"
+    },
+    {
+      "start": 1751.28,
+      "end": 1753.28,
+      "text": "if it will give top end result then it is obvious"
+    },
+    {
+      "start": 1753.28,
+      "end": 1755.28,
+      "text": "suppose in your context it is written about 2 line leave"
+    },
+    {
+      "start": 1755.28,
+      "end": 1757.28,
+      "text": "then the other 8 line will give the same"
+    },
+    {
+      "start": 1757.28,
+      "end": 1759.28,
+      "text": "which has very less similarity score"
+    },
+    {
+      "start": 1759.28,
+      "end": 1761.28,
+      "text": "so one way is to reduce our top k"
+    },
+    {
+      "start": 1761.28,
+      "end": 1763.28,
+      "text": "or"
+    },
+    {
+      "start": 1763.28,
+      "end": 1765.28,
+      "text": "put a threshold"
+    },
+    {
+      "start": 1765.28,
+      "end": 1767.28,
+      "text": "that we have to give the same vector"
+    },
+    {
+      "start": 1767.28,
+      "end": 1769.28,
+      "text": "whose similarity score"
+    },
+    {
+      "start": 1769.28,
+      "end": 1771.28,
+      "text": "whose similarity score"
+    },
+    {
+      "start": 1771.28,
+      "end": 1773.28,
+      "text": "is greater than 0.5"
+    },
+    {
+      "start": 1773.28,
+      "end": 1775.28,
+      "text": "there can be two things"
+    },
+    {
+      "start": 1775.28,
+      "end": 1777.28,
+      "text": "if in your knowledge it is written"
+    },
+    {
+      "start": 1777.28,
+      "end": 1779.28,
+      "text": "that only 2 line is written about leave"
+    },
+    {
+      "start": 1779.28,
+      "end": 1783.28,
+      "text": "you are asking him to give us top 10 lines"
+    },
+    {
+      "start": 1783.28,
+      "end": 1787.28,
+      "text": "obviously he will give 2 lines of leave and 8 lines of salary"
+    },
+    {
+      "start": 1787.28,
+      "end": 1789.28,
+      "text": "so your precision is at 20%"
+    },
+    {
+      "start": 1789.28,
+      "end": 1791.28,
+      "text": "there are 2 ways of this"
+    },
+    {
+      "start": 1791.28,
+      "end": 1794.28,
+      "text": "reduce top k or put a threshold"
+    },
+    {
+      "start": 1794.28,
+      "end": 1797.28,
+      "text": "the vector which is more than 0.4"
+    },
+    {
+      "start": 1797.28,
+      "end": 1799.28,
+      "text": "no matter what top k says"
+    },
+    {
+      "start": 1799.28,
+      "end": 1800.28,
+      "text": "so this is done"
+    },
+    {
+      "start": 1800.28,
+      "end": 1802.28,
+      "text": "second is recall"
+    },
+    {
+      "start": 1802.28,
+      "end": 1803.28,
+      "text": "recall means"
+    },
+    {
+      "start": 1803.28,
+      "end": 1805.28,
+      "text": "the total relevant context"
+    },
+    {
+      "start": 1805.28,
+      "end": 1807.28,
+      "text": "is it coming or not"
+    },
+    {
+      "start": 1807.28,
+      "end": 1811.28,
+      "text": "Let's say there were two relevant lines and your quadrant gave you one line."
+    },
+    {
+      "start": 1811.28,
+      "end": 1813.28,
+      "text": "How much recall did you get? 50%."
+    },
+    {
+      "start": 1813.28,
+      "end": 1815.28,
+      "text": "How will you increase this?"
+    },
+    {
+      "start": 1815.28,
+      "end": 1817.28,
+      "text": "Increase your top K a little bit."
+    },
+    {
+      "start": 1817.28,
+      "end": 1819.28,
+      "text": "Let's say your top K is 1."
+    },
+    {
+      "start": 1819.28,
+      "end": 1821.28,
+      "text": "You are asking for the first line, the good one."
+    },
+    {
+      "start": 1821.28,
+      "end": 1823.28,
+      "text": "Let's say there were two lines in it."
+    },
+    {
+      "start": 1823.28,
+      "end": 1825.28,
+      "text": "You said top K is 1."
+    },
+    {
+      "start": 1825.28,
+      "end": 1827.28,
+      "text": "Obviously, it will give you one line."
+    },
+    {
+      "start": 1827.28,
+      "end": 1829.28,
+      "text": "Just do the opposite."
+    },
+    {
+      "start": 1829.28,
+      "end": 1831.28,
+      "text": "Increase your top K a little bit."
+    },
+    {
+      "start": 1831.28,
+      "end": 1836.28,
+      "text": "Or reduce your threshold a little bit."
+    },
+    {
+      "start": 1836.28,
+      "end": 1838.28,
+      "text": "Now if you want to give the same answer"
+    },
+    {
+      "start": 1838.28,
+      "end": 1840.28,
+      "text": "whose similarity is greater than 0.9"
+    },
+    {
+      "start": 1840.28,
+      "end": 1842.28,
+      "text": "it is possible that a relevant context"
+    },
+    {
+      "start": 1842.28,
+      "end": 1843.28,
+      "text": "will be left out from this."
+    },
+    {
+      "start": 1843.28,
+      "end": 1844.28,
+      "text": "So there are two ways."
+    },
+    {
+      "start": 1844.28,
+      "end": 1845.28,
+      "text": "Increase the top k a little"
+    },
+    {
+      "start": 1845.28,
+      "end": 1847.28,
+      "text": "or decrease the threshold a little."
+    },
+    {
+      "start": 1847.28,
+      "end": 1849.28,
+      "text": "See, it is completely opposite."
+    },
+    {
+      "start": 1849.28,
+      "end": 1851.28,
+      "text": "If the precision is less, then what to do?"
+    },
+    {
+      "start": 1851.28,
+      "end": 1854.28,
+      "text": "Reduce the top k and decrease the threshold a little."
+    },
+    {
+      "start": 1854.28,
+      "end": 1855.28,
+      "text": "What is in this?"
+    },
+    {
+      "start": 1855.28,
+      "end": 1858.28,
+      "text": "Increase the top k and decrease the threshold."
+    },
+    {
+      "start": 1858.28,
+      "end": 1859.28,
+      "text": "These are the two things."
+    },
+    {
+      "start": 1859.28,
+      "end": 1863.28,
+      "text": "After that, if your LLM is not faithful,"
+    },
+    {
+      "start": 1863.28,
+      "end": 1865.28,
+      "text": "focus on your system prompt."
+    },
+    {
+      "start": 1865.28,
+      "end": 1868.28,
+      "text": "focus on your system prompt"
+    },
+    {
+      "start": 1868.28,
+      "end": 1871.28,
+      "text": "tell it do not hallucinate"
+    },
+    {
+      "start": 1871.28,
+      "end": 1874.28,
+      "text": "faithful means that it is not reading the context"
+    },
+    {
+      "start": 1874.28,
+      "end": 1877.28,
+      "text": "it is giving the answer according to itself"
+    },
+    {
+      "start": 1877.28,
+      "end": 1880.28,
+      "text": "it is doing hallucination"
+    },
+    {
+      "start": 1880.28,
+      "end": 1883.28,
+      "text": "in your system prompt say do not hallucinate"
+    },
+    {
+      "start": 1883.28,
+      "end": 1886.28,
+      "text": "if your answer is not correct"
+    },
+    {
+      "start": 1886.28,
+      "end": 1889.28,
+      "text": "means you are getting the answer according to context"
+    },
+    {
+      "start": 1889.28,
+      "end": 1892.28,
+      "text": "but context is wrong then work on your context"
+    },
+    {
+      "start": 1892.28,
+      "end": 1894.28,
+      "text": "check your knowledge base"
+    },
+    {
+      "start": 1894.28,
+      "end": 1896.28,
+      "text": "it is possible that the knowledge base is at fault"
+    },
+    {
+      "start": 1896.28,
+      "end": 1897.28,
+      "text": "or the source is at fault"
+    },
+    {
+      "start": 1897.28,
+      "end": 1900.28,
+      "text": "focus on improving your precision and recall"
+    },
+    {
+      "start": 1900.28,
+      "end": 1901.28,
+      "text": "ok"
+    },
+    {
+      "start": 1901.28,
+      "end": 1903.28,
+      "text": "if your answer is not relevant"
+    },
+    {
+      "start": 1903.28,
+      "end": 1905.28,
+      "text": "if your answer is not relevant"
+    },
+    {
+      "start": 1905.28,
+      "end": 1908.28,
+      "text": "improve your system prompt"
+    },
+    {
+      "start": 1908.28,
+      "end": 1910.28,
+      "text": "is he understanding the question well"
+    },
+    {
+      "start": 1910.28,
+      "end": 1912.28,
+      "text": "tell him answer to the point"
+    },
+    {
+      "start": 1912.28,
+      "end": 1914.28,
+      "text": "answer to the point"
+    },
+    {
+      "start": 1914.28,
+      "end": 1915.28,
+      "text": "we are not asking you useless things"
+    },
+    {
+      "start": 1915.28,
+      "end": 1916.28,
+      "text": "and we are not interested in knowing"
+    },
+    {
+      "start": 1916.28,
+      "end": 1918.28,
+      "text": "you are giving useless answers"
+    },
+    {
+      "start": 1918.28,
+      "end": 1919.28,
+      "text": "so see this"
+    },
+    {
+      "start": 1919.28,
+      "end": 1920.28,
+      "text": "there are 5 methods"
+    },
+    {
+      "start": 1920.28,
+      "end": 1921.28,
+      "text": "and all 5 work separately"
+    },
+    {
+      "start": 1921.28,
+      "end": 1927.28,
+      "text": "And you can take different measures according to the five to fix your rag."
+    },
+    {
+      "start": 1927.28,
+      "end": 1931.28,
+      "text": "So did you understand? This was the total. What do you call this whole process?"
+    },
+    {
+      "start": 1931.28,
+      "end": 1938.28,
+      "text": "Rag evaluation. Now if anyone asks you any question in the rag evaluation,"
+    },
+    {
+      "start": 1938.28,
+      "end": 1943.28,
+      "text": "you have the answer of everyone and the answer is very deep and very good."
+    },
+    {
+      "start": 1943.28,
+      "end": 1948.28,
+      "text": "So did you understand or not? This was a very important topic and it is very important to learn."
+    },
+    {
+      "start": 1948.28,
+      "end": 1955.28,
+      "text": "Come on the code, you see, there is a code of 1000 lines, so some people will be scared to write so much, but get out of this thought process."
+    },
+    {
+      "start": 1955.28,
+      "end": 1960.28,
+      "text": "See, in today's date, we are telling you again and again that writing code is the last and easiest work."
+    },
+    {
+      "start": 1960.28,
+      "end": 1971.28,
+      "text": "Actually, we have not written any line of our own in this 1000 line, all the code is written, but what to write and whether it is going right or not, that is the real skill."
+    },
+    {
+      "start": 1971.28,
+      "end": 1977.78,
+      "text": "Don't ever think that you can write 1000 lines with your AI and we say no, we don't want to do that."
+    },
+    {
+      "start": 1977.78,
+      "end": 1979.28,
+      "text": "We don't remember the syntax."
+    },
+    {
+      "start": 1979.28,
+      "end": 1982.28,
+      "text": "Let me explain to you one by one what is happening."
+    },
+    {
+      "start": 1982.28,
+      "end": 1984.28,
+      "text": "First of all, if a system is created, then what is created?"
+    },
+    {
+      "start": 1984.28,
+      "end": 1985.28,
+      "text": "Knowledge JSON."
+    },
+    {
+      "start": 1985.28,
+      "end": 1986.28,
+      "text": "See, this is my knowledge JSON."
+    },
+    {
+      "start": 1986.28,
+      "end": 1987.28,
+      "text": "What is there in it?"
+    },
+    {
+      "start": 1987.28,
+      "end": 1988.28,
+      "text": "Category."
+    },
+    {
+      "start": 1988.28,
+      "end": 1989.28,
+      "text": "Remember, we had studied in the quadrant."
+    },
+    {
+      "start": 1989.28,
+      "end": 1991.28,
+      "text": "There is a category of every knowledge."
+    },
+    {
+      "start": 1991.28,
+      "end": 1992.28,
+      "text": "And there is a text."
+    },
+    {
+      "start": 1992.28,
+      "end": 1993.28,
+      "text": "That you get this and that."
+    },
+    {
+      "start": 1993.28,
+      "end": 1995.28,
+      "text": "And the plant leaves are like this and like that."
+    },
+    {
+      "start": 1995.28,
+      "end": 1996.28,
+      "text": "So and so."
+    },
+    {
+      "start": 1996.28,
+      "end": 1997.28,
+      "text": "See like this."
+    },
+    {
+      "start": 1997.28,
+      "end": 1999.28,
+      "text": "Text is written in knowledge JSON."
+    },
+    {
+      "start": 1999.28,
+      "end": 2001.28,
+      "text": "Now, what happens in the evaluation?"
+    },
+    {
+      "start": 2001.28,
+      "end": 2003.28,
+      "text": "Just like you made a rack,"
+    },
+    {
+      "start": 2003.28,
+      "end": 2005.28,
+      "text": "you remember this in quadrant full,"
+    },
+    {
+      "start": 2005.28,
+      "end": 2007.28,
+      "text": "you made the same rack,"
+    },
+    {
+      "start": 2007.28,
+      "end": 2009.28,
+      "text": "there is no problem,"
+    },
+    {
+      "start": 2009.28,
+      "end": 2011.28,
+      "text": "you have to put all the knowledge in it,"
+    },
+    {
+      "start": 2011.28,
+      "end": 2013.28,
+      "text": "embedding, ask LLM, print answers,"
+    },
+    {
+      "start": 2013.28,
+      "end": 2015.28,
+      "text": "everything is the same,"
+    },
+    {
+      "start": 2015.28,
+      "end": 2017.28,
+      "text": "but now we will add an evaluation too."
+    },
+    {
+      "start": 2017.28,
+      "end": 2019.28,
+      "text": "Now, what should we tell you?"
+    },
+    {
+      "start": 2019.28,
+      "end": 2021.28,
+      "text": "The first step is to make a golden dataset."
+    },
+    {
+      "start": 2021.28,
+      "end": 2023.28,
+      "text": "See this, golden dataset."
+    },
+    {
+      "start": 2023.28,
+      "end": 2025.28,
+      "text": "What is this golden dataset?"
+    },
+    {
+      "start": 2025.28,
+      "end": 2027.28,
+      "text": "See this, where is it?"
+    },
+    {
+      "start": 2027.28,
+      "end": 2034.28,
+      "text": "First question, how many vacations? This is your test case."
+    },
+    {
+      "start": 2034.28,
+      "end": 2038.28,
+      "text": "If your question is, how many vacation days do I get?"
+    },
+    {
+      "start": 2038.28,
+      "end": 2041.28,
+      "text": "What is its ground truth? What is its real answer?"
+    },
+    {
+      "start": 2041.28,
+      "end": 2043.28,
+      "text": "Forget about the context and what AI thinks."
+    },
+    {
+      "start": 2043.28,
+      "end": 2046.28,
+      "text": "According to you, you have to think about this golden data set."
+    },
+    {
+      "start": 2046.28,
+      "end": 2048.28,
+      "text": "What is the correct answer?"
+    },
+    {
+      "start": 2048.28,
+      "end": 2053.28,
+      "text": "The correct answer is, employees in India receive 24 days of paid leave per year."
+    },
+    {
+      "start": 2053.28,
+      "end": 2055.28,
+      "text": "Where did this ground truth come from?"
+    },
+    {
+      "start": 2055.28,
+      "end": 2058.28,
+      "text": "It comes from knowledge.json. It must be written somewhere here."
+    },
+    {
+      "start": 2058.28,
+      "end": 2061.28,
+      "text": "24 days of paid leave per year. So it is written here."
+    },
+    {
+      "start": 2061.28,
+      "end": 2064.28,
+      "text": "Your ground truth. It has come from your knowledge."
+    },
+    {
+      "start": 2064.28,
+      "end": 2067.28,
+      "text": "And expected information. In expected you write"
+    },
+    {
+      "start": 2067.28,
+      "end": 2070.28,
+      "text": "what should be there. In expected information"
+    },
+    {
+      "start": 2070.28,
+      "end": 2073.28,
+      "text": "it should be that employees receive 24 days of paid leave per year."
+    },
+    {
+      "start": 2073.28,
+      "end": 2076.28,
+      "text": "So when the ground truth was already there,"
+    },
+    {
+      "start": 2076.28,
+      "end": 2079.28,
+      "text": "then why did you need to write expected information? For relevancy."
+    },
+    {
+      "start": 2079.28,
+      "end": 2082.28,
+      "text": "It is possible that your LLM will tell you that 24 days of paid leave."
+    },
+    {
+      "start": 2082.28,
+      "end": 2084.28,
+      "text": "and then write the history of Akamai"
+    },
+    {
+      "start": 2084.28,
+      "end": 2086.28,
+      "text": "that Akamai was found 20 years ago"
+    },
+    {
+      "start": 2086.28,
+      "end": 2088.28,
+      "text": "and this and that"
+    },
+    {
+      "start": 2088.28,
+      "end": 2090.28,
+      "text": "he was not asking that"
+    },
+    {
+      "start": 2090.28,
+      "end": 2092.28,
+      "text": "so what is this for? for relevancy"
+    },
+    {
+      "start": 2092.28,
+      "end": 2094.28,
+      "text": "the information you are giving"
+    },
+    {
+      "start": 2094.28,
+      "end": 2096.28,
+      "text": "we expect these things"
+    },
+    {
+      "start": 2096.28,
+      "end": 2098.28,
+      "text": "we are not asking the name of Akamai's CEO or wife"
+    },
+    {
+      "start": 2098.28,
+      "end": 2100.28,
+      "text": "so don't tell us that"
+    },
+    {
+      "start": 2100.28,
+      "end": 2102.28,
+      "text": "this is for relevancy"
+    },
+    {
+      "start": 2102.28,
+      "end": 2104.28,
+      "text": "now what we do is"
+    },
+    {
+      "start": 2104.28,
+      "end": 2106.28,
+      "text": "in golden dataset"
+    },
+    {
+      "start": 2106.28,
+      "end": 2108.28,
+      "text": "we run every test case on our real rag"
+    },
+    {
+      "start": 2108.28,
+      "end": 2110.28,
+      "text": "every test case means"
+    },
+    {
+      "start": 2110.28,
+      "end": 2115.68,
+      "text": "We send every question in our real rag and look at its answer."
+    },
+    {
+      "start": 2115.68,
+      "end": 2117.08,
+      "text": "We don't just look at the answer."
+    },
+    {
+      "start": 2117.08,
+      "end": 2120.78,
+      "text": "For that, what is the context of the quadrant and its answer."
+    },
+    {
+      "start": 2120.78,
+      "end": 2122.68,
+      "text": "After that, we do evaluation."
+    },
+    {
+      "start": 2122.68,
+      "end": 2123.78,
+      "text": "How do we do evaluation?"
+    },
+    {
+      "start": 2123.78,
+      "end": 2125.18,
+      "text": "With these 5 parameters."
+    },
+    {
+      "start": 2125.18,
+      "end": 2127.28,
+      "text": "How much is the precision of that response?"
+    },
+    {
+      "start": 2127.28,
+      "end": 2128.48,
+      "text": "How much is the recall?"
+    },
+    {
+      "start": 2128.48,
+      "end": 2129.78,
+      "text": "How much is the faithfulness?"
+    },
+    {
+      "start": 2129.78,
+      "end": 2130.78,
+      "text": "How much is the relevancy?"
+    },
+    {
+      "start": 2130.78,
+      "end": 2132.78,
+      "text": "And what do we call it?"
+    },
+    {
+      "start": 2132.78,
+      "end": 2134.18,
+      "text": "How much is the correctness?"
+    },
+    {
+      "start": 2134.18,
+      "end": 2135.28,
+      "text": "So, look."
+    },
+    {
+      "start": 2135.28,
+      "end": 2137.08,
+      "text": "First of all, we find out the precision."
+    },
+    {
+      "start": 2137.08,
+      "end": 2138.08,
+      "text": "Precision means,"
+    },
+    {
+      "start": 2138.08,
+      "end": 2143.38,
+      "text": "How relevant was the chunk in your context and the line in your context?"
+    },
+    {
+      "start": 2143.38,
+      "end": 2145.48,
+      "text": "So what do we use for precision?"
+    },
+    {
+      "start": 2145.48,
+      "end": 2147.88,
+      "text": "We use LLM, see what is precision?"
+    },
+    {
+      "start": 2147.88,
+      "end": 2150.28,
+      "text": "What is precision? Retrieved documents"
+    },
+    {
+      "start": 2150.28,
+      "end": 2153.98,
+      "text": "Suppose you ask a question, how much leave do we get?"
+    },
+    {
+      "start": 2153.98,
+      "end": 2158.18,
+      "text": "For that 3 documents, for that 3 lines of Quadrant DB"
+    },
+    {
+      "start": 2158.18,
+      "end": 2161.98,
+      "text": "How relevant was it? So we used LLM in this also"
+    },
+    {
+      "start": 2161.98,
+      "end": 2165.48,
+      "text": "We are saying that you are evaluating the retrieval quality of a rack system"
+    },
+    {
+      "start": 2165.48,
+      "end": 2169.48,
+      "text": "and you tell me that is this chunk relevant to answering the question"
+    },
+    {
+      "start": 2169.48,
+      "end": 2173.48,
+      "text": "so suppose the question was that how much money do you get in gym membership"
+    },
+    {
+      "start": 2173.48,
+      "end": 2177.48,
+      "text": "and your quadrant is sending you that you get salary of 50,000"
+    },
+    {
+      "start": 2177.48,
+      "end": 2179.48,
+      "text": "it is a little bit relevant but not much"
+    },
+    {
+      "start": 2179.48,
+      "end": 2182.48,
+      "text": "question was that how much money do you get for gym membership"
+    },
+    {
+      "start": 2182.48,
+      "end": 2185.48,
+      "text": "your quadrant is sending you that you get paid leave of 24 days"
+    },
+    {
+      "start": 2185.48,
+      "end": 2186.48,
+      "text": "this is not relevant at all"
+    },
+    {
+      "start": 2186.48,
+      "end": 2191.48,
+      "text": "so LLM will read both the statements and will tell you that it is relevant or not"
+    },
+    {
+      "start": 2191.48,
+      "end": 2200.48,
+      "text": "So from this you will get to know the total amount of relevant chunks by length of retrieved blocks."
+    },
+    {
+      "start": 2200.48,
+      "end": 2203.48,
+      "text": "How much was the total quadrant? 3 line answer."
+    },
+    {
+      "start": 2203.48,
+      "end": 2206.48,
+      "text": "Out of that how much was the relevant line? 2 line was relevant."
+    },
+    {
+      "start": 2206.48,
+      "end": 2208.48,
+      "text": "How much was it? 2 by 3 is 66%."
+    },
+    {
+      "start": 2208.48,
+      "end": 2210.48,
+      "text": "So what is this called? It is called precision."
+    },
+    {
+      "start": 2210.48,
+      "end": 2216.48,
+      "text": "Now recall, recall means whatever information was there for it."
+    },
+    {
+      "start": 2216.48,
+      "end": 2222.48,
+      "text": "For example, if you are asking how much is a leaf, for a leaf, there were 2 lines of information written in your knowledge."
+    },
+    {
+      "start": 2222.48,
+      "end": 2228.48,
+      "text": "For example, for a leaf, there is a line written for a leaf and for a plant, there is a line written for a leaf and so on."
+    },
+    {
+      "start": 2228.48,
+      "end": 2235.48,
+      "text": "So, it is not that all the information came, it is that there were 2 lines written in the knowledge and your quadrant sent you only one line."
+    },
+    {
+      "start": 2235.48,
+      "end": 2241.48,
+      "text": "So, what will be reduced by that? Recall will be reduced. So, by doing this, what does it say? It tells your answer by recalling."
+    },
+    {
+      "start": 2241.48,
+      "end": 2248.48,
+      "text": "Faithfulness, whatever the context is, has your LLM read that context or has it come from your mind?"
+    },
+    {
+      "start": 2248.48,
+      "end": 2254.48,
+      "text": "Meaning, the information that was written in the context and the answer that you got, does it match?"
+    },
+    {
+      "start": 2254.48,
+      "end": 2259.48,
+      "text": "Is it true that it was written in the context 15 days leave and in your answer it is written 24 days leave?"
+    },
+    {
+      "start": 2259.48,
+      "end": 2264.48,
+      "text": "If it is so, then where is this answer coming from? Is there hallucination in the LLM?"
+    },
+    {
+      "start": 2264.48,
+      "end": 2272.48,
+      "text": "After that, Relevancy means whether the answer is correct according to the question or not."
+    },
+    {
+      "start": 2272.48,
+      "end": 2279.48,
+      "text": "Does the information written in your golden dataset match the information that we didn't ask?"
+    },
+    {
+      "start": 2279.48,
+      "end": 2281.48,
+      "text": "What do we call it? Relevancy."
+    },
+    {
+      "start": 2281.48,
+      "end": 2289.48,
+      "text": "After that, Answer Correctness. Does the final answer match the ground truth of the golden dataset or not?"
+    },
+    {
+      "start": 2289.48,
+      "end": 2295.98,
+      "text": "if it is written in ground truth that you get 3000 for gym and in your answer it is written that you get 2500"
+    },
+    {
+      "start": 2295.98,
+      "end": 2298.98,
+      "text": "then it is not matching and your answer is not correct"
+    },
+    {
+      "start": 2298.98,
+      "end": 2302.98,
+      "text": "look at your llm and work on it"
+    },
+    {
+      "start": 2302.98,
+      "end": 2305.98,
+      "text": "so these are the 5 things and when you will run it"
+    },
+    {
+      "start": 2305.98,
+      "end": 2308.98,
+      "text": "when you will run it then see how it will run"
+    },
+    {
+      "start": 2308.98,
+      "end": 2310.98,
+      "text": "when you will run it then what it will do"
+    },
+    {
+      "start": 2310.98,
+      "end": 2313.98,
+      "text": "it will send all the questions of golden data set in your rag"
+    },
+    {
+      "start": 2313.98,
+      "end": 2317.98,
+      "text": "and for every question it will take out these 5 things and will submit this report"
+    },
+    {
+      "start": 2317.98,
+      "end": 2322.98,
+      "text": "that the precision was good, the recall was good, the faithfulness was good, the correctness was good."
+    },
+    {
+      "start": 2322.98,
+      "end": 2324.98,
+      "text": "Now you can take your decision accordingly."
+    },
+    {
+      "start": 2324.98,
+      "end": 2328.98,
+      "text": "Let me show you a question, read it and see."
+    },
+    {
+      "start": 2328.98,
+      "end": 2333.98,
+      "text": "The first question was, how many vacation days do I get?"
+    },
+    {
+      "start": 2333.98,
+      "end": 2335.98,
+      "text": "For this, he retrieved three lines."
+    },
+    {
+      "start": 2335.98,
+      "end": 2338.98,
+      "text": "First, he retrieved that he gets a 24-day leave."
+    },
+    {
+      "start": 2338.98,
+      "end": 2340.98,
+      "text": "This is a good line, a relevant line."
+    },
+    {
+      "start": 2340.98,
+      "end": 2343.98,
+      "text": "Second, he said that promotion cycles happen twice."
+    },
+    {
+      "start": 2343.98,
+      "end": 2346.98,
+      "text": "He didn't ask for promotion, this is an irrelevant chunk."
+    },
+    {
+      "start": 2346.98,
+      "end": 2349.98,
+      "text": "what is the third one? Akamai follows a hybrid work model"
+    },
+    {
+      "start": 2349.98,
+      "end": 2352.98,
+      "text": "it was not asked that how much work day and how much office day is there"
+    },
+    {
+      "start": 2352.98,
+      "end": 2353.98,
+      "text": "no no no"
+    },
+    {
+      "start": 2353.98,
+      "end": 2356.98,
+      "text": "how much is the precision? 0.33"
+    },
+    {
+      "start": 2356.98,
+      "end": 2358.98,
+      "text": "because the 3 lines that were retrieved"
+    },
+    {
+      "start": 2358.98,
+      "end": 2360.98,
+      "text": "which line is relevant in that?"
+    },
+    {
+      "start": 2360.98,
+      "end": 2361.98,
+      "text": "only this line is relevant"
+    },
+    {
+      "start": 2361.98,
+      "end": 2363.98,
+      "text": "the other two were irrelevant lines"
+    },
+    {
+      "start": 2363.98,
+      "end": 2364.98,
+      "text": "so how much is the precision?"
+    },
+    {
+      "start": 2364.98,
+      "end": 2366.98,
+      "text": "1 by 3, 33% which is very very low"
+    },
+    {
+      "start": 2366.98,
+      "end": 2367.98,
+      "text": "what should you do?"
+    },
+    {
+      "start": 2367.98,
+      "end": 2369.98,
+      "text": "you should reduce the top k a little"
+    },
+    {
+      "start": 2369.98,
+      "end": 2372.98,
+      "text": "or increase the threshold of the score a little"
+    },
+    {
+      "start": 2372.98,
+      "end": 2375.98,
+      "text": "see, how much was the score of the relevant line?"
+    },
+    {
+      "start": 2375.98,
+      "end": 2378.98,
+      "text": "0.49, so if we make our threshold 0.4"
+    },
+    {
+      "start": 2378.98,
+      "end": 2381.98,
+      "text": "whatever the score is 0.4 or more"
+    },
+    {
+      "start": 2381.98,
+      "end": 2384.98,
+      "text": "we have to retrieve that only, so these two retrieving"
+    },
+    {
+      "start": 2384.98,
+      "end": 2387.98,
+      "text": "will stop, how much precision you will get? 100%"
+    },
+    {
+      "start": 2387.98,
+      "end": 2390.98,
+      "text": "but we don't have to take decision now, we have to read the rest, recall"
+    },
+    {
+      "start": 2390.98,
+      "end": 2393.98,
+      "text": "recall says 100%, so see recall means"
+    },
+    {
+      "start": 2393.98,
+      "end": 2396.98,
+      "text": "was there any other line related to leaves in your knowledge base?"
+    },
+    {
+      "start": 2396.98,
+      "end": 2399.98,
+      "text": "see what is related to leaves in knowledge base"
+    },
+    {
+      "start": 2399.98,
+      "end": 2402.98,
+      "text": "there was a line in knowledge base, 24 days, this came"
+    },
+    {
+      "start": 2402.98,
+      "end": 2407.98,
+      "text": "Planned leave should be applied only through workday. We didn't ask this. We asked how many days of leave is available. This is irrelevant."
+    },
+    {
+      "start": 2407.98,
+      "end": 2413.98,
+      "text": "Hybrid work model is irrelevant. Rs 2000 per month is irrelevant. Rs 3000 per month is irrelevant. Promotion is irrelevant."
+    },
+    {
+      "start": 2413.98,
+      "end": 2418.98,
+      "text": "Learning development benefit is irrelevant. All employees month complete mandatory security is irrelevant."
+    },
+    {
+      "start": 2418.98,
+      "end": 2422.98,
+      "text": "In my knowledge, how many lines were relevant to the question? Only one line."
+    },
+    {
+      "start": 2422.98,
+      "end": 2426.98,
+      "text": "And did your Quadrant DB return that one line? Yes, it did."
+    },
+    {
+      "start": 2426.98,
+      "end": 2432.98,
+      "text": "how much will be your recall? 1 by 100% total how much was relevant and how much came out of it?"
+    },
+    {
+      "start": 2432.98,
+      "end": 2439.98,
+      "text": "1 by 100% so there is no problem in recall. Faithfulness, the answer you got, did you read your context?"
+    },
+    {
+      "start": 2439.98,
+      "end": 2443.98,
+      "text": "So see what was your answer? Your answer must have been written somewhere below. Where did you write the answer?"
+    },
+    {
+      "start": 2443.98,
+      "end": 2449.98,
+      "text": "Didn't you answer? Answer, yes, there is a generator answer. See what was your answer?"
+    },
+    {
+      "start": 2449.98,
+      "end": 2455.98,
+      "text": "You received 24 days of paid vacation leave. In addition, you also get 12 public holidays."
+    },
+    {
+      "start": 2455.98,
+      "end": 2464.98,
+      "text": "12 public holidays. This is a hallucination. 12 public holidays is not written anywhere."
+    },
+    {
+      "start": 2464.98,
+      "end": 2468.98,
+      "text": "We don't think 12 public holidays is written anywhere. Okay, it is written."
+    },
+    {
+      "start": 2468.98,
+      "end": 2472.98,
+      "text": "Emporize also received 12 public holidays. The answer is a perfect answer."
+    },
+    {
+      "start": 2472.98,
+      "end": 2476.98,
+      "text": "And the answer is given by reading your context. So faithfulness is 100%."
+    },
+    {
+      "start": 2476.98,
+      "end": 2480.98,
+      "text": "Relevancy. According to your question, is this a relevant answer?"
+    },
+    {
+      "start": 2480.98,
+      "end": 2484.98,
+      "text": "It is a relevant answer. Is it telling you which holidays you get in Ganesh Chaturthi"
+    },
+    {
+      "start": 2484.98,
+      "end": 2486.98,
+      "text": "and Eid and Muharram."
+    },
+    {
+      "start": 2486.98,
+      "end": 2488.98,
+      "text": "It is a relevant answer."
+    },
+    {
+      "start": 2488.98,
+      "end": 2490.98,
+      "text": "Correctness, does it match"
+    },
+    {
+      "start": 2490.98,
+      "end": 2492.98,
+      "text": "your ground truth?"
+    },
+    {
+      "start": 2492.98,
+      "end": 2494.98,
+      "text": "It matches your ground truth."
+    },
+    {
+      "start": 2494.98,
+      "end": 2496.98,
+      "text": "So everything is correct."
+    },
+    {
+      "start": 2496.98,
+      "end": 2498.98,
+      "text": "What is wrong? Your precision is wrong."
+    },
+    {
+      "start": 2498.98,
+      "end": 2500.98,
+      "text": "What is your precision? 33%."
+    },
+    {
+      "start": 2500.98,
+      "end": 2502.98,
+      "text": "And it tells you that retrieval is returning"
+    },
+    {
+      "start": 2502.98,
+      "end": 2504.98,
+      "text": "irrelevant chunks."
+    },
+    {
+      "start": 2504.98,
+      "end": 2506.98,
+      "text": "The chunks that were not required,"
+    },
+    {
+      "start": 2506.98,
+      "end": 2508.98,
+      "text": "it is returning them."
+    },
+    {
+      "start": 2508.98,
+      "end": 2510.98,
+      "text": "This is how evaluation works."
+    },
+    {
+      "start": 2510.98,
+      "end": 2512.98,
+      "text": "And this is how people make decisions."
+    },
+    {
+      "start": 2512.98,
+      "end": 2517.98,
+      "text": "In the same way, you will take a decision that what to change, increase it, decrease it, increase it, decrease it"
+    },
+    {
+      "start": 2517.98,
+      "end": 2521.98,
+      "text": "And you will keep doing this until your system becomes stable according to you"
+    },
+    {
+      "start": 2521.98,
+      "end": 2524.98,
+      "text": "It is not necessary that everything happens 100%, there is no such perfect system"
+    },
+    {
+      "start": 2524.98,
+      "end": 2527.98,
+      "text": "That 100% precision and 100% recoil, everything is not like that"
+    },
+    {
+      "start": 2527.98,
+      "end": 2531.98,
+      "text": "But to come to a stable state, to come to a satisfactory state"
+    },
+    {
+      "start": 2531.98,
+      "end": 2536.98,
+      "text": "That there is a little margin of error everywhere, but to come to a satisfactory state"
+    },
+    {
+      "start": 2536.98,
+      "end": 2538.98,
+      "text": "What is this whole work called?"
+    },
+    {
+      "start": 2538.98,
+      "end": 2540.98,
+      "text": "Evaluating a rag"
+    },
+    {
+      "start": 2540.98,
+      "end": 2542.98,
+      "text": "How do you evaluate a rag?"
+    },
+    {
+      "start": 2542.98,
+      "end": 2544.98,
+      "text": "So when you are asked in an interview"
+    },
+    {
+      "start": 2544.98,
+      "end": 2546.98,
+      "text": "From where will you start?"
+    },
+    {
+      "start": 2546.98,
+      "end": 2548.98,
+      "text": "From golden data set to"
+    },
+    {
+      "start": 2548.98,
+      "end": 2550.98,
+      "text": "Pacho method"
+    },
+    {
+      "start": 2550.98,
+      "end": 2552.98,
+      "text": "Gradually you will have to talk about everything"
+    },
+    {
+      "start": 2552.98,
+      "end": 2554.98,
+      "text": "You will have to explain everything"
+    },
+    {
+      "start": 2554.98,
+      "end": 2556.98,
+      "text": "And what action is taken after everything"
+    },
+    {
+      "start": 2556.98,
+      "end": 2558.98,
+      "text": "You will have to explain that too"
+    },
+    {
+      "start": 2558.98,
+      "end": 2560.98,
+      "text": "So let's hope that now there is no doubt in your mind"
+    },
+    {
+      "start": 2560.98,
+      "end": 2562.98,
+      "text": "What is a rag evaluation?"
+    },
+    {
+      "start": 2562.98,
+      "end": 2564.98,
+      "text": "Now if someone asks you what is an evaluation"
+    },
+    {
+      "start": 2564.98,
+      "end": 2566.98,
+      "text": "Do you understand?"
+    },
+    {
+      "start": 2566.98,
+      "end": 2568.98,
+      "text": "So do this."
+    },
+    {
+      "start": 2568.98,
+      "end": 2570.98,
+      "text": "You don't remember the code? No problem."
+    },
+    {
+      "start": 2570.98,
+      "end": 2572.98,
+      "text": "No one remembers the syntax."
+    },
+    {
+      "start": 2572.98,
+      "end": 2574.98,
+      "text": "The code will be written by Claude only."
+    },
+    {
+      "start": 2574.98,
+      "end": 2576.98,
+      "text": "When you go to the company, the code will be written by Claude only."
+    },
+    {
+      "start": 2576.98,
+      "end": 2578.98,
+      "text": "What do you want to write?"
+    },
+    {
+      "start": 2578.98,
+      "end": 2580.98,
+      "text": "Is Claude writing from his mind? No."
+    },
+    {
+      "start": 2580.98,
+      "end": 2582.98,
+      "text": "You are telling what to write."
+    },
+    {
+      "start": 2582.98,
+      "end": 2584.98,
+      "text": "You are taking the decision. That is software engineering."
+    },
+    {
+      "start": 2584.98,
+      "end": 2586.98,
+      "text": "Writing code is not software engineering."
+    },
+    {
+      "start": 2586.98,
+      "end": 2588.98,
+      "text": "If you want to write code, keep writing it."
+    },
+    {
+      "start": 2588.98,
+      "end": 2590.98,
+      "text": "So do all this."
+    },
+    {
+      "start": 2590.98,
+      "end": 2592.98,
+      "text": "See you in the next lecture."
+    }
+  ],
+  "complete": true
+}

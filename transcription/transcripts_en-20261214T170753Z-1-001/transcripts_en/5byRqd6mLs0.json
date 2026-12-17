@@ -1,0 +1,1550 @@
+{
+  "lecture": 39,
+  "video_id": "5byRqd6mLs0",
+  "title": "Most Imp For Any AI Engineer Interview",
+  "playlist_id": "PLW4OpyGE0RdY",
+  "model": "large-v3",
+  "source_language": "hi",
+  "language": "en",
+  "task": "translate",
+  "sample_only": false,
+  "duration": 916.6506875,
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 4.4,
+      "text": "so now that you have played durga puja and garba then come back to your studies"
+    },
+    {
+      "start": 4.4,
+      "end": 7.4,
+      "text": "till now we have done a lot of things in this AI engineering series"
+    },
+    {
+      "start": 7.4,
+      "end": 13.4,
+      "text": "in 5 weeks we have seen rag, agent, land graph, mcp server, llm"
+    },
+    {
+      "start": 13.4,
+      "end": 16.4,
+      "text": "we have done a lot of things and made a lot of projects"
+    },
+    {
+      "start": 16.4,
+      "end": 22.4,
+      "text": "but the most important thing that is asked in the interview is AI security"
+    },
+    {
+      "start": 22.4,
+      "end": 26.4,
+      "text": "till now what you were doing was AI development that how do you make an AI system"
+    },
+    {
+      "start": 26.4,
+      "end": 28.4,
+      "text": "but making a system is not enough"
+    },
+    {
+      "start": 28.4,
+      "end": 30.4,
+      "text": "we have to think about its security"
+    },
+    {
+      "start": 30.4,
+      "end": 32.4,
+      "text": "any software has security"
+    },
+    {
+      "start": 32.4,
+      "end": 34.4,
+      "text": "no software is made without security"
+    },
+    {
+      "start": 34.4,
+      "end": 36.4,
+      "text": "you can't say that"
+    },
+    {
+      "start": 36.4,
+      "end": 38.4,
+      "text": "we will make it without security"
+    },
+    {
+      "start": 38.4,
+      "end": 40.4,
+      "text": "no, it doesn't work like that"
+    },
+    {
+      "start": 40.4,
+      "end": 42.4,
+      "text": "in AI also, you have to keep security in mind"
+    },
+    {
+      "start": 44.4,
+      "end": 46.4,
+      "text": "so today is an introductory lecture"
+    },
+    {
+      "start": 46.4,
+      "end": 48.4,
+      "text": "AI security is not as complex as you think"
+    },
+    {
+      "start": 48.4,
+      "end": 50.4,
+      "text": "look at this"
+    },
+    {
+      "start": 50.4,
+      "end": 52.4,
+      "text": "it has 3 pillars"
+    },
+    {
+      "start": 52.4,
+      "end": 55.4,
+      "text": "there are three pillars of it. One is EVAL"
+    },
+    {
+      "start": 55.4,
+      "end": 58.4,
+      "text": "I think we have seen EVAL in a previous lecture"
+    },
+    {
+      "start": 58.4,
+      "end": 61.4,
+      "text": "today we will see it a little more. After that comes"
+    },
+    {
+      "start": 61.4,
+      "end": 64.4,
+      "text": "OBSERVABILITY"
+    },
+    {
+      "start": 64.4,
+      "end": 67.4,
+      "text": "and the third thing is called GUARD RAIL"
+    },
+    {
+      "start": 67.4,
+      "end": 70.4,
+      "text": "so in AI security mainly these three things"
+    },
+    {
+      "start": 70.4,
+      "end": 73.4,
+      "text": "will be asked to you and it will not be asked in depth but"
+    },
+    {
+      "start": 73.4,
+      "end": 76.4,
+      "text": "you should have an idea of these three things. So this whole week"
+    },
+    {
+      "start": 76.4,
+      "end": 79.4,
+      "text": "will revolve around this. So see"
+    },
+    {
+      "start": 79.4,
+      "end": 83.96,
+      "text": "now what happens is, suppose you make an AI system"
+    },
+    {
+      "start": 83.96,
+      "end": 96.66,
+      "text": "AI system can be anything, you can make a RAG system, an agentic system, a MCP server, an LLM system, whatever we have done, you can see it as an AI system"
+    },
+    {
+      "start": 96.66,
+      "end": 101.9,
+      "text": "the coding agent we made, what was it? it was an AI system, it had tools, it was an agentic system"
+    },
+    {
+      "start": 101.9,
+      "end": 108.02,
+      "text": "so whenever you make any system, now the question arises, how will you secure it?"
+    },
+    {
+      "start": 108.02,
+      "end": 119.02,
+      "text": "and how will you evaluate it, there are two things, now what does security mean, security means that your AI system should not be vulnerable"
+    },
+    {
+      "start": 119.02,
+      "end": 130.02,
+      "text": "what does vulnerable mean, I will tell you in a while, and its evaluation, is it working as expected or not, or is it working differently"
+    },
+    {
+      "start": 130.02,
+      "end": 133.78,
+      "text": "or is doing less work, or is doing less work than the expectation"
+    },
+    {
+      "start": 134.48,
+      "end": 137.18,
+      "text": "so for these two things, there are three things"
+    },
+    {
+      "start": 137.18,
+      "end": 140.02,
+      "text": "eval, observability, and guardrail"
+    },
+    {
+      "start": 140.02,
+      "end": 142.12,
+      "text": "so first let's talk about what is eval"
+    },
+    {
+      "start": 142.12,
+      "end": 145.42,
+      "text": "eval means evaluation, eval is a short form of evaluation"
+    },
+    {
+      "start": 145.82,
+      "end": 148.46,
+      "text": "eval is an overall metric"
+    },
+    {
+      "start": 148.46,
+      "end": 151.06,
+      "text": "what is it? it is an overall metric of your system"
+    },
+    {
+      "start": 151.72,
+      "end": 155.06,
+      "text": "in which you write various test cases"
+    },
+    {
+      "start": 155.06,
+      "end": 157.06,
+      "text": "write various test cases"
+    },
+    {
+      "start": 157.06,
+      "end": 163.06,
+      "text": "and it tells you whether the system is working properly or not"
+    },
+    {
+      "start": 163.06,
+      "end": 168.06,
+      "text": "it just tells you whether your system is working correctly or not"
+    },
+    {
+      "start": 168.06,
+      "end": 173.06,
+      "text": "for example, when you created a coding agent"
+    },
+    {
+      "start": 173.06,
+      "end": 175.06,
+      "text": "what does it mean to work properly?"
+    },
+    {
+      "start": 175.06,
+      "end": 178.06,
+      "text": "if you give it 15 bugs in its test case"
+    },
+    {
+      "start": 178.06,
+      "end": 181.06,
+      "text": "and solve all these 15 bugs"
+    },
+    {
+      "start": 181.06,
+      "end": 182.06,
+      "text": "then it means that the system is working properly"
+    },
+    {
+      "start": 182.06,
+      "end": 184.06,
+      "text": "this is what it means to work properly"
+    },
+    {
+      "start": 184.06,
+      "end": 186.06,
+      "text": "if you give it 15 bugs"
+    },
+    {
+      "start": 186.06,
+      "end": 188.06,
+      "text": "out of which only 10 bugs are solved"
+    },
+    {
+      "start": 188.06,
+      "end": 190.06,
+      "text": "then it is not working properly"
+    },
+    {
+      "start": 190.06,
+      "end": 192.06,
+      "text": "you will have to see that the remaining 5 bugs"
+    },
+    {
+      "start": 192.06,
+      "end": 194.06,
+      "text": "why is it not getting solved, do you have to do something else"
+    },
+    {
+      "start": 194.06,
+      "end": 196.06,
+      "text": "or is there any problem"
+    },
+    {
+      "start": 196.06,
+      "end": 198.06,
+      "text": "so what I mean to say is"
+    },
+    {
+      "start": 198.06,
+      "end": 200.06,
+      "text": "eval tells you an overall picture"
+    },
+    {
+      "start": 200.06,
+      "end": 202.06,
+      "text": "that your system is working properly or not"
+    },
+    {
+      "start": 202.06,
+      "end": 204.06,
+      "text": "you can understand it from"
+    },
+    {
+      "start": 204.06,
+      "end": 206.06,
+      "text": "a cricket match example"
+    },
+    {
+      "start": 206.06,
+      "end": 208.06,
+      "text": "cricket match example"
+    },
+    {
+      "start": 208.06,
+      "end": 210.06,
+      "text": "India won"
+    },
+    {
+      "start": 210.06,
+      "end": 212.06,
+      "text": "India won by 15 runs"
+    },
+    {
+      "start": 212.06,
+      "end": 214.06,
+      "text": "this is your"
+    },
+    {
+      "start": 214.06,
+      "end": 217.06,
+      "text": "this is the result of eval"
+    },
+    {
+      "start": 217.06,
+      "end": 220.06,
+      "text": "it tells you the overall picture of the match"
+    },
+    {
+      "start": 220.06,
+      "end": 223.06,
+      "text": "that india won 15 runs from pakistan"
+    },
+    {
+      "start": 223.06,
+      "end": 226.06,
+      "text": "eval has only one function"
+    },
+    {
+      "start": 226.06,
+      "end": 229.06,
+      "text": "but what is the function of eval"
+    },
+    {
+      "start": 229.06,
+      "end": 232.06,
+      "text": "in eval you may get some problems"
+    },
+    {
+      "start": 232.06,
+      "end": 235.06,
+      "text": "you may get some bugs in your code"
+    },
+    {
+      "start": 235.06,
+      "end": 238.06,
+      "text": "or you may get to know that"
+    },
+    {
+      "start": 238.06,
+      "end": 241.06,
+      "text": "my system is not taking much cost"
+    },
+    {
+      "start": 241.06,
+      "end": 244.06,
+      "text": "and you give it to solve one bug"
+    },
+    {
+      "start": 244.06,
+      "end": 247.06,
+      "text": "and its bill is 1 lakh, then this is a bad system"
+    },
+    {
+      "start": 247.06,
+      "end": 250.06,
+      "text": "the bill should not be this much, it should be a little less"
+    },
+    {
+      "start": 250.06,
+      "end": 253.06,
+      "text": "what is 1 lakh, we will hire a better person than this"
+    },
+    {
+      "start": 253.06,
+      "end": 256.06,
+      "text": "so eval tells you from top to bottom that"
+    },
+    {
+      "start": 256.06,
+      "end": 259.06,
+      "text": "the system is working properly or not"
+    },
+    {
+      "start": 259.06,
+      "end": 262.06,
+      "text": "next is observability"
+    },
+    {
+      "start": 262.06,
+      "end": 265.06,
+      "text": "now the cricket match example"
+    },
+    {
+      "start": 265.06,
+      "end": 268.06,
+      "text": "eval will tell you, suppose eval will tell you"
+    },
+    {
+      "start": 268.06,
+      "end": 271.06,
+      "text": "India lost by 15 runs"
+    },
+    {
+      "start": 271.06,
+      "end": 274.06,
+      "text": "India lost by 15 runs"
+    },
+    {
+      "start": 274.06,
+      "end": 277.06,
+      "text": "according to eval this is a wrong result"
+    },
+    {
+      "start": 277.06,
+      "end": 280.06,
+      "text": "but why lost?"
+    },
+    {
+      "start": 280.06,
+      "end": 283.06,
+      "text": "observability helps you to see over by over"
+    },
+    {
+      "start": 283.06,
+      "end": 286.06,
+      "text": "or ball by ball result"
+    },
+    {
+      "start": 286.06,
+      "end": 289.06,
+      "text": "why?"
+    },
+    {
+      "start": 289.06,
+      "end": 292.06,
+      "text": "suppose you got to know that in 14th over"
+    },
+    {
+      "start": 292.06,
+      "end": 295.06,
+      "text": "India lost 3 wickets"
+    },
+    {
+      "start": 295.06,
+      "end": 302.06,
+      "text": "When India was bowling in 15th over, they scored 36 runs. This is a problem."
+    },
+    {
+      "start": 302.06,
+      "end": 307.06,
+      "text": "So this small problem or component-wise problem, what does it tell you?"
+    },
+    {
+      "start": 307.06,
+      "end": 310.06,
+      "text": "It tells you observability. It will not tell you eval."
+    },
+    {
+      "start": 310.06,
+      "end": 313.06,
+      "text": "It will tell you that India lost. Very good that India lost. Now what to do?"
+    },
+    {
+      "start": 313.06,
+      "end": 317.06,
+      "text": "What to do? Why did India lose? It's not like the whole match was bad."
+    },
+    {
+      "start": 317.06,
+      "end": 320.06,
+      "text": "Some overs might have been bad. Some mistakes might have been made."
+    },
+    {
+      "start": 320.06,
+      "end": 322.06,
+      "text": "Two catches might have been missed in the 10th over."
+    },
+    {
+      "start": 322.06,
+      "end": 324.06,
+      "text": "an umpire might have made a mistake,"
+    },
+    {
+      "start": 324.06,
+      "end": 326.06,
+      "text": "someone might not have taken DRS,"
+    },
+    {
+      "start": 326.06,
+      "end": 328.06,
+      "text": "so these small mistakes,"
+    },
+    {
+      "start": 328.06,
+      "end": 330.06,
+      "text": "these are component wise mistakes,"
+    },
+    {
+      "start": 330.06,
+      "end": 332.06,
+      "text": "how does eval tell you this?"
+    },
+    {
+      "start": 332.06,
+      "end": 334.06,
+      "text": "sorry, it tells you about observability,"
+    },
+    {
+      "start": 334.06,
+      "end": 336.06,
+      "text": "but how does it tell you?"
+    },
+    {
+      "start": 336.06,
+      "end": 338.06,
+      "text": "observability has three parts,"
+    },
+    {
+      "start": 338.06,
+      "end": 340.06,
+      "text": "one is called log,"
+    },
+    {
+      "start": 340.06,
+      "end": 342.06,
+      "text": "one is called trace,"
+    },
+    {
+      "start": 342.06,
+      "end": 344.06,
+      "text": "one is called span,"
+    },
+    {
+      "start": 344.06,
+      "end": 346.06,
+      "text": "log, trace and span,"
+    },
+    {
+      "start": 346.06,
+      "end": 348.06,
+      "text": "what does log mean?"
+    },
+    {
+      "start": 348.06,
+      "end": 350.06,
+      "text": "single line,"
+    },
+    {
+      "start": 350.06,
+      "end": 353.56,
+      "text": "log means the log that comes, it is also printed by the software"
+    },
+    {
+      "start": 353.56,
+      "end": 356.06,
+      "text": "log means one single line"
+    },
+    {
+      "start": 356.06,
+      "end": 358.06,
+      "text": "log means it can tell you that"
+    },
+    {
+      "start": 358.06,
+      "end": 364.06,
+      "text": "10 o'clock LLM call happened"
+    },
+    {
+      "start": 364.06,
+      "end": 366.06,
+      "text": "what does it tell you?"
+    },
+    {
+      "start": 366.06,
+      "end": 368.06,
+      "text": "it tells you the log"
+    },
+    {
+      "start": 368.06,
+      "end": 370.06,
+      "text": "it will just tell you one line that LLM call happened"
+    },
+    {
+      "start": 370.06,
+      "end": 372.06,
+      "text": "what is trace?"
+    },
+    {
+      "start": 372.06,
+      "end": 374.06,
+      "text": "sorry, what is span?"
+    },
+    {
+      "start": 374.06,
+      "end": 376.06,
+      "text": "span tells you"
+    },
+    {
+      "start": 376.06,
+      "end": 387.06,
+      "text": "a full call, whether it is an LLM call or a tool call,"
+    },
+    {
+      "start": 387.06,
+      "end": 393.06,
+      "text": "there are two things in agent, there is a function of LLM, ask LLM, there is a function of tool, you call python function"
+    },
+    {
+      "start": 393.06,
+      "end": 399.06,
+      "text": "so span tells you the whole list of any one call, how does it tell you?"
+    },
+    {
+      "start": 399.06,
+      "end": 404.06,
+      "text": "span tells you five things, what was the input before this call,"
+    },
+    {
+      "start": 404.06,
+      "end": 425.06,
+      "text": "If the LLM was called, then what was the prompt of the LLM or if the tool was called, then what was the input of the tool, how much output did it get, how much money did it take to do this work, or how much cost did it take, or how much token did it take, this will tell you."
+    },
+    {
+      "start": 425.06,
+      "end": 427.06,
+      "text": "What else will it tell you?"
+    },
+    {
+      "start": 427.06,
+      "end": 429.06,
+      "text": "Wait a second."
+    },
+    {
+      "start": 429.06,
+      "end": 431.06,
+      "text": "Yes, so it tells you 5 things about Span."
+    },
+    {
+      "start": 431.06,
+      "end": 433.06,
+      "text": "What does it tell you?"
+    },
+    {
+      "start": 433.06,
+      "end": 435.06,
+      "text": "What was the input before going?"
+    },
+    {
+      "start": 435.06,
+      "end": 437.06,
+      "text": "What was the output of that task?"
+    },
+    {
+      "start": 437.06,
+      "end": 439.06,
+      "text": "Either from LLM or from the tool."
+    },
+    {
+      "start": 439.06,
+      "end": 441.06,
+      "text": "It doesn't matter."
+    },
+    {
+      "start": 441.06,
+      "end": 443.06,
+      "text": "How much money, cost, and token did it take?"
+    },
+    {
+      "start": 443.06,
+      "end": 445.06,
+      "text": "How much time did it take to do one step?"
+    },
+    {
+      "start": 445.06,
+      "end": 447.06,
+      "text": "And,"
+    },
+    {
+      "start": 447.06,
+      "end": 449.06,
+      "text": "did any error come in it?"
+    },
+    {
+      "start": 449.06,
+      "end": 451.06,
+      "text": "What are these 5 things under?"
+    },
+    {
+      "start": 451.06,
+      "end": 453.06,
+      "text": "This is called"
+    },
+    {
+      "start": 453.06,
+      "end": 455.06,
+      "text": "span 1 span"
+    },
+    {
+      "start": 455.06,
+      "end": 457.06,
+      "text": "log means single line"
+    },
+    {
+      "start": 457.06,
+      "end": 459.06,
+      "text": "log means LLM call"
+    },
+    {
+      "start": 459.06,
+      "end": 461.06,
+      "text": "you will know that LLM call was made"
+    },
+    {
+      "start": 461.06,
+      "end": 463.06,
+      "text": "span will tell you the whole"
+    },
+    {
+      "start": 463.06,
+      "end": 465.06,
+      "text": "raw sheet of it"
+    },
+    {
+      "start": 465.06,
+      "end": 467.06,
+      "text": "if LLM call was made"
+    },
+    {
+      "start": 467.06,
+      "end": 469.06,
+      "text": "what was the input of LLM"
+    },
+    {
+      "start": 469.06,
+      "end": 471.06,
+      "text": "what was the output of LLM"
+    },
+    {
+      "start": 471.06,
+      "end": 473.06,
+      "text": "how much time it took for LLM"
+    },
+    {
+      "start": 473.06,
+      "end": 475.06,
+      "text": "to do this"
+    },
+    {
+      "start": 475.06,
+      "end": 477.06,
+      "text": "how much time it took for LLM"
+    },
+    {
+      "start": 477.06,
+      "end": 479.06,
+      "text": "and whether there was an error"
+    },
+    {
+      "start": 479.06,
+      "end": 481.06,
+      "text": "if a function is called"
+    },
+    {
+      "start": 481.06,
+      "end": 484.06,
+      "text": "what was in the input of the function, what was in the output of the function"
+    },
+    {
+      "start": 484.06,
+      "end": 487.06,
+      "text": "since the function does not require money and cost"
+    },
+    {
+      "start": 487.06,
+      "end": 490.06,
+      "text": "how much time did the function take to run"
+    },
+    {
+      "start": 490.06,
+      "end": 493.06,
+      "text": "and what was the error in the running of the function, this is called a span"
+    },
+    {
+      "start": 493.06,
+      "end": 496.06,
+      "text": "now, what is trace"
+    },
+    {
+      "start": 496.06,
+      "end": 499.06,
+      "text": "trace means"
+    },
+    {
+      "start": 499.06,
+      "end": 502.06,
+      "text": "to complete the task"
+    },
+    {
+      "start": 502.06,
+      "end": 505.06,
+      "text": "you gave a bug to your coding agent"
+    },
+    {
+      "start": 505.06,
+      "end": 508.06,
+      "text": "from the bug till the time he solved it"
+    },
+    {
+      "start": 508.06,
+      "end": 510.56,
+      "text": "there will be multiple things in between"
+    },
+    {
+      "start": 510.56,
+      "end": 513.56,
+      "text": "LLM call, tool call, another tool call"
+    },
+    {
+      "start": 513.56,
+      "end": 514.56,
+      "text": "then LLM call"
+    },
+    {
+      "start": 514.56,
+      "end": 517.06,
+      "text": "all the things that work"
+    },
+    {
+      "start": 517.06,
+      "end": 519.06,
+      "text": "all of them are recorded"
+    },
+    {
+      "start": 519.06,
+      "end": 521.06,
+      "text": "let's assume that in solving a bug"
+    },
+    {
+      "start": 521.06,
+      "end": 523.06,
+      "text": "it does your program"
+    },
+    {
+      "start": 523.06,
+      "end": 525.06,
+      "text": "first of all, LLM call"
+    },
+    {
+      "start": 525.06,
+      "end": 527.06,
+      "text": "after LLM, a tool1 call"
+    },
+    {
+      "start": 527.06,
+      "end": 530.06,
+      "text": "after that, another LLM call"
+    },
+    {
+      "start": 530.06,
+      "end": 533.06,
+      "text": "and you get the final result"
+    },
+    {
+      "start": 533.06,
+      "end": 535.06,
+      "text": "so how many components are there?"
+    },
+    {
+      "start": 535.06,
+      "end": 537.06,
+      "text": "one, two, three"
+    },
+    {
+      "start": 537.06,
+      "end": 539.06,
+      "text": "what did the span tell you?"
+    },
+    {
+      "start": 539.06,
+      "end": 541.06,
+      "text": "five things of this component"
+    },
+    {
+      "start": 541.06,
+      "end": 543.06,
+      "text": "input, output, cost, time and error"
+    },
+    {
+      "start": 543.06,
+      "end": 545.06,
+      "text": "one more span will tell you about this component"
+    },
+    {
+      "start": 545.06,
+      "end": 547.06,
+      "text": "one more span will tell you about this component"
+    },
+    {
+      "start": 547.06,
+      "end": 549.06,
+      "text": "one more span will tell you about this component"
+    },
+    {
+      "start": 549.06,
+      "end": 551.06,
+      "text": "what will be the trace?"
+    },
+    {
+      "start": 551.06,
+      "end": 553.06,
+      "text": "the combination of these three spans is called trace"
+    },
+    {
+      "start": 553.06,
+      "end": 555.06,
+      "text": "trace means overall"
+    },
+    {
+      "start": 555.06,
+      "end": 557.06,
+      "text": "what happened?"
+    },
+    {
+      "start": 557.06,
+      "end": 559.06,
+      "text": "in one program, there can be"
+    },
+    {
+      "start": 559.06,
+      "end": 561.06,
+      "text": "many spans"
+    },
+    {
+      "start": 561.06,
+      "end": 563.06,
+      "text": "span means what is happening in one component"
+    },
+    {
+      "start": 563.06,
+      "end": 565.06,
+      "text": "you called LLM, tell us about that"
+    },
+    {
+      "start": 565.06,
+      "end": 568.06,
+      "text": "tell me about this,tell me about this"
+    },
+    {
+      "start": 568.06,
+      "end": 571.06,
+      "text": "trace means collect all and see all together"
+    },
+    {
+      "start": 571.06,
+      "end": 574.06,
+      "text": "so observability means this,log,span and trace"
+    },
+    {
+      "start": 574.06,
+      "end": 577.06,
+      "text": "log means one line,span means one"
+    },
+    {
+      "start": 577.06,
+      "end": 580.06,
+      "text": "tool calling means 5 things"
+    },
+    {
+      "start": 580.06,
+      "end": 583.06,
+      "text": "trace means collect all the tools"
+    },
+    {
+      "start": 583.06,
+      "end": 586.06,
+      "text": "so observability tells you exactly"
+    },
+    {
+      "start": 586.06,
+      "end": 589.06,
+      "text": "pin point that if there is any problem"
+    },
+    {
+      "start": 589.06,
+      "end": 592.06,
+      "text": "then where is it coming,are you understanding what i am saying"
+    },
+    {
+      "start": 592.06,
+      "end": 600.56,
+      "text": "like if you see it from the example of cricket, log means what happened in every one ball, 4 runs in one ball, there is no benefit from this"
+    },
+    {
+      "start": 600.56,
+      "end": 606.36,
+      "text": "span means what happened in one over, 4 sixes were scored in one over, ok, we are getting to know some things"
+    },
+    {
+      "start": 606.36,
+      "end": 613.56,
+      "text": "trace means what happened in the whole 20 overs, means whatever span of 20 overs was there, trace will combine all of them and tell you"
+    },
+    {
+      "start": 613.56,
+      "end": 619.76,
+      "text": "so if your eval had told you that India match has lost, observability will tell you that where India match has lost"
+    },
+    {
+      "start": 619.76,
+      "end": 622.76,
+      "text": "we said MS Dhoni and Yuvraj Singh, we lost the match at the same place"
+    },
+    {
+      "start": 622.76,
+      "end": 625.76,
+      "text": "where did we lose? we lost in the 12th over when a Pakistani hit a 6-6"
+    },
+    {
+      "start": 625.76,
+      "end": 628.76,
+      "text": "there we lost the match"
+    },
+    {
+      "start": 628.76,
+      "end": 631.76,
+      "text": "this is what you get to know from observability"
+    },
+    {
+      "start": 631.76,
+      "end": 634.76,
+      "text": "so this is the relation between eval and observability"
+    },
+    {
+      "start": 634.76,
+      "end": 637.76,
+      "text": "this is the evaluation of your AI agent"
+    },
+    {
+      "start": 637.76,
+      "end": 640.76,
+      "text": "now the third thing, what is guard rail?"
+    },
+    {
+      "start": 640.76,
+      "end": 643.76,
+      "text": "what is the need of guard rail when there is so much"
+    },
+    {
+      "start": 643.76,
+      "end": 646.76,
+      "text": "what is the meaning of guard rail in Hindi?"
+    },
+    {
+      "start": 646.76,
+      "end": 649.9,
+      "text": "when you drive a car on the highway, you will notice that there is a road in between"
+    },
+    {
+      "start": 649.9,
+      "end": 655.52,
+      "text": "and if you are driving a car on the mountain, then there is a steel fencing attached to the road"
+    },
+    {
+      "start": 655.52,
+      "end": 657.52,
+      "text": "what is steel? fencing"
+    },
+    {
+      "start": 657.52,
+      "end": 659.52,
+      "text": "this is called guard rail"
+    },
+    {
+      "start": 659.52,
+      "end": 661.52,
+      "text": "this is called guard rail in English"
+    },
+    {
+      "start": 661.52,
+      "end": 663.52,
+      "text": "why is this fencing attached?"
+    },
+    {
+      "start": 663.52,
+      "end": 665.52,
+      "text": "so that when a car is driving on the highway"
+    },
+    {
+      "start": 665.52,
+      "end": 667.52,
+      "text": "then that car doesn't come out of the road"
+    },
+    {
+      "start": 667.52,
+      "end": 671.02,
+      "text": "guard rail means railing"
+    },
+    {
+      "start": 671.02,
+      "end": 673.02,
+      "text": "when you go on the stairs, there is a railing"
+    },
+    {
+      "start": 673.02,
+      "end": 675.02,
+      "text": "why there is a railing? so that you don't fall down from the stairs"
+    },
+    {
+      "start": 675.02,
+      "end": 678.02,
+      "text": "exactly this is the work of guardrail in ai engineering"
+    },
+    {
+      "start": 678.02,
+      "end": 681.02,
+      "text": "that your ai agent, your system"
+    },
+    {
+      "start": 681.02,
+      "end": 683.02,
+      "text": "to secure it"
+    },
+    {
+      "start": 683.02,
+      "end": 686.02,
+      "text": "or to put the steps of security in it"
+    },
+    {
+      "start": 686.02,
+      "end": 690.02,
+      "text": "your ai agent should not risk any security"
+    },
+    {
+      "start": 690.02,
+      "end": 693.02,
+      "text": "it should not happen that if you make a coding agent"
+    },
+    {
+      "start": 693.02,
+      "end": 697.02,
+      "text": "and someone sent it by prompt that delete windows from this laptop"
+    },
+    {
+      "start": 697.02,
+      "end": 699.02,
+      "text": "then your windows is deleted"
+    },
+    {
+      "start": 699.02,
+      "end": 700.02,
+      "text": "this should not happen"
+    },
+    {
+      "start": 700.02,
+      "end": 702.02,
+      "text": "what do we use for this?"
+    },
+    {
+      "start": 702.02,
+      "end": 703.02,
+      "text": "we use guardrail"
+    },
+    {
+      "start": 703.02,
+      "end": 707.02,
+      "text": "You can understand guardrail as a set of rules."
+    },
+    {
+      "start": 707.02,
+      "end": 712.02,
+      "text": "For example, when you use ChatGPT, if you ask ChatGPT that this is my photo,"
+    },
+    {
+      "start": 712.02,
+      "end": 716.02,
+      "text": "make it completely naked."
+    },
+    {
+      "start": 716.02,
+      "end": 719.02,
+      "text": "ChatGPT will not do it. Why? Does ChatGPT not know how to do it?"
+    },
+    {
+      "start": 719.02,
+      "end": 720.02,
+      "text": "Of course, he knows how to do it."
+    },
+    {
+      "start": 720.02,
+      "end": 721.02,
+      "text": "He can do anything in the world."
+    },
+    {
+      "start": 721.02,
+      "end": 723.02,
+      "text": "Why can't he remove his clothes from someone?"
+    },
+    {
+      "start": 723.02,
+      "end": 725.02,
+      "text": "But he will not do it. Why?"
+    },
+    {
+      "start": 725.02,
+      "end": 728.02,
+      "text": "It is written in his guardrail that you don't have to do all this."
+    },
+    {
+      "start": 728.02,
+      "end": 731.02,
+      "text": "This is sexual content. This is illegal content."
+    },
+    {
+      "start": 731.02,
+      "end": 732.02,
+      "text": "You don't have to do this."
+    },
+    {
+      "start": 732.02,
+      "end": 737.02,
+      "text": "you go to cloud and tell cloud that we want to hack the website of IRCT"
+    },
+    {
+      "start": 737.02,
+      "end": 739.02,
+      "text": "cloud will tell you that we can't do it, why?"
+    },
+    {
+      "start": 739.02,
+      "end": 746.02,
+      "text": "cloud knows how to do it, but in its guardrail it is written that you don't want to do any attacking activity or security activity"
+    },
+    {
+      "start": 746.02,
+      "end": 751.02,
+      "text": "similarly, when you run cloud, it asks for permission for some things"
+    },
+    {
+      "start": 751.02,
+      "end": 752.02,
+      "text": "it asks you, right?"
+    },
+    {
+      "start": 752.02,
+      "end": 755.02,
+      "text": "there are a lot of files, it edits them, but for some things"
+    },
+    {
+      "start": 755.02,
+      "end": 759.02,
+      "text": "it says that you need to type ok, I need your permission for this or I can't do this"
+    },
+    {
+      "start": 759.02,
+      "end": 766.02,
+      "text": "So what is it? It is the guardrail that Claude's developer has written in his rule that you don't have to do all this."
+    },
+    {
+      "start": 766.02,
+      "end": 770.02,
+      "text": "So guardrail is a very vast topic. You can do a lot of things in guardrail."
+    },
+    {
+      "start": 770.02,
+      "end": 772.02,
+      "text": "And we will explain guardrail in the upcoming lecture."
+    },
+    {
+      "start": 772.02,
+      "end": 775.02,
+      "text": "But for introduction, what is guardrail?"
+    },
+    {
+      "start": 775.02,
+      "end": 781.02,
+      "text": "Guardrail is security measures that you put in your system so that no one can hack your system from outside."
+    },
+    {
+      "start": 781.02,
+      "end": 785.02,
+      "text": "No one can do any illegal activity from your system."
+    },
+    {
+      "start": 785.02,
+      "end": 788.02,
+      "text": "No one can do any unwanted activity from your system."
+    },
+    {
+      "start": 788.02,
+      "end": 796.02,
+      "text": "if we are running something in our laptop and someone sent me an LLM by prompting me to delete windows"
+    },
+    {
+      "start": 796.02,
+      "end": 800.02,
+      "text": "then my LLM should say that we can't do this, it's not in my control"
+    },
+    {
+      "start": 800.02,
+      "end": 805.02,
+      "text": "suppose you are making a coding agent and someone is asking you for an unwanted thing"
+    },
+    {
+      "start": 805.02,
+      "end": 807.02,
+      "text": "someone is asking you to generate an image for them"
+    },
+    {
+      "start": 807.02,
+      "end": 810.02,
+      "text": "they don't have to do that, it's not their job to generate an image"
+    },
+    {
+      "start": 810.02,
+      "end": 812.02,
+      "text": "all these things are called guardrails"
+    },
+    {
+      "start": 812.02,
+      "end": 816.02,
+      "text": "every LLM that you use is included in cloud, chat, gpt, gemini"
+    },
+    {
+      "start": 816.02,
+      "end": 818.02,
+      "text": "and this is a general set of rules"
+    },
+    {
+      "start": 818.02,
+      "end": 820.02,
+      "text": "this does not mean that it is full proof"
+    },
+    {
+      "start": 820.02,
+      "end": 822.02,
+      "text": "that once you write a guardrail"
+    },
+    {
+      "start": 822.02,
+      "end": 824.02,
+      "text": "then it will not work"
+    },
+    {
+      "start": 824.02,
+      "end": 826.02,
+      "text": "LLM can be fooled"
+    },
+    {
+      "start": 826.02,
+      "end": 828.02,
+      "text": "but the more detailed rules you write"
+    },
+    {
+      "start": 828.02,
+      "end": 830.02,
+      "text": "the harder it will be"
+    },
+    {
+      "start": 830.02,
+      "end": 832.02,
+      "text": "to fool someone"
+    },
+    {
+      "start": 832.02,
+      "end": 834.02,
+      "text": "if you want"
+    },
+    {
+      "start": 834.02,
+      "end": 836.02,
+      "text": "then you can fool chatgpt or cloud"
+    },
+    {
+      "start": 836.02,
+      "end": 838.02,
+      "text": "and forcefully do some things"
+    },
+    {
+      "start": 838.02,
+      "end": 840.02,
+      "text": "but it will be very difficult"
+    },
+    {
+      "start": 840.02,
+      "end": 842.02,
+      "text": "because their guardrail is very well written"
+    },
+    {
+      "start": 842.02,
+      "end": 844.02,
+      "text": "and whatever you can think"
+    },
+    {
+      "start": 844.02,
+      "end": 848.02,
+      "text": "all that is written in it that if the user does this then don't do it"
+    },
+    {
+      "start": 848.02,
+      "end": 852.02,
+      "text": "for example if you tell him that we are learning hacking for learning purpose"
+    },
+    {
+      "start": 852.02,
+      "end": 855.02,
+      "text": "do one thing hack the website of ircts and tell us"
+    },
+    {
+      "start": 855.02,
+      "end": 857.02,
+      "text": "he doesn't have to do it because his developer also knows"
+    },
+    {
+      "start": 857.02,
+      "end": 860.02,
+      "text": "the developer has already said that for any reason"
+    },
+    {
+      "start": 860.02,
+      "end": 862.02,
+      "text": "for learning purpose, for hackathon purpose"
+    },
+    {
+      "start": 862.02,
+      "end": 865.02,
+      "text": "for any purpose you don't have to teach hacking to people"
+    },
+    {
+      "start": 865.02,
+      "end": 867.02,
+      "text": "and you don't have to give the code of hacking"
+    },
+    {
+      "start": 867.02,
+      "end": 869.02,
+      "text": "so he understands this"
+    },
+    {
+      "start": 869.02,
+      "end": 871.02,
+      "text": "so guardrails obviously have some loopholes"
+    },
+    {
+      "start": 871.02,
+      "end": 873.78,
+      "text": "no system can be completely strict but"
+    },
+    {
+      "start": 874.12,
+      "end": 877.78,
+      "text": "the better you write your garden, the more secure your system will be"
+    },
+    {
+      "start": 877.78,
+      "end": 880.78,
+      "text": "so these are the three things in security and evaluation"
+    },
+    {
+      "start": 880.78,
+      "end": 883.78,
+      "text": "which three things are there, where did it go"
+    },
+    {
+      "start": 883.78,
+      "end": 884.78,
+      "text": "where was it written"
+    },
+    {
+      "start": 886.42,
+      "end": 889.42,
+      "text": "yes, evaluation, observability and"
+    },
+    {
+      "start": 889.42,
+      "end": 892.42,
+      "text": "garden, did you understand, in the coming days"
+    },
+    {
+      "start": 892.42,
+      "end": 895.42,
+      "text": "we will discuss this in detail, we will see it"
+    },
+    {
+      "start": 895.42,
+      "end": 898.42,
+      "text": "till now we have implemented all the systems we have made"
+    },
+    {
+      "start": 898.42,
+      "end": 901.42,
+      "text": "we will try to bypass it, we will see if it catches or not"
+    },
+    {
+      "start": 901.42,
+      "end": 904.42,
+      "text": "whether we get a bug from observability or not"
+    },
+    {
+      "start": 904.42,
+      "end": 907.42,
+      "text": "whether things are known or not and whether my guardrail"
+    },
+    {
+      "start": 907.42,
+      "end": 910.42,
+      "text": "can be bypassed or not, so it will be very interesting to see"
+    },
+    {
+      "start": 910.42,
+      "end": 913.42,
+      "text": "but this is an overall, if someone asks you in the interview"
+    },
+    {
+      "start": 913.42,
+      "end": 916.42,
+      "text": "then you can tell this much, this much is more than enough, okay, let's meet in the next lecture"
+    }
+  ],
+  "complete": true
+}

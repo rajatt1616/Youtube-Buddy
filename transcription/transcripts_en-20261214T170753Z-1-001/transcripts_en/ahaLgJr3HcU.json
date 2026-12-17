@@ -1,0 +1,225 @@
+{
+  "lecture": 1,
+  "video_id": "ahaLgJr3HcU",
+  "title": "I Will Make You An AI Engineer In 10 Weeks | No Maths No Theory",
+  "playlist_id": "PLW4OpyGE0RdY",
+  "model": "large-v3",
+  "source_language": "hi",
+  "language": "en",
+  "task": "translate",
+  "sample_only": false,
+  "duration": 255.6373125,
+  "segments": [
+    {
+      "start": 0.56,
+      "end": 5.56,
+      "text": "You must have taken the course of Andrew NG for machine learning AI, 90% of the people have taken it, we have also taken it."
+    },
+    {
+      "start": 5.56,
+      "end": 9.56,
+      "text": "You must have started it, you must not have finished it, this is a guarantee because the same happened with me."
+    },
+    {
+      "start": 9.56,
+      "end": 12.56,
+      "text": "What happened in the beginning is that you took the course, what did you take the course for?"
+    },
+    {
+      "start": 12.56,
+      "end": 16.56,
+      "text": "That you will have so much fun and interest in taking the course of AI, then after that you started studying Maths."
+    },
+    {
+      "start": 16.56,
+      "end": 21.56,
+      "text": "After that, Maths, Statistics, Formula, Integration, Differentiation, I don't know what all you had to go through."
+    },
+    {
+      "start": 21.56,
+      "end": 24.56,
+      "text": "There the whole game ended, the whole interest went away."
+    },
+    {
+      "start": 24.56,
+      "end": 28.56,
+      "text": "I mean, it seemed that when I didn't understand the math of 12, then how will I understand this for an hour?"
+    },
+    {
+      "start": 28.56,
+      "end": 33.56,
+      "text": "Those who don't know me, my name is Pratyush Narayan. I work as SD2 in Makamai."
+    },
+    {
+      "start": 33.56,
+      "end": 40.56,
+      "text": "My domain is networking. But for the last 5-6 months, we have been studying AI, LLM, RAG and working in the company."
+    },
+    {
+      "start": 40.56,
+      "end": 49.56,
+      "text": "Now see, not just Andrew L.G. Nowadays, 90% of the courses available, whether it is free or paid, have two problems."
+    },
+    {
+      "start": 49.56,
+      "end": 56.56,
+      "text": "Either it becomes so heavy on Maths that the kids feel that they should have studied Maths instead of Coaching."
+    },
+    {
+      "start": 56.56,
+      "end": 62.56,
+      "text": "Either it is so light that they show you a demo of some live chain or any entertainer."
+    },
+    {
+      "start": 62.56,
+      "end": 66.56,
+      "text": "These two will not work for you if you want to become an AI engineer."
+    },
+    {
+      "start": 66.56,
+      "end": 73.56,
+      "text": "First of all, the AI engineer you want to become does not mean that you will go to Anthropic and develop Claude's new model."
+    },
+    {
+      "start": 73.56,
+      "end": 77.56,
+      "text": "No, the person who is developing the model in Anthropic is not doing it as a child of BTech."
+    },
+    {
+      "start": 77.56,
+      "end": 79.56,
+      "text": "They will not let the child of BTech do it."
+    },
+    {
+      "start": 79.56,
+      "end": 88.56,
+      "text": "Those people who have been doing this for 15-20 years, PhD, postdoc and don't know what else they are doing, they are developing."
+    },
+    {
+      "start": 88.56,
+      "end": 93.56,
+      "text": "You will not get a job there, you will not get an intern, you will not get a coffee drinker."
+    },
+    {
+      "start": 93.56,
+      "end": 99.56,
+      "text": "The AI engineer you are talking about, the other companies that are not making this model,"
+    },
+    {
+      "start": 99.56,
+      "end": 129.54,
+      "text": "Now they are making an open AI model, they are making an anthropic model, apart from them, the company that is using AI, the AI engineer they want, they want the AI to be used, the agent to be used, the LLM to be used, the rag to be used, the vector DB to be used, the product to be made in its center and to deploy it, that is what the AI engineer means, and we will fix this thing now, because you know that my problem has always been with education, we are never against education, we are against the ways of education, there is a way to teach,"
+    },
+    {
+      "start": 129.54,
+      "end": 133.54,
+      "text": "I mean most of the people who teach, they teach something by thinking of themselves."
+    },
+    {
+      "start": 133.54,
+      "end": 137.54,
+      "text": "No, the children have to think and teach whether the child will be able to read or not."
+    },
+    {
+      "start": 137.54,
+      "end": 140.54,
+      "text": "If you have entered the whole mathematics in the beginning, then the children do not read."
+    },
+    {
+      "start": 140.54,
+      "end": 142.54,
+      "text": "We don't know because we didn't read either."
+    },
+    {
+      "start": 142.54,
+      "end": 148.54,
+      "text": "Now we will teach you what you need as an Indian student, Indian B.Tech student or BCA student,"
+    },
+    {
+      "start": 148.54,
+      "end": 151.54,
+      "text": "whichever fresher level job you are looking for."
+    },
+    {
+      "start": 151.54,
+      "end": 156.54,
+      "text": "And if you want to go to this field, we will teach you exactly what you need."
+    },
+    {
+      "start": 156.54,
+      "end": 160.54,
+      "text": "no maths, no stats, we will not teach you any demo"
+    },
+    {
+      "start": 160.54,
+      "end": 164.54,
+      "text": "this course will be of 35-40 lectures in which we will teach you"
+    },
+    {
+      "start": 164.54,
+      "end": 168.54,
+      "text": "RAG means Retrieval Augment, we will see that later"
+    },
+    {
+      "start": 168.54,
+      "end": 172.54,
+      "text": "Vector DB, MCP, Deployment, LLMs, Open Source LLMs"
+    },
+    {
+      "start": 172.54,
+      "end": 174.54,
+      "text": "API LLMs, we will teach you everything"
+    },
+    {
+      "start": 174.54,
+      "end": 177.54,
+      "text": "for any company's AI interview, we will prepare you for that"
+    },
+    {
+      "start": 177.54,
+      "end": 179.54,
+      "text": "we think so"
+    },
+    {
+      "start": 179.54,
+      "end": 182.54,
+      "text": "now, we will not be able to promise you anything"
+    },
+    {
+      "start": 182.54,
+      "end": 184.54,
+      "text": "see, we can't promise you a job"
+    },
+    {
+      "start": 184.54,
+      "end": 196.54,
+      "text": "We can't promise you a certificate because I don't have any company, we can't promise you that your package will cost you 35-40 lakhs after studying for 2 months, we can't do all that because they are all lies."
+    },
+    {
+      "start": 196.54,
+      "end": 209.54,
+      "text": "We can promise you that we will teach you the education required to know this package, I can't promise anything more than that and I shouldn't do it because we don't want to lie to you."
+    },
+    {
+      "start": 209.54,
+      "end": 219.54,
+      "text": "For this, you need a pen, a rough copy, a laptop, and a little bit of consistency."
+    },
+    {
+      "start": 219.54,
+      "end": 224.54,
+      "text": "You will never feel that something is too much or too less."
+    },
+    {
+      "start": 224.54,
+      "end": 237.54,
+      "text": "If you don't know anything, you will never feel that something is too much or too less."
+    },
+    {
+      "start": 237.54,
+      "end": 255.54,
+      "text": "So subscribe to the channel and we will meet soon and we will start, we are planning it now, we are making a module of it, we are reading it ourselves, we do not know the complete but whatever we will read, my goal will be that you will be able to transfer as it is in very easy language, so subscribe and let's meet in the comments if you have any doubt."
+    }
+  ],
+  "complete": true
+}

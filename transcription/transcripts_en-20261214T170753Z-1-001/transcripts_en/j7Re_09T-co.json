@@ -1,0 +1,3530 @@
+{
+  "lecture": 6,
+  "video_id": "j7Re_09T-co",
+  "title": "Ep:05-Pydantic+JSON | AI Engineer Course | 8 Weeks",
+  "playlist_id": "PLW4OpyGE0RdY",
+  "model": "large-v3",
+  "source_language": "hi",
+  "language": "en",
+  "task": "translate",
+  "sample_only": false,
+  "duration": 2397.5466875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Welcome kids to Day 5 of AI Engineer Series"
+    },
+    {
+      "start": 4.0,
+      "end": 8.0,
+      "text": "For those who are joining for the first time, please watch from Day 1"
+    },
+    {
+      "start": 8.0,
+      "end": 12.0,
+      "text": "Because we have noticed that many kids watch today's video only"
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "text": "They don't watch the previous one"
+    },
+    {
+      "start": 14.0,
+      "end": 17.0,
+      "text": "So they ask questions like should this come or should we get Python"
+    },
+    {
+      "start": 17.0,
+      "end": 22.0,
+      "text": "All the doubts in your mind are answered in Day 1 or the intro episode"
+    },
+    {
+      "start": 22.0,
+      "end": 25.0,
+      "text": "So it will happen that the dinner party is going on"
+    },
+    {
+      "start": 25.0,
+      "end": 28.0,
+      "text": "You enter the main course and ask for tea"
+    },
+    {
+      "start": 28.0,
+      "end": 31.32,
+      "text": "it's time for tea, so you should come to the dinner party in advance"
+    },
+    {
+      "start": 31.32,
+      "end": 35.32,
+      "text": "so you can watch it in advance, there are 4-5 episodes, so watch it in advance"
+    },
+    {
+      "start": 35.32,
+      "end": 41.44,
+      "text": "the flow will be there, after today's episode, you will like to make a mini project"
+    },
+    {
+      "start": 41.44,
+      "end": 48.3,
+      "text": "which we will give you in the homework, please try that, if you can't do it, we will tell you tomorrow"
+    },
+    {
+      "start": 48.3,
+      "end": 53.86,
+      "text": "after today's episode, you will be able to make a real world scenario"
+    },
+    {
+      "start": 53.86,
+      "end": 55.86,
+      "text": "because we have been watching the trial and error for so many days"
+    },
+    {
+      "start": 55.86,
+      "end": 57.86,
+      "text": "that we asked something and got the answer"
+    },
+    {
+      "start": 57.86,
+      "end": 59.86,
+      "text": "we were happy after seeing the answer"
+    },
+    {
+      "start": 59.86,
+      "end": 61.86,
+      "text": "it won't seem like we are learning something"
+    },
+    {
+      "start": 61.86,
+      "end": 63.86,
+      "text": "you can watch today's episode"
+    },
+    {
+      "start": 63.86,
+      "end": 65.86,
+      "text": "after that it will be fun"
+    },
+    {
+      "start": 65.86,
+      "end": 67.86,
+      "text": "today's episode is on"
+    },
+    {
+      "start": 67.86,
+      "end": 69.86,
+      "text": "structured output"
+    },
+    {
+      "start": 69.86,
+      "end": 71.86,
+      "text": "on structured output"
+    },
+    {
+      "start": 71.86,
+      "end": 73.86,
+      "text": "this whole episode will revolve around this"
+    },
+    {
+      "start": 73.86,
+      "end": 75.86,
+      "text": "in this we will teach you"
+    },
+    {
+      "start": 75.86,
+      "end": 77.86,
+      "text": "Pydantic and"
+    },
+    {
+      "start": 77.86,
+      "end": 79.86,
+      "text": "JSON"
+    },
+    {
+      "start": 79.86,
+      "end": 81.86,
+      "text": "why it is important to learn about this"
+    },
+    {
+      "start": 81.86,
+      "end": 91.86,
+      "text": "After this, at the end of the episode, when you learn all this, we will give you a homework in which you will have to make a resume parser for an HR."
+    },
+    {
+      "start": 91.86,
+      "end": 96.86,
+      "text": "For whom? For HR. Now see, what is HR? How do you get a job? You upload your resume."
+    },
+    {
+      "start": 96.86,
+      "end": 106.86,
+      "text": "Now some HR will go and download it, then she will read it, then she will see the job description, then she will feel that she should be called, she should not be called, let her stay, she should be called after a while."
+    },
+    {
+      "start": 106.86,
+      "end": 114.86,
+      "text": "After today's episode, you will have to make a software or a program which will take a resume."
+    },
+    {
+      "start": 114.86,
+      "end": 118.86,
+      "text": "Resume can be done in any way, either it can be a PDF or it can be a word."
+    },
+    {
+      "start": 118.86,
+      "end": 123.86,
+      "text": "After that, HR will have to give a sample. What does sample mean?"
+    },
+    {
+      "start": 123.86,
+      "end": 127.86,
+      "text": "It means job requirement, which you call job description, which is written on the website."
+    },
+    {
+      "start": 127.86,
+      "end": 133.86,
+      "text": "HR will give a job description that you need something, you should have so much experience,"
+    },
+    {
+      "start": 133.86,
+      "end": 135.86,
+      "text": "should have this much internship,"
+    },
+    {
+      "start": 135.86,
+      "end": 137.86,
+      "text": "should have Python in his skills,"
+    },
+    {
+      "start": 137.86,
+      "end": 139.86,
+      "text": "should have anything."
+    },
+    {
+      "start": 139.86,
+      "end": 141.86,
+      "text": "With these two things, your LLM"
+    },
+    {
+      "start": 141.86,
+      "end": 143.86,
+      "text": "finally will tell HR"
+    },
+    {
+      "start": 143.86,
+      "end": 145.86,
+      "text": "that what is the percentage chance that"
+    },
+    {
+      "start": 145.86,
+      "end": 147.86,
+      "text": "this candidate is a good fit."
+    },
+    {
+      "start": 147.86,
+      "end": 149.86,
+      "text": "For example, if your LLM answers that"
+    },
+    {
+      "start": 149.86,
+      "end": 151.86,
+      "text": "this candidate is 82% good fit,"
+    },
+    {
+      "start": 151.86,
+      "end": 153.86,
+      "text": "then HR will call him."
+    },
+    {
+      "start": 153.86,
+      "end": 155.86,
+      "text": "If LLM answers that no, no, no,"
+    },
+    {
+      "start": 155.86,
+      "end": 157.86,
+      "text": "he has a 38% match, 38% means"
+    },
+    {
+      "start": 157.86,
+      "end": 159.86,
+      "text": "what is needed in the job and"
+    },
+    {
+      "start": 159.86,
+      "end": 161.86,
+      "text": "the child you have is very different."
+    },
+    {
+      "start": 161.86,
+      "end": 165.86,
+      "text": "So this will be your homework. We will talk about this later."
+    },
+    {
+      "start": 165.86,
+      "end": 170.86,
+      "text": "But for now, let's start studying structured output or Pydantic or JSON"
+    },
+    {
+      "start": 170.86,
+      "end": 173.86,
+      "text": "and let's know why it is needed. So let's start."
+    },
+    {
+      "start": 173.86,
+      "end": 177.86,
+      "text": "So what were we doing till now? It's been 4 days."
+    },
+    {
+      "start": 177.86,
+      "end": 180.86,
+      "text": "What did we do in these 4 days? We used to keep an LLM of yours"
+    },
+    {
+      "start": 180.86,
+      "end": 184.86,
+      "text": "whose name was Grok for now. You used to give it a prompt."
+    },
+    {
+      "start": 184.86,
+      "end": 187.86,
+      "text": "I am telling you generally what we used to do. We used to give a prompt."
+    },
+    {
+      "start": 187.86,
+      "end": 196.86,
+      "text": "or generally what happens in ChatGPT, you give it a prompt, your prompt is a string,"
+    },
+    {
+      "start": 196.86,
+      "end": 199.86,
+      "text": "generally a string means a paragraph, what do you write in ChatGPT?"
+    },
+    {
+      "start": 199.86,
+      "end": 202.86,
+      "text": "In English language we write a paragraph or a line."
+    },
+    {
+      "start": 202.86,
+      "end": 207.86,
+      "text": "The response that you used to get, we had seen the response, response.choice.completion,"
+    },
+    {
+      "start": 207.86,
+      "end": 211.86,
+      "text": "we used to print the answer, that too by chance was a string,"
+    },
+    {
+      "start": 211.86,
+      "end": 218.86,
+      "text": "If you ask how to write on machine learning, then it becomes a string or a paragraph of English."
+    },
+    {
+      "start": 218.86,
+      "end": 220.86,
+      "text": "Chat GPT also does the same thing."
+    },
+    {
+      "start": 220.86,
+      "end": 224.86,
+      "text": "When chat GPT gives you something in response, it gives you a paragraph which you can read."
+    },
+    {
+      "start": 224.86,
+      "end": 228.86,
+      "text": "Now this thing is very good for humans."
+    },
+    {
+      "start": 228.86,
+      "end": 232.86,
+      "text": "If you are making an AI agent or if you are using chat GPT on the website,"
+    },
+    {
+      "start": 232.86,
+      "end": 236.86,
+      "text": "if it is only for humans, it is very good for them."
+    },
+    {
+      "start": 236.86,
+      "end": 238.86,
+      "text": "Because it is very easy for humans to read a paragraph."
+    },
+    {
+      "start": 238.86,
+      "end": 243.86,
+      "text": "For me and you, it is very easy to read an English paragraph and understand what it is."
+    },
+    {
+      "start": 243.86,
+      "end": 246.86,
+      "text": "It is very easy for us. For whom? For humans."
+    },
+    {
+      "start": 246.86,
+      "end": 252.86,
+      "text": "For the computer, the same thing which is very easy for you or for me,"
+    },
+    {
+      "start": 252.86,
+      "end": 255.86,
+      "text": "to understand the paragraph and take information from it,"
+    },
+    {
+      "start": 255.86,
+      "end": 258.86,
+      "text": "it becomes very hard for the computer."
+    },
+    {
+      "start": 258.86,
+      "end": 263.86,
+      "text": "In the computer or in general DSA, wherever a string comes,"
+    },
+    {
+      "start": 263.86,
+      "end": 267.86,
+      "text": "that thing becomes one of the hardest things to parse."
+    },
+    {
+      "start": 267.86,
+      "end": 274.36,
+      "text": "Parse means to look at it, read it, understand it and extract valuable information from it."
+    },
+    {
+      "start": 274.36,
+      "end": 282.66,
+      "text": "This is one of the hard topics or one of the hard things to do for any computer program or any programmer."
+    },
+    {
+      "start": 282.66,
+      "end": 284.86,
+      "text": "Now, what should we say?"
+    },
+    {
+      "start": 284.86,
+      "end": 287.36,
+      "text": "As long as you are studying or we are studying, it is very easy."
+    },
+    {
+      "start": 287.36,
+      "end": 290.86,
+      "text": "But when you make an AI agent, what were we doing till now?"
+    },
+    {
+      "start": 290.86,
+      "end": 293.86,
+      "text": "Till now, we used to directly print the response and read it."
+    },
+    {
+      "start": 293.86,
+      "end": 295.36,
+      "text": "It was very good till now."
+    },
+    {
+      "start": 295.36,
+      "end": 300.04,
+      "text": "But when you go to a company and make an AI agent or a tool like this,"
+    },
+    {
+      "start": 300.04,
+      "end": 302.96,
+      "text": "then you won't read it in 90% of the cases."
+    },
+    {
+      "start": 302.96,
+      "end": 305.46,
+      "text": "What will happen in 90% of the cases?"
+    },
+    {
+      "start": 305.46,
+      "end": 308.54,
+      "text": "Suppose you make an AI agent for some work."
+    },
+    {
+      "start": 308.54,
+      "end": 313.1,
+      "text": "The output of that AI agent will go into some other code."
+    },
+    {
+      "start": 313.1,
+      "end": 322.3,
+      "text": "The code will be responsible for reading this output and taking some decisions from it."
+    },
+    {
+      "start": 322.3,
+      "end": 332.3,
+      "text": "Generally, in companies, it won't happen that you make an AI agent and its output is read by one person because this AI agent won't work once or five times a day."
+    },
+    {
+      "start": 332.3,
+      "end": 337.3,
+      "text": "This AI agent will work 1 million times a day. How much? 1 million or 10 lakh times."
+    },
+    {
+      "start": 337.3,
+      "end": 343.3,
+      "text": "Now no human has the courage to read 10 lakh answers and remember the answer and understand it."
+    },
+    {
+      "start": 343.3,
+      "end": 359.3,
+      "text": "That's why in 90% of the scenarios, as we advance, the output of LLM or GROK will go to some other code and it will be the responsibility of that code to take some decision from this output."
+    },
+    {
+      "start": 359.3,
+      "end": 364.3,
+      "text": "For example, when we talked about the resume, it is possible that you will get some output."
+    },
+    {
+      "start": 364.3,
+      "end": 372.3,
+      "text": "It will be the responsibility of some other code, that code can be in C++, that code can be in Java, that code can be in JavaScript, that code can be in anything."
+    },
+    {
+      "start": 372.3,
+      "end": 374.74,
+      "text": "The code can be in simple C or any of them."
+    },
+    {
+      "start": 374.94,
+      "end": 377.78,
+      "text": "It will be his responsibility to read this output"
+    },
+    {
+      "start": 377.98,
+      "end": 379.46,
+      "text": "and take some decisions."
+    },
+    {
+      "start": 379.66,
+      "end": 382.42,
+      "text": "Either tell me what is the percentage of the candidate"
+    },
+    {
+      "start": 382.62,
+      "end": 383.66,
+      "text": "or do something else."
+    },
+    {
+      "start": 383.86,
+      "end": 384.94,
+      "text": "So it will be his responsibility."
+    },
+    {
+      "start": 385.14,
+      "end": 389.62,
+      "text": "And if you leave this output in the normal string form,"
+    },
+    {
+      "start": 389.82,
+      "end": 390.78,
+      "text": "like we just left it."
+    },
+    {
+      "start": 390.98,
+      "end": 392.66,
+      "text": "What is the response? It is a string."
+    },
+    {
+      "start": 392.86,
+      "end": 396.14,
+      "text": "For this code, it will be very, very hard."
+    },
+    {
+      "start": 396.34,
+      "end": 398.74,
+      "text": "Either the person who is writing this code,"
+    },
+    {
+      "start": 398.74,
+      "end": 402.24,
+      "text": "who consumes the output of LLM and does something with it."
+    },
+    {
+      "start": 402.24,
+      "end": 407.44,
+      "text": "For this person, it will be very hard and this person will be very sad"
+    },
+    {
+      "start": 407.44,
+      "end": 409.74,
+      "text": "because we have already told that whatever people have done with DSA,"
+    },
+    {
+      "start": 409.74,
+      "end": 413.04,
+      "text": "string parsing is a very hard thing to do."
+    },
+    {
+      "start": 413.04,
+      "end": 417.74,
+      "text": "Because it is very strange to parse things from paragraphs."
+    },
+    {
+      "start": 417.74,
+      "end": 419.74,
+      "text": "Let us explain this by giving an example."
+    },
+    {
+      "start": 419.74,
+      "end": 424.44,
+      "text": "Suppose you are making an AI agent for a customer complaint."
+    },
+    {
+      "start": 424.44,
+      "end": 426.24,
+      "text": "For whom? For a customer complaint."
+    },
+    {
+      "start": 426.24,
+      "end": 435.24,
+      "text": "Suppose you are making it for an app and we get a lot of customer complaints, let's assume that it comes on email."
+    },
+    {
+      "start": 435.24,
+      "end": 443.24,
+      "text": "Now we have to parse this customer complaint lm and we have to categorize it in some other code."
+    },
+    {
+      "start": 443.24,
+      "end": 448.24,
+      "text": "What kind of complaint is this? Is it an electronics complaint? Is it a food complaint?"
+    },
+    {
+      "start": 448.24,
+      "end": 450.24,
+      "text": "It doesn't matter if it is a complaint of someone or anything."
+    },
+    {
+      "start": 450.24,
+      "end": 456.24,
+      "text": "So, let's assume that the complaint written by the customer will be written in English."
+    },
+    {
+      "start": 456.24,
+      "end": 458.24,
+      "text": "When we and you complain, we write it in normal English."
+    },
+    {
+      "start": 458.24,
+      "end": 467.24,
+      "text": "Let's assume that we have written, Hi, my name is Pratyush."
+    },
+    {
+      "start": 467.24,
+      "end": 476.24,
+      "text": "And I bought an iPhone from your store."
+    },
+    {
+      "start": 476.24,
+      "end": 480.24,
+      "text": "and it stopped working"
+    },
+    {
+      "start": 480.24,
+      "end": 482.24,
+      "text": "suppose this is my complaint"
+    },
+    {
+      "start": 482.24,
+      "end": 484.24,
+      "text": "my name is Pratyush"
+    },
+    {
+      "start": 484.24,
+      "end": 485.24,
+      "text": "and we buy an iPhone"
+    },
+    {
+      "start": 485.24,
+      "end": 486.24,
+      "text": "it stopped working"
+    },
+    {
+      "start": 486.24,
+      "end": 487.24,
+      "text": "and we write"
+    },
+    {
+      "start": 487.24,
+      "end": 489.24,
+      "text": "what is my email"
+    },
+    {
+      "start": 489.24,
+      "end": 490.24,
+      "text": "it is written"
+    },
+    {
+      "start": 490.24,
+      "end": 491.24,
+      "text": "but suppose"
+    },
+    {
+      "start": 491.24,
+      "end": 492.24,
+      "text": "it is written"
+    },
+    {
+      "start": 492.24,
+      "end": 493.24,
+      "text": "please"
+    },
+    {
+      "start": 493.24,
+      "end": 495.24,
+      "text": "contact me"
+    },
+    {
+      "start": 495.24,
+      "end": 496.24,
+      "text": "please"
+    },
+    {
+      "start": 496.24,
+      "end": 497.24,
+      "text": "contact me on"
+    },
+    {
+      "start": 497.24,
+      "end": 498.24,
+      "text": "suppose"
+    },
+    {
+      "start": 498.24,
+      "end": 499.24,
+      "text": "abc"
+    },
+    {
+      "start": 499.24,
+      "end": 500.24,
+      "text": "at the rate"
+    },
+    {
+      "start": 500.24,
+      "end": 501.24,
+      "text": "gmail.com"
+    },
+    {
+      "start": 501.24,
+      "end": 502.24,
+      "text": "what is written"
+    },
+    {
+      "start": 502.24,
+      "end": 503.24,
+      "text": "at the rate"
+    },
+    {
+      "start": 503.24,
+      "end": 504.24,
+      "text": "gmail.com"
+    },
+    {
+      "start": 504.24,
+      "end": 505.24,
+      "text": "suppose you have given your phone number"
+    },
+    {
+      "start": 505.24,
+      "end": 513.24,
+      "text": "here we have written regards and again we have written our name Pratyush and our phone number"
+    },
+    {
+      "start": 513.24,
+      "end": 519.24,
+      "text": "we can write anyone's phone number 2155 we don't want to write our own number that's why we have written it here"
+    },
+    {
+      "start": 519.24,
+      "end": 524.24,
+      "text": "now this person is writing an email to you, where did he send this email? on your email id"
+    },
+    {
+      "start": 524.24,
+      "end": 530.24,
+      "text": "where will this email id go directly? let's say it will go to your LLM as a prompt"
+    },
+    {
+      "start": 530.24,
+      "end": 536.24,
+      "text": "So the email you wrote became a prompt for your LLM."
+    },
+    {
+      "start": 536.24,
+      "end": 543.24,
+      "text": "Now assume that your LLM has the responsibility to get the data of this user from this email."
+    },
+    {
+      "start": 543.24,
+      "end": 544.24,
+      "text": "Now this email is very big."
+    },
+    {
+      "start": 544.24,
+      "end": 546.24,
+      "text": "The thing written here and there in the email is written in English."
+    },
+    {
+      "start": 546.24,
+      "end": 548.24,
+      "text": "We and you immediately understood."
+    },
+    {
+      "start": 548.24,
+      "end": 552.24,
+      "text": "If we give you this email and tell you to take out two or three things from it."
+    },
+    {
+      "start": 552.24,
+      "end": 563.24,
+      "text": "Take out the name of the person, the email, the phone number, and the issue of the person."
+    },
+    {
+      "start": 563.24,
+      "end": 567.24,
+      "text": "If we ask you to take out these four things, it would be very easy for you."
+    },
+    {
+      "start": 567.24,
+      "end": 570.24,
+      "text": "You would read this email and you would say that you have to take out the name."
+    },
+    {
+      "start": 570.24,
+      "end": 575.24,
+      "text": "My name is Pratyush. So this is his name."
+    },
+    {
+      "start": 575.24,
+      "end": 578.24,
+      "text": "I bought an iPhone from your store. It stopped working."
+    },
+    {
+      "start": 578.24,
+      "end": 583.24,
+      "text": "Let's assume that there is an issue of electronics, then you say that the issue is of electronics."
+    },
+    {
+      "start": 583.24,
+      "end": 586.24,
+      "text": "Please contact me on abc at the rate gmail dot com."
+    },
+    {
+      "start": 586.24,
+      "end": 589.24,
+      "text": "Then they say that yes, this is his email."
+    },
+    {
+      "start": 589.24,
+      "end": 593.24,
+      "text": "And while reading they say that yes, this is his phone number."
+    },
+    {
+      "start": 593.24,
+      "end": 595.24,
+      "text": "So it is very easy for you to read this email."
+    },
+    {
+      "start": 595.24,
+      "end": 598.24,
+      "text": "Immediately you got all the information by extracting."
+    },
+    {
+      "start": 598.24,
+      "end": 603.24,
+      "text": "But when you will tell LLM that please extract this information."
+    },
+    {
+      "start": 603.24,
+      "end": 612.24,
+      "text": "So, the way it will extract and give you the answer, it may not just give you these four things, it may give you additional things."
+    },
+    {
+      "start": 612.24,
+      "end": 616.24,
+      "text": "Meaning, it may be that your LLM response is this."
+    },
+    {
+      "start": 616.24,
+      "end": 620.24,
+      "text": "Sure, like what does ChatGPT say? ChatGPT acts something before every answer."
+    },
+    {
+      "start": 620.24,
+      "end": 622.24,
+      "text": "Yes, sure, sure, let me help you with that."
+    },
+    {
+      "start": 622.24,
+      "end": 626.24,
+      "text": "Maybe it will say, sure, let me help you with this."
+    },
+    {
+      "start": 626.24,
+      "end": 628.24,
+      "text": "Let me help you with this."
+    },
+    {
+      "start": 628.24,
+      "end": 630.24,
+      "text": "It will say like this, let me help you with this."
+    },
+    {
+      "start": 630.24,
+      "end": 642.24,
+      "text": "Name is, let's say Pratyush, that's good. Phone number is 82155. Email is so and so."
+    },
+    {
+      "start": 642.24,
+      "end": 652.24,
+      "text": "Email is, let's say ABC, whatever it is. And issue is electronics. Now your LLM will give you this output."
+    },
+    {
+      "start": 652.24,
+      "end": 660.24,
+      "text": "It did work, it extracted the information, but this is also in string form."
+    },
+    {
+      "start": 660.24,
+      "end": 664.24,
+      "text": "Now when you will send it forward, when you will send it forward on that code,"
+    },
+    {
+      "start": 664.24,
+      "end": 669.24,
+      "text": "the person who is consuming it, now he will have to do some parsing on it again."
+    },
+    {
+      "start": 669.24,
+      "end": 672.24,
+      "text": "Let's assume that he didn't want this, he didn't want this reminder,"
+    },
+    {
+      "start": 672.24,
+      "end": 675.24,
+      "text": "that sure let me help you with this, and he didn't want all this grammar."
+    },
+    {
+      "start": 675.24,
+      "end": 678.24,
+      "text": "He wanted exact things, four things."
+    },
+    {
+      "start": 678.24,
+      "end": 683.04,
+      "text": "Suppose he has four types of variable, he had to fill things in that variable."
+    },
+    {
+      "start": 683.04,
+      "end": 687.0,
+      "text": "Suppose he has a name variable, he just needs a name in that."
+    },
+    {
+      "start": 687.0,
+      "end": 696.4,
+      "text": "He doesn't want this or that, he has to write some parsing algorithm on this output of your LLM."
+    },
+    {
+      "start": 696.4,
+      "end": 700.48,
+      "text": "How will you write it? Suppose this is like a DSA problem."
+    },
+    {
+      "start": 700.48,
+      "end": 705.04,
+      "text": "Now we give you this paragraph in the string, we ask you to find these four things."
+    },
+    {
+      "start": 705.04,
+      "end": 706.04,
+      "text": "So what will you do now?"
+    },
+    {
+      "start": 706.04,
+      "end": 711.04,
+      "text": "It is possible that someone will find the name, match the name in the string, now the name"
+    },
+    {
+      "start": 711.04,
+      "end": 712.04,
+      "text": "after the is has come."
+    },
+    {
+      "start": 712.04,
+      "end": 715.04,
+      "text": "Now after the name, he will also have to see that the is did not come after the name."
+    },
+    {
+      "start": 715.04,
+      "end": 719.04,
+      "text": "After that, he will have to find out that the name is the same Pratyush."
+    },
+    {
+      "start": 719.04,
+      "end": 721.04,
+      "text": "After that, he will have to find the phone number from somewhere."
+    },
+    {
+      "start": 721.04,
+      "end": 723.04,
+      "text": "Phone number will have to be searched exactly."
+    },
+    {
+      "start": 723.04,
+      "end": 725.04,
+      "text": "The is is also put in front of the phone number."
+    },
+    {
+      "start": 725.04,
+      "end": 727.04,
+      "text": "Now it is fine, ignore it somehow."
+    },
+    {
+      "start": 727.04,
+      "end": 728.04,
+      "text": "Take out the phone number."
+    },
+    {
+      "start": 728.04,
+      "end": 731.04,
+      "text": "In total, it is said that this is a very hard process."
+    },
+    {
+      "start": 731.04,
+      "end": 735.04,
+      "text": "If we give you this homework, then 90% of you children will not be able to do this work."
+    },
+    {
+      "start": 735.04,
+      "end": 742.04,
+      "text": "Do you understand what your task is? You have got this whole thing as a string."
+    },
+    {
+      "start": 742.04,
+      "end": 746.04,
+      "text": "Your task is to extract these 4 things from this string and print them."
+    },
+    {
+      "start": 746.04,
+      "end": 749.04,
+      "text": "Exactly these 4 things, neither too much nor too less."
+    },
+    {
+      "start": 749.04,
+      "end": 752.04,
+      "text": "95% of the students don't know how to do this."
+    },
+    {
+      "start": 752.04,
+      "end": 754.04,
+      "text": "Because there are so many things in this."
+    },
+    {
+      "start": 754.04,
+      "end": 759.04,
+      "text": "We are saying that matching the string, parsing the string and extracting the string"
+    },
+    {
+      "start": 759.04,
+      "end": 762.04,
+      "text": "is one of the hardest things to do in a computer program as of today."
+    },
+    {
+      "start": 762.04,
+      "end": 772.04,
+      "text": "So that's why it will be a problem. If you have made a good LLM, you have given a response, but the person who will write this code will give you a lot of trouble."
+    },
+    {
+      "start": 772.04,
+      "end": 781.04,
+      "text": "I mean, more than half the time it takes you to parse. We don't understand what is there and what is not. What will we write in the future and what will we make in the future?"
+    },
+    {
+      "start": 781.04,
+      "end": 783.04,
+      "text": "You can understand what the problem is."
+    },
+    {
+      "start": 783.04,
+      "end": 788.04,
+      "text": "That's why you can't pass the output of the string as it is anywhere."
+    },
+    {
+      "start": 788.04,
+      "end": 793.04,
+      "text": "When your end user or whatever you are reading is also a computer program, you can't pass it like this."
+    },
+    {
+      "start": 793.04,
+      "end": 798.04,
+      "text": "That's why you will have to pass some kind of structured output."
+    },
+    {
+      "start": 798.04,
+      "end": 801.04,
+      "text": "Only passing the output will not work."
+    },
+    {
+      "start": 801.04,
+      "end": 804.04,
+      "text": "The game of string string is only up to human LLM."
+    },
+    {
+      "start": 804.04,
+      "end": 807.04,
+      "text": "The future computer programs cannot do it in string."
+    },
+    {
+      "start": 807.04,
+      "end": 809.04,
+      "text": "They don't know how to do it in string."
+    },
+    {
+      "start": 809.04,
+      "end": 821.04,
+      "text": "You will have to present a structured output there, which means the four things that that person needs, name, email, phone number, issue, you will have to pass these four things."
+    },
+    {
+      "start": 821.04,
+      "end": 826.04,
+      "text": "You will have to pass exactly this, you will not have to pass useless Ramayana Mahabharata."
+    },
+    {
+      "start": 826.04,
+      "end": 830.04,
+      "text": "So this issue comes when you do such development in the company and you pass it like this."
+    },
+    {
+      "start": 830.04,
+      "end": 835.04,
+      "text": "So this is the reason why we are teaching it and why it is important to study."
+    },
+    {
+      "start": 835.04,
+      "end": 839.04,
+      "text": "Did you understand? Now let's see the solution."
+    },
+    {
+      "start": 839.04,
+      "end": 843.04,
+      "text": "This structured output was used to solve JSON."
+    },
+    {
+      "start": 843.04,
+      "end": 847.04,
+      "text": "JSON was not used to solve LLM, it is already there."
+    },
+    {
+      "start": 847.04,
+      "end": 850.04,
+      "text": "But the problem was that when there was no LLM,"
+    },
+    {
+      "start": 850.04,
+      "end": 856.04,
+      "text": "when you work in a company, it doesn't happen that the entire code of the company is running on your laptop."
+    },
+    {
+      "start": 856.04,
+      "end": 861.04,
+      "text": "No, it doesn't happen that way. The company is so big that some computers are kept in America."
+    },
+    {
+      "start": 861.04,
+      "end": 873.04,
+      "text": "Computer means server, server means computer. Some computers are kept in America, some are kept in India, some are kept in India, some are kept in Bombay, some are kept in Delhi."
+    },
+    {
+      "start": 873.04,
+      "end": 883.04,
+      "text": "All of them have to talk to each other and all of them have to share data with each other. This format of sharing data is a format of one type whose name is JSON."
+    },
+    {
+      "start": 883.04,
+      "end": 885.04,
+      "text": "json means javascript object notation"
+    },
+    {
+      "start": 885.04,
+      "end": 887.04,
+      "text": "in simple words"
+    },
+    {
+      "start": 887.04,
+      "end": 889.04,
+      "text": "what does it mean"
+    },
+    {
+      "start": 889.04,
+      "end": 891.04,
+      "text": "what we just told you"
+    },
+    {
+      "start": 891.04,
+      "end": 893.04,
+      "text": "if data goes in pure string"
+    },
+    {
+      "start": 893.04,
+      "end": 895.04,
+      "text": "if it goes in pure string"
+    },
+    {
+      "start": 895.04,
+      "end": 897.04,
+      "text": "there will be problem"
+    },
+    {
+      "start": 897.04,
+      "end": 899.04,
+      "text": "that's why data"
+    },
+    {
+      "start": 899.04,
+      "end": 901.04,
+      "text": "json format"
+    },
+    {
+      "start": 901.04,
+      "end": 903.04,
+      "text": "json format is widely used format"
+    },
+    {
+      "start": 903.04,
+      "end": 905.04,
+      "text": "for communication"
+    },
+    {
+      "start": 905.04,
+      "end": 907.04,
+      "text": "it is easy to send in json format"
+    },
+    {
+      "start": 907.04,
+      "end": 909.04,
+      "text": "what is json format"
+    },
+    {
+      "start": 909.04,
+      "end": 911.04,
+      "text": "what we just taught you"
+    },
+    {
+      "start": 911.04,
+      "end": 913.04,
+      "text": "What were the four requirements?"
+    },
+    {
+      "start": 913.04,
+      "end": 915.04,
+      "text": "You required name,"
+    },
+    {
+      "start": 915.04,
+      "end": 917.04,
+      "text": "and you required email,"
+    },
+    {
+      "start": 917.04,
+      "end": 919.04,
+      "text": "and you required"
+    },
+    {
+      "start": 919.04,
+      "end": 921.04,
+      "text": "phone number, and you required"
+    },
+    {
+      "start": 921.04,
+      "end": 923.04,
+      "text": "issue. These were the four things"
+    },
+    {
+      "start": 923.04,
+      "end": 925.04,
+      "text": "that were required. There was no requirement for the front and back."
+    },
+    {
+      "start": 925.04,
+      "end": 927.04,
+      "text": "Okay. What is JSON format?"
+    },
+    {
+      "start": 927.04,
+      "end": 929.04,
+      "text": "If you make a JSON file,"
+    },
+    {
+      "start": 929.04,
+      "end": 931.04,
+      "text": "then it looks like this when you look at the file."
+    },
+    {
+      "start": 931.04,
+      "end": 933.04,
+      "text": "A curly braces, a curly bracket,"
+    },
+    {
+      "start": 933.04,
+      "end": 935.04,
+      "text": "after that, the first thing you need"
+    },
+    {
+      "start": 935.04,
+      "end": 937.04,
+      "text": "is name. It looks like this."
+    },
+    {
+      "start": 937.04,
+      "end": 939.04,
+      "text": "Name. What should it be?"
+    },
+    {
+      "start": 939.04,
+      "end": 941.04,
+      "text": "It should be in the form of a string."
+    },
+    {
+      "start": 941.04,
+      "end": 943.04,
+      "text": "So, it's done."
+    },
+    {
+      "start": 943.04,
+      "end": 945.04,
+      "text": "It's finished."
+    },
+    {
+      "start": 945.04,
+      "end": 947.04,
+      "text": "What else do we need? Email."
+    },
+    {
+      "start": 947.04,
+      "end": 949.04,
+      "text": "Email is also in the form of a string."
+    },
+    {
+      "start": 949.04,
+      "end": 951.04,
+      "text": "ABC. We are just showing you"
+    },
+    {
+      "start": 951.04,
+      "end": 953.04,
+      "text": "that if you convert your data"
+    },
+    {
+      "start": 953.04,
+      "end": 955.04,
+      "text": "to JSON format, then how will it look?"
+    },
+    {
+      "start": 955.04,
+      "end": 957.04,
+      "text": "ABC at"
+    },
+    {
+      "start": 957.04,
+      "end": 959.04,
+      "text": "gmail.com"
+    },
+    {
+      "start": 959.04,
+      "end": 961.04,
+      "text": "It's finished."
+    },
+    {
+      "start": 961.04,
+      "end": 963.04,
+      "text": "What else did we need? Phone."
+    },
+    {
+      "start": 963.04,
+      "end": 965.04,
+      "text": "What kind of phone? Let's assume it's in the form of a number."
+    },
+    {
+      "start": 965.04,
+      "end": 967.04,
+      "text": "This is your phone."
+    },
+    {
+      "start": 967.04,
+      "end": 968.64,
+      "text": "After that, Issue."
+    },
+    {
+      "start": 968.64,
+      "end": 970.84,
+      "text": "Assume Issue is like a string."
+    },
+    {
+      "start": 970.84,
+      "end": 972.54,
+      "text": "What will happen? Electronics."
+    },
+    {
+      "start": 972.54,
+      "end": 974.74,
+      "text": "Electronics."
+    },
+    {
+      "start": 974.74,
+      "end": 976.54,
+      "text": "Your JSON is over."
+    },
+    {
+      "start": 976.54,
+      "end": 977.84,
+      "text": "Curly Bracket is off."
+    },
+    {
+      "start": 977.84,
+      "end": 982.54,
+      "text": "This format is called a JSON file."
+    },
+    {
+      "start": 982.54,
+      "end": 983.24,
+      "text": "What is called?"
+    },
+    {
+      "start": 983.24,
+      "end": 984.84,
+      "text": "It is called a JSON file."
+    },
+    {
+      "start": 984.84,
+      "end": 985.94,
+      "text": "Now why is it good?"
+    },
+    {
+      "start": 985.94,
+      "end": 987.04,
+      "text": "Why is it better than a string?"
+    },
+    {
+      "start": 987.04,
+      "end": 990.34,
+      "text": "Because the code to extract information,"
+    },
+    {
+      "start": 990.34,
+      "end": 992.64,
+      "text": "now you see how easy it is for it."
+    },
+    {
+      "start": 992.64,
+      "end": 995.64,
+      "text": "For JSON, you don't need to manually parse."
+    },
+    {
+      "start": 995.64,
+      "end": 1024.64,
+      "text": "It is not that you read the file line by line, no, for JSON, there is a lot of extractor written, what is written, extractor is written, meaning that you are a simple extractor, extractor means library, simple simple library is there, you will get syntax anywhere, from the library, what you can do is simple, assume that this JSON file is a data file, what is a data file, JSON file is so simple to parse that if you give a person this JSON data file,"
+    },
+    {
+      "start": 1025.64,
+      "end": 1037.96,
+      "text": "So with the help of JSON libraries, if you do datafile.name you will get directly Pratyush, you don't have to find out what is the name of it."
+    },
+    {
+      "start": 1037.96,
+      "end": 1049.76,
+      "text": "If a person does datafile.phone, he will get directly 82155. If he does datafile.email, he will get directly abc.email.com."
+    },
+    {
+      "start": 1049.76,
+      "end": 1053.76,
+      "text": "so the person who needs all this, it becomes very easy for him to read"
+    },
+    {
+      "start": 1053.76,
+      "end": 1057.76,
+      "text": "because if you will send in this format, then there are libraries for JSON"
+    },
+    {
+      "start": 1057.76,
+      "end": 1060.76,
+      "text": "that person will write one line, it is possible that person will just write this"
+    },
+    {
+      "start": 1060.76,
+      "end": 1064.76,
+      "text": "that person will just write that end phone is equal to"
+    },
+    {
+      "start": 1064.76,
+      "end": 1068.76,
+      "text": "suppose the file you are sending is data file dot phone"
+    },
+    {
+      "start": 1068.76,
+      "end": 1071.76,
+      "text": "he will write one line, what will go in his phone number?"
+    },
+    {
+      "start": 1071.76,
+      "end": 1073.76,
+      "text": "821 double file"
+    },
+    {
+      "start": 1073.76,
+      "end": 1077.76,
+      "text": "in comparison, you have sent him a very big string of 5-6 lines"
+    },
+    {
+      "start": 1077.76,
+      "end": 1081.76,
+      "text": "Now he is reading the string and he is understanding what his phone number will be."
+    },
+    {
+      "start": 1081.76,
+      "end": 1086.76,
+      "text": "How much difference do you understand that sending a JSON file is so easy for the reader."
+    },
+    {
+      "start": 1086.76,
+      "end": 1089.76,
+      "text": "It is easy for the computer, it is easy to write code."
+    },
+    {
+      "start": 1089.76,
+      "end": 1091.76,
+      "text": "It is very easy for humans."
+    },
+    {
+      "start": 1091.76,
+      "end": 1092.76,
+      "text": "Look, you are also understanding this, right?"
+    },
+    {
+      "start": 1092.76,
+      "end": 1094.76,
+      "text": "Is it not that you are not understanding?"
+    },
+    {
+      "start": 1094.76,
+      "end": 1096.76,
+      "text": "If someone shows you this, you will also tell."
+    },
+    {
+      "start": 1096.76,
+      "end": 1098.76,
+      "text": "If someone asks you, tell me what the phone is."
+    },
+    {
+      "start": 1098.76,
+      "end": 1101.76,
+      "text": "You will find the phone quickly and tell that yes, it is 82155."
+    },
+    {
+      "start": 1101.76,
+      "end": 1104.76,
+      "text": "So the JSON format is easy to read for humans."
+    },
+    {
+      "start": 1104.76,
+      "end": 1106.76,
+      "text": "It is easy to read for computers."
+    },
+    {
+      "start": 1106.76,
+      "end": 1110.76,
+      "text": "It is widely and popular. It is not that there is only one way to send it."
+    },
+    {
+      "start": 1110.76,
+      "end": 1118.76,
+      "text": "There are many ways. But because it is such a convenient and simple way"
+    },
+    {
+      "start": 1118.76,
+      "end": 1123.76,
+      "text": "that JSON file is used in such cases where you have to communicate"
+    },
+    {
+      "start": 1123.76,
+      "end": 1126.76,
+      "text": "and you have to tell things. What is JSON file?"
+    },
+    {
+      "start": 1126.76,
+      "end": 1128.76,
+      "text": "Let me tell you once again in Hindi."
+    },
+    {
+      "start": 1128.76,
+      "end": 1134.76,
+      "text": "Suppose you are a watchman. You are standing in front of a building."
+    },
+    {
+      "start": 1134.76,
+      "end": 1146.44,
+      "text": "The owner has told you to note down the name of the person who entered the building and the number plate of the car."
+    },
+    {
+      "start": 1146.44,
+      "end": 1161.08,
+      "text": "As a watchman, you can also write a line in your diary that Pratyush came at 2 o'clock and 0XXO came from the DL car."
+    },
+    {
+      "start": 1161.08,
+      "end": 1163.08,
+      "text": "You can also write a simple string."
+    },
+    {
+      "start": 1163.08,
+      "end": 1165.08,
+      "text": "What you can do is,"
+    },
+    {
+      "start": 1165.08,
+      "end": 1167.08,
+      "text": "as soon as a car comes,"
+    },
+    {
+      "start": 1167.08,
+      "end": 1169.08,
+      "text": "you just note two things."
+    },
+    {
+      "start": 1169.08,
+      "end": 1173.08,
+      "text": "You note the name, Pratyush."
+    },
+    {
+      "start": 1173.08,
+      "end": 1175.08,
+      "text": "And the number plate,"
+    },
+    {
+      "start": 1175.08,
+      "end": 1177.08,
+      "text": "anything."
+    },
+    {
+      "start": 1177.08,
+      "end": 1179.08,
+      "text": "DLXE7338"
+    },
+    {
+      "start": 1179.08,
+      "end": 1181.08,
+      "text": "You can also note like this."
+    },
+    {
+      "start": 1181.08,
+      "end": 1183.08,
+      "text": "If you are noting in this way,"
+    },
+    {
+      "start": 1183.08,
+      "end": 1185.08,
+      "text": "means you are writing a string in general language"
+    },
+    {
+      "start": 1185.08,
+      "end": 1187.08,
+      "text": "that Pratyush ji came at 2 o'clock,"
+    },
+    {
+      "start": 1187.08,
+      "end": 1189.08,
+      "text": "this time he came by car number."
+    },
+    {
+      "start": 1189.08,
+      "end": 1191.08,
+      "text": "This is an unstructured output."
+    },
+    {
+      "start": 1191.08,
+      "end": 1197.08,
+      "text": "This is a JSON output or a structured output."
+    },
+    {
+      "start": 1197.08,
+      "end": 1202.08,
+      "text": "It is easy to write because you don't have to write much."
+    },
+    {
+      "start": 1202.08,
+      "end": 1206.08,
+      "text": "This type of output is called a structured output."
+    },
+    {
+      "start": 1206.08,
+      "end": 1209.08,
+      "text": "This type of output is called an unstructured output."
+    },
+    {
+      "start": 1209.08,
+      "end": 1211.08,
+      "text": "It is not structured, it is made by you."
+    },
+    {
+      "start": 1211.08,
+      "end": 1212.08,
+      "text": "You can understand it."
+    },
+    {
+      "start": 1212.08,
+      "end": 1214.08,
+      "text": "It would be difficult for someone else."
+    },
+    {
+      "start": 1214.08,
+      "end": 1217.08,
+      "text": "Suppose you give such a storyline in your diary to the owner."
+    },
+    {
+      "start": 1217.08,
+      "end": 1219.78,
+      "text": "Now the owner is asking, what did you give? What will we understand from this?"
+    },
+    {
+      "start": 1219.78,
+      "end": 1222.98,
+      "text": "In comparison to this, if you give such a structured output to your owner,"
+    },
+    {
+      "start": 1222.98,
+      "end": 1224.58,
+      "text": "then the owner will also understand it better."
+    },
+    {
+      "start": 1224.58,
+      "end": 1228.38,
+      "text": "That okay, the name was Pratyush, the number plate was this, the name was this, the number plate was this."
+    },
+    {
+      "start": 1228.38,
+      "end": 1231.18,
+      "text": "So this is the JSON format."
+    },
+    {
+      "start": 1231.18,
+      "end": 1234.68,
+      "text": "So what we will do is, whatever output will come from our LLM,"
+    },
+    {
+      "start": 1234.68,
+      "end": 1238.68,
+      "text": "whatever output will come from our LLM, what will come?"
+    },
+    {
+      "start": 1238.68,
+      "end": 1243.18,
+      "text": "Whatever output will come, we will convert it into a JSON format."
+    },
+    {
+      "start": 1243.18,
+      "end": 1244.18,
+      "text": "In which we will do it?"
+    },
+    {
+      "start": 1244.18,
+      "end": 1248.7,
+      "text": "we will always store it in JSON format and after that only we will send it forward"
+    },
+    {
+      "start": 1248.7,
+      "end": 1252.94,
+      "text": "as it is we will not send the output of LLM here, it will be a problem"
+    },
+    {
+      "start": 1252.94,
+      "end": 1257.82,
+      "text": "so this is what we were saying that it is important for you to understand why it is structured and why it is unstructured"
+    },
+    {
+      "start": 1257.82,
+      "end": 1260.14,
+      "text": "but how will we do it, we don't know how to do it"
+    },
+    {
+      "start": 1260.14,
+      "end": 1264.52,
+      "text": "for this very thing we will use Pydantic, Pydantic is a library"
+    },
+    {
+      "start": 1264.52,
+      "end": 1271.1,
+      "text": "in which you can tell your program that we need these four things, we need this, this, this, this, these four things"
+    },
+    {
+      "start": 1271.1,
+      "end": 1275.1,
+      "text": "Your LLM will give you any response, no matter how many stories you have made in the beginning,"
+    },
+    {
+      "start": 1275.1,
+      "end": 1279.1,
+      "text": "the final response will contain these four things."
+    },
+    {
+      "start": 1279.1,
+      "end": 1285.1,
+      "text": "We will convert these four things into JSON format and read what JSON is."
+    },
+    {
+      "start": 1285.1,
+      "end": 1288.1,
+      "text": "Let's move ahead and talk about Pydantic."
+    },
+    {
+      "start": 1288.1,
+      "end": 1290.1,
+      "text": "So what is Pydantic?"
+    },
+    {
+      "start": 1290.1,
+      "end": 1295.1,
+      "text": "Pydantic is a way to tell your program or whatever LLM program you are writing,"
+    },
+    {
+      "start": 1295.1,
+      "end": 1296.1,
+      "text": "what do we need?"
+    },
+    {
+      "start": 1296.1,
+      "end": 1300.1,
+      "text": "For example, now you know that we need three things, name, email and issue."
+    },
+    {
+      "start": 1300.1,
+      "end": 1304.1,
+      "text": "but how will we tell them? there should be some way to tell them that these are the 3 things that we need"
+    },
+    {
+      "start": 1304.1,
+      "end": 1309.1,
+      "text": "to tell our output to LLM that don't make a story out of your output"
+    },
+    {
+      "start": 1309.1,
+      "end": 1311.1,
+      "text": "give us a json format of the same type"
+    },
+    {
+      "start": 1311.1,
+      "end": 1313.1,
+      "text": "so how do we tell them? look"
+    },
+    {
+      "start": 1313.1,
+      "end": 1315.1,
+      "text": "there is a library called pydantic"
+    },
+    {
+      "start": 1315.1,
+      "end": 1317.1,
+      "text": "so first of all what we do is"
+    },
+    {
+      "start": 1317.1,
+      "end": 1319.1,
+      "text": "from pydantic"
+    },
+    {
+      "start": 1319.1,
+      "end": 1321.1,
+      "text": "from pydantic"
+    },
+    {
+      "start": 1321.1,
+      "end": 1323.1,
+      "text": "import"
+    },
+    {
+      "start": 1323.1,
+      "end": 1325.1,
+      "text": "there is a name of the library which is called base model"
+    },
+    {
+      "start": 1325.1,
+      "end": 1327.1,
+      "text": "base model means"
+    },
+    {
+      "start": 1327.1,
+      "end": 1329.1,
+      "text": "this is my base model"
+    },
+    {
+      "start": 1329.1,
+      "end": 1345.1,
+      "text": "If we are making a customer complaint, then it is possible that he has written a lot of things, he has written his father's name, we don't want his father's name, we don't want his Aadhar number, we want his name, email and category, category means the category of the issue."
+    },
+    {
+      "start": 1345.1,
+      "end": 1349.1,
+      "text": "Apart from this, no matter how much email is written, we don't want it, we don't want to pass it forward."
+    },
+    {
+      "start": 1349.1,
+      "end": 1352.1,
+      "text": "For this, we make a class."
+    },
+    {
+      "start": 1352.1,
+      "end": 1355.1,
+      "text": "For example, name the class as ticket."
+    },
+    {
+      "start": 1355.1,
+      "end": 1358.1,
+      "text": "For example, you are solving the customer complaint ticket."
+    },
+    {
+      "start": 1358.1,
+      "end": 1360.1,
+      "text": "Every email is a ticket for you."
+    },
+    {
+      "start": 1360.1,
+      "end": 1363.1,
+      "text": "Now in that ticket, we say that this is my base model."
+    },
+    {
+      "start": 1363.1,
+      "end": 1365.1,
+      "text": "What is this? This is my base model."
+    },
+    {
+      "start": 1365.1,
+      "end": 1369.1,
+      "text": "After this, whatever you want, write it down."
+    },
+    {
+      "start": 1369.1,
+      "end": 1371.1,
+      "text": "And what type of things are those?"
+    },
+    {
+      "start": 1371.1,
+      "end": 1372.1,
+      "text": "Is it string?"
+    },
+    {
+      "start": 1372.1,
+      "end": 1374.1,
+      "text": "If we talk about name, then name is string."
+    },
+    {
+      "start": 1374.1,
+      "end": 1376.1,
+      "text": "If we talk about email, then email is also string."
+    },
+    {
+      "start": 1376.1,
+      "end": 1378.1,
+      "text": "If we talk about phone number, then it can be phone number."
+    },
+    {
+      "start": 1378.1,
+      "end": 1389.1,
+      "text": "phone number, integer, so what we will say is that we need 3 things, name which is of string type and email which is of string type"
+    },
+    {
+      "start": 1389.1,
+      "end": 1398.1,
+      "text": "and we need category which is of string type, we need these 3 things, apart from this we don't need any other information"
+    },
+    {
+      "start": 1398.1,
+      "end": 1403.1,
+      "text": "So you are telling your program that we want this and that."
+    },
+    {
+      "start": 1403.1,
+      "end": 1404.1,
+      "text": "Okay, this is done."
+    },
+    {
+      "start": 1404.1,
+      "end": 1405.1,
+      "text": "You have made a class."
+    },
+    {
+      "start": 1405.1,
+      "end": 1407.1,
+      "text": "How do you use it in your LLM response?"
+    },
+    {
+      "start": 1407.1,
+      "end": 1410.1,
+      "text": "After this, we make a schema."
+    },
+    {
+      "start": 1410.1,
+      "end": 1411.1,
+      "text": "What does schema mean?"
+    },
+    {
+      "start": 1411.1,
+      "end": 1412.1,
+      "text": "A system."
+    },
+    {
+      "start": 1412.1,
+      "end": 1414.1,
+      "text": "Now we don't know the meaning of English."
+    },
+    {
+      "start": 1414.1,
+      "end": 1416.1,
+      "text": "Let's see the meaning of English."
+    },
+    {
+      "start": 1416.1,
+      "end": 1419.1,
+      "text": "We want to tell you the literal meaning of schema."
+    },
+    {
+      "start": 1419.1,
+      "end": 1421.1,
+      "text": "We know it like this."
+    },
+    {
+      "start": 1421.1,
+      "end": 1423.1,
+      "text": "Schema means a framework."
+    },
+    {
+      "start": 1423.1,
+      "end": 1424.1,
+      "text": "It is a system."
+    },
+    {
+      "start": 1424.1,
+      "end": 1426.1,
+      "text": "It is a framework that we want this."
+    },
+    {
+      "start": 1426.1,
+      "end": 1428.1,
+      "text": "so after schema you write ticket"
+    },
+    {
+      "start": 1428.1,
+      "end": 1430.1,
+      "text": "don't worry about syntax"
+    },
+    {
+      "start": 1430.1,
+      "end": 1432.1,
+      "text": "we also don't know this syntax, we will remember it slowly"
+    },
+    {
+      "start": 1432.1,
+      "end": 1434.1,
+      "text": "after that"
+    },
+    {
+      "start": 1434.1,
+      "end": 1436.1,
+      "text": "model"
+    },
+    {
+      "start": 1436.1,
+      "end": 1438.1,
+      "text": "json"
+    },
+    {
+      "start": 1438.1,
+      "end": 1440.1,
+      "text": "schema"
+    },
+    {
+      "start": 1440.1,
+      "end": 1442.1,
+      "text": "this became your"
+    },
+    {
+      "start": 1442.1,
+      "end": 1444.1,
+      "text": "schema"
+    },
+    {
+      "start": 1444.1,
+      "end": 1446.1,
+      "text": "this became a framework"
+    },
+    {
+      "start": 1446.1,
+      "end": 1448.1,
+      "text": "of these three things"
+    },
+    {
+      "start": 1448.1,
+      "end": 1450.1,
+      "text": "is it correct?"
+    },
+    {
+      "start": 1450.1,
+      "end": 1452.1,
+      "text": "now you have to tell the response format"
+    },
+    {
+      "start": 1452.1,
+      "end": 1454.1,
+      "text": "what you have to tell? response format"
+    },
+    {
+      "start": 1454.1,
+      "end": 1459.1,
+      "text": "you have to tell it that what should be your response format?"
+    },
+    {
+      "start": 1459.1,
+      "end": 1464.1,
+      "text": "response format is equal to, what should it be like?"
+    },
+    {
+      "start": 1464.1,
+      "end": 1469.1,
+      "text": "after this you have to write what should be its type, what should it be?"
+    },
+    {
+      "start": 1469.1,
+      "end": 1473.1,
+      "text": "it should be a JSON object, it should be a JSON object,"
+    },
+    {
+      "start": 1473.1,
+      "end": 1476.1,
+      "text": "means what we showed you in curly braces,"
+    },
+    {
+      "start": 1476.1,
+      "end": 1478.1,
+      "text": "where it was written name this, name that,"
+    },
+    {
+      "start": 1478.1,
+      "end": 1480.1,
+      "text": "then LLM will understand that whatever response we have to give,"
+    },
+    {
+      "start": 1480.1,
+      "end": 1483.1,
+      "text": "we don't have to give it in string, we have to give it in JSON format,"
+    },
+    {
+      "start": 1483.1,
+      "end": 1485.1,
+      "text": "in JSON format"
+    },
+    {
+      "start": 1485.1,
+      "end": 1487.1,
+      "text": "and"
+    },
+    {
+      "start": 1487.1,
+      "end": 1489.1,
+      "text": "what should be in JSON format"
+    },
+    {
+      "start": 1489.1,
+      "end": 1491.1,
+      "text": "the things written in schema"
+    },
+    {
+      "start": 1491.1,
+      "end": 1493.1,
+      "text": "these three things"
+    },
+    {
+      "start": 1493.1,
+      "end": 1495.1,
+      "text": "should be there"
+    },
+    {
+      "start": 1495.1,
+      "end": 1497.1,
+      "text": "what should be there"
+    },
+    {
+      "start": 1497.1,
+      "end": 1499.1,
+      "text": "this should be there"
+    },
+    {
+      "start": 1499.1,
+      "end": 1501.1,
+      "text": "after that"
+    },
+    {
+      "start": 1501.1,
+      "end": 1503.1,
+      "text": "you will write a system prompt"
+    },
+    {
+      "start": 1503.1,
+      "end": 1505.1,
+      "text": "system role"
+    },
+    {
+      "start": 1505.1,
+      "end": 1507.1,
+      "text": "if you have to tell something to LLM"
+    },
+    {
+      "start": 1507.1,
+      "end": 1509.1,
+      "text": "that we need this"
+    },
+    {
+      "start": 1509.1,
+      "end": 1511.1,
+      "text": "you have to tell LLM"
+    },
+    {
+      "start": 1511.1,
+      "end": 1513.58,
+      "text": "that you are my manager or you are my girlfriend"
+    },
+    {
+      "start": 1513.58,
+      "end": 1514.94,
+      "text": "behave in that way"
+    },
+    {
+      "start": 1514.94,
+      "end": 1516.42,
+      "text": "so this is also a behavior"
+    },
+    {
+      "start": 1516.42,
+      "end": 1517.86,
+      "text": "you are telling to the first student that"
+    },
+    {
+      "start": 1517.86,
+      "end": 1519.66,
+      "text": "your behavior should be like this"
+    },
+    {
+      "start": 1519.66,
+      "end": 1521.46,
+      "text": "for that we will write one prompt"
+    },
+    {
+      "start": 1521.46,
+      "end": 1522.9,
+      "text": "which will be a system prompt"
+    },
+    {
+      "start": 1522.9,
+      "end": 1523.9,
+      "text": "how will we write?"
+    },
+    {
+      "start": 1523.9,
+      "end": 1527.54,
+      "text": "we will write a message system"
+    },
+    {
+      "start": 1527.54,
+      "end": 1530.26,
+      "text": "message system is equal to"
+    },
+    {
+      "start": 1530.26,
+      "end": 1531.66,
+      "text": "what will be its role?"
+    },
+    {
+      "start": 1531.66,
+      "end": 1533.66,
+      "text": "what will be its role?"
+    },
+    {
+      "start": 1533.66,
+      "end": 1535.46,
+      "text": "role will be system"
+    },
+    {
+      "start": 1535.46,
+      "end": 1537.46,
+      "text": "its role will be system"
+    },
+    {
+      "start": 1537.46,
+      "end": 1538.9,
+      "text": "what will be? system"
+    },
+    {
+      "start": 1538.9,
+      "end": 1539.46,
+      "text": "okay"
+    },
+    {
+      "start": 1539.46,
+      "end": 1544.46,
+      "text": "and its content, what will be its content?"
+    },
+    {
+      "start": 1544.66,
+      "end": 1547.86,
+      "text": "We will make a variable whose name will be SystemPrompt."
+    },
+    {
+      "start": 1548.06,
+      "end": 1551.56,
+      "text": "What will be? SystemPrompt, SystemPrompt."
+    },
+    {
+      "start": 1551.76,
+      "end": 1553.26,
+      "text": "Now what will we give in SystemPrompt?"
+    },
+    {
+      "start": 1553.46,
+      "end": 1556.26,
+      "text": "Whatever you have to tell in SystemPrompt, you will write it."
+    },
+    {
+      "start": 1556.46,
+      "end": 1561.46,
+      "text": "See, SystemPrompt, SystemPrompt is equal to,"
+    },
+    {
+      "start": 1561.66,
+      "end": 1562.96,
+      "text": "what will we say in SystemPrompt?"
+    },
+    {
+      "start": 1563.16,
+      "end": 1568.46,
+      "text": "We will use this F string, F, 1, 2, 3."
+    },
+    {
+      "start": 1568.46,
+      "end": 1586.46,
+      "text": "We will give these three quotations and we will say return output in JSON format, in JSON format matching, matching this schema, this schema."
+    },
+    {
+      "start": 1586.46,
+      "end": 1594.46,
+      "text": "Which schema? Write your schema variable in curly braces and close these three quotes."
+    },
+    {
+      "start": 1594.46,
+      "end": 1599.46,
+      "text": "In this way, when you have to enter a variable in a text prompt,"
+    },
+    {
+      "start": 1599.46,
+      "end": 1603.46,
+      "text": "then you have to enter the variable schema."
+    },
+    {
+      "start": 1603.46,
+      "end": 1606.46,
+      "text": "This is your system prompt."
+    },
+    {
+      "start": 1606.46,
+      "end": 1608.46,
+      "text": "And this is your message system."
+    },
+    {
+      "start": 1608.46,
+      "end": 1612.46,
+      "text": "This as a prompt will give your system prompt to your LLM."
+    },
+    {
+      "start": 1612.46,
+      "end": 1614.46,
+      "text": "After this, everything will be the same."
+    },
+    {
+      "start": 1614.46,
+      "end": 1615.46,
+      "text": "What will we do?"
+    },
+    {
+      "start": 1615.46,
+      "end": 1618.46,
+      "text": "Whatever you have to do now, whatever you have to write in the main prompt,"
+    },
+    {
+      "start": 1618.46,
+      "end": 1620.46,
+      "text": "what will you write in the main prompt?"
+    },
+    {
+      "start": 1620.46,
+      "end": 1621.46,
+      "text": "We will make a text."
+    },
+    {
+      "start": 1621.46,
+      "end": 1623.46,
+      "text": "Now we will show you in the code."
+    },
+    {
+      "start": 1623.46,
+      "end": 1627.46,
+      "text": "we will make a text and we will write a complaint in the text"
+    },
+    {
+      "start": 1627.46,
+      "end": 1628.46,
+      "text": "what was the complaint?"
+    },
+    {
+      "start": 1628.46,
+      "end": 1632.46,
+      "text": "hello, my name is Pratyush, please buy me an iPhone, my phone is broken"
+    },
+    {
+      "start": 1632.46,
+      "end": 1634.46,
+      "text": "we will write it in the text"
+    },
+    {
+      "start": 1634.46,
+      "end": 1640.46,
+      "text": "in our prompt we will say extract user information from this text"
+    },
+    {
+      "start": 1640.46,
+      "end": 1643.46,
+      "text": "after that we will make a normal message"
+    },
+    {
+      "start": 1643.46,
+      "end": 1646.46,
+      "text": "what will be its role?"
+    },
+    {
+      "start": 1646.46,
+      "end": 1648.46,
+      "text": "its role will be user and its role will be user"
+    },
+    {
+      "start": 1648.46,
+      "end": 1650.46,
+      "text": "because this is a normal prompt"
+    },
+    {
+      "start": 1650.46,
+      "end": 1652.46,
+      "text": "What will be the content of that?"
+    },
+    {
+      "start": 1652.46,
+      "end": 1656.46,
+      "text": "The content of that prompt will be the same as it used to be."
+    },
+    {
+      "start": 1656.46,
+      "end": 1659.46,
+      "text": "After that, we will create a messages array."
+    },
+    {
+      "start": 1659.46,
+      "end": 1662.46,
+      "text": "We will create a messages array and in that both the things,"
+    },
+    {
+      "start": 1662.46,
+      "end": 1666.46,
+      "text": "first our system prompt which will pass our message to the system."
+    },
+    {
+      "start": 1666.46,
+      "end": 1670.46,
+      "text": "After that, we will pass our normal message."
+    },
+    {
+      "start": 1670.46,
+      "end": 1672.46,
+      "text": "And we will send this message in our response."
+    },
+    {
+      "start": 1672.46,
+      "end": 1676.46,
+      "text": "After this, we will see how your response looks like."
+    },
+    {
+      "start": 1676.46,
+      "end": 1678.46,
+      "text": "How does it look like?"
+    },
+    {
+      "start": 1678.46,
+      "end": 1682.06,
+      "text": "you will see that after this your response will be in JSON format"
+    },
+    {
+      "start": 1682.26,
+      "end": 1684.76,
+      "text": "then how to change that JSON format into a variable"
+    },
+    {
+      "start": 1684.76,
+      "end": 1685.96,
+      "text": "we will also show you that"
+    },
+    {
+      "start": 1686.16,
+      "end": 1687.46,
+      "text": "three line game import JSON"
+    },
+    {
+      "start": 1687.46,
+      "end": 1689.16,
+      "text": "I told you that there is a lot of library in JSON"
+    },
+    {
+      "start": 1689.36,
+      "end": 1691.46,
+      "text": "then you don't have to use much brain"
+    },
+    {
+      "start": 1691.66,
+      "end": 1693.76,
+      "text": "that straight forward syntax will be there"
+    },
+    {
+      "start": 1693.76,
+      "end": 1695.26,
+      "text": "gradually it will be remembered"
+    },
+    {
+      "start": 1695.46,
+      "end": 1698.06,
+      "text": "so what does this whole system ensure"
+    },
+    {
+      "start": 1698.26,
+      "end": 1701.56,
+      "text": "that the output of your LLM is in which format"
+    },
+    {
+      "start": 1701.76,
+      "end": 1703.46,
+      "text": "it is in JSON format"
+    },
+    {
+      "start": 1703.66,
+      "end": 1705.26,
+      "text": "and what is the schema of JSON format"
+    },
+    {
+      "start": 1705.26,
+      "end": 1707.26,
+      "text": "or what is the framework of JSON format"
+    },
+    {
+      "start": 1707.26,
+      "end": 1711.26,
+      "text": "Whatever you have told in your ticket and in your schema"
+    },
+    {
+      "start": 1711.26,
+      "end": 1713.26,
+      "text": "So this is a complete system"
+    },
+    {
+      "start": 1713.26,
+      "end": 1715.26,
+      "text": "Let's code and show you"
+    },
+    {
+      "start": 1715.26,
+      "end": 1717.26,
+      "text": "It will be more understandable and fun"
+    },
+    {
+      "start": 1717.26,
+      "end": 1719.26,
+      "text": "Let's start"
+    },
+    {
+      "start": 1719.26,
+      "end": 1721.26,
+      "text": "Now we are in day 4"
+    },
+    {
+      "start": 1721.26,
+      "end": 1723.26,
+      "text": "So the same process will be there"
+    },
+    {
+      "start": 1723.26,
+      "end": 1725.26,
+      "text": "How will the folder of day 4 be made"
+    },
+    {
+      "start": 1725.26,
+      "end": 1727.26,
+      "text": "We think you should know all these things"
+    },
+    {
+      "start": 1727.26,
+      "end": 1729.26,
+      "text": "You must have learned"
+    },
+    {
+      "start": 1729.26,
+      "end": 1731.26,
+      "text": "After that what happens"
+    },
+    {
+      "start": 1731.26,
+      "end": 1733.26,
+      "text": "Set the virtual environment"
+    },
+    {
+      "start": 1733.26,
+      "end": 1735.26,
+      "text": "How to set"
+    },
+    {
+      "start": 1735.26,
+      "end": 1745.26,
+      "text": "Some people were saying to use the old version, it is not that difficult, everything will be fine after 3, after that, activate the VNV by activating the VNV script."
+    },
+    {
+      "start": 1745.26,
+      "end": 1751.26,
+      "text": "Now what we will do is that we will copy and paste the same code that we had written on day 1."
+    },
+    {
+      "start": 1751.26,
+      "end": 1756.26,
+      "text": "Every time you will not think that you have written something new, it is slowly becoming an iterative process."
+    },
+    {
+      "start": 1756.26,
+      "end": 1760.26,
+      "text": "Once you write the code, it will be made a little above it, it will not be written separately."
+    },
+    {
+      "start": 1760.26,
+      "end": 1773.26,
+      "text": "this is different, do like this, make a file of this by doing json pedantic.py and do like this, okay, now let's start, now what are you making, now you are making a ticket management system,"
+    },
+    {
+      "start": 1773.26,
+      "end": 1781.26,
+      "text": "so what will we do, we will write that the prompt will change, now we will write the text first, text means what the user has said, what is the user's complaint,"
+    },
+    {
+      "start": 1781.26,
+      "end": 1790.26,
+      "text": "so here we have written some text like hello, my name is Pratyush, I purchased an iphone which stopped working"
+    },
+    {
+      "start": 1790.26,
+      "end": 1795.26,
+      "text": "so the customer can write any complaint and the customer can include any details in his complaint"
+    },
+    {
+      "start": 1795.26,
+      "end": 1800.26,
+      "text": "he will not ask you anything, if he wants he can write anything, here he has written my address is Delhi"
+    },
+    {
+      "start": 1800.26,
+      "end": 1804.26,
+      "text": "you don't need his address, he has written it, he has written that my address is Delhi"
+    },
+    {
+      "start": 1804.26,
+      "end": 1810.26,
+      "text": "he can write my father's name is so and so Kumar, he will also write it, he will write whatever he wants"
+    },
+    {
+      "start": 1810.26,
+      "end": 1818.26,
+      "text": "so you can't limit it that listen, just tell us your name and this and that, no, he wants to write anything, he will write whatever he wants,"
+    },
+    {
+      "start": 1818.26,
+      "end": 1826.26,
+      "text": "ok, we have written a text, now let's change our prompt a little, see, in the prompt you have to tell your llm that this is a ticket,"
+    },
+    {
+      "start": 1826.26,
+      "end": 1834.26,
+      "text": "extract two information from it, so how do we write it, see, you have to use an f string, so what happens in this is that when we print,"
+    },
+    {
+      "start": 1834.26,
+      "end": 1838.26,
+      "text": "If you want to include a variable in a string, then what you have to do is,"
+    },
+    {
+      "start": 1838.26,
+      "end": 1841.26,
+      "text": "f, inverted comma, double comma, three times."
+    },
+    {
+      "start": 1841.26,
+      "end": 1843.26,
+      "text": "Here we made a mistake, not the single one."
+    },
+    {
+      "start": 1843.26,
+      "end": 1847.26,
+      "text": "Double inverted comma, you have to do it three times and then close it."
+    },
+    {
+      "start": 1847.26,
+      "end": 1849.26,
+      "text": "See, we will do it again."
+    },
+    {
+      "start": 1849.26,
+      "end": 1851.26,
+      "text": "So you write prompt is equal to small f."
+    },
+    {
+      "start": 1851.26,
+      "end": 1854.26,
+      "text": "This means they are called f-type strings in Python."
+    },
+    {
+      "start": 1854.26,
+      "end": 1859.26,
+      "text": "So after f, open three inverted commas and close three inverted commas."
+    },
+    {
+      "start": 1859.26,
+      "end": 1862.26,
+      "text": "Now you write in this, what do you give in the prompt?"
+    },
+    {
+      "start": 1862.26,
+      "end": 1867.86,
+      "text": "This is a customer ticket and please extract the personal information and provide it to me."
+    },
+    {
+      "start": 1867.86,
+      "end": 1872.58,
+      "text": "So we will write that this is a customer ticket, please extract something something."
+    },
+    {
+      "start": 1872.58,
+      "end": 1875.78,
+      "text": "What will it write? Please extract the personal information, that's right."
+    },
+    {
+      "start": 1875.78,
+      "end": 1880.66,
+      "text": "And from this, please extract the personal information for this."
+    },
+    {
+      "start": 1880.66,
+      "end": 1882.66,
+      "text": "Okay, now what does this mean to you?"
+    },
+    {
+      "start": 1882.66,
+      "end": 1885.46,
+      "text": "This text, you can give a variable in the curly bracket."
+    },
+    {
+      "start": 1885.46,
+      "end": 1887.22,
+      "text": "So what will be the full meaning of this?"
+    },
+    {
+      "start": 1887.22,
+      "end": 1891.46,
+      "text": "This whole text will go to LLM that this is it, do it with this."
+    },
+    {
+      "start": 1891.46,
+      "end": 1920.66,
+      "text": "Now we will print the answer and show you what it will print, now let's run it, before running it, you have to include the libraries, we did not do the library, do the uv add grok, we used to do grok, we used to do python.env for env, and for now, you will need to do pydantic, so uv add, after uv add, you can write whatever you want, now run your code, how python and whatever json pydantic.py is written, then it will be run,"
+    },
+    {
+      "start": 1920.66,
+      "end": 1922.66,
+      "text": "now see what it will say after running"
+    },
+    {
+      "start": 1922.66,
+      "end": 1924.66,
+      "text": "see"
+    },
+    {
+      "start": 1924.66,
+      "end": 1926.66,
+      "text": "yes now see"
+    },
+    {
+      "start": 1926.66,
+      "end": 1928.66,
+      "text": "now see here it has given things"
+    },
+    {
+      "start": 1928.66,
+      "end": 1930.66,
+      "text": "but here is the personal information"
+    },
+    {
+      "start": 1930.66,
+      "end": 1932.66,
+      "text": "so we said that the one who"
+    },
+    {
+      "start": 1932.66,
+      "end": 1934.66,
+      "text": "makes the story and see"
+    },
+    {
+      "start": 1934.66,
+      "end": 1936.66,
+      "text": "put the star before the name"
+    },
+    {
+      "start": 1936.66,
+      "end": 1938.66,
+      "text": "put the star before the name"
+    },
+    {
+      "start": 1938.66,
+      "end": 1940.66,
+      "text": "now we will increase the temperature"
+    },
+    {
+      "start": 1940.66,
+      "end": 1942.66,
+      "text": "what happens by increasing the temperature"
+    },
+    {
+      "start": 1942.66,
+      "end": 1944.66,
+      "text": "you will get a different type"
+    },
+    {
+      "start": 1944.66,
+      "end": 1946.66,
+      "text": "now see"
+    },
+    {
+      "start": 1946.66,
+      "end": 1948.66,
+      "text": "here is the personal information"
+    },
+    {
+      "start": 1948.66,
+      "end": 1953.66,
+      "text": "Now if someone will go to parse this then he will be worried about what is 1,2,3,4."
+    },
+    {
+      "start": 1953.66,
+      "end": 1959.66,
+      "text": "So I have given the information but I am giving the information in an unstructured way which you cannot send."
+    },
+    {
+      "start": 1959.66,
+      "end": 1963.66,
+      "text": "Now we will use our thing which we have read. What will we use?"
+    },
+    {
+      "start": 1963.66,
+      "end": 1970.66,
+      "text": "To tell it that don't give us such information. We need information in JSON format and in this schema."
+    },
+    {
+      "start": 1970.66,
+      "end": 1975.66,
+      "text": "From which schema? So first of all what will we import from Pydantic?"
+    },
+    {
+      "start": 1975.66,
+      "end": 1979.66,
+      "text": "Base model means that this is my base, we want these things."
+    },
+    {
+      "start": 1979.66,
+      "end": 1983.66,
+      "text": "Don't give us other things, please keep us away from it."
+    },
+    {
+      "start": 1983.66,
+      "end": 1984.66,
+      "text": "You can read it yourself."
+    },
+    {
+      "start": 1984.66,
+      "end": 1987.66,
+      "text": "First of all, we will make a class named Ticket."
+    },
+    {
+      "start": 1987.66,
+      "end": 1990.66,
+      "text": "Whatever you want in Ticket, whatever fields you want,"
+    },
+    {
+      "start": 1990.66,
+      "end": 1992.66,
+      "text": "and what is the data type of that field,"
+    },
+    {
+      "start": 1992.66,
+      "end": 1995.66,
+      "text": "we have to tell you that we want three things."
+    },
+    {
+      "start": 1995.66,
+      "end": 1998.66,
+      "text": "We want name, email and issue."
+    },
+    {
+      "start": 1998.66,
+      "end": 2000.66,
+      "text": "We don't want anything else other than this."
+    },
+    {
+      "start": 2000.66,
+      "end": 2003.66,
+      "text": "After this, we will make a schema."
+    },
+    {
+      "start": 2003.66,
+      "end": 2005.66,
+      "text": "If we make a schema, then what will we do in the schema?"
+    },
+    {
+      "start": 2005.66,
+      "end": 2014.66,
+      "text": "In the schema, we will write that ticket.modeljson"
+    },
+    {
+      "start": 2014.66,
+      "end": 2015.66,
+      "text": "See, we don't even remember the syntax."
+    },
+    {
+      "start": 2015.66,
+      "end": 2019.66,
+      "text": "Don't ever think that you are reading it or memorizing it."
+    },
+    {
+      "start": 2019.66,
+      "end": 2021.66,
+      "text": "We will write 3, 4, 5 programs and you will remember it automatically."
+    },
+    {
+      "start": 2021.66,
+      "end": 2023.66,
+      "text": "So, we have made the schema."
+    },
+    {
+      "start": 2023.66,
+      "end": 2025.66,
+      "text": "After that, what will we make?"
+    },
+    {
+      "start": 2025.66,
+      "end": 2028.66,
+      "text": "After that, we will make the response type."
+    },
+    {
+      "start": 2028.66,
+      "end": 2030.66,
+      "text": "We had said that what should be the response type?"
+    },
+    {
+      "start": 2030.66,
+      "end": 2032.66,
+      "text": "There should be JSON."
+    },
+    {
+      "start": 2032.66,
+      "end": 2041.66,
+      "text": "So we will say response format is equal to, we will write in curly brace that its type should be a JSON object."
+    },
+    {
+      "start": 2041.66,
+      "end": 2043.66,
+      "text": "What should it be? It should be a JSON object."
+    },
+    {
+      "start": 2043.66,
+      "end": 2047.66,
+      "text": "This code that we are writing, there are many mistakes in it, slowly see how we will solve the error."
+    },
+    {
+      "start": 2047.66,
+      "end": 2050.66,
+      "text": "There is a mistake in it, some people might have known and some might not have known."
+    },
+    {
+      "start": 2050.66,
+      "end": 2052.66,
+      "text": "No problem, keep watching."
+    },
+    {
+      "start": 2052.66,
+      "end": 2058.66,
+      "text": "After that we will write system prompt. System prompt means we have to tell it how you will behave."
+    },
+    {
+      "start": 2058.66,
+      "end": 2062.66,
+      "text": "we will also give f-string in it and we will call it our system prompt"
+    },
+    {
+      "start": 2062.66,
+      "end": 2068.66,
+      "text": "that whatever information we want to give, extract it and give it to us in JSON format"
+    },
+    {
+      "start": 2068.66,
+      "end": 2071.66,
+      "text": "under this schema, do not make a schema from your mind."
+    },
+    {
+      "start": 2071.66,
+      "end": 2075.66,
+      "text": "This schema means that these three things are required and no other things are required."
+    },
+    {
+      "start": 2075.66,
+      "end": 2079.66,
+      "text": "So we say that extract it and return us strictly based on this schema."
+    },
+    {
+      "start": 2079.66,
+      "end": 2083.66,
+      "text": "Which schema? Write your schema variable in curly braces."
+    },
+    {
+      "start": 2083.66,
+      "end": 2087.66,
+      "text": "So your system prompt is ready. Make a message of your system."
+    },
+    {
+      "start": 2087.66,
+      "end": 2093.66,
+      "text": "What will happen in it? Its role will be system, its content will be its system prompt."
+    },
+    {
+      "start": 2093.66,
+      "end": 2098.66,
+      "text": "Now I think all the things are done. Now what will we do?"
+    },
+    {
+      "start": 2098.66,
+      "end": 2103.66,
+      "text": "In the messages list, we will add the message system first of your main message."
+    },
+    {
+      "start": 2103.66,
+      "end": 2110.66,
+      "text": "So in the messages string, what will we do? Before the main message, we will add the messages system too."
+    },
+    {
+      "start": 2110.66,
+      "end": 2115.66,
+      "text": "In this, we will send a system prompt first. After that, whatever goes, will go."
+    },
+    {
+      "start": 2115.66,
+      "end": 2121.46,
+      "text": "Now, we will pass the response format in our client chart when it is completed."
+    },
+    {
+      "start": 2121.46,
+      "end": 2122.16,
+      "text": "What will we pass?"
+    },
+    {
+      "start": 2122.16,
+      "end": 2124.66,
+      "text": "Response format is equal to response format."
+    },
+    {
+      "start": 2124.66,
+      "end": 2128.66,
+      "text": "Now it will understand that the response that is going to happen is in this format."
+    },
+    {
+      "start": 2128.66,
+      "end": 2130.46,
+      "text": "Now see, the mistake has started."
+    },
+    {
+      "start": 2130.46,
+      "end": 2133.46,
+      "text": "It is saying that the ticket has no attribute model json schema."
+    },
+    {
+      "start": 2133.46,
+      "end": 2136.66,
+      "text": "So think for a while and say what is the mistake?"
+    },
+    {
+      "start": 2136.66,
+      "end": 2141.36,
+      "text": "It is saying that the class ticket does not have model json schema."
+    },
+    {
+      "start": 2141.36,
+      "end": 2143.16,
+      "text": "So the schema that you have made is wrong."
+    },
+    {
+      "start": 2143.16,
+      "end": 2143.96,
+      "text": "Why is it wrong?"
+    },
+    {
+      "start": 2143.96,
+      "end": 2145.16,
+      "text": "See."
+    },
+    {
+      "start": 2145.16,
+      "end": 2149.16,
+      "text": "Go up a little bit and think what is wrong with it."
+    },
+    {
+      "start": 2149.16,
+      "end": 2150.16,
+      "text": "Everything was fine."
+    },
+    {
+      "start": 2150.16,
+      "end": 2154.16,
+      "text": "After class ticket, you have to write the base model in the bracket."
+    },
+    {
+      "start": 2154.16,
+      "end": 2156.16,
+      "text": "Why did you import the base model?"
+    },
+    {
+      "start": 2156.16,
+      "end": 2158.16,
+      "text": "You have to write it in the class ticket."
+    },
+    {
+      "start": 2158.16,
+      "end": 2162.16,
+      "text": "After class ticket, give the bracket and make the base model."
+    },
+    {
+      "start": 2162.16,
+      "end": 2163.16,
+      "text": "This is the work of error."
+    },
+    {
+      "start": 2163.16,
+      "end": 2164.16,
+      "text": "Now it will be understood."
+    },
+    {
+      "start": 2164.16,
+      "end": 2166.16,
+      "text": "Now see one more interesting error."
+    },
+    {
+      "start": 2166.16,
+      "end": 2167.16,
+      "text": "What is it saying?"
+    },
+    {
+      "start": 2167.16,
+      "end": 2168.16,
+      "text": "Read the last line of the error."
+    },
+    {
+      "start": 2168.16,
+      "end": 2173.16,
+      "text": "Messages must contain the word JSON in some form to use response format."
+    },
+    {
+      "start": 2173.16,
+      "end": 2175.16,
+      "text": "The system prompt that we have written,"
+    },
+    {
+      "start": 2175.16,
+      "end": 2178.86,
+      "text": "in the system prompt, have we ever asked it to be given in JSON format?"
+    },
+    {
+      "start": 2178.86,
+      "end": 2182.26,
+      "text": "No, we have asked it to be extracted and then given."
+    },
+    {
+      "start": 2182.26,
+      "end": 2186.06,
+      "text": "You will have to write in the system prompt that we want JSON."
+    },
+    {
+      "start": 2186.06,
+      "end": 2189.16,
+      "text": "The response format is to tell it that this is what it should be."
+    },
+    {
+      "start": 2189.16,
+      "end": 2193.86,
+      "text": "In the system prompt, you will have to write and give me a JSON output."
+    },
+    {
+      "start": 2193.86,
+      "end": 2195.96,
+      "text": "Only then LLM will understand."
+    },
+    {
+      "start": 2195.96,
+      "end": 2198.86,
+      "text": "System prompt asks it to give JSON format."
+    },
+    {
+      "start": 2198.86,
+      "end": 2204.16,
+      "text": "You pass the response format in the parameter that it has to be given in the form of JSON object."
+    },
+    {
+      "start": 2204.16,
+      "end": 2210.06,
+      "text": "So JSON should come somewhere in your system prompt or in your messages or in your user prompt."
+    },
+    {
+      "start": 2210.06,
+      "end": 2212.06,
+      "text": "Now see, everything is working."
+    },
+    {
+      "start": 2212.06,
+      "end": 2214.06,
+      "text": "See this, this is a structure information."
+    },
+    {
+      "start": 2214.06,
+      "end": 2216.06,
+      "text": "This is called a JSON object."
+    },
+    {
+      "start": 2216.06,
+      "end": 2217.56,
+      "text": "Name, Email, Issue."
+    },
+    {
+      "start": 2217.56,
+      "end": 2221.16,
+      "text": "Look carefully, in your text, we have some other things."
+    },
+    {
+      "start": 2221.16,
+      "end": 2223.56,
+      "text": "See, in your text, it is written that my address is Delhi."
+    },
+    {
+      "start": 2223.56,
+      "end": 2228.06,
+      "text": "The address is not returned because the address is not in your ticket, not in your schema."
+    },
+    {
+      "start": 2228.06,
+      "end": 2231.06,
+      "text": "In this we have written, I broke up with my girlfriend Sheetal."
+    },
+    {
+      "start": 2231.06,
+      "end": 2234.06,
+      "text": "That will also be ignored because the name of the girlfriend has not been asked."
+    },
+    {
+      "start": 2234.06,
+      "end": 2236.06,
+      "text": "These three things have been asked."
+    },
+    {
+      "start": 2236.06,
+      "end": 2240.06,
+      "text": "So whatever Ramayana he will write in it, it will not make any difference to you."
+    },
+    {
+      "start": 2240.06,
+      "end": 2242.06,
+      "text": "Now see how to read it."
+    },
+    {
+      "start": 2242.06,
+      "end": 2243.06,
+      "text": "So this is the JSON object."
+    },
+    {
+      "start": 2243.06,
+      "end": 2246.06,
+      "text": "How will the next person read the next code?"
+    },
+    {
+      "start": 2246.06,
+      "end": 2248.06,
+      "text": "We say that it is very easy."
+    },
+    {
+      "start": 2248.06,
+      "end": 2249.06,
+      "text": "You don't have to do anything."
+    },
+    {
+      "start": 2249.06,
+      "end": 2251.06,
+      "text": "We will print it here and read it and show you."
+    },
+    {
+      "start": 2251.06,
+      "end": 2253.06,
+      "text": "First of all, what will we do?"
+    },
+    {
+      "start": 2253.06,
+      "end": 2254.06,
+      "text": "Import JSON."
+    },
+    {
+      "start": 2254.06,
+      "end": 2255.06,
+      "text": "What will we do?"
+    },
+    {
+      "start": 2255.06,
+      "end": 2256.06,
+      "text": "Import JSON."
+    },
+    {
+      "start": 2256.06,
+      "end": 2257.06,
+      "text": "Import JSON is done."
+    },
+    {
+      "start": 2257.06,
+      "end": 2259.06,
+      "text": "this is a raw json"
+    },
+    {
+      "start": 2259.06,
+      "end": 2261.06,
+      "text": "so raw json is equal to answer"
+    },
+    {
+      "start": 2261.06,
+      "end": 2263.06,
+      "text": "whatever answer is printed is called raw json"
+    },
+    {
+      "start": 2263.06,
+      "end": 2265.06,
+      "text": "this is raw"
+    },
+    {
+      "start": 2265.06,
+      "end": 2267.06,
+      "text": "after that make a data file of this"
+    },
+    {
+      "start": 2267.06,
+      "end": 2269.06,
+      "text": "json.loads"
+    },
+    {
+      "start": 2269.06,
+      "end": 2271.06,
+      "text": "and pass raw json in loads"
+    },
+    {
+      "start": 2271.06,
+      "end": 2273.06,
+      "text": "this is a json library"
+    },
+    {
+      "start": 2273.06,
+      "end": 2275.06,
+      "text": "in json you have to do something different"
+    },
+    {
+      "start": 2275.06,
+      "end": 2277.06,
+      "text": "all the libraries are available"
+    },
+    {
+      "start": 2277.06,
+      "end": 2279.06,
+      "text": "now"
+    },
+    {
+      "start": 2279.06,
+      "end": 2281.06,
+      "text": "small ticket is equal to"
+    },
+    {
+      "start": 2281.06,
+      "end": 2283.06,
+      "text": "double pointer"
+    },
+    {
+      "start": 2283.06,
+      "end": 2285.06,
+      "text": "data file"
+    },
+    {
+      "start": 2285.06,
+      "end": 2289.06,
+      "text": "double-pointer whatever data file you have made in which you have loaded raw json"
+    },
+    {
+      "start": 2289.06,
+      "end": 2294.06,
+      "text": "write that now you can print ticket.name, ticket.email, ticket.issue"
+    },
+    {
+      "start": 2294.06,
+      "end": 2298.06,
+      "text": "whatever field is in your json you can print it line by line"
+    },
+    {
+      "start": 2298.06,
+      "end": 2301.06,
+      "text": "this is wrong because what should have happened in line number 66"
+    },
+    {
+      "start": 2301.06,
+      "end": 2304.06,
+      "text": "data file because your data file is the name of the variable"
+    },
+    {
+      "start": 2304.06,
+      "end": 2307.06,
+      "text": "data is not there see it is wrong it is saying data is not defined"
+    },
+    {
+      "start": 2307.06,
+      "end": 2312.06,
+      "text": "so go and file it now see how easily these three things will be printed"
+    },
+    {
+      "start": 2312.06,
+      "end": 2315.06,
+      "text": "See how easily it gets printed."
+    },
+    {
+      "start": 2315.06,
+      "end": 2317.06,
+      "text": "See the print is done."
+    },
+    {
+      "start": 2317.06,
+      "end": 2319.06,
+      "text": "Pratyush, Email, iPhone not working."
+    },
+    {
+      "start": 2319.06,
+      "end": 2321.06,
+      "text": "Did you understand everything?"
+    },
+    {
+      "start": 2321.06,
+      "end": 2323.06,
+      "text": "So in this way, if we pass this,"
+    },
+    {
+      "start": 2323.06,
+      "end": 2325.06,
+      "text": "then the next one can read it by doing this."
+    },
+    {
+      "start": 2325.06,
+      "end": 2327.06,
+      "text": "Or you can pass this only."
+    },
+    {
+      "start": 2327.06,
+      "end": 2328.06,
+      "text": "Make it easier for him."
+    },
+    {
+      "start": 2328.06,
+      "end": 2331.06,
+      "text": "Pass the things he wants directly from here."
+    },
+    {
+      "start": 2331.06,
+      "end": 2333.06,
+      "text": "See what happened."
+    },
+    {
+      "start": 2333.06,
+      "end": 2337.06,
+      "text": "It is said that how to make the output of your LLM structured"
+    },
+    {
+      "start": 2337.06,
+      "end": 2340.06,
+      "text": "so that it is easy for people and computers."
+    },
+    {
+      "start": 2340.06,
+      "end": 2369.36,
+      "text": "Now we will explain you the homework, if it is done then it is fine, if it is not done then it is fine, we will explain you tomorrow, this is a kind of mini project, you have to take a resume in pdf or word, you have to read it with file handling, HR will give you a list, what list will HR give you, many things can be written in it, HR will give you a list of experience, a list of required, experience 2 years, skills in python, c++, java, javascript, one of these, in projects, you need such and such project, machine learning project, HR will give you,"
+    },
+    {
+      "start": 2369.36,
+      "end": 2373.36,
+      "text": "you will have to extract these things from the resume"
+    },
+    {
+      "start": 2373.36,
+      "end": 2377.36,
+      "text": "as you can see in the resume there is a section of experience and skill"
+    },
+    {
+      "start": 2377.36,
+      "end": 2379.36,
+      "text": "you have to extract these things"
+    },
+    {
+      "start": 2379.36,
+      "end": 2382.36,
+      "text": "you have to match them with the list of HR"
+    },
+    {
+      "start": 2382.36,
+      "end": 2384.36,
+      "text": "and you have to get a percentage"
+    },
+    {
+      "start": 2384.36,
+      "end": 2388.36,
+      "text": "that means you have to say that this person's 70% is matching with your required"
+    },
+    {
+      "start": 2388.36,
+      "end": 2390.36,
+      "text": "the rest is not matching"
+    },
+    {
+      "start": 2390.36,
+      "end": 2393.36,
+      "text": "so try to make this, it will be a very interesting project"
+    },
+    {
+      "start": 2393.36,
+      "end": 2396.36,
+      "text": "and we will meet in the next lecture, thank you very much"
+    }
+  ],
+  "complete": true
+}

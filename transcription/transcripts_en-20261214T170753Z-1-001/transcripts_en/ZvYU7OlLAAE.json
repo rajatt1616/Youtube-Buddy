@@ -1,0 +1,4015 @@
+{
+  "lecture": 28,
+  "video_id": "ZvYU7OlLAAE",
+  "title": "LangGraph Implementation | AI Engineer Course",
+  "playlist_id": "PLW4OpyGE0RdY",
+  "model": "large-v3",
+  "source_language": "hi",
+  "language": "en",
+  "task": "translate",
+  "sample_only": false,
+  "duration": 2482.0693125,
+  "segments": [
+    {
+      "start": 0.24,
+      "end": 5.24,
+      "text": "Hello guys, so in the last session, we had seen the introduction of Langraph"
+    },
+    {
+      "start": 5.24,
+      "end": 8.24,
+      "text": "Today we will see the implementation of Langraph"
+    },
+    {
+      "start": 8.24,
+      "end": 12.24,
+      "text": "When you read anything like DSA, Python, C++"
+    },
+    {
+      "start": 12.24,
+      "end": 14.24,
+      "text": "So you must have done a hello world"
+    },
+    {
+      "start": 14.24,
+      "end": 16.24,
+      "text": "Let's print the hello world and see if it is working or not"
+    },
+    {
+      "start": 16.24,
+      "end": 18.24,
+      "text": "We will do the same thing today"
+    },
+    {
+      "start": 18.24,
+      "end": 20.24,
+      "text": "There will be no AI or LLM in this"
+    },
+    {
+      "start": 20.24,
+      "end": 24.24,
+      "text": "Today we will teach you how to code Langraph"
+    },
+    {
+      "start": 24.24,
+      "end": 26.24,
+      "text": "So that you get an idea"
+    },
+    {
+      "start": 26.24,
+      "end": 30.24,
+      "text": "Again and again we are saying that Langraph is not a rocket science technology"
+    },
+    {
+      "start": 30.24,
+      "end": 33.24,
+      "text": "as much as you think that you will not get anything if you don't study Langraph."
+    },
+    {
+      "start": 33.24,
+      "end": 37.24,
+      "text": "Langraph is a framework. What does framework mean?"
+    },
+    {
+      "start": 37.24,
+      "end": 41.24,
+      "text": "If you have to write 200 lines in order to do something,"
+    },
+    {
+      "start": 41.24,
+      "end": 45.24,
+      "text": "then framework makes it easy. That's all there is."
+    },
+    {
+      "start": 45.24,
+      "end": 49.24,
+      "text": "There is no such thing in the world in AI engineering or in general"
+    },
+    {
+      "start": 49.24,
+      "end": 52.24,
+      "text": "that you can't do it without Langraph."
+    },
+    {
+      "start": 52.24,
+      "end": 57.24,
+      "text": "There is no such thing that you have to read the langraph to do it or else you will not be able to do it."
+    },
+    {
+      "start": 57.24,
+      "end": 62.24,
+      "text": "It is just a framework that if else, if else is written a lot and the langraph makes it easy."
+    },
+    {
+      "start": 62.24,
+      "end": 68.24,
+      "text": "That's all there is to it. So let's go. In today's lecture, we are again saying that nothing is related to AILM."
+    },
+    {
+      "start": 68.24,
+      "end": 75.24,
+      "text": "In one file, you will understand what a langraph is, how a langraph is used, when it is used and how it is used."
+    },
+    {
+      "start": 75.24,
+      "end": 79.24,
+      "text": "So let's go. Now what is the best way to explain a langraph?"
+    },
+    {
+      "start": 79.24,
+      "end": 81.24,
+      "text": "what we discussed yesterday, what is a line graph?"
+    },
+    {
+      "start": 81.24,
+      "end": 83.24,
+      "text": "consider a flow chart"
+    },
+    {
+      "start": 83.24,
+      "end": 85.24,
+      "text": "it had state, node, edge"
+    },
+    {
+      "start": 85.24,
+      "end": 87.24,
+      "text": "but you must have forgotten all that"
+    },
+    {
+      "start": 87.24,
+      "end": 89.24,
+      "text": "no problem, imagine a simple DSA problem"
+    },
+    {
+      "start": 89.24,
+      "end": 91.24,
+      "text": "someone has given you a problem of DSA"
+    },
+    {
+      "start": 91.24,
+      "end": 93.24,
+      "text": "what is the problem? it is a very easy problem"
+    },
+    {
+      "start": 93.24,
+      "end": 95.24,
+      "text": "that"
+    },
+    {
+      "start": 95.24,
+      "end": 97.24,
+      "text": "we will give you a number in input"
+    },
+    {
+      "start": 97.24,
+      "end": 99.24,
+      "text": "you will say okay, we will give you a number"
+    },
+    {
+      "start": 99.24,
+      "end": 101.24,
+      "text": "now what do we have to do? now what is your work?"
+    },
+    {
+      "start": 101.24,
+      "end": 103.24,
+      "text": "if that number"
+    },
+    {
+      "start": 103.24,
+      "end": 105.24,
+      "text": "is less than 100"
+    },
+    {
+      "start": 105.24,
+      "end": 107.24,
+      "text": "then you have to keep on doubling it"
+    },
+    {
+      "start": 107.24,
+      "end": 110.24,
+      "text": "What do we have to do? Double, keep doing double."
+    },
+    {
+      "start": 110.24,
+      "end": 114.24,
+      "text": "As soon as that number is more than 100 or equal to 100,"
+    },
+    {
+      "start": 114.24,
+      "end": 116.24,
+      "text": "then you have to stop and print something."
+    },
+    {
+      "start": 116.24,
+      "end": 119.24,
+      "text": "That means, if you have given the number 5,"
+    },
+    {
+      "start": 119.24,
+      "end": 122.24,
+      "text": "then 5 is less than 100, so you have to make 5 10,"
+    },
+    {
+      "start": 122.24,
+      "end": 125.24,
+      "text": "then make it 20, then make it 40,"
+    },
+    {
+      "start": 125.24,
+      "end": 128.24,
+      "text": "then make it 80, then make it 160."
+    },
+    {
+      "start": 128.24,
+      "end": 131.24,
+      "text": "As soon as the number is 160, that means as soon as the number is more than 100,"
+    },
+    {
+      "start": 131.24,
+      "end": 133.24,
+      "text": "you have to stop and print."
+    },
+    {
+      "start": 133.24,
+      "end": 134.24,
+      "text": "That's the question."
+    },
+    {
+      "start": 134.24,
+      "end": 136.24,
+      "text": "So how will you solve this?"
+    },
+    {
+      "start": 136.24,
+      "end": 138.24,
+      "text": "There are many ways to solve this."
+    },
+    {
+      "start": 138.24,
+      "end": 140.24,
+      "text": "You can write a while loop and solve it."
+    },
+    {
+      "start": 140.24,
+      "end": 143.24,
+      "text": "While n is less than 100,"
+    },
+    {
+      "start": 143.24,
+      "end": 145.24,
+      "text": "n is equal to n into 2."
+    },
+    {
+      "start": 145.24,
+      "end": 147.24,
+      "text": "As soon as it breaks, you will print n."
+    },
+    {
+      "start": 147.24,
+      "end": 149.24,
+      "text": "You can do this with for loop."
+    },
+    {
+      "start": 149.24,
+      "end": 151.24,
+      "text": "It is a variety of method."
+    },
+    {
+      "start": 151.24,
+      "end": 152.24,
+      "text": "What does it mean to say?"
+    },
+    {
+      "start": 152.24,
+      "end": 155.24,
+      "text": "If we think about this question in general,"
+    },
+    {
+      "start": 155.24,
+      "end": 156.24,
+      "text": "what you have to do is"
+    },
+    {
+      "start": 156.24,
+      "end": 160.24,
+      "text": "you have to keep doubling the number."
+    },
+    {
+      "start": 160.24,
+      "end": 162.24,
+      "text": "And as soon as that number is more than 100,"
+    },
+    {
+      "start": 162.24,
+      "end": 164.24,
+      "text": "you have to stop."
+    },
+    {
+      "start": 164.24,
+      "end": 166.24,
+      "text": "now you have to finish your game"
+    },
+    {
+      "start": 166.24,
+      "end": 168.24,
+      "text": "this is what you have to do in the crux"
+    },
+    {
+      "start": 168.24,
+      "end": 170.24,
+      "text": "how you have to write it"
+    },
+    {
+      "start": 170.24,
+      "end": 172.24,
+      "text": "do while, if else, anything"
+    },
+    {
+      "start": 172.24,
+      "end": 174.24,
+      "text": "but at the crux"
+    },
+    {
+      "start": 174.24,
+      "end": 176.24,
+      "text": "what you have to do"
+    },
+    {
+      "start": 176.24,
+      "end": 178.24,
+      "text": "you have to double the number"
+    },
+    {
+      "start": 178.24,
+      "end": 180.24,
+      "text": "till when you have to do it"
+    },
+    {
+      "start": 180.24,
+      "end": 182.24,
+      "text": "till it is not more than 100"
+    },
+    {
+      "start": 182.24,
+      "end": 184.24,
+      "text": "and when it is more than 100"
+    },
+    {
+      "start": 184.24,
+      "end": 186.24,
+      "text": "you have to finish it"
+    },
+    {
+      "start": 186.24,
+      "end": 188.24,
+      "text": "and you have to double it"
+    },
+    {
+      "start": 188.24,
+      "end": 190.24,
+      "text": "you have to do it"
+    },
+    {
+      "start": 190.24,
+      "end": 192.24,
+      "text": "as soon as it happens you have to stop"
+    },
+    {
+      "start": 192.24,
+      "end": 199.24,
+      "text": "In this, you will understand the lang graph the best. Why will you understand the best? Because the lang graph gives you exactly this."
+    },
+    {
+      "start": 199.24,
+      "end": 208.24,
+      "text": "The drawing that we have made for you, the lang graph does this. Once you think about the drawing in your mind that what should happen."
+    },
+    {
+      "start": 208.24,
+      "end": 213.24,
+      "text": "When we were in class 10, then my computer science was there. We don't know how many people had it."
+    },
+    {
+      "start": 213.24,
+      "end": 219.24,
+      "text": "As far as we remember, you must have studied in college, there used to be something in computer science which was called flow chart."
+    },
+    {
+      "start": 219.24,
+      "end": 222.24,
+      "text": "What was it called? It was called a flow chart."
+    },
+    {
+      "start": 222.24,
+      "end": 226.24,
+      "text": "What used to happen in a flow chart was that you had to make a box drawing."
+    },
+    {
+      "start": 226.24,
+      "end": 230.24,
+      "text": "What used to happen in that was that you used to start by making a start circle."
+    },
+    {
+      "start": 230.24,
+      "end": 232.24,
+      "text": "After that, you used to have a processing node."
+    },
+    {
+      "start": 232.24,
+      "end": 236.24,
+      "text": "After that, it used to be conditional by making a diamond."
+    },
+    {
+      "start": 236.24,
+      "end": 238.24,
+      "text": "Now what used to happen here was that a condition used to run here."
+    },
+    {
+      "start": 238.24,
+      "end": 240.24,
+      "text": "Whether this condition is meeting or not."
+    },
+    {
+      "start": 240.24,
+      "end": 242.24,
+      "text": "Now two things were possible in this condition."
+    },
+    {
+      "start": 242.24,
+      "end": 245.24,
+      "text": "That either you can do yes or you can do no."
+    },
+    {
+      "start": 245.24,
+      "end": 250.24,
+      "text": "So if you say yes, then you go back to this."
+    },
+    {
+      "start": 250.24,
+      "end": 256.24,
+      "text": "And if this condition is no, then after no, you go to another processing."
+    },
+    {
+      "start": 256.24,
+      "end": 259.24,
+      "text": "And in the end, your flowchart, your program is over."
+    },
+    {
+      "start": 259.24,
+      "end": 261.24,
+      "text": "It looked like this flowchart."
+    },
+    {
+      "start": 261.24,
+      "end": 264.24,
+      "text": "Whoever is studying in 9th grade will remember that flowchart used to say this."
+    },
+    {
+      "start": 264.24,
+      "end": 269.24,
+      "text": "Lang graph implements this flowchart."
+    },
+    {
+      "start": 269.24,
+      "end": 273.24,
+      "text": "This flowchart helps to put this flowchart in the code."
+    },
+    {
+      "start": 273.24,
+      "end": 277.24,
+      "text": "how it is done and how you will use it is very simple"
+    },
+    {
+      "start": 277.24,
+      "end": 283.24,
+      "text": "see there are three types of things in lang graph"
+    },
+    {
+      "start": 283.24,
+      "end": 286.24,
+      "text": "first in lang graph it is called state"
+    },
+    {
+      "start": 286.24,
+      "end": 289.24,
+      "text": "state means as we explained in previous lecture"
+    },
+    {
+      "start": 289.24,
+      "end": 296.24,
+      "text": "it is a shared white board"
+    },
+    {
+      "start": 296.24,
+      "end": 301.24,
+      "text": "which can be seen in every person's program"
+    },
+    {
+      "start": 301.24,
+      "end": 307.24,
+      "text": "Shared Whiteboard means that 5 people are working in an office."
+    },
+    {
+      "start": 307.24,
+      "end": 310.24,
+      "text": "5 engineers are working in an office."
+    },
+    {
+      "start": 310.24,
+      "end": 313.24,
+      "text": "5 engineers are working on your project."
+    },
+    {
+      "start": 313.24,
+      "end": 317.24,
+      "text": "Now assume that 5 engineers are working on 5 different things."
+    },
+    {
+      "start": 317.24,
+      "end": 321.24,
+      "text": "One of them is making the backend of the website."
+    },
+    {
+      "start": 321.24,
+      "end": 324.24,
+      "text": "One of them is making the frontend."
+    },
+    {
+      "start": 324.24,
+      "end": 326.24,
+      "text": "One of them is making the database."
+    },
+    {
+      "start": 326.24,
+      "end": 329.24,
+      "text": "One of them is making the payment gateway."
+    },
+    {
+      "start": 329.24,
+      "end": 332.24,
+      "text": "One person is making his login system."
+    },
+    {
+      "start": 332.24,
+      "end": 335.24,
+      "text": "So 5 people are doing 5 different types of work."
+    },
+    {
+      "start": 335.24,
+      "end": 341.24,
+      "text": "Every morning at 10 am, the manager comes and asks the whole team to update the project."
+    },
+    {
+      "start": 341.24,
+      "end": 343.24,
+      "text": "So what do they do for this?"
+    },
+    {
+      "start": 343.24,
+      "end": 345.24,
+      "text": "There is a white board in the office."
+    },
+    {
+      "start": 345.24,
+      "end": 346.24,
+      "text": "What is it?"
+    },
+    {
+      "start": 346.24,
+      "end": 347.24,
+      "text": "There is a white board in the office."
+    },
+    {
+      "start": 347.24,
+      "end": 348.24,
+      "text": "There is a big board."
+    },
+    {
+      "start": 348.24,
+      "end": 350.24,
+      "text": "Which can be seen by 5 engineers."
+    },
+    {
+      "start": 350.24,
+      "end": 352.24,
+      "text": "Everyone can see that yes, this is written on the board."
+    },
+    {
+      "start": 352.24,
+      "end": 357.24,
+      "text": "Now as the work goes on, their things are written on the board."
+    },
+    {
+      "start": 357.24,
+      "end": 367.24,
+      "text": "For example, when a person creates a database, he writes on the whiteboard that the database is ready."
+    },
+    {
+      "start": 367.24,
+      "end": 369.24,
+      "text": "This thing will be visible to all five."
+    },
+    {
+      "start": 369.24,
+      "end": 373.24,
+      "text": "For example, in the payment gateway, there was an error."
+    },
+    {
+      "start": 373.24,
+      "end": 378.24,
+      "text": "So he wrote that Paytm has been integrated in my payment."
+    },
+    {
+      "start": 378.24,
+      "end": 382.24,
+      "text": "And it has not been integrated on the phone."
+    },
+    {
+      "start": 382.24,
+      "end": 384.24,
+      "text": "Everyone can read this too."
+    },
+    {
+      "start": 384.24,
+      "end": 389.84,
+      "text": "The front-end person can write that suppose the front-end person had to make 5 pages in the front-end,"
+    },
+    {
+      "start": 389.84,
+      "end": 394.84,
+      "text": "then he can say that 3 pages are made and 2 pages are not made."
+    },
+    {
+      "start": 394.84,
+      "end": 398.64,
+      "text": "What does it mean to say that this whiteboard is like an update board."
+    },
+    {
+      "start": 398.64,
+      "end": 406.34,
+      "text": "Whatever changes in your program, like in the above program, when we were writing this program that double a number till 100,"
+    },
+    {
+      "start": 406.34,
+      "end": 411.64,
+      "text": "tell me in this program what was changing, what was changing, this number was changing."
+    },
+    {
+      "start": 411.64,
+      "end": 414.64,
+      "text": "When the program started with a number, you got 5."
+    },
+    {
+      "start": 414.64,
+      "end": 417.64,
+      "text": "Once you doubled it, it became 10."
+    },
+    {
+      "start": 417.64,
+      "end": 420.64,
+      "text": "The next time you doubled it, it became 20 and then 40."
+    },
+    {
+      "start": 420.64,
+      "end": 423.64,
+      "text": "So what data is changing in the program?"
+    },
+    {
+      "start": 423.64,
+      "end": 428.64,
+      "text": "This number is changing and exactly this data is written on your whiteboard"
+    },
+    {
+      "start": 428.64,
+      "end": 433.64,
+      "text": "which can be seen and read by all the functions of the program."
+    },
+    {
+      "start": 433.64,
+      "end": 436.64,
+      "text": "This is the work of state in Elangraph."
+    },
+    {
+      "start": 436.64,
+      "end": 440.64,
+      "text": "Now when the state is this, the next thing comes is nodes."
+    },
+    {
+      "start": 440.64,
+      "end": 443.64,
+      "text": "What are nodes? These five engineers are nodes."
+    },
+    {
+      "start": 443.64,
+      "end": 446.64,
+      "text": "These five engineers are one node."
+    },
+    {
+      "start": 446.64,
+      "end": 449.64,
+      "text": "What are they? They are nodes. Every engineer is a node."
+    },
+    {
+      "start": 449.64,
+      "end": 452.64,
+      "text": "A node means the person"
+    },
+    {
+      "start": 452.64,
+      "end": 455.64,
+      "text": "who is working in your program."
+    },
+    {
+      "start": 455.64,
+      "end": 458.64,
+      "text": "In our case, if we are writing in Python,"
+    },
+    {
+      "start": 458.64,
+      "end": 461.64,
+      "text": "then what can be Python functions?"
+    },
+    {
+      "start": 461.64,
+      "end": 464.64,
+      "text": "They can be nodes. The person"
+    },
+    {
+      "start": 464.64,
+      "end": 467.64,
+      "text": "who is working on this whiteboard"
+    },
+    {
+      "start": 467.64,
+      "end": 469.64,
+      "text": "working on the data of this whiteboard"
+    },
+    {
+      "start": 469.64,
+      "end": 471.64,
+      "text": "whoever is working directly on"
+    },
+    {
+      "start": 471.64,
+      "end": 473.64,
+      "text": "the data of this whiteboard"
+    },
+    {
+      "start": 473.64,
+      "end": 475.64,
+      "text": "is called"
+    },
+    {
+      "start": 475.64,
+      "end": 477.64,
+      "text": "nodes"
+    },
+    {
+      "start": 477.64,
+      "end": 479.64,
+      "text": "now understand one very important thing"
+    },
+    {
+      "start": 479.64,
+      "end": 481.64,
+      "text": "it is possible that there are"
+    },
+    {
+      "start": 481.64,
+      "end": 483.64,
+      "text": "10 functions written in your program"
+    },
+    {
+      "start": 483.64,
+      "end": 485.64,
+      "text": "it is possible that there are"
+    },
+    {
+      "start": 485.64,
+      "end": 487.64,
+      "text": "10 functions written in your program"
+    },
+    {
+      "start": 487.64,
+      "end": 489.64,
+      "text": "it is not necessary that every function is a node"
+    },
+    {
+      "start": 489.64,
+      "end": 491.64,
+      "text": "some functions can be without a node"
+    },
+    {
+      "start": 491.64,
+      "end": 493.64,
+      "text": "for example, if there are 5 people in your office"
+    },
+    {
+      "start": 493.64,
+      "end": 495.64,
+      "text": "and there is a person in your office"
+    },
+    {
+      "start": 495.64,
+      "end": 499.64,
+      "text": "in which there is a person who makes everyone drink tea"
+    },
+    {
+      "start": 499.64,
+      "end": 501.64,
+      "text": "this person is not a node"
+    },
+    {
+      "start": 501.64,
+      "end": 503.64,
+      "text": "why is he not a node?"
+    },
+    {
+      "start": 503.64,
+      "end": 505.64,
+      "text": "he is also doing the work of making people drink tea"
+    },
+    {
+      "start": 505.64,
+      "end": 507.64,
+      "text": "if these 5 people are doing the work"
+    },
+    {
+      "start": 507.64,
+      "end": 509.64,
+      "text": "then he is also doing the work"
+    },
+    {
+      "start": 509.64,
+      "end": 511.64,
+      "text": "but he is not a node"
+    },
+    {
+      "start": 511.64,
+      "end": 513.64,
+      "text": "why is he not a node?"
+    },
+    {
+      "start": 513.64,
+      "end": 515.64,
+      "text": "because he is not directly working on this data"
+    },
+    {
+      "start": 515.64,
+      "end": 517.64,
+      "text": "he is not directly working on this website"
+    },
+    {
+      "start": 517.64,
+      "end": 519.64,
+      "text": "so this person will never go to the board and write"
+    },
+    {
+      "start": 519.64,
+      "end": 521.64,
+      "text": "that today we made 3 people drink tea"
+    },
+    {
+      "start": 521.64,
+      "end": 523.64,
+      "text": "and 2 people did not drink tea"
+    },
+    {
+      "start": 523.64,
+      "end": 531.64,
+      "text": "Similarly, if you say that your data is this number in your program, then it is possible that there may be some other function in your program,"
+    },
+    {
+      "start": 531.64,
+      "end": 541.64,
+      "text": "some other work is being done, any work, but if it is not directly interfering with this number, then it is not a node, it is a general function."
+    },
+    {
+      "start": 541.64,
+      "end": 549.64,
+      "text": "Who is the node? The one who is working on the data written on the state or on the board and is changing that data."
+    },
+    {
+      "start": 549.64,
+      "end": 554.64,
+      "text": "If you understand, then it is not a tea-drinking node, it is a general person."
+    },
+    {
+      "start": 554.64,
+      "end": 560.64,
+      "text": "These five people are nodes because they are working directly on the data written on the board."
+    },
+    {
+      "start": 560.64,
+      "end": 562.64,
+      "text": "Third, what is the third?"
+    },
+    {
+      "start": 562.64,
+      "end": 563.64,
+      "text": "Edges."
+    },
+    {
+      "start": 563.64,
+      "end": 564.64,
+      "text": "What is the third?"
+    },
+    {
+      "start": 564.64,
+      "end": 565.64,
+      "text": "Edges."
+    },
+    {
+      "start": 565.64,
+      "end": 571.64,
+      "text": "Now when a person is a node, now suppose there are five nodes in your program, there are five people."
+    },
+    {
+      "start": 571.64,
+      "end": 573.64,
+      "text": "Now there should be some connection on them."
+    },
+    {
+      "start": 573.64,
+      "end": 575.64,
+      "text": "Why is the line graph called a graph?"
+    },
+    {
+      "start": 575.64,
+      "end": 576.64,
+      "text": "What is a graph?"
+    },
+    {
+      "start": 576.64,
+      "end": 583.64,
+      "text": "When you guys were studying DSA, the collection of vertex and edges is called a graph."
+    },
+    {
+      "start": 583.64,
+      "end": 589.64,
+      "text": "When we were studying graphs, we were studying that there used to be 0, 1, 2, 3."
+    },
+    {
+      "start": 589.64,
+      "end": 592.64,
+      "text": "There used to be edges between them. That is why this graph will be formed."
+    },
+    {
+      "start": 592.64,
+      "end": 603.64,
+      "text": "So what is edges? Nodes are connected to edges."
+    },
+    {
+      "start": 603.64,
+      "end": 606.64,
+      "text": "Now, this connection can also be direct."
+    },
+    {
+      "start": 606.64,
+      "end": 608.14,
+      "text": "What does direct mean?"
+    },
+    {
+      "start": 608.14,
+      "end": 610.14,
+      "text": "Suppose you make a work,"
+    },
+    {
+      "start": 610.14,
+      "end": 612.14,
+      "text": "and you write that when a node 1,"
+    },
+    {
+      "start": 612.14,
+      "end": 613.64,
+      "text": "means a function will run,"
+    },
+    {
+      "start": 613.64,
+      "end": 616.64,
+      "text": "after that directly node 2 will run,"
+    },
+    {
+      "start": 616.64,
+      "end": 618.14,
+      "text": "means another function will run."
+    },
+    {
+      "start": 618.14,
+      "end": 619.64,
+      "text": "In this example,"
+    },
+    {
+      "start": 619.64,
+      "end": 622.64,
+      "text": "suppose a person is making a backend,"
+    },
+    {
+      "start": 622.64,
+      "end": 626.64,
+      "text": "then you can say that as soon as the backend is made,"
+    },
+    {
+      "start": 626.64,
+      "end": 629.64,
+      "text": "directly after that frontend will be made,"
+    },
+    {
+      "start": 629.64,
+      "end": 631.14,
+      "text": "after that frontend will be called."
+    },
+    {
+      "start": 631.14,
+      "end": 632.64,
+      "text": "How can it be done?"
+    },
+    {
+      "start": 632.64,
+      "end": 636.64,
+      "text": "Or these edges can be conditional edges."
+    },
+    {
+      "start": 636.64,
+      "end": 637.64,
+      "text": "What can they be?"
+    },
+    {
+      "start": 637.64,
+      "end": 639.64,
+      "text": "They can be conditional edges."
+    },
+    {
+      "start": 639.64,
+      "end": 641.64,
+      "text": "What does it mean?"
+    },
+    {
+      "start": 641.64,
+      "end": 644.64,
+      "text": "There is a person whose work is to make a backend."
+    },
+    {
+      "start": 644.64,
+      "end": 655.64,
+      "text": "You can also see that if this person makes a backend successfully,"
+    },
+    {
+      "start": 655.64,
+      "end": 658.64,
+      "text": "then the next call will be of frontend."
+    },
+    {
+      "start": 658.64,
+      "end": 662.64,
+      "text": "but if this person couldn't successfully make the backend"
+    },
+    {
+      "start": 662.64,
+      "end": 665.64,
+      "text": "if there is an error or a failure in this"
+    },
+    {
+      "start": 665.64,
+      "end": 667.64,
+      "text": "then another person will call"
+    },
+    {
+      "start": 667.64,
+      "end": 669.64,
+      "text": "let's say a subject matter expert"
+    },
+    {
+      "start": 669.64,
+      "end": 671.64,
+      "text": "or let's say Claude will call"
+    },
+    {
+      "start": 671.64,
+      "end": 674.64,
+      "text": "so if the backend person made it successfully"
+    },
+    {
+      "start": 674.64,
+      "end": 676.64,
+      "text": "then the next person will be the frontend"
+    },
+    {
+      "start": 676.64,
+      "end": 678.64,
+      "text": "but if the backend person doesn't make it successfully"
+    },
+    {
+      "start": 678.64,
+      "end": 680.64,
+      "text": "then Claude will call"
+    },
+    {
+      "start": 680.64,
+      "end": 683.64,
+      "text": "this is called conditional edges"
+    },
+    {
+      "start": 683.64,
+      "end": 684.64,
+      "text": "so you are understanding"
+    },
+    {
+      "start": 684.64,
+      "end": 686.64,
+      "text": "In a lang graph,"
+    },
+    {
+      "start": 686.64,
+      "end": 688.64,
+      "text": "in a lang graph,"
+    },
+    {
+      "start": 688.64,
+      "end": 690.64,
+      "text": "what does it mean?"
+    },
+    {
+      "start": 690.64,
+      "end": 692.64,
+      "text": "Lang graph is made up of three things"
+    },
+    {
+      "start": 692.64,
+      "end": 694.64,
+      "text": "state, node and edge."
+    },
+    {
+      "start": 694.64,
+      "end": 696.64,
+      "text": "State means whiteboard."
+    },
+    {
+      "start": 696.64,
+      "end": 698.64,
+      "text": "Node means that which works directly on the whiteboard data"
+    },
+    {
+      "start": 698.64,
+      "end": 700.64,
+      "text": "and directly changes it."
+    },
+    {
+      "start": 700.64,
+      "end": 702.64,
+      "text": "Edge means connection between all nodes."
+    },
+    {
+      "start": 702.64,
+      "end": 704.64,
+      "text": "What will happen after one node?"
+    },
+    {
+      "start": 704.64,
+      "end": 706.64,
+      "text": "What will happen after that? Line. Simple line."
+    },
+    {
+      "start": 706.64,
+      "end": 708.64,
+      "text": "Edge means line."
+    },
+    {
+      "start": 708.64,
+      "end": 710.64,
+      "text": "Now how do we write it? How do we do it in code?"
+    },
+    {
+      "start": 710.64,
+      "end": 712.64,
+      "text": "It is very simple."
+    },
+    {
+      "start": 712.64,
+      "end": 716.4,
+      "text": "we call it whiteboard, but we can't write in whiteboard in whiteboard program"
+    },
+    {
+      "start": 716.4,
+      "end": 719.08,
+      "text": "that's why state is a dictionary"
+    },
+    {
+      "start": 719.08,
+      "end": 721.08,
+      "text": "what is the meaning of dictionary in python?"
+    },
+    {
+      "start": 721.08,
+      "end": 722.2,
+      "text": "key-value-pair"
+    },
+    {
+      "start": 722.2,
+      "end": 724.7,
+      "text": "key-value-pair means"
+    },
+    {
+      "start": 724.7,
+      "end": 728.84,
+      "text": "key means its name and value means the value of that thing"
+    },
+    {
+      "start": 728.84,
+      "end": 731.38,
+      "text": "so if we see our program, what are we doing in it?"
+    },
+    {
+      "start": 731.38,
+      "end": 734.34,
+      "text": "we are doing the number, what is changing in our program?"
+    },
+    {
+      "start": 734.34,
+      "end": 735.64,
+      "text": "that number is changing"
+    },
+    {
+      "start": 735.64,
+      "end": 738.3,
+      "text": "so we can write it that our state"
+    },
+    {
+      "start": 738.3,
+      "end": 740.4,
+      "text": "it is written like this that class"
+    },
+    {
+      "start": 740.4,
+      "end": 741.98,
+      "text": "and state"
+    },
+    {
+      "start": 741.98,
+      "end": 746.62,
+      "text": "And what is this? A type dictionary."
+    },
+    {
+      "start": 746.62,
+      "end": 749.22,
+      "text": "And how many things can we keep in this?"
+    },
+    {
+      "start": 749.22,
+      "end": 751.54,
+      "text": "So we have to keep only one thing on our board,"
+    },
+    {
+      "start": 751.54,
+      "end": 754.14,
+      "text": "which is a number, its name is number."
+    },
+    {
+      "start": 754.14,
+      "end": 755.54,
+      "text": "And what is this?"
+    },
+    {
+      "start": 755.54,
+      "end": 758.48,
+      "text": "This is an integer type, number and integer."
+    },
+    {
+      "start": 758.48,
+      "end": 760.88,
+      "text": "If something else was changing in your program,"
+    },
+    {
+      "start": 760.88,
+      "end": 764.84,
+      "text": "suppose you are making a whiteboard which represents a person."
+    },
+    {
+      "start": 764.84,
+      "end": 766.44,
+      "text": "So there are many details of a person,"
+    },
+    {
+      "start": 766.44,
+      "end": 768.68,
+      "text": "there is a person's name, which is a string,"
+    },
+    {
+      "start": 768.68,
+      "end": 770.92,
+      "text": "there is a person's age, which is an integer,"
+    },
+    {
+      "start": 770.92,
+      "end": 775.68,
+      "text": "a person's address which is a string, a person's phone number which is an integer"
+    },
+    {
+      "start": 775.68,
+      "end": 780.82,
+      "text": "so you can write as much as you want, write as much data you want to fill on the whiteboard"
+    },
+    {
+      "start": 780.82,
+      "end": 786.92,
+      "text": "but when you write this, it means that the lang graph has made a whiteboard"
+    },
+    {
+      "start": 786.92,
+      "end": 791.02,
+      "text": "on this it is written number, what is the value of this number now?"
+    },
+    {
+      "start": 791.02,
+      "end": 794.02,
+      "text": "there is nothing now because you haven't told it the value yet"
+    },
+    {
+      "start": 794.02,
+      "end": 795.42,
+      "text": "only the number is written"
+    },
+    {
+      "start": 795.42,
+      "end": 818.42,
+      "text": "As the value of this number changes or you keep saying, this number will keep getting updated here and this board LandGraph has put it in its office that see there is a number written there, that is the value of the number and all the nodes can see the value of this number together that at a given point of time the value of the number is 10, okay, someone teased it, okay, someone teased it, everyone is knowing everything, do you understand?"
+    },
+    {
+      "start": 818.42,
+      "end": 822.42,
+      "text": "What is a node? A node is a simple python function."
+    },
+    {
+      "start": 822.42,
+      "end": 826.42,
+      "text": "But, but, but, now suppose you write a function double."
+    },
+    {
+      "start": 826.42,
+      "end": 828.42,
+      "text": "The work of double is to double the number."
+    },
+    {
+      "start": 828.42,
+      "end": 830.42,
+      "text": "But there is a way to write it."
+    },
+    {
+      "start": 830.42,
+      "end": 832.42,
+      "text": "Definition of double."
+    },
+    {
+      "start": 832.42,
+      "end": 834.42,
+      "text": "You can give any name if you want."
+    },
+    {
+      "start": 834.42,
+      "end": 837.42,
+      "text": "What will go in its argument, in its parameter?"
+    },
+    {
+      "start": 837.42,
+      "end": 840.42,
+      "text": "This whole state, this whole whiteboard will go."
+    },
+    {
+      "start": 840.42,
+      "end": 843.42,
+      "text": "This whole whiteboard will go."
+    },
+    {
+      "start": 843.42,
+      "end": 845.42,
+      "text": "It will go like this."
+    },
+    {
+      "start": 845.42,
+      "end": 851.42,
+      "text": "and it is important for every note to return only one dictionary"
+    },
+    {
+      "start": 851.42,
+      "end": 856.42,
+      "text": "it is important for every note to return only one dictionary"
+    },
+    {
+      "start": 856.42,
+      "end": 858.42,
+      "text": "you will know why this happens now"
+    },
+    {
+      "start": 858.42,
+      "end": 860.42,
+      "text": "write this function"
+    },
+    {
+      "start": 860.42,
+      "end": 862.42,
+      "text": "now what is the name of this function?"
+    },
+    {
+      "start": 862.42,
+      "end": 863.42,
+      "text": "now what is the work of double?"
+    },
+    {
+      "start": 863.42,
+      "end": 868.42,
+      "text": "read the number written on the board now and double it"
+    },
+    {
+      "start": 868.42,
+      "end": 870.42,
+      "text": "so how will the number be read on the board?"
+    },
+    {
+      "start": 870.42,
+      "end": 872.42,
+      "text": "this number will be read"
+    },
+    {
+      "start": 872.42,
+      "end": 874.92,
+      "text": "See, the number of the board will be read like this."
+    },
+    {
+      "start": 874.92,
+      "end": 882.32,
+      "text": "It will read, board number is equal to state number."
+    },
+    {
+      "start": 882.32,
+      "end": 885.02,
+      "text": "See, state number."
+    },
+    {
+      "start": 885.02,
+      "end": 886.32,
+      "text": "That's it, you have read it."
+    },
+    {
+      "start": 886.32,
+      "end": 888.52,
+      "text": "What is this? This line means,"
+    },
+    {
+      "start": 888.52,
+      "end": 894.32,
+      "text": "look at the board and store the value that is written now in the board number."
+    },
+    {
+      "start": 894.32,
+      "end": 895.82,
+      "text": "That's it."
+    },
+    {
+      "start": 895.82,
+      "end": 897.82,
+      "text": "Now what is the work of this double?"
+    },
+    {
+      "start": 897.82,
+      "end": 900.32,
+      "text": "Now you do whatever work you have on this number."
+    },
+    {
+      "start": 900.32,
+      "end": 907.82,
+      "text": "So we will say newNumber is equal to boardNumber into 2."
+    },
+    {
+      "start": 907.82,
+      "end": 912.12,
+      "text": "It's a good thing, we have read it and we have doubled the newNumber."
+    },
+    {
+      "start": 912.12,
+      "end": 915.42,
+      "text": "Okay, we have done it, but who will update the board?"
+    },
+    {
+      "start": 915.42,
+      "end": 917.42,
+      "text": "UpdateLangraph will do it."
+    },
+    {
+      "start": 917.42,
+      "end": 921.02,
+      "text": "If you return it, what will you do?"
+    },
+    {
+      "start": 921.02,
+      "end": 924.02,
+      "text": "Return, what is its return type?"
+    },
+    {
+      "start": 924.02,
+      "end": 926.62,
+      "text": "Dictionary means key value pair."
+    },
+    {
+      "start": 926.62,
+      "end": 933.42,
+      "text": "so whatever data points you want to update, return them"
+    },
+    {
+      "start": 933.42,
+      "end": 937.32,
+      "text": "so this function, this double, how many data did it update?"
+    },
+    {
+      "start": 937.32,
+      "end": 939.62,
+      "text": "only one data, it updated the number"
+    },
+    {
+      "start": 939.62,
+      "end": 941.12,
+      "text": "so what will it say?"
+    },
+    {
+      "start": 941.12,
+      "end": 947.12,
+      "text": "the number written on the board, its new value, make it a new number"
+    },
+    {
+      "start": 947.12,
+      "end": 949.12,
+      "text": "make it a new number"
+    },
+    {
+      "start": 949.12,
+      "end": 953.12,
+      "text": "your node is ready, see this is your node"
+    },
+    {
+      "start": 953.12,
+      "end": 954.62,
+      "text": "why is this a node?"
+    },
+    {
+      "start": 954.62,
+      "end": 962.26,
+      "text": "First of all, you are giving the whole state in its argument, which means it can read the whole state, it can read the whole board."
+    },
+    {
+      "start": 962.46,
+      "end": 966.74,
+      "text": "What does it return? It returns the key value pair of the dictionary."
+    },
+    {
+      "start": 966.94,
+      "end": 974.18,
+      "text": "What does it do? It reads the number of the board, doubles it and returns it."
+    },
+    {
+      "start": 974.18,
+      "end": 980.94,
+      "text": "As soon as this person returns it, this value will be updated on the lang graph board."
+    },
+    {
+      "start": 980.94,
+      "end": 983.44,
+      "text": "The value will be updated on the lang graph board."
+    },
+    {
+      "start": 983.44,
+      "end": 986.44,
+      "text": "You will not need to update it separately."
+    },
+    {
+      "start": 986.44,
+      "end": 988.72,
+      "text": "What is this called?"
+    },
+    {
+      "start": 988.72,
+      "end": 989.94,
+      "text": "It is called a node."
+    },
+    {
+      "start": 989.94,
+      "end": 990.68,
+      "text": "What is this?"
+    },
+    {
+      "start": 990.68,
+      "end": 991.58,
+      "text": "It is a node."
+    },
+    {
+      "start": 991.58,
+      "end": 992.18,
+      "text": "Okay."
+    },
+    {
+      "start": 992.18,
+      "end": 994.02,
+      "text": "You have written this node."
+    },
+    {
+      "start": 994.02,
+      "end": 995.32,
+      "text": "Write another node."
+    },
+    {
+      "start": 995.32,
+      "end": 998.08,
+      "text": "Write another function whose name we will give is finish."
+    },
+    {
+      "start": 998.08,
+      "end": 999.94,
+      "text": "Finish means it will end now."
+    },
+    {
+      "start": 999.94,
+      "end": 1001.38,
+      "text": "So how will we make finish?"
+    },
+    {
+      "start": 1001.38,
+      "end": 1005.08,
+      "text": "in the same way, same syntax, definition of finish"
+    },
+    {
+      "start": 1005.08,
+      "end": 1008.38,
+      "text": "now since our finish is also a node, then what argument will it take?"
+    },
+    {
+      "start": 1008.38,
+      "end": 1011.18,
+      "text": "it will take state, state, like every node will take state"
+    },
+    {
+      "start": 1011.18,
+      "end": 1013.98,
+      "text": "every node will take state, that's a good thing"
+    },
+    {
+      "start": 1013.98,
+      "end": 1015.78,
+      "text": "what is important to return?"
+    },
+    {
+      "start": 1015.78,
+      "end": 1017.78,
+      "text": "it is important to return the dictionary"
+    },
+    {
+      "start": 1017.78,
+      "end": 1020.38,
+      "text": "okay, now what is the work of finish?"
+    },
+    {
+      "start": 1020.38,
+      "end": 1024.58,
+      "text": "the work of finish is nothing, the work of finish is so much that it prints the number of the board"
+    },
+    {
+      "start": 1024.58,
+      "end": 1027.18,
+      "text": "so first of all, read the number of the board"
+    },
+    {
+      "start": 1027.18,
+      "end": 1029.18,
+      "text": "board num is equal to"
+    },
+    {
+      "start": 1029.18,
+      "end": 1031.18,
+      "text": "the number written on the state"
+    },
+    {
+      "start": 1031.18,
+      "end": 1033.18,
+      "text": "read it"
+    },
+    {
+      "start": 1033.18,
+      "end": 1035.18,
+      "text": "ok read it"
+    },
+    {
+      "start": 1035.18,
+      "end": 1037.18,
+      "text": "now print it"
+    },
+    {
+      "start": 1037.18,
+      "end": 1039.18,
+      "text": "print the board num"
+    },
+    {
+      "start": 1039.18,
+      "end": 1041.18,
+      "text": "ok"
+    },
+    {
+      "start": 1041.18,
+      "end": 1043.18,
+      "text": "return"
+    },
+    {
+      "start": 1043.18,
+      "end": 1045.18,
+      "text": "return you have to do dictionary"
+    },
+    {
+      "start": 1045.18,
+      "end": 1047.18,
+      "text": "but you haven't changed anything"
+    },
+    {
+      "start": 1047.18,
+      "end": 1049.18,
+      "text": "do the same"
+    },
+    {
+      "start": 1049.18,
+      "end": 1051.18,
+      "text": "number"
+    },
+    {
+      "start": 1051.18,
+      "end": 1053.18,
+      "text": "do the same thing"
+    },
+    {
+      "start": 1053.18,
+      "end": 1055.18,
+      "text": "don't update anything"
+    },
+    {
+      "start": 1055.18,
+      "end": 1057.18,
+      "text": "number and what will happen to it?"
+    },
+    {
+      "start": 1057.18,
+      "end": 1059.18,
+      "text": "board number"
+    },
+    {
+      "start": 1059.18,
+      "end": 1061.18,
+      "text": "so is finish updating anything from the board?"
+    },
+    {
+      "start": 1061.18,
+      "end": 1063.18,
+      "text": "no, it is reading and"
+    },
+    {
+      "start": 1063.18,
+      "end": 1065.18,
+      "text": "printing, now what will happen after this?"
+    },
+    {
+      "start": 1065.18,
+      "end": 1067.18,
+      "text": "after this line nothing will happen"
+    },
+    {
+      "start": 1067.18,
+      "end": 1069.18,
+      "text": "nothing will change on the board because it didn't do anything"
+    },
+    {
+      "start": 1069.18,
+      "end": 1071.18,
+      "text": "it took double this number"
+    },
+    {
+      "start": 1071.18,
+      "end": 1073.18,
+      "text": "doubled it"
+    },
+    {
+      "start": 1073.18,
+      "end": 1075.18,
+      "text": "and sent this number here so it updated on the board"
+    },
+    {
+      "start": 1075.18,
+      "end": 1077.18,
+      "text": "finish is not doing anything in it"
+    },
+    {
+      "start": 1077.18,
+      "end": 1079.18,
+      "text": "finish read it"
+    },
+    {
+      "start": 1079.18,
+      "end": 1081.18,
+      "text": "printed it and wrote the same thing here"
+    },
+    {
+      "start": 1081.18,
+      "end": 1083.18,
+      "text": "so will anything change on the board?"
+    },
+    {
+      "start": 1083.18,
+      "end": 1085.18,
+      "text": "What will happen? It will not change."
+    },
+    {
+      "start": 1085.18,
+      "end": 1087.18,
+      "text": "Do you understand? So what happened to these two?"
+    },
+    {
+      "start": 1087.18,
+      "end": 1089.18,
+      "text": "It became a node."
+    },
+    {
+      "start": 1089.18,
+      "end": 1091.18,
+      "text": "It became a state and a node."
+    },
+    {
+      "start": 1091.18,
+      "end": 1093.18,
+      "text": "How do we make an edge?"
+    },
+    {
+      "start": 1093.18,
+      "end": 1095.18,
+      "text": "Now see what we will do."
+    },
+    {
+      "start": 1095.18,
+      "end": 1097.18,
+      "text": "How do we make an edge?"
+    },
+    {
+      "start": 1097.18,
+      "end": 1099.18,
+      "text": "Now what is the method of making an edge?"
+    },
+    {
+      "start": 1099.18,
+      "end": 1101.18,
+      "text": "You can make an edge direct"
+    },
+    {
+      "start": 1101.18,
+      "end": 1103.18,
+      "text": "and you can make an edge conditional."
+    },
+    {
+      "start": 1103.18,
+      "end": 1105.18,
+      "text": "What does conditional mean?"
+    },
+    {
+      "start": 1105.18,
+      "end": 1107.18,
+      "text": "We want that in this program"
+    },
+    {
+      "start": 1107.18,
+      "end": 1109.18,
+      "text": "we want that in this program"
+    },
+    {
+      "start": 1109.18,
+      "end": 1111.18,
+      "text": "there should be two edges."
+    },
+    {
+      "start": 1111.18,
+      "end": 1116.18,
+      "text": "First of all, there should be a node whose name is double. We have just made double."
+    },
+    {
+      "start": 1116.18,
+      "end": 1121.18,
+      "text": "And there is a node whose name is finish."
+    },
+    {
+      "start": 1121.18,
+      "end": 1124.18,
+      "text": "Now, where will we start? We will start with double."
+    },
+    {
+      "start": 1124.18,
+      "end": 1128.18,
+      "text": "How long will double run on that number?"
+    },
+    {
+      "start": 1128.18,
+      "end": 1130.18,
+      "text": "Until that number is less than 100."
+    },
+    {
+      "start": 1130.18,
+      "end": 1134.18,
+      "text": "If that number is less than 100, then double will run again and again."
+    },
+    {
+      "start": 1134.18,
+      "end": 1135.18,
+      "text": "What does this mean?"
+    },
+    {
+      "start": 1135.18,
+      "end": 1138.18,
+      "text": "The number written on the board is 5."
+    },
+    {
+      "start": 1138.18,
+      "end": 1143.74,
+      "text": "it will be 10, still it is less, after reading 10, it will be 20, still it is less, after reading 20, it will be 40, 60, 100,"
+    },
+    {
+      "start": 1143.74,
+      "end": 1150.18,
+      "text": "till when will this go on? Till it is less than 100, after it is more than 100, the finish will go on."
+    },
+    {
+      "start": 1150.18,
+      "end": 1154.74,
+      "text": "So to decide this, there should be one person, that the number is less than 100 or more."
+    },
+    {
+      "start": 1154.74,
+      "end": 1160.32,
+      "text": "For this, we will write one more function, which is not a node, which is a general function,"
+    },
+    {
+      "start": 1160.32,
+      "end": 1167.48,
+      "text": "the person who makes tea, general, it has some helping work, it is not directly a node, it is not directly a node."
+    },
+    {
+      "start": 1167.48,
+      "end": 1172.8,
+      "text": "so what will we write? definition of decision"
+    },
+    {
+      "start": 1172.8,
+      "end": 1177.52,
+      "text": "you can also give it a full state"
+    },
+    {
+      "start": 1177.52,
+      "end": 1185.84,
+      "text": "but its work is not to return a dictionary, its work is to return a string"
+    },
+    {
+      "start": 1185.84,
+      "end": 1195.84,
+      "text": "it will do only one thing that if the number of state is less than 100"
+    },
+    {
+      "start": 1195.84,
+      "end": 1201.34,
+      "text": "then it will return a string which we will call double"
+    },
+    {
+      "start": 1201.34,
+      "end": 1207.34,
+      "text": "else it will return a string whose name will be finish"
+    },
+    {
+      "start": 1207.34,
+      "end": 1212.84,
+      "text": "this function, is this function a node? No, this function is not a node"
+    },
+    {
+      "start": 1212.84,
+      "end": 1223.34,
+      "text": "Why? Because it is not returning the dictionary, it is not directly affecting the things of the board, it is just reading the things of the board and taking a decision."
+    },
+    {
+      "start": 1223.34,
+      "end": 1236.84,
+      "text": "So our flowchart will look something like this. You will start with double and you will give any value of a number on your board."
+    },
+    {
+      "start": 1236.84,
+      "end": 1244.04,
+      "text": "Every time, every time, double will ask this person, this decision, what is the decision?"
+    },
+    {
+      "start": 1244.24,
+      "end": 1249.04,
+      "text": "If his decision is double, then double will call himself."
+    },
+    {
+      "start": 1249.04,
+      "end": 1250.84,
+      "text": "Double will call himself."
+    },
+    {
+      "start": 1251.04,
+      "end": 1255.74,
+      "text": "If this person's decision is finish, then double will call finish."
+    },
+    {
+      "start": 1255.74,
+      "end": 1259.74,
+      "text": "And as soon as finish is called, your program will end."
+    },
+    {
+      "start": 1259.84,
+      "end": 1262.04,
+      "text": "Meaning, what is your starting node?"
+    },
+    {
+      "start": 1262.04,
+      "end": 1263.74,
+      "text": "Your starting node is double."
+    },
+    {
+      "start": 1263.94,
+      "end": 1264.94,
+      "text": "What will double do?"
+    },
+    {
+      "start": 1264.94,
+      "end": 1268.04,
+      "text": "he will double check every time"
+    },
+    {
+      "start": 1268.34,
+      "end": 1269.34,
+      "text": "that listen brother"
+    },
+    {
+      "start": 1269.74,
+      "end": 1272.04,
+      "text": "should we take a decision"
+    },
+    {
+      "start": 1272.04,
+      "end": 1274.84,
+      "text": "if this person gives a double decision"
+    },
+    {
+      "start": 1274.84,
+      "end": 1277.24,
+      "text": "then what will he do? he will call himself"
+    },
+    {
+      "start": 1277.24,
+      "end": 1279.44,
+      "text": "if this person gives a finish decision"
+    },
+    {
+      "start": 1279.44,
+      "end": 1280.94,
+      "text": "then who will be called by double?"
+    },
+    {
+      "start": 1280.94,
+      "end": 1282.44,
+      "text": "he will call finish"
+    },
+    {
+      "start": 1282.44,
+      "end": 1283.94,
+      "text": "and as soon as finish is called"
+    },
+    {
+      "start": 1283.94,
+      "end": 1285.44,
+      "text": "what is the work of finish?"
+    },
+    {
+      "start": 1285.44,
+      "end": 1287.24,
+      "text": "just print the number"
+    },
+    {
+      "start": 1287.24,
+      "end": 1290.14,
+      "text": "and after finish your program will be done"
+    },
+    {
+      "start": 1290.14,
+      "end": 1291.64,
+      "text": "so do you understand this?"
+    },
+    {
+      "start": 1291.64,
+      "end": 1292.44,
+      "text": "let's go"
+    },
+    {
+      "start": 1292.44,
+      "end": 1294.44,
+      "text": "now we will show you its code"
+    },
+    {
+      "start": 1294.44,
+      "end": 1297.3,
+      "text": "then you will understand it better."
+    },
+    {
+      "start": 1297.3,
+      "end": 1301.84,
+      "text": "It should be clear as to why we are making it so complex."
+    },
+    {
+      "start": 1301.84,
+      "end": 1304.44,
+      "text": "If you want, we could have done everything in one function."
+    },
+    {
+      "start": 1304.44,
+      "end": 1305.84,
+      "text": "The purpose is not to explain this question."
+    },
+    {
+      "start": 1305.84,
+      "end": 1307.34,
+      "text": "To explain this question,"
+    },
+    {
+      "start": 1307.34,
+      "end": 1308.84,
+      "text": "we don't need an hour long video."
+    },
+    {
+      "start": 1308.84,
+      "end": 1310.34,
+      "text": "This question is to double it."
+    },
+    {
+      "start": 1310.34,
+      "end": 1312.54,
+      "text": "We want to explain to you what everything is,"
+    },
+    {
+      "start": 1312.54,
+      "end": 1314.34,
+      "text": "how everything is connected."
+    },
+    {
+      "start": 1314.34,
+      "end": 1315.64,
+      "text": "That's why we are doing this."
+    },
+    {
+      "start": 1315.64,
+      "end": 1317.54,
+      "text": "There was no need to write this function."
+    },
+    {
+      "start": 1317.54,
+      "end": 1320.04,
+      "text": "He could have done something by doubling it."
+    },
+    {
+      "start": 1320.04,
+      "end": 1322.54,
+      "text": "But we want you to learn"
+    },
+    {
+      "start": 1322.54,
+      "end": 1326.98,
+      "text": "how to add conditional edges and how to add direct edges"
+    },
+    {
+      "start": 1326.98,
+      "end": 1331.22,
+      "text": "how to make any node as entry point and exit point"
+    },
+    {
+      "start": 1331.22,
+      "end": 1333.22,
+      "text": "we want you to learn all these things"
+    },
+    {
+      "start": 1333.22,
+      "end": 1335.22,
+      "text": "come to the code"
+    },
+    {
+      "start": 1335.22,
+      "end": 1337.22,
+      "text": "come to the code"
+    },
+    {
+      "start": 1337.22,
+      "end": 1339.22,
+      "text": "we are running this in a general google collab"
+    },
+    {
+      "start": 1339.22,
+      "end": 1341.22,
+      "text": "you can also run this there"
+    },
+    {
+      "start": 1341.22,
+      "end": 1343.22,
+      "text": "to run it there you have to do uv add lanchain"
+    },
+    {
+      "start": 1343.22,
+      "end": 1345.22,
+      "text": "we are doing it in google collab, my laptop is not open"
+    },
+    {
+      "start": 1345.22,
+      "end": 1347.22,
+      "text": "so let's start"
+    },
+    {
+      "start": 1347.22,
+      "end": 1349.22,
+      "text": "first of all what you have to do is"
+    },
+    {
+      "start": 1349.22,
+      "end": 1363.92,
+      "text": "from typing import type dict and from lang graph dot graph import end or end or state"
+    },
+    {
+      "start": 1363.92,
+      "end": 1372.46,
+      "text": "graph state graph two things import let us tell you what happens first of all make your"
+    },
+    {
+      "start": 1372.46,
+      "end": 1374.46,
+      "text": "create a state here, how to create a state?"
+    },
+    {
+      "start": 1374.46,
+      "end": 1376.46,
+      "text": "class state"
+    },
+    {
+      "start": 1376.46,
+      "end": 1378.46,
+      "text": "of which type? of type dict"
+    },
+    {
+      "start": 1378.46,
+      "end": 1380.46,
+      "text": "ok, what we have to do in our"
+    },
+    {
+      "start": 1380.46,
+      "end": 1382.46,
+      "text": "state? what we have to keep? how much data do you have?"
+    },
+    {
+      "start": 1382.46,
+      "end": 1384.46,
+      "text": "you have one data, right? name it number"
+    },
+    {
+      "start": 1384.46,
+      "end": 1386.46,
+      "text": "and make it of an integer type"
+    },
+    {
+      "start": 1386.46,
+      "end": 1388.46,
+      "text": "your class is over, ok?"
+    },
+    {
+      "start": 1388.46,
+      "end": 1390.46,
+      "text": "now you come and"
+    },
+    {
+      "start": 1390.46,
+      "end": 1392.46,
+      "text": "make your notes, quickly make your notes"
+    },
+    {
+      "start": 1392.46,
+      "end": 1394.46,
+      "text": "so first of all we will make a note"
+    },
+    {
+      "start": 1394.46,
+      "end": 1396.46,
+      "text": "whose name we will name double"
+    },
+    {
+      "start": 1396.46,
+      "end": 1398.46,
+      "text": "what will double take? state"
+    },
+    {
+      "start": 1398.46,
+      "end": 1400.46,
+      "text": "and what will double return?"
+    },
+    {
+      "start": 1400.46,
+      "end": 1404.46,
+      "text": "Dictionary, let's make it like this, ok, ok, it should work,"
+    },
+    {
+      "start": 1404.46,
+      "end": 1407.46,
+      "text": "Dictionary, double's work, oh, what happened to it,"
+    },
+    {
+      "start": 1407.46,
+      "end": 1415.22,
+      "text": "what happened to it, ok, what is the work of double, first of all you have to read the number of the board,"
+    },
+    {
+      "start": 1415.22,
+      "end": 1419.22,
+      "text": "how will it read, with the number of the state, it will read like this, its autocomplete is spoiled,"
+    },
+    {
+      "start": 1419.22,
+      "end": 1424.22,
+      "text": "ok, no problem, it will take out the new number, how will it take out the new number,"
+    },
+    {
+      "start": 1424.22,
+      "end": 1427.16,
+      "text": "Code num into 2."
+    },
+    {
+      "start": 1427.16,
+      "end": 1429.02,
+      "text": "After that we print it."
+    },
+    {
+      "start": 1429.02,
+      "end": 1429.92,
+      "text": "What do we print?"
+    },
+    {
+      "start": 1429.92,
+      "end": 1431.76,
+      "text": "In double."
+    },
+    {
+      "start": 1431.76,
+      "end": 1434.22,
+      "text": "We print it in double."
+    },
+    {
+      "start": 1434.22,
+      "end": 1435.56,
+      "text": "And what is it doing?"
+    },
+    {
+      "start": 1435.56,
+      "end": 1437.96,
+      "text": "Ctrl C, Ctrl V."
+    },
+    {
+      "start": 1437.96,
+      "end": 1443.4,
+      "text": "That's all."
+    },
+    {
+      "start": 1443.4,
+      "end": 1446.04,
+      "text": "My keyboard."
+    },
+    {
+      "start": 1446.04,
+      "end": 1447.64,
+      "text": "Yes, okay."
+    },
+    {
+      "start": 1447.64,
+      "end": 1449.64,
+      "text": "We print it in double."
+    },
+    {
+      "start": 1449.64,
+      "end": 1451.6,
+      "text": "Okay, we print it in double."
+    },
+    {
+      "start": 1451.6,
+      "end": 1454.2,
+      "text": "And we print this number as well."
+    },
+    {
+      "start": 1454.2,
+      "end": 1456.82,
+      "text": "we will print this number by doing new number"
+    },
+    {
+      "start": 1456.82,
+      "end": 1460.32,
+      "text": "after that what you have to do is"
+    },
+    {
+      "start": 1460.32,
+      "end": 1464.52,
+      "text": "whatever you want to update, you can return more than one thing but"
+    },
+    {
+      "start": 1464.52,
+      "end": 1466.0,
+      "text": "one thing you have to keep in mind"
+    },
+    {
+      "start": 1466.0,
+      "end": 1471.04,
+      "text": "whatever you are returning here, you can't return it on one key value"
+    },
+    {
+      "start": 1471.04,
+      "end": 1475.32,
+      "text": "as long as you have, suppose you have 4 things on your board"
+    },
+    {
+      "start": 1475.32,
+      "end": 1478.2,
+      "text": "name, age, address and phone number"
+    },
+    {
+      "start": 1478.2,
+      "end": 1481.56,
+      "text": "you have a node which is modifying name and phone number"
+    },
+    {
+      "start": 1481.56,
+      "end": 1485.04,
+      "text": "so you can return name to new name and phone number to new phone number"
+    },
+    {
+      "start": 1485.04,
+      "end": 1487.88,
+      "text": "but you can't return things that are not in the state"
+    },
+    {
+      "start": 1487.88,
+      "end": 1490.12,
+      "text": "now suppose there are 4 things written in your state"
+    },
+    {
+      "start": 1490.12,
+      "end": 1493.72,
+      "text": "that man's name, his age, his phone number, his address"
+    },
+    {
+      "start": 1493.72,
+      "end": 1495.72,
+      "text": "what are you returning in a note?"
+    },
+    {
+      "start": 1495.72,
+      "end": 1498.04,
+      "text": "his wife's name, where is his wife's name in the state?"
+    },
+    {
+      "start": 1498.04,
+      "end": 1499.8,
+      "text": "you have to return whatever is in the state"
+    },
+    {
+      "start": 1499.8,
+      "end": 1502.24,
+      "text": "if you want to change something then write it in the state"
+    },
+    {
+      "start": 1502.24,
+      "end": 1504.68,
+      "text": "then it will be returned, it shouldn't be like this, okay?"
+    },
+    {
+      "start": 1504.68,
+      "end": 1505.68,
+      "text": "let's go"
+    },
+    {
+      "start": 1505.68,
+      "end": 1507.28,
+      "text": "your def has become double"
+    },
+    {
+      "start": 1507.28,
+      "end": 1510.8,
+      "text": "according to this, we also make the def finish"
+    },
+    {
+      "start": 1510.8,
+      "end": 1514.8,
+      "text": "Def up, make it finish and keep the name of finish as finish"
+    },
+    {
+      "start": 1514.8,
+      "end": 1519.8,
+      "text": "Okay, okay, okay, it will read the boardnum and it doesn't need to read all this"
+    },
+    {
+      "start": 1519.8,
+      "end": 1524.8,
+      "text": "So it will just print int finish and it will print the boardnum"
+    },
+    {
+      "start": 1524.8,
+      "end": 1530.8,
+      "text": "What will it do? It will print the boardnum and what happens to it?"
+    },
+    {
+      "start": 1530.8,
+      "end": 1569.56,
+      "text": "See, the mood is bad, yes, okay, he has gone mad, he doesn't understand what he wants, what he thinks, keyboard, okay, let's write it like this, if the control is not working, then what will we do, okay, board num and number also board num, okay, we will change the keyboard, okay, this is its work, it has no other work to do, okay, it is finished, okay, now write your third function, what was the third function?"
+    },
+    {
+      "start": 1570.08,
+      "end": 1574.16,
+      "text": "Decision, Decision, Def Decision, okay, what will Def Decision do?"
+    },
+    {
+      "start": 1574.36,
+      "end": 1577.78,
+      "text": "It will also take the state, it will also take the state, let's see where it is going."
+    },
+    {
+      "start": 1578.92,
+      "end": 1579.92,
+      "text": "It is not working, man."
+    },
+    {
+      "start": 1581.02,
+      "end": 1582.9,
+      "text": "Is it not working here or is it not working like this?"
+    },
+    {
+      "start": 1583.96,
+      "end": 1586.2,
+      "text": "It is working everywhere, it is not working here."
+    },
+    {
+      "start": 1591.19,
+      "end": 1593.37,
+      "text": "Okay, the problem is happening here."
+    },
+    {
+      "start": 1595.33,
+      "end": 1596.13,
+      "text": "Now it is okay."
+    },
+    {
+      "start": 1599.08,
+      "end": 1602.44,
+      "text": "Okay, now what can we do? It is not working, there is no control in this, man."
+    },
+    {
+      "start": 1602.44,
+      "end": 1605.44,
+      "text": "it will take decision and return string"
+    },
+    {
+      "start": 1605.44,
+      "end": 1608.44,
+      "text": "and the work of decision is"
+    },
+    {
+      "start": 1608.44,
+      "end": 1611.44,
+      "text": "if the number of state"
+    },
+    {
+      "start": 1611.44,
+      "end": 1614.44,
+      "text": "if the number of state"
+    },
+    {
+      "start": 1614.44,
+      "end": 1617.44,
+      "text": "is less than 100"
+    },
+    {
+      "start": 1617.44,
+      "end": 1620.44,
+      "text": "let's not do this in python"
+    },
+    {
+      "start": 1620.44,
+      "end": 1623.44,
+      "text": "if the number of state is less than 100"
+    },
+    {
+      "start": 1623.44,
+      "end": 1626.44,
+      "text": "then it will return double"
+    },
+    {
+      "start": 1626.44,
+      "end": 1629.44,
+      "text": "else it will return finish"
+    },
+    {
+      "start": 1629.44,
+      "end": 1632.44,
+      "text": "don't use this software google art"
+    },
+    {
+      "start": 1632.44,
+      "end": 1635.44,
+      "text": "it is not auto completing"
+    },
+    {
+      "start": 1635.44,
+      "end": 1638.44,
+      "text": "don't use this"
+    },
+    {
+      "start": 1638.44,
+      "end": 1641.44,
+      "text": "done"
+    },
+    {
+      "start": 1641.44,
+      "end": 1644.44,
+      "text": "written all three things"
+    },
+    {
+      "start": 1644.44,
+      "end": 1647.44,
+      "text": "ok"
+    },
+    {
+      "start": 1647.44,
+      "end": 1650.44,
+      "text": "now"
+    },
+    {
+      "start": 1650.44,
+      "end": 1653.44,
+      "text": "how to add this in your graph"
+    },
+    {
+      "start": 1653.44,
+      "end": 1656.44,
+      "text": "now you have to make your graph slowly"
+    },
+    {
+      "start": 1656.44,
+      "end": 1659.44,
+      "text": "you initialize your graph"
+    },
+    {
+      "start": 1659.44,
+      "end": 1661.44,
+      "text": "we give its name builder"
+    },
+    {
+      "start": 1661.44,
+      "end": 1664.44,
+      "text": "this is syntax you have to remember it slowly"
+    },
+    {
+      "start": 1664.44,
+      "end": 1667.44,
+      "text": "builder is equal to state graph"
+    },
+    {
+      "start": 1667.44,
+      "end": 1669.44,
+      "text": "and your state"
+    },
+    {
+      "start": 1669.44,
+      "end": 1672.44,
+      "text": "this initializes your graph"
+    },
+    {
+      "start": 1672.44,
+      "end": 1675.44,
+      "text": "keep G capital in state graph"
+    },
+    {
+      "start": 1675.44,
+      "end": 1677.44,
+      "text": "initializes"
+    },
+    {
+      "start": 1677.44,
+      "end": 1680.44,
+      "text": "now you have to add both your nodes in the graph"
+    },
+    {
+      "start": 1680.44,
+      "end": 1682.44,
+      "text": "how do we do it"
+    },
+    {
+      "start": 1682.44,
+      "end": 1685.44,
+      "text": "builder dot add node"
+    },
+    {
+      "start": 1685.44,
+      "end": 1687.44,
+      "text": "now in this you have to give two things"
+    },
+    {
+      "start": 1687.44,
+      "end": 1689.44,
+      "text": "name of node"
+    },
+    {
+      "start": 1689.44,
+      "end": 1691.44,
+      "text": "you can give anything in this"
+    },
+    {
+      "start": 1691.44,
+      "end": 1693.44,
+      "text": "its not necessary to give double"
+    },
+    {
+      "start": 1693.44,
+      "end": 1695.44,
+      "text": "next is"
+    },
+    {
+      "start": 1695.44,
+      "end": 1697.44,
+      "text": "name of exact python function"
+    },
+    {
+      "start": 1697.44,
+      "end": 1699.44,
+      "text": "so what is the name of our python function"
+    },
+    {
+      "start": 1699.44,
+      "end": 1701.44,
+      "text": "double"
+    },
+    {
+      "start": 1701.44,
+      "end": 1703.44,
+      "text": "and name of node is also double"
+    },
+    {
+      "start": 1703.44,
+      "end": 1705.44,
+      "text": "generally people do this"
+    },
+    {
+      "start": 1705.44,
+      "end": 1707.44,
+      "text": "because there will be confusion"
+    },
+    {
+      "start": 1707.44,
+      "end": 1709.44,
+      "text": "you can name node something else"
+    },
+    {
+      "start": 1709.44,
+      "end": 1711.44,
+      "text": "if you name node triple"
+    },
+    {
+      "start": 1711.44,
+      "end": 1713.44,
+      "text": "and your python function is double"
+    },
+    {
+      "start": 1713.44,
+      "end": 1715.44,
+      "text": "this will be builder"
+    },
+    {
+      "start": 1715.44,
+      "end": 1717.44,
+      "text": "similarly add finish"
+    },
+    {
+      "start": 1717.44,
+      "end": 1719.44,
+      "text": "builder dot"
+    },
+    {
+      "start": 1719.44,
+      "end": 1721.44,
+      "text": "add node"
+    },
+    {
+      "start": 1721.44,
+      "end": 1723.44,
+      "text": "name it finish"
+    },
+    {
+      "start": 1723.44,
+      "end": 1725.44,
+      "text": "you can name it anything"
+    },
+    {
+      "start": 1725.44,
+      "end": 1727.44,
+      "text": "and which is python function"
+    },
+    {
+      "start": 1727.44,
+      "end": 1729.44,
+      "text": "both nodes are added"
+    },
+    {
+      "start": 1729.44,
+      "end": 1731.44,
+      "text": "in your graph"
+    },
+    {
+      "start": 1731.44,
+      "end": 1733.44,
+      "text": "now what do you do"
+    },
+    {
+      "start": 1733.44,
+      "end": 1735.44,
+      "text": "now what do you do"
+    },
+    {
+      "start": 1735.44,
+      "end": 1737.44,
+      "text": "builder now what do you do"
+    },
+    {
+      "start": 1737.44,
+      "end": 1739.44,
+      "text": "entry point means"
+    },
+    {
+      "start": 1739.44,
+      "end": 1741.44,
+      "text": "which node should start the program"
+    },
+    {
+      "start": 1741.44,
+      "end": 1746.44,
+      "text": "Now when you used to ask the question of graph, it used to have source node, source node."
+    },
+    {
+      "start": 1746.44,
+      "end": 1750.44,
+      "text": "From where to start? From zero. So now from whom do you want to start?"
+    },
+    {
+      "start": 1750.44,
+      "end": 1753.44,
+      "text": "We want to start from double. From whom should we start? Double."
+    },
+    {
+      "start": 1753.44,
+      "end": 1758.44,
+      "text": "Which means my graph should run on double. So what do we do?"
+    },
+    {
+      "start": 1758.44,
+      "end": 1766.44,
+      "text": "Builder.setEntryPoint. SetEntryPoint. From which node?"
+    },
+    {
+      "start": 1766.44,
+      "end": 1770.44,
+      "text": "in this you have to remember the name of node"
+    },
+    {
+      "start": 1770.44,
+      "end": 1772.44,
+      "text": "not the name of python function but the name of node"
+    },
+    {
+      "start": 1772.44,
+      "end": 1775.44,
+      "text": "because our node name is double so you write double here"
+    },
+    {
+      "start": 1775.44,
+      "end": 1779.44,
+      "text": "but that is why we are saying that always try to keep both same"
+    },
+    {
+      "start": 1779.44,
+      "end": 1782.44,
+      "text": "now you write here prapyush and here double"
+    },
+    {
+      "start": 1782.44,
+      "end": 1784.44,
+      "text": "then it will be wrong, so here the name of node"
+    },
+    {
+      "start": 1784.44,
+      "end": 1787.44,
+      "text": "langraph is recognizing your nodes by the name of node"
+    },
+    {
+      "start": 1787.44,
+      "end": 1789.44,
+      "text": "write set entry point"
+    },
+    {
+      "start": 1789.44,
+      "end": 1791.44,
+      "text": "now now now"
+    },
+    {
+      "start": 1791.44,
+      "end": 1793.44,
+      "text": "what we said conditional edge"
+    },
+    {
+      "start": 1793.44,
+      "end": 1795.44,
+      "text": "now your program will go first on double"
+    },
+    {
+      "start": 1795.44,
+      "end": 1797.44,
+      "text": "you have two options on double"
+    },
+    {
+      "start": 1797.44,
+      "end": 1799.44,
+      "text": "if that number is less than 100"
+    },
+    {
+      "start": 1799.44,
+      "end": 1801.44,
+      "text": "then double should call itself"
+    },
+    {
+      "start": 1801.44,
+      "end": 1803.44,
+      "text": "this means that double should call itself again"
+    },
+    {
+      "start": 1803.44,
+      "end": 1805.44,
+      "text": "if that number is more than 100"
+    },
+    {
+      "start": 1805.44,
+      "end": 1807.44,
+      "text": "then double should call finish"
+    },
+    {
+      "start": 1807.44,
+      "end": 1809.44,
+      "text": "so you have to add it"
+    },
+    {
+      "start": 1809.44,
+      "end": 1811.44,
+      "text": "we add it like this"
+    },
+    {
+      "start": 1811.44,
+      "end": 1813.44,
+      "text": "builder.add"
+    },
+    {
+      "start": 1813.44,
+      "end": 1815.44,
+      "text": "conditional edge"
+    },
+    {
+      "start": 1815.44,
+      "end": 1817.44,
+      "text": "this is conditional edge"
+    },
+    {
+      "start": 1817.44,
+      "end": 1819.44,
+      "text": "means according to condition"
+    },
+    {
+      "start": 1819.44,
+      "end": 1821.44,
+      "text": "edge will go"
+    },
+    {
+      "start": 1821.44,
+      "end": 1823.44,
+      "text": "now how do we write this"
+    },
+    {
+      "start": 1823.44,
+      "end": 1827.44,
+      "text": "First of all, from which node are you starting the edge?"
+    },
+    {
+      "start": 1827.44,
+      "end": 1831.44,
+      "text": "From double. We have to find the edge from double."
+    },
+    {
+      "start": 1831.44,
+      "end": 1835.44,
+      "text": "Who is on decision making?"
+    },
+    {
+      "start": 1835.44,
+      "end": 1839.44,
+      "text": "The function of our decision is decision."
+    },
+    {
+      "start": 1839.44,
+      "end": 1843.44,
+      "text": "How much does your decision function give?"
+    },
+    {
+      "start": 1843.44,
+      "end": 1847.44,
+      "text": "Either it returns double or it returns finish."
+    },
+    {
+      "start": 1847.44,
+      "end": 1851.44,
+      "text": "Now what you have to write is, if your answer is double,"
+    },
+    {
+      "start": 1851.44,
+      "end": 1854.44,
+      "text": "so where do you want to add edge?"
+    },
+    {
+      "start": 1854.44,
+      "end": 1857.44,
+      "text": "if your answer is double then where should the edge go?"
+    },
+    {
+      "start": 1857.44,
+      "end": 1860.44,
+      "text": "back to the double node"
+    },
+    {
+      "start": 1860.44,
+      "end": 1863.44,
+      "text": "so write double here"
+    },
+    {
+      "start": 1863.44,
+      "end": 1866.44,
+      "text": "now if your condition is finish"
+    },
+    {
+      "start": 1866.44,
+      "end": 1869.44,
+      "text": "then where should it go?"
+    },
+    {
+      "start": 1869.44,
+      "end": 1872.44,
+      "text": "it should go to finish, write finish in inverted comma"
+    },
+    {
+      "start": 1872.44,
+      "end": 1875.44,
+      "text": "see this is finished"
+    },
+    {
+      "start": 1875.44,
+      "end": 1878.44,
+      "text": "now what does it mean? let me explain"
+    },
+    {
+      "start": 1878.44,
+      "end": 1880.44,
+      "text": "What does this mean?"
+    },
+    {
+      "start": 1880.44,
+      "end": 1882.44,
+      "text": "Add conditional edge, what does this mean?"
+    },
+    {
+      "start": 1882.44,
+      "end": 1885.44,
+      "text": "First of all, this is from which node are we taking edge?"
+    },
+    {
+      "start": 1885.44,
+      "end": 1887.44,
+      "text": "We are taking edge from double."
+    },
+    {
+      "start": 1887.44,
+      "end": 1889.44,
+      "text": "Where is decision making happening?"
+    },
+    {
+      "start": 1889.44,
+      "end": 1890.44,
+      "text": "It is happening here."
+    },
+    {
+      "start": 1890.44,
+      "end": 1892.44,
+      "text": "How many types of answers can be obtained from this function?"
+    },
+    {
+      "start": 1892.44,
+      "end": 1894.44,
+      "text": "There are two types of answers."
+    },
+    {
+      "start": 1894.44,
+      "end": 1896.44,
+      "text": "If the answer of this function is double,"
+    },
+    {
+      "start": 1896.44,
+      "end": 1898.44,
+      "text": "then where should your node go?"
+    },
+    {
+      "start": 1898.44,
+      "end": 1900.44,
+      "text": "It should come back to the double node."
+    },
+    {
+      "start": 1900.44,
+      "end": 1902.44,
+      "text": "If the answer of this function is finish,"
+    },
+    {
+      "start": 1902.44,
+      "end": 1904.44,
+      "text": "then where should your node go?"
+    },
+    {
+      "start": 1904.44,
+      "end": 1906.44,
+      "text": "It should come back to the finish node."
+    },
+    {
+      "start": 1906.44,
+      "end": 1911.44,
+      "text": "Once you come to the finish node, your program should be finished."
+    },
+    {
+      "start": 1911.44,
+      "end": 1916.44,
+      "text": "So here you will add one more edge which is not conditional but a simple edge."
+    },
+    {
+      "start": 1916.44,
+      "end": 1921.44,
+      "text": "If you come to the finish once, then where do you have to go?"
+    },
+    {
+      "start": 1921.44,
+      "end": 1926.44,
+      "text": "End. End means your graph is finished. End means your chart is completely finished."
+    },
+    {
+      "start": 1926.44,
+      "end": 1931.44,
+      "text": "Did you understand this much? Now what you have to do is make a graph."
+    },
+    {
+      "start": 1931.44,
+      "end": 1935.44,
+      "text": "you have to make a graph by compiling builder."
+    },
+    {
+      "start": 1935.44,
+      "end": 1936.44,
+      "text": "by compiling builder."
+    },
+    {
+      "start": 1936.44,
+      "end": 1937.44,
+      "text": "you have made your graph."
+    },
+    {
+      "start": 1937.44,
+      "end": 1939.44,
+      "text": "see your graph has been made."
+    },
+    {
+      "start": 1939.44,
+      "end": 1940.44,
+      "text": "ok"
+    },
+    {
+      "start": 1940.44,
+      "end": 1942.44,
+      "text": "now how will we run it?"
+    },
+    {
+      "start": 1942.44,
+      "end": 1943.44,
+      "text": "how will we run it?"
+    },
+    {
+      "start": 1943.44,
+      "end": 1944.44,
+      "text": "so we will run it like this"
+    },
+    {
+      "start": 1944.44,
+      "end": 1948.44,
+      "text": "if name equal equal to main"
+    },
+    {
+      "start": 1948.44,
+      "end": 1950.44,
+      "text": "this is run like python"
+    },
+    {
+      "start": 1950.44,
+      "end": 1951.44,
+      "text": "by the way you run it"
+    },
+    {
+      "start": 1951.44,
+      "end": 1954.44,
+      "text": "what is its syntax?"
+    },
+    {
+      "start": 1954.44,
+      "end": 1956.44,
+      "text": "is main also here?"
+    },
+    {
+      "start": 1956.44,
+      "end": 1957.44,
+      "text": "ok"
+    },
+    {
+      "start": 1957.44,
+      "end": 1959.44,
+      "text": "name is equal to main"
+    },
+    {
+      "start": 1959.44,
+      "end": 1960.44,
+      "text": "now how will we do this?"
+    },
+    {
+      "start": 1960.44,
+      "end": 1962.44,
+      "text": "we will run it"
+    },
+    {
+      "start": 1962.44,
+      "end": 1964.44,
+      "text": "result is equal to graph.invoke"
+    },
+    {
+      "start": 1964.44,
+      "end": 1966.44,
+      "text": "graph.invoke"
+    },
+    {
+      "start": 1966.44,
+      "end": 1968.44,
+      "text": "now you have to give the values of your state"
+    },
+    {
+      "start": 1968.44,
+      "end": 1970.44,
+      "text": "what is there in your state"
+    },
+    {
+      "start": 1970.44,
+      "end": 1972.44,
+      "text": "its initial value what do you want"
+    },
+    {
+      "start": 1972.44,
+      "end": 1974.44,
+      "text": "so we want that my"
+    },
+    {
+      "start": 1974.44,
+      "end": 1976.44,
+      "text": "initial value should be"
+    },
+    {
+      "start": 1976.44,
+      "end": 1978.44,
+      "text": "5"
+    },
+    {
+      "start": 1978.44,
+      "end": 1980.44,
+      "text": "and close it"
+    },
+    {
+      "start": 1980.44,
+      "end": 1982.44,
+      "text": "it is finished"
+    },
+    {
+      "start": 1982.44,
+      "end": 1984.44,
+      "text": "after this you don't have to do anything"
+    },
+    {
+      "start": 1984.44,
+      "end": 1986.44,
+      "text": "so see this now we will run it"
+    },
+    {
+      "start": 1986.44,
+      "end": 1988.44,
+      "text": "let's see if there is any syntax error"
+    },
+    {
+      "start": 1988.44,
+      "end": 1996.1,
+      "text": "I don't know what is the problem in running this much"
+    },
+    {
+      "start": 1996.1,
+      "end": 2000.1,
+      "text": "It is working, let me explain you once again"
+    },
+    {
+      "start": 2000.1,
+      "end": 2002.1,
+      "text": "Let's see if there is any mistake"
+    },
+    {
+      "start": 2002.1,
+      "end": 2004.1,
+      "text": "I hope you are not seeing any mistake"
+    },
+    {
+      "start": 2004.1,
+      "end": 2008.02,
+      "text": "It is working"
+    },
+    {
+      "start": 2008.02,
+      "end": 2012.02,
+      "text": "Let me revise you once again"
+    },
+    {
+      "start": 2012.02,
+      "end": 2014.02,
+      "text": "First of all, we have made a state"
+    },
+    {
+      "start": 2014.02,
+      "end": 2016.02,
+      "text": "Make as many data points as you want"
+    },
+    {
+      "start": 2016.02,
+      "end": 2018.02,
+      "text": "After that, make your notes"
+    },
+    {
+      "start": 2018.02,
+      "end": 2021.02,
+      "text": "It is important to return the dictionary of key value pair"
+    },
+    {
+      "start": 2021.02,
+      "end": 2029.02,
+      "text": "You can write as many helper functions as you want but this decision is not a node."
+    },
+    {
+      "start": 2029.02,
+      "end": 2033.02,
+      "text": "After that you have to create your builder."
+    },
+    {
+      "start": 2033.02,
+      "end": 2041.36,
+      "text": "After that you have to add your nodes."
+    },
+    {
+      "start": 2041.36,
+      "end": 2045.36,
+      "text": "After that you have to decide."
+    },
+    {
+      "start": 2045.36,
+      "end": 2049.36,
+      "text": "What is it saying? From typing import type-dedict should not be there."
+    },
+    {
+      "start": 2049.36,
+      "end": 2053.36,
+      "text": "Type-dedict, type-dedict, why should it not be there?"
+    },
+    {
+      "start": 2053.36,
+      "end": 2057.36,
+      "text": "Type-dedict, okay, is type-dedict?"
+    },
+    {
+      "start": 2057.36,
+      "end": 2059.36,
+      "text": "Type-dedict, okay."
+    },
+    {
+      "start": 2059.36,
+      "end": 2061.36,
+      "text": "Let's do it here too."
+    },
+    {
+      "start": 2061.36,
+      "end": 2066.53,
+      "text": "Type-dedict, okay."
+    },
+    {
+      "start": 2066.53,
+      "end": 2067.53,
+      "text": "Okay, everything is working again."
+    },
+    {
+      "start": 2067.53,
+      "end": 2069.53,
+      "text": "So, what you have to do is, first of all, add your nodes."
+    },
+    {
+      "start": 2069.53,
+      "end": 2071.53,
+      "text": "So, all your nodes will come in a circle."
+    },
+    {
+      "start": 2071.53,
+      "end": 2073.53,
+      "text": "There is no connection between them yet."
+    },
+    {
+      "start": 2073.53,
+      "end": 2075.53,
+      "text": "After that, you choose your starting node."
+    },
+    {
+      "start": 2075.53,
+      "end": 2077.53,
+      "text": "That we have to start our execution from this node."
+    },
+    {
+      "start": 2077.53,
+      "end": 2081.53,
+      "text": "after that if you want you can add conditional edge"
+    },
+    {
+      "start": 2081.53,
+      "end": 2083.53,
+      "text": "that you are on double, there are two paths from double"
+    },
+    {
+      "start": 2083.53,
+      "end": 2085.53,
+      "text": "either you come back to double"
+    },
+    {
+      "start": 2085.53,
+      "end": 2087.53,
+      "text": "means you keep doing it"
+    },
+    {
+      "start": 2087.53,
+      "end": 2089.53,
+      "text": "or you go to finish from double"
+    },
+    {
+      "start": 2089.53,
+      "end": 2091.53,
+      "text": "who will take this decision?"
+    },
+    {
+      "start": 2091.53,
+      "end": 2093.53,
+      "text": "this decision function can take anything"
+    },
+    {
+      "start": 2093.53,
+      "end": 2095.53,
+      "text": "it is not necessary that decision function returns string"
+    },
+    {
+      "start": 2095.53,
+      "end": 2097.53,
+      "text": "yes or no can return anything"
+    },
+    {
+      "start": 2097.53,
+      "end": 2099.53,
+      "text": "integer can return, it is up to you"
+    },
+    {
+      "start": 2099.53,
+      "end": 2101.53,
+      "text": "how you want to make it"
+    },
+    {
+      "start": 2101.53,
+      "end": 2103.53,
+      "text": "after that whoever takes this decision"
+    },
+    {
+      "start": 2103.53,
+      "end": 2105.53,
+      "text": "if he takes the decision of double"
+    },
+    {
+      "start": 2105.53,
+      "end": 2109.37,
+      "text": "you have to go to the double node. If it takes the finish fashion, you have to go to the finish node."
+    },
+    {
+      "start": 2109.37,
+      "end": 2113.29,
+      "text": "After that, connect the last node to the end."
+    },
+    {
+      "start": 2113.29,
+      "end": 2116.53,
+      "text": "So as soon as you reach the finish node, your program will be over."
+    },
+    {
+      "start": 2116.53,
+      "end": 2123.53,
+      "text": "Oh man, sad conditional edge, conditional."
+    },
+    {
+      "start": 2123.53,
+      "end": 2127.53,
+      "text": "What is the spelling of conditional? This is what it is. Conditional."
+    },
+    {
+      "start": 2127.53,
+      "end": 2130.53,
+      "text": "What is the spelling of conditional?"
+    },
+    {
+      "start": 2130.53,
+      "end": 2137.53,
+      "text": "This is the spelling of conditional."
+    },
+    {
+      "start": 2137.53,
+      "end": 2144.72,
+      "text": "We have also written this."
+    },
+    {
+      "start": 2144.72,
+      "end": 2146.72,
+      "text": "Don't use Google collab."
+    },
+    {
+      "start": 2146.72,
+      "end": 2150.72,
+      "text": "If someone is watching this, we will criticize it."
+    },
+    {
+      "start": 2150.72,
+      "end": 2152.72,
+      "text": "You are making a useless software."
+    },
+    {
+      "start": 2152.72,
+      "end": 2154.72,
+      "text": "Everything is empty."
+    },
+    {
+      "start": 2154.72,
+      "end": 2159.72,
+      "text": "Conditional."
+    },
+    {
+      "start": 2159.72,
+      "end": 2167.45,
+      "text": "copy paste is happening and it is working"
+    },
+    {
+      "start": 2167.45,
+      "end": 2171.08,
+      "text": "now let's see it should work"
+    },
+    {
+      "start": 2171.08,
+      "end": 2176.06,
+      "text": "ok"
+    },
+    {
+      "start": 2176.06,
+      "end": 2178.06,
+      "text": "till then let's explain more"
+    },
+    {
+      "start": 2178.06,
+      "end": 2180.06,
+      "text": "once it is done then you compile your graph"
+    },
+    {
+      "start": 2180.06,
+      "end": 2182.06,
+      "text": "and you go and invoke your graph"
+    },
+    {
+      "start": 2182.06,
+      "end": 2185.06,
+      "text": "invoke means the initial value of the things on the state"
+    },
+    {
+      "start": 2185.06,
+      "end": 2187.06,
+      "text": "something should happen on the whiteboard"
+    },
+    {
+      "start": 2187.06,
+      "end": 2189.06,
+      "text": "we will give some value of number then only it will work"
+    },
+    {
+      "start": 2189.06,
+      "end": 2191.06,
+      "text": "you go and write that"
+    },
+    {
+      "start": 2191.06,
+      "end": 2193.06,
+      "text": "now it is working, it should work"
+    },
+    {
+      "start": 2193.06,
+      "end": 2199.06,
+      "text": "We should go there and see the output."
+    },
+    {
+      "start": 2199.06,
+      "end": 2203.06,
+      "text": "builder.add conditional edge"
+    },
+    {
+      "start": 2203.06,
+      "end": 2207.06,
+      "text": "Okay, it's edges."
+    },
+    {
+      "start": 2207.06,
+      "end": 2212.59,
+      "text": "Stop it."
+    },
+    {
+      "start": 2212.59,
+      "end": 2226.06,
+      "text": "It's not stopping."
+    },
+    {
+      "start": 2226.06,
+      "end": 2230.06,
+      "text": "Okay, now it's conditional edges."
+    },
+    {
+      "start": 2230.06,
+      "end": 2235.36,
+      "text": "take care of syntax"
+    },
+    {
+      "start": 2235.36,
+      "end": 2237.36,
+      "text": "and now"
+    },
+    {
+      "start": 2237.36,
+      "end": 2239.36,
+      "text": "add conditional edges"
+    },
+    {
+      "start": 2239.36,
+      "end": 2245.62,
+      "text": "I have spoiled the mood"
+    },
+    {
+      "start": 2245.62,
+      "end": 2255.46,
+      "text": "what is he doing"
+    },
+    {
+      "start": 2255.46,
+      "end": 2259.12,
+      "text": "I don't know"
+    },
+    {
+      "start": 2259.12,
+      "end": 2265.63,
+      "text": "what time does it take to run so much"
+    },
+    {
+      "start": 2265.63,
+      "end": 2274.38,
+      "text": "has he gone mad"
+    },
+    {
+      "start": 2274.38,
+      "end": 2276.38,
+      "text": "he is stuck"
+    },
+    {
+      "start": 2276.38,
+      "end": 2285.58,
+      "text": "he is stuck"
+    },
+    {
+      "start": 2285.58,
+      "end": 2287.58,
+      "text": "you guys run it"
+    },
+    {
+      "start": 2287.58,
+      "end": 2289.58,
+      "text": "I don't know what he is doing"
+    },
+    {
+      "start": 2289.58,
+      "end": 2305.82,
+      "text": "after today we will not use it"
+    },
+    {
+      "start": 2305.82,
+      "end": 2307.82,
+      "text": "and you can see"
+    },
+    {
+      "start": 2307.82,
+      "end": 2313.98,
+      "text": "what is the syntax of install"
+    },
+    {
+      "start": 2313.98,
+      "end": 2318.32,
+      "text": "hum hum hum"
+    },
+    {
+      "start": 2318.32,
+      "end": 2324.48,
+      "text": "this video is too long"
+    },
+    {
+      "start": 2324.48,
+      "end": 2326.48,
+      "text": "no problem, it will be with you too"
+    },
+    {
+      "start": 2326.48,
+      "end": 2328.48,
+      "text": "that's why we show all this"
+    },
+    {
+      "start": 2328.48,
+      "end": 2330.48,
+      "text": "you should see all this"
+    },
+    {
+      "start": 2330.48,
+      "end": 2332.48,
+      "text": "it will be with you too"
+    },
+    {
+      "start": 2332.48,
+      "end": 2334.48,
+      "text": "we don't make that perfect video"
+    },
+    {
+      "start": 2334.48,
+      "end": 2336.48,
+      "text": "we don't know that much editing"
+    },
+    {
+      "start": 2336.48,
+      "end": 2339.89,
+      "text": "let it be"
+    },
+    {
+      "start": 2339.89,
+      "end": 2341.89,
+      "text": "let's see if it works or not"
+    },
+    {
+      "start": 2341.89,
+      "end": 2353.94,
+      "text": "wow, it has used 2 GB"
+    },
+    {
+      "start": 2353.94,
+      "end": 2355.94,
+      "text": "ok, I think"
+    },
+    {
+      "start": 2355.94,
+      "end": 2357.94,
+      "text": "it is difficult to run the lan chain"
+    },
+    {
+      "start": 2357.94,
+      "end": 2359.94,
+      "text": "ok ok ok"
+    },
+    {
+      "start": 2359.94,
+      "end": 2361.94,
+      "text": "close it"
+    },
+    {
+      "start": 2361.94,
+      "end": 2363.94,
+      "text": "now we will run it"
+    },
+    {
+      "start": 2363.94,
+      "end": 2368.56,
+      "text": "ok ok ok"
+    },
+    {
+      "start": 2368.56,
+      "end": 2373.44,
+      "text": "is it working"
+    },
+    {
+      "start": 2373.44,
+      "end": 2375.44,
+      "text": "oh man"
+    },
+    {
+      "start": 2375.44,
+      "end": 2381.54,
+      "text": "is it working or not"
+    },
+    {
+      "start": 2381.54,
+      "end": 2383.54,
+      "text": "oh man"
+    },
+    {
+      "start": 2383.54,
+      "end": 2385.54,
+      "text": "that"
+    },
+    {
+      "start": 2385.54,
+      "end": 2387.54,
+      "text": "did not happen"
+    },
+    {
+      "start": 2387.54,
+      "end": 2389.54,
+      "text": "after conditional edge"
+    },
+    {
+      "start": 2389.54,
+      "end": 2393.62,
+      "text": "after conditional edge"
+    },
+    {
+      "start": 2393.62,
+      "end": 2395.62,
+      "text": "we could copy only that much"
+    },
+    {
+      "start": 2395.62,
+      "end": 2397.62,
+      "text": "ok ok ok"
+    },
+    {
+      "start": 2397.62,
+      "end": 2399.62,
+      "text": "let's copy paste from there and paste it here"
+    },
+    {
+      "start": 2399.62,
+      "end": 2401.62,
+      "text": "and"
+    },
+    {
+      "start": 2401.62,
+      "end": 2403.62,
+      "text": "let's run it"
+    },
+    {
+      "start": 2403.62,
+      "end": 2405.62,
+      "text": "ok now it will work"
+    },
+    {
+      "start": 2405.62,
+      "end": 2407.62,
+      "text": "is it working"
+    },
+    {
+      "start": 2407.62,
+      "end": 2409.62,
+      "text": "ok ok"
+    },
+    {
+      "start": 2409.62,
+      "end": 2411.62,
+      "text": "how to print 6 on double"
+    },
+    {
+      "start": 2411.62,
+      "end": 2415.28,
+      "text": "ok"
+    },
+    {
+      "start": 2415.28,
+      "end": 2417.28,
+      "text": "now we have started from 3"
+    },
+    {
+      "start": 2417.28,
+      "end": 2419.28,
+      "text": "now let's start from 5"
+    },
+    {
+      "start": 2419.28,
+      "end": 2421.28,
+      "text": "5"
+    },
+    {
+      "start": 2421.28,
+      "end": 2423.28,
+      "text": "what does it mean"
+    },
+    {
+      "start": 2423.28,
+      "end": 2425.28,
+      "text": "first double it"
+    },
+    {
+      "start": 2425.28,
+      "end": 2427.28,
+      "text": "then it prints"
+    },
+    {
+      "start": 2427.28,
+      "end": 2433.28,
+      "text": "10, 20, 40, 80, 160, as soon as 160 happened, where did the next line go?"
+    },
+    {
+      "start": 2433.28,
+      "end": 2437.28,
+      "text": "In the finish, the finish came out by printing it, this is a line graph."
+    },
+    {
+      "start": 2437.28,
+      "end": 2440.28,
+      "text": "So it was a very simple thing, but it took a little time."
+    },
+    {
+      "start": 2440.28,
+      "end": 2445.28,
+      "text": "Try to run it on your local laptop, don't run it here, you will also have this problem."
+    },
+    {
+      "start": 2445.28,
+      "end": 2447.28,
+      "text": "So I understood this, now try it in your own way."
+    },
+    {
+      "start": 2447.28,
+      "end": 2450.28,
+      "text": "There are different different approaches in this, there is no work of AI in this."
+    },
+    {
+      "start": 2450.28,
+      "end": 2453.28,
+      "text": "Whatever program you do, you can do it with a line graph."
+    },
+    {
+      "start": 2453.28,
+      "end": 2455.28,
+      "text": "Where is the AI used in this? It is not used anywhere."
+    },
+    {
+      "start": 2455.28,
+      "end": 2462.28,
+      "text": "Try simple programs, think what happens, make different types of notes, try to update different things, see what is happening"
+    },
+    {
+      "start": 2463.28,
+      "end": 2470.28,
+      "text": "Is it getting updated from your notes or not, is it reading other notes or not, how is helper function behaving, what should be the starting point"
+    },
+    {
+      "start": 2471.28,
+      "end": 2477.28,
+      "text": "Add edge, add normal edge, conditional means do as much experiment as possible, sit your hand on it"
+    },
+    {
+      "start": 2478.28,
+      "end": 2481.28,
+      "text": "So let's meet in the next video, thank you so much for coming, let's go"
+    }
+  ],
+  "complete": true
+}

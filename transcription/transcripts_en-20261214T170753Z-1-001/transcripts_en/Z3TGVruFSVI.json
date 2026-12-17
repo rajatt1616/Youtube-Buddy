@@ -1,0 +1,1565 @@
+{
+  "lecture": 29,
+  "video_id": "Z3TGVruFSVI",
+  "title": "Week 4 Mini Project langgraph | Design Your Restaurant AI Agent",
+  "playlist_id": "PLW4OpyGE0RdY",
+  "model": "large-v3",
+  "source_language": "hi",
+  "language": "en",
+  "task": "translate",
+  "sample_only": false,
+  "duration": 1141.4,
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.4,
+      "text": "Hello friends, welcome to the next video."
+    },
+    {
+      "start": 2.4,
+      "end": 7.4,
+      "text": "In today's video, we will explain the idea and requirements of week 4 mini project."
+    },
+    {
+      "start": 7.4,
+      "end": 9.4,
+      "text": "You will have to make this project by yourself."
+    },
+    {
+      "start": 9.4,
+      "end": 11.4,
+      "text": "We will make it in the next lecture."
+    },
+    {
+      "start": 11.4,
+      "end": 16.4,
+      "text": "This mini project is an AI agent of a restaurant using a lang graph."
+    },
+    {
+      "start": 16.4,
+      "end": 22.4,
+      "text": "You have to make an AI agent for a restaurant using a lang graph."
+    },
+    {
+      "start": 22.4,
+      "end": 27.4,
+      "text": "It will have some functions and it will perform them from start to end."
+    },
+    {
+      "start": 27.4,
+      "end": 34.08,
+      "text": "Before explaining the project, let me explain one thing that we were getting a lot of comments, it is very important to talk about."
+    },
+    {
+      "start": 34.08,
+      "end": 42.64,
+      "text": "The comment was that people were worried that the code is written by AI, so our job will not be taken."
+    },
+    {
+      "start": 42.64,
+      "end": 52.86,
+      "text": "But today we are watching a video somewhere, it was explained very well that when there was no AI, 5 years ago there was no AI, people used to write the code themselves."
+    },
+    {
+      "start": 52.86,
+      "end": 59.86,
+      "text": "At that time also, writing code was never the core part of the job."
+    },
+    {
+      "start": 59.86,
+      "end": 62.86,
+      "text": "Which job? Software engineering job."
+    },
+    {
+      "start": 62.86,
+      "end": 67.86,
+      "text": "The core part, the most important part of the software engineering job was never writing code."
+    },
+    {
+      "start": 67.86,
+      "end": 69.86,
+      "text": "Why is it said like this?"
+    },
+    {
+      "start": 69.86,
+      "end": 71.86,
+      "text": "Because suppose the job that was required 5 years ago,"
+    },
+    {
+      "start": 71.86,
+      "end": 74.86,
+      "text": "So suppose a software engineer 1,"
+    },
+    {
+      "start": 74.86,
+      "end": 76.86,
+      "text": "Which you call SDE1,"
+    },
+    {
+      "start": 76.86,
+      "end": 78.86,
+      "text": "Whose job is fresher,"
+    },
+    {
+      "start": 78.86,
+      "end": 80.86,
+      "text": "His job was to write code."
+    },
+    {
+      "start": 80.86,
+      "end": 84.18,
+      "text": "its main job is to write the code for the whole day"
+    },
+    {
+      "start": 84.18,
+      "end": 88.78,
+      "text": "either you have to solve the bug, or you have to write the code, or you have to make the features"
+    },
+    {
+      "start": 88.78,
+      "end": 90.36,
+      "text": "you have to do all sorts of things but"
+    },
+    {
+      "start": 90.36,
+      "end": 93.62,
+      "text": "your main job was to write the code"
+    },
+    {
+      "start": 93.62,
+      "end": 98.36,
+      "text": "how much was the salary of this SD1 in the company, let's say 10 lakh per annum"
+    },
+    {
+      "start": 98.36,
+      "end": 99.86,
+      "text": "in the same company"
+    },
+    {
+      "start": 99.86,
+      "end": 105.74,
+      "text": "a senior engineer, who is called a principal engineer"
+    },
+    {
+      "start": 105.74,
+      "end": 108.74,
+      "text": "this man's work was not to write the code"
+    },
+    {
+      "start": 108.74,
+      "end": 118.74,
+      "text": "If you have worked in any company, then you will know that the senior developers in any company are called principal engineers or staff engineers."
+    },
+    {
+      "start": 118.74,
+      "end": 123.74,
+      "text": "Their job was never to write code. These people never wrote code."
+    },
+    {
+      "start": 123.74,
+      "end": 126.74,
+      "text": "And their salary was 50 LPA."
+    },
+    {
+      "start": 126.74,
+      "end": 128.74,
+      "text": "How much was their salary? 50 LPA."
+    },
+    {
+      "start": 128.74,
+      "end": 135.74,
+      "text": "So if writing code was the job, if software engineer means writing code, then SD1 gets 50 LPA."
+    },
+    {
+      "start": 135.74,
+      "end": 139.74,
+      "text": "And this person who is not writing the code, he gets tenant pay."
+    },
+    {
+      "start": 139.74,
+      "end": 140.74,
+      "text": "But it didn't happen like that."
+    },
+    {
+      "start": 140.74,
+      "end": 141.74,
+      "text": "It didn't happen like that."
+    },
+    {
+      "start": 141.74,
+      "end": 149.74,
+      "text": "In any company, as your promotion was going on, the amount of code you used to write was decreasing."
+    },
+    {
+      "start": 149.74,
+      "end": 153.74,
+      "text": "If writing code is the main goal of the job, then this doesn't happen."
+    },
+    {
+      "start": 153.74,
+      "end": 154.74,
+      "text": "This is the opposite thing."
+    },
+    {
+      "start": 154.74,
+      "end": 157.74,
+      "text": "If writing code is the main job, then as your promotion was going on,"
+    },
+    {
+      "start": 157.74,
+      "end": 160.74,
+      "text": "you were expected to write more code."
+    },
+    {
+      "start": 160.74,
+      "end": 163.74,
+      "text": "If you were writing 100 lines of code in SD1,"
+    },
+    {
+      "start": 163.74,
+      "end": 165.74,
+      "text": "then the principal engineer would have written a code of 1 lakh lines"
+    },
+    {
+      "start": 165.74,
+      "end": 167.74,
+      "text": "this is the expectation"
+    },
+    {
+      "start": 167.74,
+      "end": 169.74,
+      "text": "but this was not the case"
+    },
+    {
+      "start": 169.74,
+      "end": 171.74,
+      "text": "this was because writing code"
+    },
+    {
+      "start": 171.74,
+      "end": 173.74,
+      "text": "was never the main goal of software engineering"
+    },
+    {
+      "start": 173.74,
+      "end": 175.74,
+      "text": "writing code"
+    },
+    {
+      "start": 175.74,
+      "end": 177.74,
+      "text": "was a work"
+    },
+    {
+      "start": 177.74,
+      "end": 179.74,
+      "text": "writing code was a work"
+    },
+    {
+      "start": 179.74,
+      "end": 181.74,
+      "text": "the slowest part of software development"
+    },
+    {
+      "start": 181.74,
+      "end": 183.74,
+      "text": "the slowest part of development"
+    },
+    {
+      "start": 183.74,
+      "end": 185.74,
+      "text": "the slowest part of development"
+    },
+    {
+      "start": 185.74,
+      "end": 187.74,
+      "text": "was code writing"
+    },
+    {
+      "start": 187.74,
+      "end": 189.74,
+      "text": "that was code writing"
+    },
+    {
+      "start": 189.74,
+      "end": 191.74,
+      "text": "slowest part"
+    },
+    {
+      "start": 191.74,
+      "end": 200.74,
+      "text": "It takes one week to discuss a feature, it takes one week to gather a requirement, it takes two weeks to design it."
+    },
+    {
+      "start": 200.74,
+      "end": 205.74,
+      "text": "After this, it took six months to actually code it."
+    },
+    {
+      "start": 205.74,
+      "end": 213.74,
+      "text": "Because you had to remember the syntax, you had to see the stack overflow, you had to see how to write the function, you had to see a lot of things."
+    },
+    {
+      "start": 213.74,
+      "end": 220.74,
+      "text": "So these six months were the slowest part and the most boring part of the job."
+    },
+    {
+      "start": 220.74,
+      "end": 228.74,
+      "text": "And in this 6 months work, it took the least amount of time and effort."
+    },
+    {
+      "start": 228.74,
+      "end": 236.74,
+      "text": "That's why code writing was given to the person who had the least experience and mind in the team."
+    },
+    {
+      "start": 236.74,
+      "end": 241.74,
+      "text": "A fresher. A fresher was told to write this code in 6 months."
+    },
+    {
+      "start": 241.74,
+      "end": 260.74,
+      "text": "The actual thinking work in which the actual brain is involved in understanding the requirement, in designing it, in making its decision, in its architecture, in its high-level and low-level designing."
+    },
+    {
+      "start": 260.74,
+      "end": 267.74,
+      "text": "Who was given all these tasks? The team's most senior people who had the most brains."
+    },
+    {
+      "start": 267.74,
+      "end": 269.74,
+      "text": "so understand this thing"
+    },
+    {
+      "start": 269.74,
+      "end": 271.74,
+      "text": "you think that code is written by AI"
+    },
+    {
+      "start": 271.74,
+      "end": 273.74,
+      "text": "nothing happens with that"
+    },
+    {
+      "start": 273.74,
+      "end": 275.74,
+      "text": "writing code is the last work"
+    },
+    {
+      "start": 275.74,
+      "end": 277.74,
+      "text": "writing code is the last work"
+    },
+    {
+      "start": 277.74,
+      "end": 279.74,
+      "text": "when everything is decided"
+    },
+    {
+      "start": 279.74,
+      "end": 281.74,
+      "text": "think about it"
+    },
+    {
+      "start": 281.74,
+      "end": 283.74,
+      "text": "what is the meaning of writing code"
+    },
+    {
+      "start": 283.74,
+      "end": 285.74,
+      "text": "whatever you think as a human"
+    },
+    {
+      "start": 285.74,
+      "end": 287.74,
+      "text": "whatever you think"
+    },
+    {
+      "start": 287.74,
+      "end": 289.74,
+      "text": "you have to tell the computer"
+    },
+    {
+      "start": 289.74,
+      "end": 291.74,
+      "text": "what you think and what you want to make"
+    },
+    {
+      "start": 291.74,
+      "end": 293.74,
+      "text": "the step of telling"
+    },
+    {
+      "start": 293.74,
+      "end": 295.74,
+      "text": "this is called writing code"
+    },
+    {
+      "start": 295.74,
+      "end": 299.74,
+      "text": "You think we will do this and that in Hindi."
+    },
+    {
+      "start": 299.74,
+      "end": 301.74,
+      "text": "Now Hindi is not understood by the computer."
+    },
+    {
+      "start": 301.74,
+      "end": 303.74,
+      "text": "The computer understands a coding language."
+    },
+    {
+      "start": 303.74,
+      "end": 305.74,
+      "text": "You have to write that in the code."
+    },
+    {
+      "start": 305.74,
+      "end": 307.74,
+      "text": "That whatever we think, let the computer do it."
+    },
+    {
+      "start": 307.74,
+      "end": 309.74,
+      "text": "This is called coding."
+    },
+    {
+      "start": 309.74,
+      "end": 311.74,
+      "text": "This is getting automated slowly."
+    },
+    {
+      "start": 311.74,
+      "end": 313.74,
+      "text": "This step is getting automated."
+    },
+    {
+      "start": 313.74,
+      "end": 318.74,
+      "text": "This work of thinking is not getting automated."
+    },
+    {
+      "start": 318.74,
+      "end": 320.74,
+      "text": "People still need it."
+    },
+    {
+      "start": 320.74,
+      "end": 323.74,
+      "text": "You put your main focus on this step."
+    },
+    {
+      "start": 323.74,
+      "end": 327.24,
+      "text": "Don't take this step that how quickly we can write code."
+    },
+    {
+      "start": 327.24,
+      "end": 330.94,
+      "text": "You can't write fast code with chat, gpt or claude."
+    },
+    {
+      "start": 330.94,
+      "end": 332.64,
+      "text": "You know how fast typing is."
+    },
+    {
+      "start": 332.64,
+      "end": 335.84,
+      "text": "You can't write fast code with chat, gpt or claude."
+    },
+    {
+      "start": 335.84,
+      "end": 337.84,
+      "text": "This is a limitation of us."
+    },
+    {
+      "start": 337.84,
+      "end": 341.84,
+      "text": "But your focus should be on this work."
+    },
+    {
+      "start": 341.84,
+      "end": 344.84,
+      "text": "The work to be thought, how it will be made."
+    },
+    {
+      "start": 344.84,
+      "end": 346.34,
+      "text": "What will be made by using?"
+    },
+    {
+      "start": 346.34,
+      "end": 347.74,
+      "text": "What should be used?"
+    },
+    {
+      "start": 347.74,
+      "end": 350.74,
+      "text": "Why should we use heap in some DSA problem?"
+    },
+    {
+      "start": 350.74,
+      "end": 353.54,
+      "text": "Why not use simple binary search?"
+    },
+    {
+      "start": 353.54,
+      "end": 357.54,
+      "text": "Why should we use array in any problem? Why should we use linked list?"
+    },
+    {
+      "start": 357.54,
+      "end": 361.54,
+      "text": "When you are making a very big system, then which database should we use?"
+    },
+    {
+      "start": 361.54,
+      "end": 364.54,
+      "text": "Why should we use? Should we use database or not?"
+    },
+    {
+      "start": 364.54,
+      "end": 367.54,
+      "text": "For all these things, job opening will open."
+    },
+    {
+      "start": 367.54,
+      "end": 372.54,
+      "text": "The work of writing code will end slowly slowly slowly."
+    },
+    {
+      "start": 372.54,
+      "end": 375.54,
+      "text": "In today's date, if you think that we will just write code,"
+    },
+    {
+      "start": 375.54,
+      "end": 378.54,
+      "text": "someone will tell us what to do and we can write its code."
+    },
+    {
+      "start": 378.54,
+      "end": 380.54,
+      "text": "This will not benefit."
+    },
+    {
+      "start": 380.54,
+      "end": 384.54,
+      "text": "and this is what we have been saying in this course from the beginning"
+    },
+    {
+      "start": 384.54,
+      "end": 387.54,
+      "text": "that never load on syntax"
+    },
+    {
+      "start": 387.54,
+      "end": 390.54,
+      "text": "that we have read the lang graph"
+    },
+    {
+      "start": 390.54,
+      "end": 395.54,
+      "text": "and we forgot the syntax of how to add nodes in the lang graph"
+    },
+    {
+      "start": 395.54,
+      "end": 397.54,
+      "text": "no problem, no one remembers the syntax"
+    },
+    {
+      "start": 397.54,
+      "end": 399.54,
+      "text": "we had to add edge in the lang graph"
+    },
+    {
+      "start": 399.54,
+      "end": 401.54,
+      "text": "and we forgot the function to add edge"
+    },
+    {
+      "start": 401.54,
+      "end": 403.54,
+      "text": "we made a mistake, no problem"
+    },
+    {
+      "start": 403.54,
+      "end": 405.54,
+      "text": "we had to add tools"
+    },
+    {
+      "start": 405.54,
+      "end": 409.54,
+      "text": "but we are not able to write JSON"
+    },
+    {
+      "start": 409.54,
+      "end": 417.04,
+      "text": "There is no problem. We had to call LLM, but we forgot the client.chat.completion of LLM, we made a spelling mistake."
+    },
+    {
+      "start": 417.04,
+      "end": 421.54,
+      "text": "There is no problem. Understand things, how things work."
+    },
+    {
+      "start": 421.54,
+      "end": 429.54,
+      "text": "If you understand all these things, just that you make Claude understand that we have to do so much, that's more than enough."
+    },
+    {
+      "start": 429.54,
+      "end": 435.54,
+      "text": "That's the interview. In the interview, no one will tell you to write and show the syntax, see how much syntax they know."
+    },
+    {
+      "start": 435.54,
+      "end": 437.54,
+      "text": "no one will ask that"
+    },
+    {
+      "start": 437.54,
+      "end": 439.54,
+      "text": "so that's why focus more on this"
+    },
+    {
+      "start": 439.54,
+      "end": 441.54,
+      "text": "it will benefit you more"
+    },
+    {
+      "start": 441.54,
+      "end": 443.54,
+      "text": "I am saying this for your own good"
+    },
+    {
+      "start": 443.54,
+      "end": 445.54,
+      "text": "you can do it yourself if you want"
+    },
+    {
+      "start": 445.54,
+      "end": 447.54,
+      "text": "keep remembering the syntax"
+    },
+    {
+      "start": 447.54,
+      "end": 449.54,
+      "text": "it will not help you"
+    },
+    {
+      "start": 449.54,
+      "end": 451.54,
+      "text": "honestly I am saying"
+    },
+    {
+      "start": 451.54,
+      "end": 453.54,
+      "text": "it will not help you"
+    },
+    {
+      "start": 453.54,
+      "end": 455.54,
+      "text": "so let's move on to the question"
+    },
+    {
+      "start": 455.54,
+      "end": 457.54,
+      "text": "so the question is"
+    },
+    {
+      "start": 457.54,
+      "end": 459.54,
+      "text": "you have to make a restaurant management system"
+    },
+    {
+      "start": 459.54,
+      "end": 461.54,
+      "text": "what do you have to make"
+    },
+    {
+      "start": 461.54,
+      "end": 463.54,
+      "text": "restaurant AI agent management system"
+    },
+    {
+      "start": 463.54,
+      "end": 470.54,
+      "text": "Now what will be in this? What does AI agent mean? LLM plus tools."
+    },
+    {
+      "start": 470.54,
+      "end": 474.54,
+      "text": "Assume that you have three types of functions in this project."
+    },
+    {
+      "start": 474.54,
+      "end": 479.54,
+      "text": "The first function that you have is take order."
+    },
+    {
+      "start": 479.54,
+      "end": 482.54,
+      "text": "What will happen? How will its design be?"
+    },
+    {
+      "start": 482.54,
+      "end": 488.54,
+      "text": "One person will tell LLM about himself that what do we want, what do we want to eat."
+    },
+    {
+      "start": 488.54,
+      "end": 493.54,
+      "text": "Let's say someone is telling LLM that we want to eat chicken masala."
+    },
+    {
+      "start": 493.54,
+      "end": 496.54,
+      "text": "So the first stage is that what query will the human LLM send?"
+    },
+    {
+      "start": 496.54,
+      "end": 500.54,
+      "text": "That we want a plate of chicken masala. This is your query."
+    },
+    {
+      "start": 500.54,
+      "end": 504.54,
+      "text": "First thing, you don't have to handle any other query other than eating."
+    },
+    {
+      "start": 504.54,
+      "end": 509.54,
+      "text": "For example, when you make this project, if someone asks LLM"
+    },
+    {
+      "start": 509.54,
+      "end": 511.54,
+      "text": "that tell me what is the secret of India?"
+    },
+    {
+      "start": 511.54,
+      "end": 514.54,
+      "text": "You don't have to handle this type of query."
+    },
+    {
+      "start": 514.54,
+      "end": 516.54,
+      "text": "What is the response you have to give in this case?"
+    },
+    {
+      "start": 516.54,
+      "end": 518.54,
+      "text": "Cannot be handled or anything, you don't have to handle it."
+    },
+    {
+      "start": 518.54,
+      "end": 520.54,
+      "text": "You don't have to tell them what is the secret of India."
+    },
+    {
+      "start": 520.54,
+      "end": 522.54,
+      "text": "You are understanding this, right?"
+    },
+    {
+      "start": 522.54,
+      "end": 524.54,
+      "text": "If you talk to AI bot of Zomato"
+    },
+    {
+      "start": 524.54,
+      "end": 526.54,
+      "text": "and you are telling the AI bot of Zomato"
+    },
+    {
+      "start": 526.54,
+      "end": 528.54,
+      "text": "to write the program of 2SUM"
+    },
+    {
+      "start": 528.54,
+      "end": 530.54,
+      "text": "he will not write it."
+    },
+    {
+      "start": 530.54,
+      "end": 532.54,
+      "text": "Because it is not his work."
+    },
+    {
+      "start": 532.54,
+      "end": 534.54,
+      "text": "It is not made for that work."
+    },
+    {
+      "start": 534.54,
+      "end": 536.54,
+      "text": "It is not a general purpose AI."
+    },
+    {
+      "start": 536.54,
+      "end": 538.54,
+      "text": "Your LLM is not a general purpose LLM"
+    },
+    {
+      "start": 538.54,
+      "end": 540.54,
+      "text": "that anyone is using it for anything."
+    },
+    {
+      "start": 540.54,
+      "end": 542.54,
+      "text": "He is sending you that"
+    },
+    {
+      "start": 542.54,
+      "end": 547.54,
+      "text": "You have made a restaurant system and you are sending your food and asking them to generate a photo of 1980."
+    },
+    {
+      "start": 547.54,
+      "end": 554.54,
+      "text": "You don't have to do all this. So the first step is that you just have to take the order that we want to eat this."
+    },
+    {
+      "start": 554.54,
+      "end": 563.54,
+      "text": "Once the order reaches the LLM, you have to call a tool called take order."
+    },
+    {
+      "start": 563.54,
+      "end": 571.54,
+      "text": "What is the work of take order? You have a menu in this program."
+    },
+    {
+      "start": 571.54,
+      "end": 573.54,
+      "text": "What will be written in the menu?"
+    },
+    {
+      "start": 573.54,
+      "end": 579.54,
+      "text": "Its dish, its price, and available quantity."
+    },
+    {
+      "start": 579.54,
+      "end": 587.54,
+      "text": "For example, in your menu you can write that I have Paneer Butter Masala."
+    },
+    {
+      "start": 587.54,
+      "end": 590.54,
+      "text": "What is its price? Its price is Rs.300."
+    },
+    {
+      "start": 590.54,
+      "end": 594.54,
+      "text": "And how many plates are left? Let's assume I have 10 plates left."
+    },
+    {
+      "start": 594.54,
+      "end": 598.54,
+      "text": "According to that, I have a burger. How much is it?"
+    },
+    {
+      "start": 598.54,
+      "end": 604.54,
+      "text": "How many burgers are left now? Let's assume 20 burgers are left now."
+    },
+    {
+      "start": 604.54,
+      "end": 607.54,
+      "text": "So what is the work of take order?"
+    },
+    {
+      "start": 607.54,
+      "end": 615.54,
+      "text": "Whatever order your LLM gets, your LLM will pass the dish and quantity in the take order."
+    },
+    {
+      "start": 615.54,
+      "end": 619.54,
+      "text": "For example, if someone is saying that we want paneer butter masala, 20 plates."
+    },
+    {
+      "start": 619.54,
+      "end": 621.54,
+      "text": "So what will LLM pass in the take order?"
+    },
+    {
+      "start": 621.54,
+      "end": 625.54,
+      "text": "Paneer butter masala as a dish and quantity 20 plates."
+    },
+    {
+      "start": 625.54,
+      "end": 628.6,
+      "text": "your take order will look at the menu"
+    },
+    {
+      "start": 628.6,
+      "end": 633.84,
+      "text": "and if that item is not in the menu"
+    },
+    {
+      "start": 633.84,
+      "end": 637.4,
+      "text": "or if that item is there and its quantity is less"
+    },
+    {
+      "start": 637.4,
+      "end": 640.8,
+      "text": "for example, if someone is asking for 10 plates of paneer butter masala"
+    },
+    {
+      "start": 640.8,
+      "end": 644.3,
+      "text": "and in your menu you have only 5 plates available"
+    },
+    {
+      "start": 644.3,
+      "end": 648.1,
+      "text": "then take order will fail"
+    },
+    {
+      "start": 648.1,
+      "end": 650.92,
+      "text": "and you will give a response to your LLM"
+    },
+    {
+      "start": 650.92,
+      "end": 653.34,
+      "text": "that take order has failed"
+    },
+    {
+      "start": 653.34,
+      "end": 682.34,
+      "text": "Now, according to the failure of the take order, there can be two failures in the take order, either that dish is not available, someone is saying that we want an elephant sandwich, it is not available, what is the second failure, that the dish you are asking for, I don't have that much plate, LLM will have to understand this failure and LLM will have to give this response to your human, if there is an option from there that that dish is not available, then what should be the response of LLM?"
+    },
+    {
+      "start": 683.34,
+      "end": 686.34,
+      "text": "Please select another dish."
+    },
+    {
+      "start": 686.34,
+      "end": 688.64,
+      "text": "If he wants, he can print the menu."
+    },
+    {
+      "start": 688.64,
+      "end": 691.34,
+      "text": "If you want any dish from the menu, then you can select it."
+    },
+    {
+      "start": 691.34,
+      "end": 693.84,
+      "text": "If there is a problem of quantity, you are asking for 10 plates."
+    },
+    {
+      "start": 693.84,
+      "end": 695.34,
+      "text": "I have 6 plates."
+    },
+    {
+      "start": 695.34,
+      "end": 698.34,
+      "text": "Then LLM should say that I have 6 plates at this time."
+    },
+    {
+      "start": 698.34,
+      "end": 699.84,
+      "text": "Please confirm."
+    },
+    {
+      "start": 699.84,
+      "end": 703.34,
+      "text": "So either you take 6 plates and type yes."
+    },
+    {
+      "start": 703.34,
+      "end": 706.34,
+      "text": "Or you can select any other dish from the menu."
+    },
+    {
+      "start": 706.34,
+      "end": 708.84,
+      "text": "So these two types of responses should go to the human."
+    },
+    {
+      "start": 708.84,
+      "end": 710.34,
+      "text": "As soon as it goes to the human,"
+    },
+    {
+      "start": 710.34,
+      "end": 712.34,
+      "text": "the human may send something again."
+    },
+    {
+      "start": 712.34,
+      "end": 722.34,
+      "text": "Either the human will say that we don't want anything, cancel it, or give us another dish, or he will say that there is paneer butter masala, 6 plates are good for me, anything can come."
+    },
+    {
+      "start": 722.34,
+      "end": 727.34,
+      "text": "Again, where will this thing go? The new response will come. Again, where will this thing go? It will go in the take order."
+    },
+    {
+      "start": 727.34,
+      "end": 735.34,
+      "text": "Suppose someone was asking for an elephant sandwich earlier, now he said that it is not available, now he said that give us a horse sandwich, then we will have to see whether it is there or not."
+    },
+    {
+      "start": 735.34,
+      "end": 739.84,
+      "text": "How many times should this work be done? 3 times, how many times? 3 times."
+    },
+    {
+      "start": 739.84,
+      "end": 745.04,
+      "text": "If even after doing this 2 and 4 3 times, he doesn't give a good order, then this will be cancelled."
+    },
+    {
+      "start": 745.04,
+      "end": 748.04,
+      "text": "That we don't have yours, we are sorry, we cannot serve you."
+    },
+    {
+      "start": 748.04,
+      "end": 751.34,
+      "text": "Meaning, someone asked for a sandwich of elephant, 1 retry is done."
+    },
+    {
+      "start": 751.34,
+      "end": 756.84,
+      "text": "Sandwich of horse, 2 retry is done. Sandwich of buffalo, 3 retry is done."
+    },
+    {
+      "start": 756.84,
+      "end": 761.84,
+      "text": "If your 3 retry failed, if you didn't give order in 3 retry, then your order is over."
+    },
+    {
+      "start": 761.84,
+      "end": 772.84,
+      "text": "Now if you get a yes response from the take order that someone is asking for a piece of chicken burger, you also have a piece of chicken burger and you also have a quantity."
+    },
+    {
+      "start": 772.84,
+      "end": 778.84,
+      "text": "Which should be the next tool call? The next tool call should be cook."
+    },
+    {
+      "start": 778.84,
+      "end": 783.84,
+      "text": "Now you have to introduce a failure mode in cook too. What should you introduce?"
+    },
+    {
+      "start": 783.84,
+      "end": 791.84,
+      "text": "Let's say there is a problem in cooking, it can be anything like oil, spices or anything else."
+    },
+    {
+      "start": 791.84,
+      "end": 797.84,
+      "text": "If there is an unexpected problem in cooking, it can be anything."
+    },
+    {
+      "start": 797.84,
+      "end": 803.84,
+      "text": "It can be that there is a strange problem in cooking."
+    },
+    {
+      "start": 803.84,
+      "end": 808.84,
+      "text": "Or there can be a success message in cooking."
+    },
+    {
+      "start": 808.84,
+      "end": 821.84,
+      "text": "If the problem message comes to LLM in cooking, then what should happen is that it has to go back to the user and report the problem that we have taken your order, but there is some problem in it, so you can select something again."
+    },
+    {
+      "start": 821.84,
+      "end": 828.84,
+      "text": "The same work that came in the failure of the take order, then the human will send an order again, the order will go back to the take order and it will go back to the cook."
+    },
+    {
+      "start": 828.84,
+      "end": 837.84,
+      "text": "If there is a yes message from the cook that it is ready, then LLM will call another tool"
+    },
+    {
+      "start": 837.84,
+      "end": 843.84,
+      "text": "whose name will be SERVE, which means go and give this food to that person from the kitchen."
+    },
+    {
+      "start": 843.84,
+      "end": 846.84,
+      "text": "Now, there can be two options from SERVE as well."
+    },
+    {
+      "start": 846.84,
+      "end": 849.84,
+      "text": "It can come from SERVE that yes, it was successfully served."
+    },
+    {
+      "start": 849.84,
+      "end": 853.84,
+      "text": "It can also come from SERVE that no, the plate fell while going."
+    },
+    {
+      "start": 853.84,
+      "end": 857.84,
+      "text": "Now if there is an option of NO from SERVE, then again it is up to you what you want to do."
+    },
+    {
+      "start": 857.84,
+      "end": 859.84,
+      "text": "you can add cook again"
+    },
+    {
+      "start": 859.84,
+      "end": 861.84,
+      "text": "if the cooking was done"
+    },
+    {
+      "start": 861.84,
+      "end": 863.84,
+      "text": "the chicken burger was ready"
+    },
+    {
+      "start": 863.84,
+      "end": 865.84,
+      "text": "the plate fell while serving"
+    },
+    {
+      "start": 865.84,
+      "end": 867.84,
+      "text": "then you can go back to cook"
+    },
+    {
+      "start": 867.84,
+      "end": 869.84,
+      "text": "if you get the yes option from serve"
+    },
+    {
+      "start": 869.84,
+      "end": 871.84,
+      "text": "then you can finally"
+    },
+    {
+      "start": 871.84,
+      "end": 873.84,
+      "text": "generate the bill"
+    },
+    {
+      "start": 873.84,
+      "end": 875.84,
+      "text": "or you can leave the bill"
+    },
+    {
+      "start": 875.84,
+      "end": 877.84,
+      "text": "and you can end the process"
+    },
+    {
+      "start": 877.84,
+      "end": 879.84,
+      "text": "so you have to make a system like this"
+    },
+    {
+      "start": 879.84,
+      "end": 881.84,
+      "text": "with whose help?"
+    },
+    {
+      "start": 881.84,
+      "end": 883.84,
+      "text": "using lang graph"
+    },
+    {
+      "start": 883.84,
+      "end": 885.84,
+      "text": "why we are saying to use lang graph"
+    },
+    {
+      "start": 885.84,
+      "end": 887.84,
+      "text": "This is a complex system."
+    },
+    {
+      "start": 887.84,
+      "end": 889.84,
+      "text": "Why complex system?"
+    },
+    {
+      "start": 889.84,
+      "end": 891.84,
+      "text": "Let me explain."
+    },
+    {
+      "start": 891.84,
+      "end": 893.84,
+      "text": "First of all,"
+    },
+    {
+      "start": 893.84,
+      "end": 895.84,
+      "text": "there is a human."
+    },
+    {
+      "start": 895.84,
+      "end": 897.84,
+      "text": "When we run the program,"
+    },
+    {
+      "start": 897.84,
+      "end": 899.84,
+      "text": "we will see the query."
+    },
+    {
+      "start": 899.84,
+      "end": 901.84,
+      "text": "Where is the query coming from?"
+    },
+    {
+      "start": 901.84,
+      "end": 903.84,
+      "text": "It is coming from a person."
+    },
+    {
+      "start": 903.84,
+      "end": 905.84,
+      "text": "The query of the human is going to LLM."
+    },
+    {
+      "start": 905.84,
+      "end": 907.84,
+      "text": "The query of the human is going to LLM."
+    },
+    {
+      "start": 907.84,
+      "end": 909.84,
+      "text": "Wait a second."
+    },
+    {
+      "start": 909.84,
+      "end": 911.84,
+      "text": "Sorry, the phone is ringing."
+    },
+    {
+      "start": 911.84,
+      "end": 913.84,
+      "text": "The query of the human is going to LLM."
+    },
+    {
+      "start": 913.84,
+      "end": 918.84,
+      "text": "Now, what is LLM doing? What is there in the query? What should we eat or what means we need a dish?"
+    },
+    {
+      "start": 918.84,
+      "end": 924.84,
+      "text": "If this query is useless, if someone is asking to give the implementation of 2SUM, then what should be your program directly?"
+    },
+    {
+      "start": 924.84,
+      "end": 930.84,
+      "text": "End should be done. What should be done? End means if this query is a useless query, then it should be ended directly."
+    },
+    {
+      "start": 930.84,
+      "end": 937.84,
+      "text": "Is it clear? Good. The first tool that should be called should be take order. What is the first tool?"
+    },
+    {
+      "start": 937.84,
+      "end": 940.84,
+      "text": "Take order means whether this order can be confirmed or not."
+    },
+    {
+      "start": 940.84,
+      "end": 948.84,
+      "text": "If you get a good response from the take order, then it should go to the cook."
+    },
+    {
+      "start": 948.84,
+      "end": 953.84,
+      "text": "If you get a good response from the cook, then it should go to the serve."
+    },
+    {
+      "start": 953.84,
+      "end": 960.84,
+      "text": "And after the serve, if you get a good response from the serve, then your program should end."
+    },
+    {
+      "start": 960.84,
+      "end": 964.84,
+      "text": "This is a good path. This is called a happy path in software engineering."
+    },
+    {
+      "start": 964.84,
+      "end": 966.84,
+      "text": "What does happy path mean? That everything is happy."
+    },
+    {
+      "start": 966.84,
+      "end": 968.84,
+      "text": "Whatever you wanted is happening, the best case scenario."
+    },
+    {
+      "start": 968.84,
+      "end": 976.84,
+      "text": "But if the cook is giving a wrong response, sorry the serve is giving a wrong response that the plate fell,"
+    },
+    {
+      "start": 976.84,
+      "end": 980.84,
+      "text": "then if the serve is giving a no, then you have to cook again."
+    },
+    {
+      "start": 980.84,
+      "end": 986.84,
+      "text": "If the cook is giving a wrong response that this thing cannot be cooked due to any problem,"
+    },
+    {
+      "start": 986.84,
+      "end": 990.84,
+      "text": "then you have to go back to LLM which will go back to the human."
+    },
+    {
+      "start": 990.84,
+      "end": 997.84,
+      "text": "If the take order gives a wrong response, then you have to go back to LLM and go back to the human."
+    },
+    {
+      "start": 997.84,
+      "end": 1001.84,
+      "text": "so you can see that there is a lot of if-else type path in this"
+    },
+    {
+      "start": 1001.84,
+      "end": 1004.84,
+      "text": "this happened, here on yes, here on no, here on no again"
+    },
+    {
+      "start": 1004.84,
+      "end": 1007.84,
+      "text": "so what will you do without lang graph"
+    },
+    {
+      "start": 1007.84,
+      "end": 1011.84,
+      "text": "that if you write a loop or you are writing a lot of if-else"
+    },
+    {
+      "start": 1011.84,
+      "end": 1013.84,
+      "text": "or you are writing a lot of switch case"
+    },
+    {
+      "start": 1013.84,
+      "end": 1017.84,
+      "text": "then your program will be very slow"
+    },
+    {
+      "start": 1017.84,
+      "end": 1019.84,
+      "text": "and this is a very small example"
+    },
+    {
+      "start": 1019.84,
+      "end": 1021.84,
+      "text": "on which you have only three types of functions"
+    },
+    {
+      "start": 1021.84,
+      "end": 1023.84,
+      "text": "and yes and no answer is coming in all three"
+    },
+    {
+      "start": 1023.84,
+      "end": 1026.84,
+      "text": "if you have three functions in restaurant"
+    },
+    {
+      "start": 1026.84,
+      "end": 1030.84,
+      "text": "If you have 1000 functions in your restaurant, then you will keep writing FLC all your life."
+    },
+    {
+      "start": 1030.84,
+      "end": 1034.84,
+      "text": "So what you have to use in this? You have to use a land graph."
+    },
+    {
+      "start": 1034.84,
+      "end": 1040.84,
+      "text": "First of all, you have to think about what you have to write in the state of your whiteboard."
+    },
+    {
+      "start": 1040.84,
+      "end": 1046.84,
+      "text": "You can write orders in the state, you can write dishes, you can write quantity."
+    },
+    {
+      "start": 1046.84,
+      "end": 1049.84,
+      "text": "You can write whatever you want to read."
+    },
+    {
+      "start": 1049.84,
+      "end": 1052.84,
+      "text": "When you write these things, then everyone will read it."
+    },
+    {
+      "start": 1052.84,
+      "end": 1056.84,
+      "text": "They will read the take order, the cooking, and the serving."
+    },
+    {
+      "start": 1056.84,
+      "end": 1058.84,
+      "text": "So what will you write on the state?"
+    },
+    {
+      "start": 1058.84,
+      "end": 1061.84,
+      "text": "Secondly, it tells that these are all your nodes."
+    },
+    {
+      "start": 1061.84,
+      "end": 1063.84,
+      "text": "What are all these? Nodes."
+    },
+    {
+      "start": 1063.84,
+      "end": 1066.84,
+      "text": "How will you enter edges between the nodes?"
+    },
+    {
+      "start": 1066.84,
+      "end": 1068.84,
+      "text": "One edge of yes, one edge of no."
+    },
+    {
+      "start": 1068.84,
+      "end": 1069.84,
+      "text": "Where should we go on yes?"
+    },
+    {
+      "start": 1069.84,
+      "end": 1071.84,
+      "text": "On which node should we go on no?"
+    },
+    {
+      "start": 1071.84,
+      "end": 1075.84,
+      "text": "It means that whatever is made in this flow chart,"
+    },
+    {
+      "start": 1075.84,
+      "end": 1079.84,
+      "text": "Who do you want to make it with? You want to make it with a lang graph."
+    },
+    {
+      "start": 1079.84,
+      "end": 1083.84,
+      "text": "That's why, in this type of problem, a lang graph is useful."
+    },
+    {
+      "start": 1083.84,
+      "end": 1087.84,
+      "text": "In this exact type of problem, a lang graph is useful."
+    },
+    {
+      "start": 1087.84,
+      "end": 1090.84,
+      "text": "If you want to make it without a lang graph, you can make it."
+    },
+    {
+      "start": 1090.84,
+      "end": 1097.84,
+      "text": "But as it gets more complex, it will become more difficult to make it without a lang graph."
+    },
+    {
+      "start": 1097.84,
+      "end": 1100.84,
+      "text": "So, pay attention to all these things in this project."
+    },
+    {
+      "start": 1100.84,
+      "end": 1103.84,
+      "text": "Use your brain and think about all these things."
+    },
+    {
+      "start": 1103.84,
+      "end": 1108.84,
+      "text": "Once you think of the whole architecture as a prompt,"
+    },
+    {
+      "start": 1108.84,
+      "end": 1112.84,
+      "text": "you either use Codex or Gemini or whatever you use,"
+    },
+    {
+      "start": 1112.84,
+      "end": 1116.84,
+      "text": "and see what code is being written there and run it."
+    },
+    {
+      "start": 1116.84,
+      "end": 1121.84,
+      "text": "Once you run it, you can either comment or do whatever you want to show us."
+    },
+    {
+      "start": 1121.84,
+      "end": 1124.84,
+      "text": "We will see as much as possible and in the next lecture,"
+    },
+    {
+      "start": 1124.84,
+      "end": 1128.84,
+      "text": "we will show you how to solve it part by part,"
+    },
+    {
+      "start": 1128.84,
+      "end": 1134.3,
+      "text": "we will show you how to solve it chunk by chunk"
+    },
+    {
+      "start": 1134.3,
+      "end": 1136.7,
+      "text": "I hope you understood this question"
+    },
+    {
+      "start": 1136.7,
+      "end": 1137.7,
+      "text": "go and make this"
+    },
+    {
+      "start": 1137.7,
+      "end": 1140.5,
+      "text": "take some time and learn about it"
+    },
+    {
+      "start": 1140.5,
+      "end": 1141.5,
+      "text": "see you in the next video"
+    }
+  ],
+  "complete": true
+}

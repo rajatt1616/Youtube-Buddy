@@ -1,0 +1,2850 @@
+{
+  "lecture": 17,
+  "video_id": "fqf4pdGCev0",
+  "title": "Ep 13. Embeddings Without MATH | Free AI Engineer Course | 8 Weeks",
+  "playlist_id": "PLW4OpyGE0RdY",
+  "model": "large-v3",
+  "source_language": "hi",
+  "language": "en",
+  "task": "translate",
+  "sample_only": false,
+  "duration": 1580.736,
+  "segments": [
+    {
+      "start": 0.37,
+      "end": 2.37,
+      "text": "Hi guys, good evening good evening"
+    },
+    {
+      "start": 2.37,
+      "end": 4.37,
+      "text": "so today we will start the next lecture"
+    },
+    {
+      "start": 4.37,
+      "end": 6.37,
+      "text": "you must be enjoying watching the mic"
+    },
+    {
+      "start": 6.37,
+      "end": 8.37,
+      "text": "this mic is actually fake"
+    },
+    {
+      "start": 8.37,
+      "end": 10.37,
+      "text": "but it looks good"
+    },
+    {
+      "start": 10.37,
+      "end": 12.37,
+      "text": "you must be enjoying watching this"
+    },
+    {
+      "start": 12.37,
+      "end": 14.37,
+      "text": "in the last lecture"
+    },
+    {
+      "start": 14.37,
+      "end": 16.37,
+      "text": "we talked about RAC"
+    },
+    {
+      "start": 16.37,
+      "end": 18.37,
+      "text": "which you must have seen"
+    },
+    {
+      "start": 18.37,
+      "end": 20.37,
+      "text": "in that RAC we saw"
+    },
+    {
+      "start": 20.37,
+      "end": 22.37,
+      "text": "what is the full form of RAC"
+    },
+    {
+      "start": 22.37,
+      "end": 24.37,
+      "text": "retrieval augmented generation"
+    },
+    {
+      "start": 24.37,
+      "end": 26.37,
+      "text": "retrieval means"
+    },
+    {
+      "start": 26.37,
+      "end": 28.37,
+      "text": "knowledge base"
+    },
+    {
+      "start": 28.37,
+      "end": 30.37,
+      "text": "so that they can read it and give the answer"
+    },
+    {
+      "start": 30.37,
+      "end": 32.37,
+      "text": "this was the retrieval"
+    },
+    {
+      "start": 32.37,
+      "end": 34.37,
+      "text": "but the problem was that the retrieval we had written"
+    },
+    {
+      "start": 34.37,
+      "end": 36.37,
+      "text": "was a very stupid function"
+    },
+    {
+      "start": 36.37,
+      "end": 38.37,
+      "text": "because it used to search normally"
+    },
+    {
+      "start": 38.37,
+      "end": 40.37,
+      "text": "there was a lot of problem in it"
+    },
+    {
+      "start": 40.37,
+      "end": 42.37,
+      "text": "first of all there was a problem that if the spelling is wrong"
+    },
+    {
+      "start": 42.37,
+      "end": 44.37,
+      "text": "then you won't get it"
+    },
+    {
+      "start": 44.37,
+      "end": 46.37,
+      "text": "after that if you change the meaning a little"
+    },
+    {
+      "start": 46.37,
+      "end": 48.37,
+      "text": "then also you won't get it"
+    },
+    {
+      "start": 48.37,
+      "end": 50.37,
+      "text": "because search is always exact to some extent"
+    },
+    {
+      "start": 50.37,
+      "end": 52.37,
+      "text": "search means that search this thing"
+    },
+    {
+      "start": 52.37,
+      "end": 54.37,
+      "text": "search this keyword"
+    },
+    {
+      "start": 54.37,
+      "end": 56.37,
+      "text": "if you don't get that keyword"
+    },
+    {
+      "start": 56.37,
+      "end": 60.37,
+      "text": "but if it is not a keyword then your entire retrieval or rank system will fail"
+    },
+    {
+      "start": 60.37,
+      "end": 64.37,
+      "text": "so what is there to solve this? embedding"
+    },
+    {
+      "start": 64.37,
+      "end": 67.37,
+      "text": "now many of you will learn embedding and will learn all the math"
+    },
+    {
+      "start": 67.37,
+      "end": 70.37,
+      "text": "this is a vector, cosine and this and that"
+    },
+    {
+      "start": 70.37,
+      "end": 71.37,
+      "text": "you don't need to do all that"
+    },
+    {
+      "start": 71.37,
+      "end": 73.37,
+      "text": "learn it once, it will take 10 minutes"
+    },
+    {
+      "start": 73.37,
+      "end": 74.37,
+      "text": "we will not forget on which one"
+    },
+    {
+      "start": 74.37,
+      "end": 76.37,
+      "text": "embedding is such a simple thing"
+    },
+    {
+      "start": 76.37,
+      "end": 77.37,
+      "text": "now what is embedding?"
+    },
+    {
+      "start": 77.37,
+      "end": 80.37,
+      "text": "before embedding we will explain you some general things"
+    },
+    {
+      "start": 80.37,
+      "end": 82.37,
+      "text": "in the language of common speaking"
+    },
+    {
+      "start": 82.37,
+      "end": 83.37,
+      "text": "like when humans talk"
+    },
+    {
+      "start": 83.37,
+      "end": 85.37,
+      "text": "when we talk to each other"
+    },
+    {
+      "start": 85.37,
+      "end": 91.19,
+      "text": "So, exact words don't matter in that sentence."
+    },
+    {
+      "start": 91.19,
+      "end": 92.19,
+      "text": "What does it mean?"
+    },
+    {
+      "start": 92.19,
+      "end": 100.59,
+      "text": "Suppose someone comes to you and says that today there is jam on Bangalore main road."
+    },
+    {
+      "start": 100.59,
+      "end": 103.89,
+      "text": "What is jam? Jam is there."
+    },
+    {
+      "start": 103.89,
+      "end": 108.99,
+      "text": "This exact sentence was told to you by someone who comes to you and says that there is jam on Bangalore main road."
+    },
+    {
+      "start": 108.99,
+      "end": 109.99,
+      "text": "Is it good?"
+    },
+    {
+      "start": 109.99,
+      "end": 113.27,
+      "text": "After that, some other person asks you a question."
+    },
+    {
+      "start": 113.27,
+      "end": 123.71,
+      "text": "tell me one thing, how much traffic is there on Bangalore main road?"
+    },
+    {
+      "start": 123.71,
+      "end": 128.61,
+      "text": "now tell me one thing, this jam is there, remove Bangalore main road"
+    },
+    {
+      "start": 128.61,
+      "end": 132.01,
+      "text": "jam is there, these 4 words"
+    },
+    {
+      "start": 132.01,
+      "end": 135.61,
+      "text": "and how much traffic is there, these 3 words"
+    },
+    {
+      "start": 135.61,
+      "end": 141.81,
+      "text": "can you see any word in these 3 words or 4 words as common?"
+    },
+    {
+      "start": 141.81,
+      "end": 145.81,
+      "text": "this is different. jam laga hua hai, these are 4 words."
+    },
+    {
+      "start": 145.81,
+      "end": 148.81,
+      "text": "how much traffic is there? leave that,"
+    },
+    {
+      "start": 148.81,
+      "end": 150.81,
+      "text": "do you see any common keyword?"
+    },
+    {
+      "start": 150.81,
+      "end": 152.81,
+      "text": "just strictly, in terms of search,"
+    },
+    {
+      "start": 152.81,
+      "end": 153.81,
+      "text": "do you see any common keyword?"
+    },
+    {
+      "start": 153.81,
+      "end": 155.81,
+      "text": "you will say no, there is no common keyword."
+    },
+    {
+      "start": 155.81,
+      "end": 158.81,
+      "text": "but still, are you capable of answering this?"
+    },
+    {
+      "start": 158.81,
+      "end": 161.81,
+      "text": "absolutely, why? because we are humans,"
+    },
+    {
+      "start": 161.81,
+      "end": 163.81,
+      "text": "we understand the meaning."
+    },
+    {
+      "start": 163.81,
+      "end": 165.81,
+      "text": "we don't find the exact keyword,"
+    },
+    {
+      "start": 165.81,
+      "end": 166.81,
+      "text": "what is the keyword?"
+    },
+    {
+      "start": 166.81,
+      "end": 168.81,
+      "text": "if a person says jam laga hua hai,"
+    },
+    {
+      "start": 168.81,
+      "end": 170.81,
+      "text": "then why is there jam on the main road?"
+    },
+    {
+      "start": 170.81,
+      "end": 176.81,
+      "text": "so you can say that yes, someone told you that jam is there"
+    },
+    {
+      "start": 176.81,
+      "end": 180.81,
+      "text": "if someone asks you how much traffic is there, you can say that there will be a lot of traffic"
+    },
+    {
+      "start": 180.81,
+      "end": 184.81,
+      "text": "this is the human language, how will the computer understand this"
+    },
+    {
+      "start": 184.81,
+      "end": 188.81,
+      "text": "how did you match the keywords, how did you match the keywords"
+    },
+    {
+      "start": 188.81,
+      "end": 192.81,
+      "text": "that jam is asking for traffic, someone didn't tell them traffic"
+    },
+    {
+      "start": 192.81,
+      "end": 196.81,
+      "text": "so we didn't do that, we understood the meaning, meaning is same"
+    },
+    {
+      "start": 196.81,
+      "end": 201.81,
+      "text": "For example, if a person from Delhi says that he is going to the toilet."
+    },
+    {
+      "start": 201.81,
+      "end": 205.81,
+      "text": "In Bihar, it is said that he is going to the Maidan because he used to go outside."
+    },
+    {
+      "start": 205.81,
+      "end": 209.81,
+      "text": "In Bihar, it is said that he is coming from the Maidan."
+    },
+    {
+      "start": 209.81,
+      "end": 211.81,
+      "text": "It means that he is coming from the toilet."
+    },
+    {
+      "start": 211.81,
+      "end": 213.81,
+      "text": "But toilet and Maidan are not the same word."
+    },
+    {
+      "start": 213.81,
+      "end": 215.81,
+      "text": "Even then, a person gets to know. How does he get to know?"
+    },
+    {
+      "start": 215.81,
+      "end": 219.81,
+      "text": "By listening, he gets to know that both the things have the same meaning."
+    },
+    {
+      "start": 219.81,
+      "end": 223.81,
+      "text": "How will this computer understand that the meaning is the same?"
+    },
+    {
+      "start": 223.81,
+      "end": 225.81,
+      "text": "computer can search"
+    },
+    {
+      "start": 225.81,
+      "end": 227.81,
+      "text": "computer will tell you that this is a 1000 page pdf"
+    },
+    {
+      "start": 227.81,
+      "end": 229.81,
+      "text": "in this"
+    },
+    {
+      "start": 229.81,
+      "end": 231.81,
+      "text": "search a cat keyword"
+    },
+    {
+      "start": 231.81,
+      "end": 233.81,
+      "text": "then it will search and tell you"
+    },
+    {
+      "start": 233.81,
+      "end": 235.81,
+      "text": "but now it will ask you to tell the word"
+    },
+    {
+      "start": 235.81,
+      "end": 237.81,
+      "text": "which is similar to cat"
+    },
+    {
+      "start": 237.81,
+      "end": 239.81,
+      "text": "it will not be able to tell"
+    },
+    {
+      "start": 239.81,
+      "end": 241.81,
+      "text": "let's say animal is written in pdf"
+    },
+    {
+      "start": 241.81,
+      "end": 243.81,
+      "text": "now animal and cat"
+    },
+    {
+      "start": 243.81,
+      "end": 245.81,
+      "text": "are similar words"
+    },
+    {
+      "start": 245.81,
+      "end": 247.81,
+      "text": "computer does not know"
+    },
+    {
+      "start": 247.81,
+      "end": 249.81,
+      "text": "it does not know english"
+    },
+    {
+      "start": 249.81,
+      "end": 251.81,
+      "text": "it can search"
+    },
+    {
+      "start": 251.81,
+      "end": 256.81,
+      "text": "it can use math and search whether these two words are same or not"
+    },
+    {
+      "start": 256.81,
+      "end": 259.81,
+      "text": "the context of both the words and the meaning of both the words"
+    },
+    {
+      "start": 259.81,
+      "end": 261.81,
+      "text": "this computer does not know"
+    },
+    {
+      "start": 261.81,
+      "end": 263.81,
+      "text": "and this was the biggest problem in the last lecture"
+    },
+    {
+      "start": 263.81,
+      "end": 264.81,
+      "text": "where we wrote retrieval"
+    },
+    {
+      "start": 264.81,
+      "end": 266.81,
+      "text": "this was the problem that we did not get the keyword"
+    },
+    {
+      "start": 266.81,
+      "end": 267.81,
+      "text": "the game is over"
+    },
+    {
+      "start": 267.81,
+      "end": 268.81,
+      "text": "the spelling of the keyword is wrong"
+    },
+    {
+      "start": 268.81,
+      "end": 269.81,
+      "text": "the game is over"
+    },
+    {
+      "start": 269.81,
+      "end": 271.81,
+      "text": "because of this embedding came"
+    },
+    {
+      "start": 271.81,
+      "end": 273.81,
+      "text": "now some people think that do one thing"
+    },
+    {
+      "start": 273.81,
+      "end": 276.81,
+      "text": "computer does not understand words"
+    },
+    {
+      "start": 276.81,
+      "end": 278.81,
+      "text": "we are hoping that you know this"
+    },
+    {
+      "start": 278.81,
+      "end": 284.81,
+      "text": "Let me tell you that a computer does not understand words, it understands numbers."
+    },
+    {
+      "start": 284.81,
+      "end": 287.81,
+      "text": "It understands binary in numbers as well, but leave that aside for some time."
+    },
+    {
+      "start": 287.81,
+      "end": 289.81,
+      "text": "A computer understands numbers majorly."
+    },
+    {
+      "start": 289.81,
+      "end": 290.81,
+      "text": "1, 2, 3, 4, 10."
+    },
+    {
+      "start": 290.81,
+      "end": 293.81,
+      "text": "If you ask it to match, it will do it right away."
+    },
+    {
+      "start": 293.81,
+      "end": 296.81,
+      "text": "It does not understand the meaning of words as well."
+    },
+    {
+      "start": 296.81,
+      "end": 298.81,
+      "text": "What is the meaning of the word cat?"
+    },
+    {
+      "start": 298.81,
+      "end": 299.81,
+      "text": "What is the meaning of traffic?"
+    },
+    {
+      "start": 299.81,
+      "end": 301.81,
+      "text": "It will not understand until you tell it."
+    },
+    {
+      "start": 301.81,
+      "end": 302.81,
+      "text": "It understands numbers."
+    },
+    {
+      "start": 302.81,
+      "end": 304.81,
+      "text": "Some man said do one thing."
+    },
+    {
+      "start": 304.81,
+      "end": 305.81,
+      "text": "Do one thing."
+    },
+    {
+      "start": 305.81,
+      "end": 306.81,
+      "text": "What to do?"
+    },
+    {
+      "start": 306.81,
+      "end": 310.81,
+      "text": "Suppose we have a knowledge base. Suppose there is something written in your knowledge base."
+    },
+    {
+      "start": 310.81,
+      "end": 315.81,
+      "text": "Suppose there is an apple written in your knowledge base. What is written? Apple. One word is apple."
+    },
+    {
+      "start": 315.81,
+      "end": 320.81,
+      "text": "And the second word written in your knowledge base is cake. What is written in the second word? Cake."
+    },
+    {
+      "start": 320.81,
+      "end": 325.81,
+      "text": "Now the computer does not know the meaning of apple and cake. The computer understands the number."
+    },
+    {
+      "start": 325.81,
+      "end": 331.81,
+      "text": "So a man thought to do one thing. Convert apple and cake into vector."
+    },
+    {
+      "start": 331.81,
+      "end": 343.81,
+      "text": "So he asked us to convert the apple and cake into vectors, the length of the vector is 2 and the length of the vector is 2."
+    },
+    {
+      "start": 343.81,
+      "end": 346.81,
+      "text": "So he asked us to make an array."
+    },
+    {
+      "start": 346.81,
+      "end": 350.81,
+      "text": "After that people asked us what we will fill in the array."
+    },
+    {
+      "start": 350.81,
+      "end": 358.81,
+      "text": "So we told them that we will fill a score in every box."
+    },
+    {
+      "start": 358.81,
+      "end": 370.65,
+      "text": "So he said that in the first box of the array, we have to give a score of how sweet this item is from 0 to 10."
+    },
+    {
+      "start": 370.65,
+      "end": 372.15,
+      "text": "Someone said that okay, we will give it."
+    },
+    {
+      "start": 372.15,
+      "end": 374.57,
+      "text": "Someone said that how sweet is apple from 0 to 10."
+    },
+    {
+      "start": 374.57,
+      "end": 377.15,
+      "text": "Someone said that apple is 8 by 10 sweet."
+    },
+    {
+      "start": 377.15,
+      "end": 378.81,
+      "text": "So he said that okay, write 8 in this."
+    },
+    {
+      "start": 378.81,
+      "end": 379.61,
+      "text": "He wrote 8."
+    },
+    {
+      "start": 379.61,
+      "end": 384.47,
+      "text": "Someone asked how sweet is cake, he said that cake is completely sweet, write 10 in cake."
+    },
+    {
+      "start": 384.47,
+      "end": 385.81,
+      "text": "Very good, good, okay."
+    },
+    {
+      "start": 385.81,
+      "end": 389.81,
+      "text": "now what did he write in the second index?"
+    },
+    {
+      "start": 389.81,
+      "end": 393.81,
+      "text": "that how crunchy is this item"
+    },
+    {
+      "start": 393.81,
+      "end": 395.81,
+      "text": "crunchy means crunchy"
+    },
+    {
+      "start": 395.81,
+      "end": 397.81,
+      "text": "when you cut it, you get that sound"
+    },
+    {
+      "start": 397.81,
+      "end": 399.81,
+      "text": "when you cut an apple, you get that sound"
+    },
+    {
+      "start": 399.81,
+      "end": 401.81,
+      "text": "he wrote in 0 to 10"
+    },
+    {
+      "start": 401.81,
+      "end": 403.81,
+      "text": "how crunchy is this item"
+    },
+    {
+      "start": 403.81,
+      "end": 405.81,
+      "text": "he said apple is not too crunchy"
+    },
+    {
+      "start": 405.81,
+      "end": 407.81,
+      "text": "it is ok crunchy"
+    },
+    {
+      "start": 407.81,
+      "end": 409.81,
+      "text": "we will write 7 in this"
+    },
+    {
+      "start": 409.81,
+      "end": 411.81,
+      "text": "how crunchy is cake? cake is not crunchy"
+    },
+    {
+      "start": 411.81,
+      "end": 413.81,
+      "text": "when you eat cake, you get that sound"
+    },
+    {
+      "start": 413.81,
+      "end": 423.81,
+      "text": "cake is not to be eaten and to be broken, cake is round, cake is not crunchy, put low score, put 2, ok"
+    },
+    {
+      "start": 423.81,
+      "end": 433.81,
+      "text": "take one more item, take biscuit, biscuit, leave biscuit, take kurkure, take kurkure"
+    },
+    {
+      "start": 433.81,
+      "end": 441.81,
+      "text": "same, convert this also in vector, what to do, what to give in 0, kurkure is so sweet, kurkure is sweet, kurkure has not eaten sweet yet"
+    },
+    {
+      "start": 441.81,
+      "end": 444.81,
+      "text": "So I told him that it is not sweet at all."
+    },
+    {
+      "start": 444.81,
+      "end": 446.81,
+      "text": "I told him to give a low score of 1."
+    },
+    {
+      "start": 446.81,
+      "end": 448.81,
+      "text": "How crunchy is the kurkure?"
+    },
+    {
+      "start": 448.81,
+      "end": 449.81,
+      "text": "It is very crunchy."
+    },
+    {
+      "start": 449.81,
+      "end": 451.81,
+      "text": "When you eat it, you get a crunchy sound."
+    },
+    {
+      "start": 451.81,
+      "end": 452.81,
+      "text": "I told him that it is very crunchy."
+    },
+    {
+      "start": 452.81,
+      "end": 454.81,
+      "text": "So I told him to give a high score of 9."
+    },
+    {
+      "start": 454.81,
+      "end": 456.81,
+      "text": "This exact example that we have told you,"
+    },
+    {
+      "start": 456.81,
+      "end": 459.81,
+      "text": "this is called embedding in scientific language."
+    },
+    {
+      "start": 459.81,
+      "end": 461.81,
+      "text": "What is called embedding?"
+    },
+    {
+      "start": 461.81,
+      "end": 464.81,
+      "text": "Any knowledge, any knowledge,"
+    },
+    {
+      "start": 464.81,
+      "end": 466.81,
+      "text": "string knowledge, music knowledge,"
+    },
+    {
+      "start": 466.81,
+      "end": 469.81,
+      "text": "any file, any data,"
+    },
+    {
+      "start": 469.81,
+      "end": 475.81,
+      "text": "When you convert data into an array, how?"
+    },
+    {
+      "start": 475.81,
+      "end": 481.81,
+      "text": "Based on some features."
+    },
+    {
+      "start": 481.81,
+      "end": 483.81,
+      "text": "What are the features in this?"
+    },
+    {
+      "start": 483.81,
+      "end": 485.81,
+      "text": "Sweet, how sweet is this feature?"
+    },
+    {
+      "start": 485.81,
+      "end": 487.81,
+      "text": "Crunchy, how crunchy is this feature?"
+    },
+    {
+      "start": 487.81,
+      "end": 489.81,
+      "text": "When you do this,"
+    },
+    {
+      "start": 489.81,
+      "end": 491.81,
+      "text": "you will see how you will catch things"
+    },
+    {
+      "start": 491.81,
+      "end": 493.81,
+      "text": "whether they match or not."
+    },
+    {
+      "start": 493.81,
+      "end": 496.81,
+      "text": "Now, if someone asks you,"
+    },
+    {
+      "start": 496.81,
+      "end": 503.81,
+      "text": "Tell me one thing, what is the similarity between cake and kurkure?"
+    },
+    {
+      "start": 503.81,
+      "end": 505.81,
+      "text": "So look at the array of these two."
+    },
+    {
+      "start": 505.81,
+      "end": 508.81,
+      "text": "What is the sweetness score of cake? 10."
+    },
+    {
+      "start": 508.81,
+      "end": 511.81,
+      "text": "What is the sweetness score of kurkure? 1."
+    },
+    {
+      "start": 511.81,
+      "end": 513.81,
+      "text": "Suppose, simply find out the difference between these two."
+    },
+    {
+      "start": 513.81,
+      "end": 515.81,
+      "text": "Find out the difference between these two. It is 9."
+    },
+    {
+      "start": 515.81,
+      "end": 516.81,
+      "text": "Okay."
+    },
+    {
+      "start": 516.81,
+      "end": 519.81,
+      "text": "How sweet is the cake? 2."
+    },
+    {
+      "start": 519.81,
+      "end": 523.81,
+      "text": "How crunchy was the cake? 2 by 10."
+    },
+    {
+      "start": 523.81,
+      "end": 525.81,
+      "text": "It is not crunchy at all. How crunchy is it?"
+    },
+    {
+      "start": 525.81,
+      "end": 527.81,
+      "text": "Very crunchy. 9."
+    },
+    {
+      "start": 527.81,
+      "end": 529.81,
+      "text": "2 minus 9. Take its mod and write 7."
+    },
+    {
+      "start": 529.81,
+      "end": 531.81,
+      "text": "What is the answer?"
+    },
+    {
+      "start": 531.81,
+      "end": 533.81,
+      "text": "16. 16 out of"
+    },
+    {
+      "start": 533.81,
+      "end": 535.81,
+      "text": "20. We are finding the difference."
+    },
+    {
+      "start": 535.81,
+      "end": 537.81,
+      "text": "It can be 0 or 10."
+    },
+    {
+      "start": 537.81,
+      "end": 539.81,
+      "text": "16 by 20. What is it?"
+    },
+    {
+      "start": 539.81,
+      "end": 541.81,
+      "text": "Difference."
+    },
+    {
+      "start": 541.81,
+      "end": 543.81,
+      "text": "What does it mean? Cake and kurkure"
+    },
+    {
+      "start": 543.81,
+      "end": 545.81,
+      "text": "are very different items."
+    },
+    {
+      "start": 545.81,
+      "end": 547.81,
+      "text": "Do the same thing in apple and cake."
+    },
+    {
+      "start": 547.81,
+      "end": 549.81,
+      "text": "Apple and cake. Is it a similar word?"
+    },
+    {
+      "start": 549.81,
+      "end": 551.81,
+      "text": "Let's see. How sweet is apple?"
+    },
+    {
+      "start": 551.81,
+      "end": 558.81,
+      "text": "How sweet is the apple? 8. How sweet is the cake? 10. Take the difference of both and mod it. How much is it? 2 difference."
+    },
+    {
+      "start": 558.81,
+      "end": 567.81,
+      "text": "How sweet is the apple? 7. How sweet is the cake? Sorry, how crunchy is the apple? 7. How crunchy is the cake? 2."
+    },
+    {
+      "start": 567.81,
+      "end": 575.81,
+      "text": "Take out the difference of both. 5. How much is the score? 7 by 20. Means there is less difference between apple and cake."
+    },
+    {
+      "start": 575.81,
+      "end": 577.81,
+      "text": "How much difference was there between cake and kurkure?"
+    },
+    {
+      "start": 577.81,
+      "end": 579.81,
+      "text": "There is a huge difference."
+    },
+    {
+      "start": 579.81,
+      "end": 581.81,
+      "text": "So, if someone gives you a choice that"
+    },
+    {
+      "start": 581.81,
+      "end": 583.81,
+      "text": "how much is cake more like?"
+    },
+    {
+      "start": 583.81,
+      "end": 585.81,
+      "text": "It is not exactly like that."
+    },
+    {
+      "start": 585.81,
+      "end": 587.81,
+      "text": "Cake is cake. It won't become cake apple."
+    },
+    {
+      "start": 587.81,
+      "end": 589.81,
+      "text": "But, how much is cake more like?"
+    },
+    {
+      "start": 589.81,
+      "end": 591.81,
+      "text": "Does cake eat more milk than kurkure?"
+    },
+    {
+      "start": 591.81,
+      "end": 593.81,
+      "text": "Or does cake eat more milk than apple?"
+    },
+    {
+      "start": 593.81,
+      "end": 595.81,
+      "text": "So, what will be your answer?"
+    },
+    {
+      "start": 595.81,
+      "end": 597.81,
+      "text": "It eats more milk than apple."
+    },
+    {
+      "start": 597.81,
+      "end": 599.81,
+      "text": "Why?"
+    },
+    {
+      "start": 599.81,
+      "end": 601.81,
+      "text": "Because the difference between cake and apple"
+    },
+    {
+      "start": 601.81,
+      "end": 603.81,
+      "text": "is a little less."
+    },
+    {
+      "start": 603.81,
+      "end": 606.81,
+      "text": "Because if it is not the same word then obviously there will be a difference."
+    },
+    {
+      "start": 606.81,
+      "end": 613.81,
+      "text": "But there is a huge difference between cake and kurkure."
+    },
+    {
+      "start": 613.81,
+      "end": 618.81,
+      "text": "If you were told about some other item, let's give one more example."
+    },
+    {
+      "start": 618.81,
+      "end": 619.81,
+      "text": "Now what is cake?"
+    },
+    {
+      "start": 619.81,
+      "end": 623.81,
+      "text": "Suppose you were told about an item which is just sweet."
+    },
+    {
+      "start": 623.81,
+      "end": 624.81,
+      "text": "What is it called?"
+    },
+    {
+      "start": 624.81,
+      "end": 625.81,
+      "text": "Milkshake."
+    },
+    {
+      "start": 625.81,
+      "end": 626.81,
+      "text": "Milkshake."
+    },
+    {
+      "start": 626.81,
+      "end": 627.81,
+      "text": "Yes, milkshake."
+    },
+    {
+      "start": 627.81,
+      "end": 629.81,
+      "text": "How sweet is milkshake?"
+    },
+    {
+      "start": 629.81,
+      "end": 630.81,
+      "text": "It is top level sweet."
+    },
+    {
+      "start": 630.81,
+      "end": 632.81,
+      "text": "Nothing can be sweeter than this."
+    },
+    {
+      "start": 632.81,
+      "end": 634.81,
+      "text": "so what is the milk shake's sweetness score?"
+    },
+    {
+      "start": 634.81,
+      "end": 636.21,
+      "text": "10"
+    },
+    {
+      "start": 636.21,
+      "end": 637.87,
+      "text": "is milk shake crunchy?"
+    },
+    {
+      "start": 637.87,
+      "end": 639.11,
+      "text": "milk is crunchy?"
+    },
+    {
+      "start": 639.11,
+      "end": 640.57,
+      "text": "no, milk is not crunchy"
+    },
+    {
+      "start": 640.57,
+      "end": 641.81,
+      "text": "nothing at all"
+    },
+    {
+      "start": 641.81,
+      "end": 643.67,
+      "text": "its score is 0"
+    },
+    {
+      "start": 643.67,
+      "end": 644.81,
+      "text": "take one more item"
+    },
+    {
+      "start": 644.81,
+      "end": 646.45,
+      "text": "take one more item"
+    },
+    {
+      "start": 646.45,
+      "end": 648.87,
+      "text": "take one more item which is very crunchy"
+    },
+    {
+      "start": 648.87,
+      "end": 653.21,
+      "text": "we don't know what is very crunchy and less sweet"
+    },
+    {
+      "start": 653.21,
+      "end": 654.65,
+      "text": "take one item"
+    },
+    {
+      "start": 654.65,
+      "end": 656.01,
+      "text": "which is very crunchy"
+    },
+    {
+      "start": 656.01,
+      "end": 658.05,
+      "text": "what is very crunchy?"
+    },
+    {
+      "start": 658.05,
+      "end": 660.35,
+      "text": "take almonds"
+    },
+    {
+      "start": 660.35,
+      "end": 664.35,
+      "text": "take a badam akhrot, how sweet is it?"
+    },
+    {
+      "start": 664.35,
+      "end": 666.35,
+      "text": "not at all, it is very bitter"
+    },
+    {
+      "start": 666.35,
+      "end": 668.35,
+      "text": "zero sweet"
+    },
+    {
+      "start": 668.35,
+      "end": 670.35,
+      "text": "how crunchy is it?"
+    },
+    {
+      "start": 670.35,
+      "end": 672.35,
+      "text": "it is 10"
+    },
+    {
+      "start": 672.35,
+      "end": 674.35,
+      "text": "now find the difference between these two"
+    },
+    {
+      "start": 674.35,
+      "end": 676.35,
+      "text": "10-0 is 10"
+    },
+    {
+      "start": 676.35,
+      "end": 678.35,
+      "text": "and 0-10 is 10"
+    },
+    {
+      "start": 678.35,
+      "end": 680.35,
+      "text": "difference is 20"
+    },
+    {
+      "start": 680.35,
+      "end": 682.35,
+      "text": "which means they are opposite"
+    },
+    {
+      "start": 682.35,
+      "end": 684.35,
+      "text": "think about it"
+    },
+    {
+      "start": 684.35,
+      "end": 686.35,
+      "text": "where is the cake and where is the akhrot"
+    },
+    {
+      "start": 686.35,
+      "end": 688.35,
+      "text": "do they match?"
+    },
+    {
+      "start": 688.35,
+      "end": 699.35,
+      "text": "But if you compare milkshakes with cakes, you might think that they are the same thing."
+    },
+    {
+      "start": 699.35,
+      "end": 702.35,
+      "text": "This is called embedding."
+    },
+    {
+      "start": 702.35,
+      "end": 704.35,
+      "text": "What do we do with our knowledge?"
+    },
+    {
+      "start": 704.35,
+      "end": 708.35,
+      "text": "Because the computer doesn't know what a cake is and what are kudkudas."
+    },
+    {
+      "start": 708.35,
+      "end": 709.35,
+      "text": "We know that."
+    },
+    {
+      "start": 709.35,
+      "end": 710.35,
+      "text": "So what will we do?"
+    },
+    {
+      "start": 710.35,
+      "end": 713.35,
+      "text": "We will make an array of both cake and kudkudas."
+    },
+    {
+      "start": 713.35,
+      "end": 715.35,
+      "text": "Now we will ask the computer to do one thing."
+    },
+    {
+      "start": 715.35,
+      "end": 718.35,
+      "text": "then ask them to find the difference of both the arrays."
+    },
+    {
+      "start": 718.35,
+      "end": 722.35,
+      "text": "This difference is called as cosine difference in scientific language."
+    },
+    {
+      "start": 722.35,
+      "end": 723.35,
+      "text": "What is it called?"
+    },
+    {
+      "start": 723.35,
+      "end": 725.35,
+      "text": "It is called cosine difference."
+    },
+    {
+      "start": 725.35,
+      "end": 727.35,
+      "text": "Now, cosine difference is not exactly like this."
+    },
+    {
+      "start": 727.35,
+      "end": 730.35,
+      "text": "It is not so simple that you subtract it and find it."
+    },
+    {
+      "start": 730.35,
+      "end": 731.35,
+      "text": "We are doing this to make you understand."
+    },
+    {
+      "start": 731.35,
+      "end": 733.35,
+      "text": "Because math is not important."
+    },
+    {
+      "start": 733.35,
+      "end": 735.35,
+      "text": "It is important to understand what is happening."
+    },
+    {
+      "start": 735.35,
+      "end": 737.35,
+      "text": "So, not exactly like this."
+    },
+    {
+      "start": 737.35,
+      "end": 739.35,
+      "text": "When you will study the real embedding,"
+    },
+    {
+      "start": 739.35,
+      "end": 741.35,
+      "text": "then the size of the array in embedding is not 2."
+    },
+    {
+      "start": 741.35,
+      "end": 743.35,
+      "text": "Because when you will take 2 features,"
+    },
+    {
+      "start": 743.35,
+      "end": 745.35,
+      "text": "then it will be very limited."
+    },
+    {
+      "start": 745.35,
+      "end": 747.35,
+      "text": "Two features are sweet and crunchy,"
+    },
+    {
+      "start": 747.35,
+      "end": 749.35,
+      "text": "so will you just fry the food?"
+    },
+    {
+      "start": 749.35,
+      "end": 751.35,
+      "text": "Will you not fry anything else?"
+    },
+    {
+      "start": 751.35,
+      "end": 753.35,
+      "text": "You will have to make an array of every element."
+    },
+    {
+      "start": 753.35,
+      "end": 755.35,
+      "text": "So what does it mean that every element is sweet?"
+    },
+    {
+      "start": 755.35,
+      "end": 757.35,
+      "text": "How crunchy is every element?"
+    },
+    {
+      "start": 757.35,
+      "end": 759.35,
+      "text": "It is not a big deal."
+    },
+    {
+      "start": 759.35,
+      "end": 761.35,
+      "text": "So the less features you take,"
+    },
+    {
+      "start": 761.35,
+      "end": 763.35,
+      "text": "the less things you will be able to represent."
+    },
+    {
+      "start": 763.35,
+      "end": 765.35,
+      "text": "So what happens in normal?"
+    },
+    {
+      "start": 765.35,
+      "end": 767.35,
+      "text": "784. What is 784?"
+    },
+    {
+      "start": 767.35,
+      "end": 769.35,
+      "text": "The array that you make,"
+    },
+    {
+      "start": 769.35,
+      "end": 771.35,
+      "text": "the vector that you make,"
+    },
+    {
+      "start": 771.35,
+      "end": 774.35,
+      "text": "Your data is trained on 784 features."
+    },
+    {
+      "start": 774.35,
+      "end": 776.35,
+      "text": "How many features? On 784 features."
+    },
+    {
+      "start": 776.35,
+      "end": 778.35,
+      "text": "Now there can be a lot of things in this."
+    },
+    {
+      "start": 778.35,
+      "end": 780.35,
+      "text": "You can take a lot of things in 784."
+    },
+    {
+      "start": 780.35,
+      "end": 782.35,
+      "text": "You can take a feature related to food."
+    },
+    {
+      "start": 782.35,
+      "end": 784.35,
+      "text": "How sweet is it? How crunchy is it?"
+    },
+    {
+      "start": 784.35,
+      "end": 786.35,
+      "text": "You can take a feature related to humans."
+    },
+    {
+      "start": 786.35,
+      "end": 788.35,
+      "text": "How much is its weight? How much is its height?"
+    },
+    {
+      "start": 788.35,
+      "end": 789.35,
+      "text": "How much is its age?"
+    },
+    {
+      "start": 789.35,
+      "end": 791.35,
+      "text": "You can take a feature related to machines."
+    },
+    {
+      "start": 791.35,
+      "end": 792.35,
+      "text": "How much is its RAM?"
+    },
+    {
+      "start": 792.35,
+      "end": 794.35,
+      "text": "There are a lot of features in 784."
+    },
+    {
+      "start": 794.35,
+      "end": 796.35,
+      "text": "The more features you take,"
+    },
+    {
+      "start": 796.35,
+      "end": 798.35,
+      "text": "the better your array will be."
+    },
+    {
+      "start": 798.35,
+      "end": 799.35,
+      "text": "You understand this, right?"
+    },
+    {
+      "start": 799.35,
+      "end": 801.35,
+      "text": "here we have given sweet and crunchy"
+    },
+    {
+      "start": 801.35,
+      "end": 803.35,
+      "text": "we will add more features like how salty it is"
+    },
+    {
+      "start": 803.35,
+      "end": 805.35,
+      "text": "how bitter it is"
+    },
+    {
+      "start": 805.35,
+      "end": 807.35,
+      "text": "how much calories it has"
+    },
+    {
+      "start": 807.35,
+      "end": 809.35,
+      "text": "so the more we add these things"
+    },
+    {
+      "start": 809.35,
+      "end": 811.35,
+      "text": "the better it will be"
+    },
+    {
+      "start": 811.35,
+      "end": 813.35,
+      "text": "you will be able to tell which item"
+    },
+    {
+      "start": 813.35,
+      "end": 815.35,
+      "text": "looks like what or"
+    },
+    {
+      "start": 815.35,
+      "end": 817.35,
+      "text": "which item means mix and match"
+    },
+    {
+      "start": 817.35,
+      "end": 819.35,
+      "text": "this means the mix and match"
+    },
+    {
+      "start": 819.35,
+      "end": 821.35,
+      "text": "when we said"
+    },
+    {
+      "start": 821.35,
+      "end": 823.35,
+      "text": "one person told you that jam is there"
+    },
+    {
+      "start": 823.35,
+      "end": 825.35,
+      "text": "and one person told you that traffic is there"
+    },
+    {
+      "start": 825.35,
+      "end": 827.35,
+      "text": "these two words have same meaning"
+    },
+    {
+      "start": 827.35,
+      "end": 831.35,
+      "text": "How will we know the same meaning of both the lines?"
+    },
+    {
+      "start": 831.35,
+      "end": 837.35,
+      "text": "Both the lines are converted into vectors"
+    },
+    {
+      "start": 837.35,
+      "end": 839.35,
+      "text": "and what is the result of this?"
+    },
+    {
+      "start": 839.35,
+      "end": 843.35,
+      "text": "The cosine difference which we just did"
+    },
+    {
+      "start": 843.35,
+      "end": 846.35,
+      "text": "Now the cosine difference"
+    },
+    {
+      "start": 846.35,
+      "end": 848.35,
+      "text": "if your score is 1"
+    },
+    {
+      "start": 848.35,
+      "end": 852.35,
+      "text": "then it means that it is very similar"
+    },
+    {
+      "start": 852.35,
+      "end": 854.35,
+      "text": "Suppose if the score is 0.5"
+    },
+    {
+      "start": 854.35,
+      "end": 859.35,
+      "text": "The score is similar to cake and apple."
+    },
+    {
+      "start": 859.35,
+      "end": 862.35,
+      "text": "Suppose the score is minus 0.5."
+    },
+    {
+      "start": 862.35,
+      "end": 866.35,
+      "text": "It means that the cake and kurkure are not similar at all."
+    },
+    {
+      "start": 866.35,
+      "end": 869.35,
+      "text": "This is embedding and nothing else."
+    },
+    {
+      "start": 869.35,
+      "end": 873.35,
+      "text": "This is where vector-vector is born."
+    },
+    {
+      "start": 873.35,
+      "end": 875.35,
+      "text": "This is where vector-db is born."
+    },
+    {
+      "start": 875.35,
+      "end": 876.35,
+      "text": "We will talk about that later."
+    },
+    {
+      "start": 876.35,
+      "end": 880.35,
+      "text": "But don't worry about vector, embedding, cosine similarity."
+    },
+    {
+      "start": 880.35,
+      "end": 882.35,
+      "text": "Don't worry about anything."
+    },
+    {
+      "start": 882.35,
+      "end": 890.35,
+      "text": "Main at the core, what is the concept? This is the concept that make the data in array, make the data in array based on features."
+    },
+    {
+      "start": 890.35,
+      "end": 893.35,
+      "text": "Once the array is made, see the difference between the two, you will know."
+    },
+    {
+      "start": 893.35,
+      "end": 902.35,
+      "text": "Now if a person says that these two words are the same, then internally we think whether the features of both are the same or not."
+    },
+    {
+      "start": 902.35,
+      "end": 907.35,
+      "text": "Now the biscuit of dairy milk and the chocolate of dairy milk are the same, right? Why?"
+    },
+    {
+      "start": 907.35,
+      "end": 911.35,
+      "text": "Because both are sweet to eat, both have a lot of calories, both have a lot of sugar."
+    },
+    {
+      "start": 911.35,
+      "end": 913.35,
+      "text": "That is why it is said that both are same."
+    },
+    {
+      "start": 913.35,
+      "end": 916.35,
+      "text": "Dairy milk chocolate and chili bukani are not the same."
+    },
+    {
+      "start": 916.35,
+      "end": 918.35,
+      "text": "Why? Because they are completely different things."
+    },
+    {
+      "start": 918.35,
+      "end": 920.35,
+      "text": "Yes, it can be the same because both are food."
+    },
+    {
+      "start": 920.35,
+      "end": 921.35,
+      "text": "Someone says Apple and Pratyush."
+    },
+    {
+      "start": 921.35,
+      "end": 923.35,
+      "text": "They have no comparison at all."
+    },
+    {
+      "start": 923.35,
+      "end": 924.35,
+      "text": "They have no comparison at all."
+    },
+    {
+      "start": 924.35,
+      "end": 927.35,
+      "text": "Because Apple is food and Pratyush is a man."
+    },
+    {
+      "start": 927.35,
+      "end": 928.35,
+      "text": "Apple will have a different feature."
+    },
+    {
+      "start": 928.35,
+      "end": 930.35,
+      "text": "Apple's feature will be sweet and crunchy."
+    },
+    {
+      "start": 930.35,
+      "end": 932.35,
+      "text": "Pratyush's feature will be its age and weight."
+    },
+    {
+      "start": 932.35,
+      "end": 933.35,
+      "text": "Apple's age and weight."
+    },
+    {
+      "start": 933.35,
+      "end": 935.35,
+      "text": "No one says how much its weight is."
+    },
+    {
+      "start": 935.35,
+      "end": 936.35,
+      "text": "No one says."
+    },
+    {
+      "start": 936.35,
+      "end": 938.35,
+      "text": "This is the concept of embedding."
+    },
+    {
+      "start": 938.35,
+      "end": 939.35,
+      "text": "Let's go to the code."
+    },
+    {
+      "start": 939.35,
+      "end": 941.35,
+      "text": "now we will not forget you for the rest of your life"
+    },
+    {
+      "start": 941.35,
+      "end": 943.35,
+      "text": "we think that after reading this"
+    },
+    {
+      "start": 943.35,
+      "end": 945.35,
+      "text": "we will not forget you for the rest of your life"
+    },
+    {
+      "start": 945.35,
+      "end": 947.35,
+      "text": "come to the code and we will show you"
+    },
+    {
+      "start": 947.35,
+      "end": 949.35,
+      "text": "how it looks in real"
+    },
+    {
+      "start": 949.35,
+      "end": 951.35,
+      "text": "come to the code"
+    },
+    {
+      "start": 951.35,
+      "end": 953.35,
+      "text": "make a folder of week 3 and day 12"
+    },
+    {
+      "start": 953.35,
+      "end": 955.35,
+      "text": "now we will not use grok"
+    },
+    {
+      "start": 955.35,
+      "end": 957.35,
+      "text": "because this embedding"
+    },
+    {
+      "start": 957.35,
+      "end": 959.35,
+      "text": "is not done with normal llm"
+    },
+    {
+      "start": 959.35,
+      "end": 961.35,
+      "text": "it comes with a different model"
+    },
+    {
+      "start": 961.35,
+      "end": 963.35,
+      "text": "it is a machine learning model"
+    },
+    {
+      "start": 963.35,
+      "end": 965.35,
+      "text": "but we have to use it"
+    },
+    {
+      "start": 965.35,
+      "end": 967.35,
+      "text": "what does it mean"
+    },
+    {
+      "start": 967.35,
+      "end": 996.35,
+      "text": "What you have to do is, you have to import two things, uv and first of all numpy, what is numpy in python, when you deal with an array, those who know python will know, when you deal with an array, it becomes an object of numpy, it becomes easy to deal with vectors, one is numpy, after that the work we have today, what is our work, we will write the sentence, the work of looking at the sentence vector, its name is sentence transformers, sentence transformers,"
+    },
+    {
+      "start": 996.35,
+      "end": 1002.35,
+      "text": "transformers ok we will close this sentence transformers you can see sentence transformers"
+    },
+    {
+      "start": 1002.35,
+      "end": 1006.35,
+      "text": "add both of them it is already added in mine if it is already added in mine then it will"
+    },
+    {
+      "start": 1006.35,
+      "end": 1020.47,
+      "text": "be yours after that what will we do import what will we write after that import numpy"
+    },
+    {
+      "start": 1020.47,
+      "end": 1031.97,
+      "text": "np or from sentence from from import sentence transformer"
+    },
+    {
+      "start": 1031.97,
+      "end": 1032.97,
+      "text": "see this"
+    },
+    {
+      "start": 1032.97,
+      "end": 1034.97,
+      "text": "it is also useful but it is ok"
+    },
+    {
+      "start": 1034.97,
+      "end": 1035.97,
+      "text": "remove this"
+    },
+    {
+      "start": 1035.97,
+      "end": 1036.97,
+      "text": "ok"
+    },
+    {
+      "start": 1036.97,
+      "end": 1037.97,
+      "text": "close this"
+    },
+    {
+      "start": 1037.97,
+      "end": 1038.97,
+      "text": "now"
+    },
+    {
+      "start": 1038.97,
+      "end": 1040.97,
+      "text": "in sentence transformer also there is a model"
+    },
+    {
+      "start": 1040.97,
+      "end": 1041.97,
+      "text": "like in grok there is a model"
+    },
+    {
+      "start": 1041.97,
+      "end": 1043.97,
+      "text": "in embedding also there is a model"
+    },
+    {
+      "start": 1043.97,
+      "end": 1045.97,
+      "text": "we will use the smallest model"
+    },
+    {
+      "start": 1045.97,
+      "end": 1046.97,
+      "text": "because it will be finished"
+    },
+    {
+      "start": 1046.97,
+      "end": 1048.97,
+      "text": "there is no need to make a client"
+    },
+    {
+      "start": 1048.97,
+      "end": 1049.97,
+      "text": "nothing"
+    },
+    {
+      "start": 1049.97,
+      "end": 1051.73,
+      "text": "you can write the model like this and use it"
+    },
+    {
+      "start": 1051.73,
+      "end": 1052.73,
+      "text": "how? see"
+    },
+    {
+      "start": 1052.73,
+      "end": 1055.13,
+      "text": "model is equal to sentence transformer"
+    },
+    {
+      "start": 1055.13,
+      "end": 1056.47,
+      "text": "see this"
+    },
+    {
+      "start": 1056.47,
+      "end": 1057.31,
+      "text": "what is this?"
+    },
+    {
+      "start": 1057.31,
+      "end": 1059.77,
+      "text": "all mini lm l6 v2"
+    },
+    {
+      "start": 1059.77,
+      "end": 1062.53,
+      "text": "this is the model of 384"
+    },
+    {
+      "start": 1062.53,
+      "end": 1063.23,
+      "text": "how much?"
+    },
+    {
+      "start": 1063.23,
+      "end": 1064.11,
+      "text": "384"
+    },
+    {
+      "start": 1064.11,
+      "end": 1065.03,
+      "text": "what does it mean?"
+    },
+    {
+      "start": 1065.03,
+      "end": 1068.43,
+      "text": "the length of the sentence vector that will be made"
+    },
+    {
+      "start": 1068.43,
+      "end": 1069.37,
+      "text": "384"
+    },
+    {
+      "start": 1069.37,
+      "end": 1070.47,
+      "text": "why 384?"
+    },
+    {
+      "start": 1070.47,
+      "end": 1072.43,
+      "text": "because now we can't make 2"
+    },
+    {
+      "start": 1072.43,
+      "end": 1073.31,
+      "text": "now this too"
+    },
+    {
+      "start": 1073.31,
+      "end": 1075.97,
+      "text": "we will use higher model for embedding"
+    },
+    {
+      "start": 1075.97,
+      "end": 1076.87,
+      "text": "what will happen?"
+    },
+    {
+      "start": 1076.87,
+      "end": 1079.03,
+      "text": "the size of your vector will increase"
+    },
+    {
+      "start": 1079.03,
+      "end": 1083.81,
+      "text": "The 384 vector will perform less than the 1000 size one."
+    },
+    {
+      "start": 1083.81,
+      "end": 1087.71,
+      "text": "The 14000 size one will perform the best because"
+    },
+    {
+      "start": 1087.71,
+      "end": 1090.97,
+      "text": "the more the feature, the more the accuracy."
+    },
+    {
+      "start": 1090.97,
+      "end": 1094.07,
+      "text": "In 384, is it 384 or 784?"
+    },
+    {
+      "start": 1094.07,
+      "end": 1096.07,
+      "text": "It's 784, sorry 784."
+    },
+    {
+      "start": 1096.07,
+      "end": 1097.57,
+      "text": "Yes, 784, okay?"
+    },
+    {
+      "start": 1097.57,
+      "end": 1098.81,
+      "text": "We have written the model."
+    },
+    {
+      "start": 1098.81,
+      "end": 1100.21,
+      "text": "Now let's see what we do."
+    },
+    {
+      "start": 1100.21,
+      "end": 1103.21,
+      "text": "We have written a text here that machine learning is fun."
+    },
+    {
+      "start": 1103.21,
+      "end": 1104.95,
+      "text": "Machine learning is fun, okay."
+    },
+    {
+      "start": 1104.95,
+      "end": 1107.33,
+      "text": "Now what will we do to embed it?"
+    },
+    {
+      "start": 1107.33,
+      "end": 1108.87,
+      "text": "Where did it go?"
+    },
+    {
+      "start": 1108.87,
+      "end": 1111.87,
+      "text": "model.encode"
+    },
+    {
+      "start": 1111.87,
+      "end": 1114.87,
+      "text": "result is equal to model.encode"
+    },
+    {
+      "start": 1114.87,
+      "end": 1117.87,
+      "text": "put your text"
+    },
+    {
+      "start": 1117.87,
+      "end": 1120.87,
+      "text": "now we will show you by printing"
+    },
+    {
+      "start": 1120.87,
+      "end": 1123.87,
+      "text": "now we will show you by printing what is this"
+    },
+    {
+      "start": 1123.87,
+      "end": 1125.87,
+      "text": "now we will show you by printing what is this"
+    },
+    {
+      "start": 1125.87,
+      "end": 1127.87,
+      "text": "where is the print statement"
+    },
+    {
+      "start": 1127.87,
+      "end": 1129.87,
+      "text": "we don't know the syntax of this"
+    },
+    {
+      "start": 1129.87,
+      "end": 1131.87,
+      "text": "we have some problem"
+    },
+    {
+      "start": 1131.87,
+      "end": 1133.87,
+      "text": "ok"
+    },
+    {
+      "start": 1133.87,
+      "end": 1136.87,
+      "text": "embedding is equal to model"
+    },
+    {
+      "start": 1136.87,
+      "end": 1141.37,
+      "text": "now don't print it completely, if you do it completely then it will be printed as 784"
+    },
+    {
+      "start": 1141.37,
+      "end": 1154.87,
+      "text": "let's show it, let's show it, let's show it, Python, Python, look, it will take a while, it will take a while in your laptop too,"
+    },
+    {
+      "start": 1154.87,
+      "end": 1158.87,
+      "text": "it will say that you are sending unauthenticated, why is it saying, because we have not made a client-wide,"
+    },
+    {
+      "start": 1158.87,
+      "end": 1164.87,
+      "text": "Now we said that it has 784 in it, so what is this? This is a vector, what is this?"
+    },
+    {
+      "start": 1164.87,
+      "end": 1169.87,
+      "text": "Vector, 384, okay 384 is there, 384 is there in X-mini LN."
+    },
+    {
+      "start": 1169.87,
+      "end": 1172.87,
+      "text": "What is this? It is converting it into a vector."
+    },
+    {
+      "start": 1172.87,
+      "end": 1175.87,
+      "text": "You must be seeing this minus 2 because it is there."
+    },
+    {
+      "start": 1175.87,
+      "end": 1179.87,
+      "text": "What does it mean? Minus 8 by 100, so minus 0.08."
+    },
+    {
+      "start": 1179.87,
+      "end": 1184.87,
+      "text": "Now see, we don't print the whole thing, we print the 10th one of the beginning."
+    },
+    {
+      "start": 1184.87,
+      "end": 1187.87,
+      "text": "look at the 10th one of the beginning"
+    },
+    {
+      "start": 1187.87,
+      "end": 1189.87,
+      "text": "look at the 10 things of the beginning"
+    },
+    {
+      "start": 1189.87,
+      "end": 1191.87,
+      "text": "there is no point in looking at the whole 780 or 384"
+    },
+    {
+      "start": 1191.87,
+      "end": 1192.87,
+      "text": "you won't understand it"
+    },
+    {
+      "start": 1192.87,
+      "end": 1194.87,
+      "text": "so it is a very big vector"
+    },
+    {
+      "start": 1194.87,
+      "end": 1196.87,
+      "text": "it means that it is a very big vector"
+    },
+    {
+      "start": 1196.87,
+      "end": 1198.87,
+      "text": "look at this"
+    },
+    {
+      "start": 1198.87,
+      "end": 1200.87,
+      "text": "this is its vector"
+    },
+    {
+      "start": 1200.87,
+      "end": 1201.87,
+      "text": "whose vector is it?"
+    },
+    {
+      "start": 1201.87,
+      "end": 1202.87,
+      "text": "machine learning is fun"
+    },
+    {
+      "start": 1202.87,
+      "end": 1204.87,
+      "text": "it converts this into this vector"
+    },
+    {
+      "start": 1204.87,
+      "end": 1206.87,
+      "text": "it is just 10 but in 384 size vector"
+    },
+    {
+      "start": 1206.87,
+      "end": 1207.87,
+      "text": "how did it do it?"
+    },
+    {
+      "start": 1207.87,
+      "end": 1208.87,
+      "text": "what is the dimension of everything?"
+    },
+    {
+      "start": 1208.87,
+      "end": 1210.87,
+      "text": "that is not your concern"
+    },
+    {
+      "start": 1210.87,
+      "end": 1211.87,
+      "text": "it is a trend data"
+    },
+    {
+      "start": 1211.87,
+      "end": 1213.87,
+      "text": "all this data is trend on the internet"
+    },
+    {
+      "start": 1213.87,
+      "end": 1215.87,
+      "text": "we know what is the meaning of this"
+    },
+    {
+      "start": 1215.87,
+      "end": 1217.87,
+      "text": "so dimension is chosen according to that"
+    },
+    {
+      "start": 1217.87,
+      "end": 1219.87,
+      "text": "dimension is chosen which satisfies every data of every category"
+    },
+    {
+      "start": 1219.87,
+      "end": 1221.87,
+      "text": "satisfy every data of every category"
+    },
+    {
+      "start": 1221.87,
+      "end": 1223.87,
+      "text": "satisfy every data of every category"
+    },
+    {
+      "start": 1223.87,
+      "end": 1225.87,
+      "text": "so this is the meaning"
+    },
+    {
+      "start": 1225.87,
+      "end": 1227.87,
+      "text": "of embedding"
+    },
+    {
+      "start": 1227.87,
+      "end": 1229.87,
+      "text": "now let's write a score"
+    },
+    {
+      "start": 1229.87,
+      "end": 1231.87,
+      "text": "let's write a score"
+    },
+    {
+      "start": 1231.87,
+      "end": 1233.87,
+      "text": "def cosine similarity"
+    },
+    {
+      "start": 1233.87,
+      "end": 1235.87,
+      "text": "def cosine similarity"
+    },
+    {
+      "start": 1235.87,
+      "end": 1237.87,
+      "text": "cosine similarity means"
+    },
+    {
+      "start": 1237.87,
+      "end": 1239.87,
+      "text": "how much is same"
+    },
+    {
+      "start": 1239.87,
+      "end": 1241.87,
+      "text": "two things are same"
+    },
+    {
+      "start": 1241.87,
+      "end": 1249.87,
+      "text": "No, we will do it like this, np dot, see this, this function is of cosine similarity."
+    },
+    {
+      "start": 1249.87,
+      "end": 1251.87,
+      "text": "Again, it takes very good math."
+    },
+    {
+      "start": 1251.87,
+      "end": 1256.87,
+      "text": "When you will go to read cosine similarity, then you will see that when we read vector in JEE,"
+    },
+    {
+      "start": 1256.87,
+      "end": 1257.87,
+      "text": "then what is vector?"
+    },
+    {
+      "start": 1257.87,
+      "end": 1260.87,
+      "text": "Which has a magnitude and direction."
+    },
+    {
+      "start": 1260.87,
+      "end": 1262.87,
+      "text": "So there is a line, an arrow line."
+    },
+    {
+      "start": 1262.87,
+      "end": 1264.87,
+      "text": "What is cosine similarity basically?"
+    },
+    {
+      "start": 1264.87,
+      "end": 1265.87,
+      "text": "See, we will tell you."
+    },
+    {
+      "start": 1265.87,
+      "end": 1269.87,
+      "text": "Suppose there is one array, it is going like this, towards y-axis."
+    },
+    {
+      "start": 1269.87,
+      "end": 1272.87,
+      "text": "and there is an array which is going like this"
+    },
+    {
+      "start": 1272.87,
+      "end": 1275.87,
+      "text": "so if we see the angle between the two"
+    },
+    {
+      "start": 1275.87,
+      "end": 1278.87,
+      "text": "then it will say that they are similar"
+    },
+    {
+      "start": 1278.87,
+      "end": 1281.87,
+      "text": "means they are going in the same direction"
+    },
+    {
+      "start": 1281.87,
+      "end": 1284.87,
+      "text": "but suppose any direction is going up"
+    },
+    {
+      "start": 1284.87,
+      "end": 1287.87,
+      "text": "and any direction is going here"
+    },
+    {
+      "start": 1287.87,
+      "end": 1290.87,
+      "text": "then it will say that they are not similar"
+    },
+    {
+      "start": 1290.87,
+      "end": 1293.87,
+      "text": "suppose any vector is going up"
+    },
+    {
+      "start": 1293.87,
+      "end": 1296.87,
+      "text": "and any vector is going down"
+    },
+    {
+      "start": 1296.87,
+      "end": 1299.87,
+      "text": "this is in minus, it is not very similar, it is very different"
+    },
+    {
+      "start": 1299.87,
+      "end": 1302.87,
+      "text": "so cosine means this, when you will go in maths"
+    },
+    {
+      "start": 1302.87,
+      "end": 1305.87,
+      "text": "it means basically this only, so don't think"
+    },
+    {
+      "start": 1305.87,
+      "end": 1308.87,
+      "text": "that you are not able to read it, there is no need to read it"
+    },
+    {
+      "start": 1308.87,
+      "end": 1311.87,
+      "text": "all that is required in machine learning roles"
+    },
+    {
+      "start": 1311.87,
+      "end": 1314.87,
+      "text": "know this, if you ask in an interview, they will do this and that"
+    },
+    {
+      "start": 1314.87,
+      "end": 1317.87,
+      "text": "they will understand that you know it and won't bother you"
+    },
+    {
+      "start": 1317.87,
+      "end": 1320.87,
+      "text": "now see, what is this, cosine similarity"
+    },
+    {
+      "start": 1320.87,
+      "end": 1323.87,
+      "text": "you have to pass two vectors in this, let us make two vectors and show you"
+    },
+    {
+      "start": 1323.87,
+      "end": 1344.87,
+      "text": "In T1, we will say that there are 24 paid leaves and in T2, we will say that there are 24 vacation days."
+    },
+    {
+      "start": 1344.87,
+      "end": 1347.87,
+      "text": "Now paid leaves and vacation days are different things."
+    },
+    {
+      "start": 1347.87,
+      "end": 1350.87,
+      "text": "We will take out both of them."
+    },
+    {
+      "start": 1350.87,
+      "end": 1355.87,
+      "text": "We will name it E1 and it will be T1."
+    },
+    {
+      "start": 1355.87,
+      "end": 1359.87,
+      "text": "Similarly, we will take out E2 which is the vector of T2."
+    },
+    {
+      "start": 1359.87,
+      "end": 1361.87,
+      "text": "Embedding means vector."
+    },
+    {
+      "start": 1361.87,
+      "end": 1362.87,
+      "text": "Embedding means vector."
+    },
+    {
+      "start": 1362.87,
+      "end": 1363.87,
+      "text": "Let's do V1."
+    },
+    {
+      "start": 1363.87,
+      "end": 1365.87,
+      "text": "We have done V1 and we have done V2."
+    },
+    {
+      "start": 1365.87,
+      "end": 1366.87,
+      "text": "Now what will we do?"
+    },
+    {
+      "start": 1366.87,
+      "end": 1370.87,
+      "text": "Print cosine similarity V1 V2."
+    },
+    {
+      "start": 1370.87,
+      "end": 1374.66,
+      "text": "Let's see what happens."
+    },
+    {
+      "start": 1374.66,
+      "end": 1417.78,
+      "text": "Let's remove this for now, see what will come now, ok, print it was never closed, ok, see this, ok, it's happening, it's happening, it's happening, let's move it up and show, none, ok, ok, there is a mistake in its syntax, yes, that's what we thought, we don't even know the syntax of this, we don't even know the Python of NumPy, this is its syntax,"
+    },
+    {
+      "start": 1417.78,
+      "end": 1424.78,
+      "text": "NP.AB divided by any normalization, this is something, we don't even know this syntax."
+    },
+    {
+      "start": 1424.78,
+      "end": 1429.78,
+      "text": "We are saying honestly, we have also seen this from chart GPT, but we know the meaning of cosine."
+    },
+    {
+      "start": 1429.78,
+      "end": 1436.78,
+      "text": "So see this syntax, it is doing something, see 0.43, there is a difference, it is fine,"
+    },
+    {
+      "start": 1436.78,
+      "end": 1441.78,
+      "text": "means there is a difference but it is fine, we told you what it means, 1 means exactly same,"
+    },
+    {
+      "start": 1441.78,
+      "end": 1443.78,
+      "text": "0.5 means it is fine."
+    },
+    {
+      "start": 1443.78,
+      "end": 1445.78,
+      "text": "Minus means it is completely fine."
+    },
+    {
+      "start": 1445.78,
+      "end": 1447.78,
+      "text": "Now we will make T1 completely different."
+    },
+    {
+      "start": 1447.78,
+      "end": 1450.78,
+      "text": "I love pizza."
+    },
+    {
+      "start": 1450.78,
+      "end": 1452.78,
+      "text": "It is completely different."
+    },
+    {
+      "start": 1452.78,
+      "end": 1454.78,
+      "text": "It is completely different from leaves."
+    },
+    {
+      "start": 1454.78,
+      "end": 1456.78,
+      "text": "See what will come out of this."
+    },
+    {
+      "start": 1456.78,
+      "end": 1459.78,
+      "text": "We are expecting that its answer should come in minus."
+    },
+    {
+      "start": 1459.78,
+      "end": 1460.78,
+      "text": "Because it is completely different."
+    },
+    {
+      "start": 1460.78,
+      "end": 1462.78,
+      "text": "Again, it depends on the model."
+    },
+    {
+      "start": 1462.78,
+      "end": 1463.78,
+      "text": "We don't know what will come out of it."
+    },
+    {
+      "start": 1463.78,
+      "end": 1464.78,
+      "text": "It should come."
+    },
+    {
+      "start": 1464.78,
+      "end": 1465.78,
+      "text": "0.05."
+    },
+    {
+      "start": 1465.78,
+      "end": 1468.78,
+      "text": "See, it is a little less than this."
+    },
+    {
+      "start": 1468.78,
+      "end": 1470.78,
+      "text": "We will try to make it more different."
+    },
+    {
+      "start": 1470.78,
+      "end": 1472.78,
+      "text": "Let's try to make it more different."
+    },
+    {
+      "start": 1472.78,
+      "end": 1476.78,
+      "text": "Cat is a wild animal."
+    },
+    {
+      "start": 1476.78,
+      "end": 1478.78,
+      "text": "It should be in minus."
+    },
+    {
+      "start": 1478.78,
+      "end": 1480.78,
+      "text": "According to me, it should be in minus."
+    },
+    {
+      "start": 1480.78,
+      "end": 1482.78,
+      "text": "Right?"
+    },
+    {
+      "start": 1482.78,
+      "end": 1486.78,
+      "text": "According to me, it should be in minus."
+    },
+    {
+      "start": 1486.78,
+      "end": 1488.78,
+      "text": "Because these two sentences are very different."
+    },
+    {
+      "start": 1488.78,
+      "end": 1490.78,
+      "text": "Right?"
+    },
+    {
+      "start": 1490.78,
+      "end": 1492.78,
+      "text": "Less is not going in minus."
+    },
+    {
+      "start": 1492.78,
+      "end": 1494.78,
+      "text": "You understood what is happening."
+    },
+    {
+      "start": 1494.78,
+      "end": 1496.78,
+      "text": "The less the score, the less similarity."
+    },
+    {
+      "start": 1496.78,
+      "end": 1498.78,
+      "text": "Similarity, not difference."
+    },
+    {
+      "start": 1498.78,
+      "end": 1505.02,
+      "text": "Cosine is similarity, if it goes to minus then it is very less similar."
+    },
+    {
+      "start": 1505.02,
+      "end": 1508.22,
+      "text": "So this is what we call embedding."
+    },
+    {
+      "start": 1508.22,
+      "end": 1513.08,
+      "text": "And this is what is useful, yesterday when we were studying RAG,"
+    },
+    {
+      "start": 1513.08,
+      "end": 1519.04,
+      "text": "So in RAG, retrieval, retrieve info, what did it do?"
+    },
+    {
+      "start": 1519.04,
+      "end": 1524.28,
+      "text": "It used to match keywords, now we will not match keywords, what will we do?"
+    },
+    {
+      "start": 1524.28,
+      "end": 1527.28,
+      "text": "First of all, we will make our knowledge base a vector,"
+    },
+    {
+      "start": 1527.28,
+      "end": 1529.52,
+      "text": "after that we will make a vector for our query"
+    },
+    {
+      "start": 1529.52,
+      "end": 1533.44,
+      "text": "now we will take out the score of our query vector in knowledge base"
+    },
+    {
+      "start": 1533.44,
+      "end": 1535.68,
+      "text": "knowledge base has 5 lines and your query has 1 line"
+    },
+    {
+      "start": 1535.68,
+      "end": 1538.88,
+      "text": "now we made a vector for query and 5 vector for knowledge"
+    },
+    {
+      "start": 1538.88,
+      "end": 1540.28,
+      "text": "we will take out the score of all"
+    },
+    {
+      "start": 1540.28,
+      "end": 1543.28,
+      "text": "the top highest 2 line which will get the score"
+    },
+    {
+      "start": 1543.28,
+      "end": 1544.78,
+      "text": "we will give that to our llm"
+    },
+    {
+      "start": 1544.78,
+      "end": 1545.28,
+      "text": "what?"
+    },
+    {
+      "start": 1545.28,
+      "end": 1546.28,
+      "text": "we will give that to our llm"
+    },
+    {
+      "start": 1546.28,
+      "end": 1548.38,
+      "text": "so now your retrieval has become smart"
+    },
+    {
+      "start": 1548.38,
+      "end": 1549.88,
+      "text": "now what has happened to your retrieval?"
+    },
+    {
+      "start": 1549.88,
+      "end": 1550.88,
+      "text": "it has become smart"
+    },
+    {
+      "start": 1550.88,
+      "end": 1554.98,
+      "text": "we will teach you this tomorrow when we will tell you the entire rag end to end"
+    },
+    {
+      "start": 1554.98,
+      "end": 1561.14,
+      "text": "but retrieval is now vector-based rather than keyword-based"
+    },
+    {
+      "start": 1561.14,
+      "end": 1564.18,
+      "text": "and if spelling is wrong, then you can't remember it"
+    },
+    {
+      "start": 1564.18,
+      "end": 1566.3,
+      "text": "that problem is solved by vector"
+    },
+    {
+      "start": 1566.3,
+      "end": 1570.22,
+      "text": "you can do spelling mistake, you can do grammar mistake"
+    },
+    {
+      "start": 1570.22,
+      "end": 1573.02,
+      "text": "or you can use different word which have same meaning"
+    },
+    {
+      "start": 1573.02,
+      "end": 1576.42,
+      "text": "vector will catch it"
+    },
+    {
+      "start": 1576.42,
+      "end": 1580.02,
+      "text": "so you have learnt about embedding"
+    },
+    {
+      "start": 1580.02,
+      "end": 1580.82,
+      "text": "let's meet"
+    }
+  ],
+  "complete": true
+}

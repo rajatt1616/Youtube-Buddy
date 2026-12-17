@@ -1,0 +1,1140 @@
+{
+  "lecture": 36,
+  "video_id": "anvXVT46Oog",
+  "title": "Build Your Own MCP Server and Connect it To Claude",
+  "playlist_id": "PLW4OpyGE0RdY",
+  "model": "large-v3",
+  "source_language": "hi",
+  "language": "en",
+  "task": "translate",
+  "sample_only": false,
+  "duration": 699.2225,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Hello guys, today we will show you how to make a live MCP server."
+    },
+    {
+      "start": 3.0,
+      "end": 6.0,
+      "text": "In the previous lecture, we told you what is a MCP server."
+    },
+    {
+      "start": 6.0,
+      "end": 12.0,
+      "text": "If any company wants to make its own tools, then it makes a MCP server and puts its tools in it."
+    },
+    {
+      "start": 12.0,
+      "end": 15.0,
+      "text": "Cloud, Gemini, ChatGPT, all of them use it."
+    },
+    {
+      "start": 15.0,
+      "end": 17.0,
+      "text": "So now see this is my cloud code."
+    },
+    {
+      "start": 17.0,
+      "end": 21.0,
+      "text": "Now if we ask a question from it that add 10 and 30."
+    },
+    {
+      "start": 21.0,
+      "end": 26.0,
+      "text": "So it will use something of its own, either it will do it by itself or it will have a calculator."
+    },
+    {
+      "start": 26.0,
+      "end": 29.0,
+      "text": "So it will use it and tell us that 10 and 30 is 40."
+    },
+    {
+      "start": 29.0,
+      "end": 39.0,
+      "text": "but we want to make a mcp server in which we write our calculator function and my cloud code and use that to give an answer"
+    },
+    {
+      "start": 39.0,
+      "end": 41.0,
+      "text": "so how will this happen? and this also happens in the real world"
+    },
+    {
+      "start": 41.0,
+      "end": 46.0,
+      "text": "any company, what will TAVELY do? TAVELY will make its own mcp server and write a web search function in it"
+    },
+    {
+      "start": 46.0,
+      "end": 50.0,
+      "text": "cloud, gemini, chat, jpt call TAVELY's mcp server and use it"
+    },
+    {
+      "start": 50.0,
+      "end": 55.0,
+      "text": "so first of all, before showing you live, let me tell you what is a server?"
+    },
+    {
+      "start": 55.0,
+      "end": 61.0,
+      "text": "server is a kitchen, if someone says that we have made a server, then he has made a kitchen"
+    },
+    {
+      "start": 61.0,
+      "end": 66.0,
+      "text": "now he says that we have put these tools in our server, so tools are the dishes in the kitchen"
+    },
+    {
+      "start": 66.0,
+      "end": 73.0,
+      "text": "if Claude is using that server, then Claude is his customer, meaning that the MCP server we will make is a kitchen"
+    },
+    {
+      "start": 73.0,
+      "end": 79.0,
+      "text": "the calculator function we will write in it is his dish, and Claude is a customer who will tell my server that listen"
+    },
+    {
+      "start": 79.0,
+      "end": 84.0,
+      "text": "give us this dish, we have to use your add function, so Claude became his client, this is server client"
+    },
+    {
+      "start": 84.0,
+      "end": 89.0,
+      "text": "so first of all we have to make our mcp server"
+    },
+    {
+      "start": 89.0,
+      "end": 91.0,
+      "text": "so first of all come to vs code"
+    },
+    {
+      "start": 91.0,
+      "end": 93.0,
+      "text": "let's make a folder of wix 6"
+    },
+    {
+      "start": 93.0,
+      "end": 95.0,
+      "text": "and let's make a new folder"
+    },
+    {
+      "start": 95.0,
+      "end": 98.0,
+      "text": "whose name is mymcp server"
+    },
+    {
+      "start": 98.0,
+      "end": 100.0,
+      "text": "we have a company"
+    },
+    {
+      "start": 100.0,
+      "end": 102.0,
+      "text": "which wants to make a calculator tool public"
+    },
+    {
+      "start": 102.0,
+      "end": 104.0,
+      "text": "so we have made a mymcp server"
+    },
+    {
+      "start": 104.0,
+      "end": 106.0,
+      "text": "good thing"
+    },
+    {
+      "start": 106.0,
+      "end": 108.0,
+      "text": "go inside mymcp server"
+    },
+    {
+      "start": 108.0,
+      "end": 110.0,
+      "text": "activate your vnv"
+    },
+    {
+      "start": 110.0,
+      "end": 112.0,
+      "text": "vnv activates like this"
+    },
+    {
+      "start": 112.0,
+      "end": 141.0,
+      "text": "Now we will activate venv with this, do not forget to use .ps1, everything is ready, now we will make our python function whose name we will keep as mcp server, mcp server, sorry, mcp server.py should have been done, sorry, make it .py, by mistake, okay, let's close the mcp server, for now, let's run it, let's leave it, now it's your turn, how will you make your mcp server, okay,"
+    },
+    {
+      "start": 141.0,
+      "end": 147.0,
+      "text": "So first of all, we have to do something called MCPCLI."
+    },
+    {
+      "start": 147.0,
+      "end": 150.0,
+      "text": "What is MCPCLI? Its syntax looks like this."
+    },
+    {
+      "start": 150.0,
+      "end": 151.0,
+      "text": "See this."
+    },
+    {
+      "start": 151.0,
+      "end": 152.0,
+      "text": "uvadd MCPCLI."
+    },
+    {
+      "start": 152.0,
+      "end": 157.0,
+      "text": "This will add the things you need to make MCP."
+    },
+    {
+      "start": 157.0,
+      "end": 159.0,
+      "text": "Now it comes that you make your server."
+    },
+    {
+      "start": 159.0,
+      "end": 162.0,
+      "text": "To make your server, you have to write a five line code."
+    },
+    {
+      "start": 162.0,
+      "end": 164.0,
+      "text": "That five line code is like this."
+    },
+    {
+      "start": 164.0,
+      "end": 165.0,
+      "text": "See this."
+    },
+    {
+      "start": 165.0,
+      "end": 167.0,
+      "text": "This is the five line code."
+    },
+    {
+      "start": 167.0,
+      "end": 170.0,
+      "text": "Now we will explain to you line by line what is happening in this code."
+    },
+    {
+      "start": 170.0,
+      "end": 178.0,
+      "text": "So see, first of all you will import mcp server from mcp server, after that what will you do?"
+    },
+    {
+      "start": 178.0,
+      "end": 183.0,
+      "text": "After that this is the name of mcp, read this calculator, this is the name of mcp server, so we will change it,"
+    },
+    {
+      "start": 183.0,
+      "end": 188.0,
+      "text": "you can change it as you like, whatever is your server, your kitchen, keep anything of your kitchen,"
+    },
+    {
+      "start": 188.0,
+      "end": 194.0,
+      "text": "so pratyush mcp kitchen, it is done, we have kept pratyush mcp kitchen, we will put an underscore in it,"
+    },
+    {
+      "start": 194.0,
+      "end": 197.0,
+      "text": "so that there is no problem with the name, we have put an underscore in it."
+    },
+    {
+      "start": 197.0,
+      "end": 201.0,
+      "text": "Now comes the next line that which dishes do you want to serve in the kitchen?"
+    },
+    {
+      "start": 201.0,
+      "end": 205.0,
+      "text": "Which tools do you want to make in your server?"
+    },
+    {
+      "start": 205.0,
+      "end": 207.0,
+      "text": "We want to make a calculator."
+    },
+    {
+      "start": 207.0,
+      "end": 209.0,
+      "text": "We will name it as Pratyush."
+    },
+    {
+      "start": 209.0,
+      "end": 211.0,
+      "text": "The name of this tool is Pratyush."
+    },
+    {
+      "start": 211.0,
+      "end": 215.0,
+      "text": "It takes two simple numbers and returns the sum of both the sums."
+    },
+    {
+      "start": 215.0,
+      "end": 219.0,
+      "text": "But we have deliberately added a bug in it."
+    },
+    {
+      "start": 219.0,
+      "end": 225.0,
+      "text": "If you add 10 or 20 from my tool, it will not give you 10 plus 20 or 30."
+    },
+    {
+      "start": 225.0,
+      "end": 228.0,
+      "text": "30 plus 100 is 130. Why have we done this?"
+    },
+    {
+      "start": 228.0,
+      "end": 230.0,
+      "text": "To make sure that when Claude will use mine,"
+    },
+    {
+      "start": 230.0,
+      "end": 234.0,
+      "text": "then we will see that Claude is giving the wrong answer using my tool."
+    },
+    {
+      "start": 234.0,
+      "end": 236.0,
+      "text": "Then we will know that yes, my tool is being called."
+    },
+    {
+      "start": 236.0,
+      "end": 239.0,
+      "text": "If Claude would have added it himself, then he would have given the right answer."
+    },
+    {
+      "start": 239.0,
+      "end": 241.0,
+      "text": "If he would have used my tool, then he would have given plus 100."
+    },
+    {
+      "start": 241.0,
+      "end": 244.0,
+      "text": "And in the last, we will do mcp.run."
+    },
+    {
+      "start": 244.0,
+      "end": 246.0,
+      "text": "Your server is ready."
+    },
+    {
+      "start": 246.0,
+      "end": 247.0,
+      "text": "What is this?"
+    },
+    {
+      "start": 247.0,
+      "end": 248.0,
+      "text": "MCP server."
+    },
+    {
+      "start": 248.0,
+      "end": 250.0,
+      "text": "How many tools are there in the MCP server?"
+    },
+    {
+      "start": 250.0,
+      "end": 251.0,
+      "text": "For now, there is only one tool."
+    },
+    {
+      "start": 251.0,
+      "end": 252.0,
+      "text": "Which one? Pratyush."
+    },
+    {
+      "start": 252.0,
+      "end": 253.0,
+      "text": "What does Pratyush do?"
+    },
+    {
+      "start": 253.0,
+      "end": 258.0,
+      "text": "What does it do? It takes two numbers and adds both the numbers and returns 100 in it."
+    },
+    {
+      "start": 258.0,
+      "end": 261.0,
+      "text": "There is one special thing in this that when we used to write tools in AI Agent,"
+    },
+    {
+      "start": 261.0,
+      "end": 264.0,
+      "text": "then you had to write a big JSON. Here you don't have to write anything."
+    },
+    {
+      "start": 264.0,
+      "end": 268.0,
+      "text": "MCP will automatically understand what is happening and what the tool has to do."
+    },
+    {
+      "start": 268.0,
+      "end": 271.0,
+      "text": "There is no need to tell the cloud what the syntax is."
+    },
+    {
+      "start": 271.0,
+      "end": 274.0,
+      "text": "There is no need to explain MCP more what the tool is."
+    },
+    {
+      "start": 274.0,
+      "end": 276.0,
+      "text": "Both the people will understand themselves."
+    },
+    {
+      "start": 276.0,
+      "end": 282.0,
+      "text": "So from this step, we have made an MCP server."
+    },
+    {
+      "start": 282.0,
+      "end": 284.0,
+      "text": "ok now let's move forward"
+    },
+    {
+      "start": 284.0,
+      "end": 286.0,
+      "text": "next step is"
+    },
+    {
+      "start": 286.0,
+      "end": 288.0,
+      "text": "there are two steps left"
+    },
+    {
+      "start": 288.0,
+      "end": 290.0,
+      "text": "one is to connect to cloud"
+    },
+    {
+      "start": 290.0,
+      "end": 292.0,
+      "text": "but if you want to see how my server looks"
+    },
+    {
+      "start": 292.0,
+      "end": 294.0,
+      "text": "then you can see it in chrome"
+    },
+    {
+      "start": 294.0,
+      "end": 296.0,
+      "text": "for that you don't need cloud"
+    },
+    {
+      "start": 296.0,
+      "end": 298.0,
+      "text": "now what you have to do is"
+    },
+    {
+      "start": 298.0,
+      "end": 300.0,
+      "text": "uv run mcp dev"
+    },
+    {
+      "start": 300.0,
+      "end": 302.0,
+      "text": "your file name is mcp server.py"
+    },
+    {
+      "start": 302.0,
+      "end": 304.0,
+      "text": "as soon as you do this"
+    },
+    {
+      "start": 304.0,
+      "end": 306.0,
+      "text": "your chrome make window will open"
+    },
+    {
+      "start": 306.0,
+      "end": 308.0,
+      "text": "let me show you"
+    },
+    {
+      "start": 308.0,
+      "end": 310.0,
+      "text": "so what happens is"
+    },
+    {
+      "start": 310.0,
+      "end": 312.0,
+      "text": "Now you have to test it."
+    },
+    {
+      "start": 312.0,
+      "end": 314.0,
+      "text": "In the beginning, you will ask the cloud to test it."
+    },
+    {
+      "start": 314.0,
+      "end": 316.0,
+      "text": "You will see a page like this."
+    },
+    {
+      "start": 316.0,
+      "end": 318.0,
+      "text": "This page is open."
+    },
+    {
+      "start": 318.0,
+      "end": 320.0,
+      "text": "Now you have to connect it."
+    },
+    {
+      "start": 320.0,
+      "end": 322.0,
+      "text": "As soon as you connect it, you will see the tools."
+    },
+    {
+      "start": 322.0,
+      "end": 324.0,
+      "text": "This is my tool."
+    },
+    {
+      "start": 324.0,
+      "end": 326.0,
+      "text": "You have to test it."
+    },
+    {
+      "start": 326.0,
+      "end": 328.0,
+      "text": "Give the value of 10 and 30."
+    },
+    {
+      "start": 328.0,
+      "end": 330.0,
+      "text": "The sum of 10 and 30 should be 40."
+    },
+    {
+      "start": 330.0,
+      "end": 332.0,
+      "text": "But because we have done plus 100,"
+    },
+    {
+      "start": 332.0,
+      "end": 334.0,
+      "text": "the sum will be 140."
+    },
+    {
+      "start": 334.0,
+      "end": 336.0,
+      "text": "Testing is done."
+    },
+    {
+      "start": 336.0,
+      "end": 338.0,
+      "text": "Now you can leave it open."
+    },
+    {
+      "start": 338.0,
+      "end": 343.0,
+      "text": "Now let's see how to connect your cloud to the SMCP."
+    },
+    {
+      "start": 343.0,
+      "end": 349.0,
+      "text": "There is a file in the cloud called cloud-deckstop-config.json."
+    },
+    {
+      "start": 349.0,
+      "end": 352.0,
+      "text": "If you go to this path, wherever it is installed on your laptop,"
+    },
+    {
+      "start": 352.0,
+      "end": 354.0,
+      "text": "the cloud itself will ask you."
+    },
+    {
+      "start": 354.0,
+      "end": 356.0,
+      "text": "It is not necessary to use the cloud."
+    },
+    {
+      "start": 356.0,
+      "end": 358.0,
+      "text": "ChatGPT, Gemini, whatever you have,"
+    },
+    {
+      "start": 358.0,
+      "end": 361.0,
+      "text": "it will ask you where your desktop-config.json is,"
+    },
+    {
+      "start": 361.0,
+      "end": 362.0,
+      "text": "then it will tell you."
+    },
+    {
+      "start": 362.0,
+      "end": 365.0,
+      "text": "If it is JSON, then it does not mean that it is a big thing."
+    },
+    {
+      "start": 365.0,
+      "end": 373.0,
+      "text": "at the top you have to write what is your mcp server and how you have to use it"
+    },
+    {
+      "start": 373.0,
+      "end": 377.0,
+      "text": "first of all we have to paste this thing"
+    },
+    {
+      "start": 377.0,
+      "end": 381.0,
+      "text": "paste this"
+    },
+    {
+      "start": 381.0,
+      "end": 383.0,
+      "text": "this is your code snippet"
+    },
+    {
+      "start": 383.0,
+      "end": 385.0,
+      "text": "now we will change it slowly"
+    },
+    {
+      "start": 385.0,
+      "end": 387.0,
+      "text": "what all you have to change in this"
+    },
+    {
+      "start": 387.0,
+      "end": 389.0,
+      "text": "first of all mcp server is the name of your server"
+    },
+    {
+      "start": 389.0,
+      "end": 391.0,
+      "text": "what is the name of our server"
+    },
+    {
+      "start": 391.0,
+      "end": 393.0,
+      "text": "Pratyush mcp kitchen"
+    },
+    {
+      "start": 393.0,
+      "end": 397.44,
+      "text": "you can put any name of your choice"
+    },
+    {
+      "start": 397.44,
+      "end": 399.66,
+      "text": "so what we will do here is that we will put this name"
+    },
+    {
+      "start": 399.66,
+      "end": 400.66,
+      "text": "oh what happened"
+    },
+    {
+      "start": 402.3,
+      "end": 403.22,
+      "text": "what happened"
+    },
+    {
+      "start": 403.22,
+      "end": 404.62,
+      "text": "this is what happened right"
+    },
+    {
+      "start": 404.62,
+      "end": 407.68,
+      "text": "so here we put this name pratyush mcp kitchen"
+    },
+    {
+      "start": 407.68,
+      "end": 408.38,
+      "text": "now see"
+    },
+    {
+      "start": 408.38,
+      "end": 409.18,
+      "text": "now what is this"
+    },
+    {
+      "start": 409.18,
+      "end": 410.58,
+      "text": "uv.exe path"
+    },
+    {
+      "start": 410.58,
+      "end": 411.62,
+      "text": "so how will we get this"
+    },
+    {
+      "start": 411.62,
+      "end": 412.92,
+      "text": "come to your terminal"
+    },
+    {
+      "start": 412.92,
+      "end": 415.62,
+      "text": "and type where.exe uv"
+    },
+    {
+      "start": 415.62,
+      "end": 417.04,
+      "text": "this is for windows people"
+    },
+    {
+      "start": 417.04,
+      "end": 419.2,
+      "text": "for mac people it will work with where only"
+    },
+    {
+      "start": 419.2,
+      "end": 420.76,
+      "text": "where.exe uv"
+    },
+    {
+      "start": 420.76,
+      "end": 422.4,
+      "text": "so it will tell you where it is"
+    },
+    {
+      "start": 422.4,
+      "end": 425.84,
+      "text": "see users pratyush dot local bin uv dot xe"
+    },
+    {
+      "start": 425.84,
+      "end": 427.52,
+      "text": "so see users is fine"
+    },
+    {
+      "start": 427.52,
+      "end": 430.64,
+      "text": "where you is there put your user's name"
+    },
+    {
+      "start": 430.64,
+      "end": 432.08,
+      "text": "so my user's name is pratyush"
+    },
+    {
+      "start": 432.08,
+      "end": 434.9,
+      "text": "and here dot local bin uv dot xe is fine"
+    },
+    {
+      "start": 434.9,
+      "end": 435.9,
+      "text": "ok very good"
+    },
+    {
+      "start": 435.9,
+      "end": 437.02,
+      "text": "after that"
+    },
+    {
+      "start": 437.02,
+      "end": 438.02,
+      "text": "under directory"
+    },
+    {
+      "start": 438.02,
+      "end": 440.58,
+      "text": "under directory see what is this mcp server"
+    },
+    {
+      "start": 440.58,
+      "end": 443.1,
+      "text": "so this where you have written your program"
+    },
+    {
+      "start": 443.1,
+      "end": 446.1,
+      "text": "what is the name of its folder"
+    },
+    {
+      "start": 446.1,
+      "end": 447.3,
+      "text": "how will you know this"
+    },
+    {
+      "start": 447.3,
+      "end": 448.8,
+      "text": "go to that folder"
+    },
+    {
+      "start": 448.8,
+      "end": 450.9,
+      "text": "go to that folder mcp"
+    },
+    {
+      "start": 450.9,
+      "end": 458.3,
+      "text": "go to my mcp server and do pwd, you will get the whole path"
+    },
+    {
+      "start": 458.3,
+      "end": 460.1,
+      "text": "fix this path too, see"
+    },
+    {
+      "start": 460.1,
+      "end": 464.34,
+      "text": "see users is fine, my name is Pratyush so we will write Pratyush"
+    },
+    {
+      "start": 464.34,
+      "end": 466.34,
+      "text": "we will write Pratyush"
+    },
+    {
+      "start": 466.34,
+      "end": 471.7,
+      "text": "after that path to my mcp server, delete this"
+    },
+    {
+      "start": 471.7,
+      "end": 473.7,
+      "text": "and see what we will write here"
+    },
+    {
+      "start": 473.7,
+      "end": 476.42,
+      "text": "see what we will write here"
+    },
+    {
+      "start": 476.42,
+      "end": 483.42,
+      "text": "Now see, after Pratyush, what is there? After Pratyush, it is Pado with Pratyush AI Engineer."
+    },
+    {
+      "start": 483.42,
+      "end": 489.42,
+      "text": "By doing this exactly, copy paste it here. Okay. After that, what is there? Week 6."
+    },
+    {
+      "start": 489.42,
+      "end": 494.42,
+      "text": "After that, double. Do double because if you put single slash in JSON, it becomes wrong."
+    },
+    {
+      "start": 494.42,
+      "end": 500.42,
+      "text": "After that, My MCP server. See this. This is the path. Whose path is this?"
+    },
+    {
+      "start": 500.42,
+      "end": 504.42,
+      "text": "This is the path of your folder where your MCP server is running."
+    },
+    {
+      "start": 504.42,
+      "end": 507.42,
+      "text": "So this is the path of week 6 of my mcp server."
+    },
+    {
+      "start": 507.42,
+      "end": 510.42,
+      "text": "Last thing, what is the name of your .py file?"
+    },
+    {
+      "start": 510.42,
+      "end": 513.42,
+      "text": "So the name of my .py file is mcp-server.py."
+    },
+    {
+      "start": 513.42,
+      "end": 517.42,
+      "text": "So what we will do is we will change it to mcp-server.py and save it."
+    },
+    {
+      "start": 517.42,
+      "end": 519.42,
+      "text": "So you have to add exactly the same thing."
+    },
+    {
+      "start": 519.42,
+      "end": 521.42,
+      "text": "What do you have to add?"
+    },
+    {
+      "start": 521.42,
+      "end": 522.42,
+      "text": "First of all, the name of the mcp server."
+    },
+    {
+      "start": 522.42,
+      "end": 523.42,
+      "text": "You can add anything."
+    },
+    {
+      "start": 523.42,
+      "end": 525.42,
+      "text": "Where is your uv.exe in the command?"
+    },
+    {
+      "start": 525.42,
+      "end": 526.42,
+      "text": "How will you know?"
+    },
+    {
+      "start": 526.42,
+      "end": 528.42,
+      "text": "Where.exe uv."
+    },
+    {
+      "start": 528.42,
+      "end": 530.42,
+      "text": "So it will tell you that uv.exe is on this path."
+    },
+    {
+      "start": 530.42,
+      "end": 532.42,
+      "text": "It has to replace its user generally."
+    },
+    {
+      "start": 532.42,
+      "end": 533.42,
+      "text": "Okay."
+    },
+    {
+      "start": 533.42,
+      "end": 539.42,
+      "text": "after that directory, where is your directory, so my directory, in this path, in any path it can be, write that path here without any mistake"
+    },
+    {
+      "start": 539.42,
+      "end": 545.42,
+      "text": "and what is the name of your py file, so my py file name is mcp server, so I have written it there, save it"
+    },
+    {
+      "start": 545.42,
+      "end": 552.42,
+      "text": "after that close your cloud, close your cloud and not only from there, go to task manager and close your cloud"
+    },
+    {
+      "start": 552.42,
+      "end": 560.42,
+      "text": "go to task manager and close your cloud, we have done this end task, we have done this end task so my cloud is completely closed"
+    },
+    {
+      "start": 560.42,
+      "end": 567.42,
+      "text": "Now if we open the cloud again, then the cloud will know what is the MCP server and what is the Pratyush tool."
+    },
+    {
+      "start": 567.42,
+      "end": 570.42,
+      "text": "It must have got access to Pratyush. Let's see."
+    },
+    {
+      "start": 570.42,
+      "end": 577.42,
+      "text": "Let's open the cloud and remember that we have not explained any syntax in MCP that this is the tool and what it does."
+    },
+    {
+      "start": 577.42,
+      "end": 578.42,
+      "text": "We have not explained anything."
+    },
+    {
+      "start": 578.42,
+      "end": 582.42,
+      "text": "We have written MCP. Have we explained to MCP what it does?"
+    },
+    {
+      "start": 582.42,
+      "end": 584.42,
+      "text": "We have written comments. If we had not written comments, it would have worked."
+    },
+    {
+      "start": 584.42,
+      "end": 587.42,
+      "text": "And we will not tell any syntax to the cloud. We will not tell anything to the cloud."
+    },
+    {
+      "start": 587.42,
+      "end": 592.42,
+      "text": "we will not tell you anything, look at this, in connectors we can see that Pratyush MCP kitchen has come,"
+    },
+    {
+      "start": 592.42,
+      "end": 597.42,
+      "text": "Pratyush MCP kitchen, it was not there before, now it is there, from where it has come, from my MCP server,"
+    },
+    {
+      "start": 597.42,
+      "end": 602.42,
+      "text": "as soon as you added desktop json, it came here, now we will use our Pratyush tool,"
+    },
+    {
+      "start": 602.42,
+      "end": 609.42,
+      "text": "use the Pratyush tool and add 40 and 30,"
+    },
+    {
+      "start": 609.42,
+      "end": 615.42,
+      "text": "now what should be the answer, 170, how much 170, not 70 because it comes from normal,"
+    },
+    {
+      "start": 615.42,
+      "end": 627.42,
+      "text": "There is a bug in the Pratyush tool. Now see, it will do some loading tools using Pratyush MCP kitchen, using Pratyush tool, yes, the Pratyush tool returns 170 plus, whatever it is saying is a bit wrong."
+    },
+    {
+      "start": 627.42,
+      "end": 634.42,
+      "text": "If this is your MCP server, add function is the place to look. It works exactly in the same way in the real world. How does it work?"
+    },
+    {
+      "start": 634.42,
+      "end": 643.42,
+      "text": "It means that any company will make its MCP server in the same way, it will write in its PI file, for example, tomorrow you have to add some other function, add it in this, no problem."
+    },
+    {
+      "start": 643.42,
+      "end": 648.42,
+      "text": "Once the cloud is connected to the MCP server, it will get access to all the tools."
+    },
+    {
+      "start": 648.42,
+      "end": 653.42,
+      "text": "After that, come to your cloud desktop.json and edit it and tell it what it is."
+    },
+    {
+      "start": 653.42,
+      "end": 657.42,
+      "text": "If you want, you can do more than one MCP server, you can do anything you want."
+    },
+    {
+      "start": 657.42,
+      "end": 659.42,
+      "text": "What is the benefit of this?"
+    },
+    {
+      "start": 659.42,
+      "end": 662.42,
+      "text": "That the cloud got access to Pratyush without doing anything."
+    },
+    {
+      "start": 662.42,
+      "end": 666.42,
+      "text": "The cloud does not know what is Pratyush, what is syntax and what is Pratyush."
+    },
+    {
+      "start": 666.42,
+      "end": 667.42,
+      "text": "But where did all that happen?"
+    },
+    {
+      "start": 667.42,
+      "end": 670.42,
+      "text": "It was handled in the communication between MCP and cloud."
+    },
+    {
+      "start": 670.42,
+      "end": 673.42,
+      "text": "This is how MCP architecture works."
+    },
+    {
+      "start": 673.42,
+      "end": 674.42,
+      "text": "So go and try this."
+    },
+    {
+      "start": 674.42,
+      "end": 675.42,
+      "text": "Keep one thing in mind,"
+    },
+    {
+      "start": 675.42,
+      "end": 677.42,
+      "text": "when you change desktop JSON,"
+    },
+    {
+      "start": 677.42,
+      "end": 679.42,
+      "text": "the most important thing is this path."
+    },
+    {
+      "start": 679.42,
+      "end": 681.42,
+      "text": "Even if there is a dot error in this path,"
+    },
+    {
+      "start": 681.42,
+      "end": 682.42,
+      "text": "means for example,"
+    },
+    {
+      "start": 682.42,
+      "end": 684.42,
+      "text": "if you write local instead of dot local,"
+    },
+    {
+      "start": 684.42,
+      "end": 685.42,
+      "text": "and here dot is local,"
+    },
+    {
+      "start": 685.42,
+      "end": 686.42,
+      "text": "then it won't work."
+    },
+    {
+      "start": 686.42,
+      "end": 688.42,
+      "text": "So be extra careful in the path."
+    },
+    {
+      "start": 688.42,
+      "end": 689.42,
+      "text": "Rest, this is the process."
+    },
+    {
+      "start": 689.42,
+      "end": 691.42,
+      "text": "There is no extra step in this."
+    },
+    {
+      "start": 691.42,
+      "end": 692.42,
+      "text": "So do this."
+    },
+    {
+      "start": 692.42,
+      "end": 695.42,
+      "text": "And this is how any MCP architecture works on the internet."
+    },
+    {
+      "start": 695.42,
+      "end": 696.42,
+      "text": "Okay."
+    },
+    {
+      "start": 696.42,
+      "end": 697.42,
+      "text": "Thank you so much for watching."
+    },
+    {
+      "start": 697.42,
+      "end": 698.42,
+      "text": "See you in the next lecture."
+    },
+    {
+      "start": 698.42,
+      "end": 699.42,
+      "text": "Let's go."
+    }
+  ],
+  "complete": true
+}

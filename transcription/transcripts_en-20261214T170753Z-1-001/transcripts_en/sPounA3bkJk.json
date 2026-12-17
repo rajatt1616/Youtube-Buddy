@@ -1,0 +1,3140 @@
+{
+  "lecture": 40,
+  "video_id": "sPounA3bkJk",
+  "title": "Watch This before Any AI Eng Interview | AI Concepts Revision",
+  "playlist_id": "PLW4OpyGE0RdY",
+  "model": "large-v3",
+  "source_language": "hi",
+  "language": "en",
+  "task": "translate",
+  "sample_only": false,
+  "duration": 1796.1386875,
+  "segments": [
+    {
+      "start": 0.34,
+      "end": 6.34,
+      "text": "Before giving any AI engineering interview, watch this video once, we will do a full revision in half an hour."
+    },
+    {
+      "start": 6.34,
+      "end": 11.34,
+      "text": "We have already read all this in this AI series, so those who have read it, your revision will be done."
+    },
+    {
+      "start": 11.34,
+      "end": 14.34,
+      "text": "Those who have not read it, please read it and join your hands."
+    },
+    {
+      "start": 14.34,
+      "end": 16.34,
+      "text": "We just watch the revision video, we don't watch the main video."
+    },
+    {
+      "start": 16.34,
+      "end": 18.34,
+      "text": "So this revision will be very important."
+    },
+    {
+      "start": 18.34,
+      "end": 21.34,
+      "text": "If you have an interview tomorrow, you don't have to do anything."
+    },
+    {
+      "start": 21.34,
+      "end": 22.34,
+      "text": "We will not make you code in this."
+    },
+    {
+      "start": 22.34,
+      "end": 27.34,
+      "text": "Put earphones, keep it on the side of the YouTube, lie down on the pillow and listen to what we are going to say."
+    },
+    {
+      "start": 27.34,
+      "end": 29.34,
+      "text": "Let's start because we don't waste much time."
+    },
+    {
+      "start": 29.34,
+      "end": 31.34,
+      "text": "Let's start quickly."
+    },
+    {
+      "start": 31.34,
+      "end": 33.34,
+      "text": "First of all, what is LLM?"
+    },
+    {
+      "start": 33.34,
+      "end": 35.34,
+      "text": "LLM means Large Language Model."
+    },
+    {
+      "start": 35.34,
+      "end": 37.34,
+      "text": "LLM is nothing."
+    },
+    {
+      "start": 37.34,
+      "end": 39.34,
+      "text": "We give a lot of data to LLM"
+    },
+    {
+      "start": 39.34,
+      "end": 41.34,
+      "text": "and it reads your sentence"
+    },
+    {
+      "start": 41.34,
+      "end": 43.34,
+      "text": "and predicts your next thing."
+    },
+    {
+      "start": 43.34,
+      "end": 45.34,
+      "text": "If you ask what is a dog?"
+    },
+    {
+      "start": 45.34,
+      "end": 47.34,
+      "text": "LLM predicts what should come"
+    },
+    {
+      "start": 47.34,
+      "end": 49.34,
+      "text": "after what is a dog."
+    },
+    {
+      "start": 49.34,
+      "end": 51.34,
+      "text": "When someone asks on the internet"
+    },
+    {
+      "start": 51.34,
+      "end": 53.34,
+      "text": "what is a dog?"
+    },
+    {
+      "start": 53.34,
+      "end": 55.34,
+      "text": "Someone would have written dog is an animal."
+    },
+    {
+      "start": 55.34,
+      "end": 57.34,
+      "text": "LLM predicts that this can be the answer."
+    },
+    {
+      "start": 57.34,
+      "end": 61.34,
+      "text": "LLM is not a truth machine. LLM doesn't know the truth and lies."
+    },
+    {
+      "start": 61.34,
+      "end": 65.34,
+      "text": "LLM does prediction. What is the probability of 2 plus 2 is 4?"
+    },
+    {
+      "start": 65.34,
+      "end": 67.34,
+      "text": "It is 90%."
+    },
+    {
+      "start": 67.34,
+      "end": 70.34,
+      "text": "What is the probability of 30 plus 50 is 80?"
+    },
+    {
+      "start": 70.34,
+      "end": 71.34,
+      "text": "It is 90%."
+    },
+    {
+      "start": 71.34,
+      "end": 74.34,
+      "text": "So, LLM always gives you a predicted answer."
+    },
+    {
+      "start": 74.34,
+      "end": 78.34,
+      "text": "That's why the more you train it, the better it will predict."
+    },
+    {
+      "start": 78.34,
+      "end": 80.34,
+      "text": "After that, what did we do?"
+    },
+    {
+      "start": 80.34,
+      "end": 82.34,
+      "text": "First LLM call plus more."
+    },
+    {
+      "start": 82.34,
+      "end": 84.34,
+      "text": "So, what did we do for the first LLM call?"
+    },
+    {
+      "start": 84.34,
+      "end": 88.04,
+      "text": "we used GROK's LLM and we called it"
+    },
+    {
+      "start": 88.04,
+      "end": 91.34,
+      "text": "you know the syntax of the key request dot"
+    },
+    {
+      "start": 91.34,
+      "end": 94.74,
+      "text": "that you used to call LLM and in the message"
+    },
+    {
+      "start": 94.74,
+      "end": 96.74,
+      "text": "like you write prompt in chat GPT"
+    },
+    {
+      "start": 96.74,
+      "end": 98.44,
+      "text": "similarly you used to give it a prompt"
+    },
+    {
+      "start": 98.44,
+      "end": 100.24,
+      "text": "so you used to get the answer from there"
+    },
+    {
+      "start": 100.24,
+      "end": 102.14,
+      "text": "you could control this answer"
+    },
+    {
+      "start": 102.14,
+      "end": 105.04,
+      "text": "that how big we want the answer, how small we want the answer"
+    },
+    {
+      "start": 105.04,
+      "end": 106.84,
+      "text": "we want the answer within 50 words"
+    },
+    {
+      "start": 106.84,
+      "end": 108.64,
+      "text": "or we want the answer in 550"
+    },
+    {
+      "start": 108.64,
+      "end": 110.64,
+      "text": "you could control all that here"
+    },
+    {
+      "start": 110.64,
+      "end": 112.44,
+      "text": "after that what came"
+    },
+    {
+      "start": 112.44,
+      "end": 113.14,
+      "text": "roles"
+    },
+    {
+      "start": 113.14,
+      "end": 116.14,
+      "text": "When you send a message to any LLM, there is a role of the message."
+    },
+    {
+      "start": 116.14,
+      "end": 120.14,
+      "text": "One role is the user role, the one you are sending, that prompt is your user role."
+    },
+    {
+      "start": 120.14,
+      "end": 122.14,
+      "text": "One is the system role."
+    },
+    {
+      "start": 122.14,
+      "end": 123.14,
+      "text": "What was the system role?"
+    },
+    {
+      "start": 123.14,
+      "end": 129.14,
+      "text": "You used to tell the LLM in the beginning what you are, who you are, what you have to do,"
+    },
+    {
+      "start": 129.14,
+      "end": 132.14,
+      "text": "which you want the LLM to remember in the entire conversation."
+    },
+    {
+      "start": 132.14,
+      "end": 136.14,
+      "text": "For example, if you are telling the LLM to take an HR interview,"
+    },
+    {
+      "start": 136.14,
+      "end": 141.14,
+      "text": "then you used to tell him in the system role that listen, you will act like an experienced HR."
+    },
+    {
+      "start": 141.14,
+      "end": 149.14,
+      "text": "Not only this time, but till the time we continue this conversation, you will act like a senior interviewer and will talk to us in the same way."
+    },
+    {
+      "start": 149.14,
+      "end": 152.14,
+      "text": "You will not talk to us the other way round. So that was the system."
+    },
+    {
+      "start": 152.14,
+      "end": 160.14,
+      "text": "And one more thing was the assistant prompt. So whenever you send a message to LLM, if you send one message to LLM, the answer comes from there."
+    },
+    {
+      "start": 160.14,
+      "end": 168.14,
+      "text": "But if you send another message to LLM, which is dependent on it, then LLM will have to remember it completely."
+    },
+    {
+      "start": 168.14,
+      "end": 174.14,
+      "text": "assistant prompt. For example, you ask what is a dog, you ask first what is a dog, then"
+    },
+    {
+      "start": 174.14,
+      "end": 178.14,
+      "text": "it will tell you that dog is an animal. Now you ask a question similar to that, you ask"
+    },
+    {
+      "start": 178.14,
+      "end": 184.14,
+      "text": "name one famous dog, these two questions are related, these two questions are not independent."
+    },
+    {
+      "start": 184.14,
+      "end": 189.14,
+      "text": "You ask someone what is the time, sorry you ask someone what is today's date, it will"
+    },
+    {
+      "start": 189.14,
+      "end": 193.14,
+      "text": "tell you that today is 26th October. Now you ask what happened on this day, what happened"
+    },
+    {
+      "start": 193.14,
+      "end": 199.14,
+      "text": "what happened on 26th October, so he will have to remember it, if you randomly ask on the road of some place"
+    },
+    {
+      "start": 199.14,
+      "end": 204.14,
+      "text": "what happened on this day, then you will ask what day are you talking about, but if the conversation is over"
+    },
+    {
+      "start": 204.14,
+      "end": 209.14,
+      "text": "you have asked what is today's date, 26th October, what happened on this day, something happened on this day"
+    },
+    {
+      "start": 209.14,
+      "end": 214.14,
+      "text": "this day Pratyush had made a video of revision, historical, so he will have to remember the whole conversation"
+    },
+    {
+      "start": 214.14,
+      "end": 221.14,
+      "text": "this is called context, you must be listening that context of Opus 5.5 is of 1 million"
+    },
+    {
+      "start": 221.14,
+      "end": 224.7,
+      "text": "which means you can remember that conversation up to 1 million tokens"
+    },
+    {
+      "start": 224.9,
+      "end": 228.6,
+      "text": "sometimes it will happen that when you will make the conversation very long"
+    },
+    {
+      "start": 228.8,
+      "end": 231.2,
+      "text": "then it will start forgetting the last one, you must have noticed this"
+    },
+    {
+      "start": 231.4,
+      "end": 234.08,
+      "text": "so what do we call this? we call this roles"
+    },
+    {
+      "start": 234.28,
+      "end": 237.24,
+      "text": "system role means in the beginning tell the LLM who you are"
+    },
+    {
+      "start": 237.44,
+      "end": 239.38,
+      "text": "user means the one who you are sending the prompt"
+    },
+    {
+      "start": 239.58,
+      "end": 242.68,
+      "text": "assistant means the one who is remembering the previous message"
+    },
+    {
+      "start": 242.88,
+      "end": 245.28,
+      "text": "and is giving himself that these are the first things that have happened"
+    },
+    {
+      "start": 245.48,
+      "end": 246.68,
+      "text": "that is called assistant"
+    },
+    {
+      "start": 246.88,
+      "end": 248.88,
+      "text": "what was the second one? temperature"
+    },
+    {
+      "start": 248.88,
+      "end": 253.16,
+      "text": "LLM's answer is how unpredictable it has to be"
+    },
+    {
+      "start": 253.16,
+      "end": 255.2,
+      "text": "if you keep the temperature at 0"
+    },
+    {
+      "start": 255.2,
+      "end": 258.84,
+      "text": "then you will get a normal answer"
+    },
+    {
+      "start": 258.84,
+      "end": 261.28,
+      "text": "if you keep it at 1 or 2"
+    },
+    {
+      "start": 261.28,
+      "end": 263.92,
+      "text": "then you will get an unpredictable answer"
+    },
+    {
+      "start": 263.92,
+      "end": 265.12,
+      "text": "like we saw"
+    },
+    {
+      "start": 265.12,
+      "end": 268.76,
+      "text": "we suggested a name for a restaurant"
+    },
+    {
+      "start": 268.76,
+      "end": 270.84,
+      "text": "so temperature is equal to 0"
+    },
+    {
+      "start": 270.84,
+      "end": 272.52,
+      "text": "will suggest a normal name"
+    },
+    {
+      "start": 272.52,
+      "end": 274.32,
+      "text": "singh dhaba"
+    },
+    {
+      "start": 274.32,
+      "end": 275.44,
+      "text": "khan dhaba"
+    },
+    {
+      "start": 275.44,
+      "end": 277.2,
+      "text": "mahej dhaba"
+    },
+    {
+      "start": 277.2,
+      "end": 279.72,
+      "text": "when we did t is equal to 1,2"
+    },
+    {
+      "start": 279.74,
+      "end": 282.12,
+      "text": "then suggest some random name like Zomato"
+    },
+    {
+      "start": 282.14,
+      "end": 285.96,
+      "text": "Zomato is so random, does anyone know that it is a restaurant?"
+    },
+    {
+      "start": 285.98,
+      "end": 287.08,
+      "text": "No one knows"
+    },
+    {
+      "start": 287.1,
+      "end": 288.9,
+      "text": "so Zomato is a random name"
+    },
+    {
+      "start": 288.92,
+      "end": 291.5,
+      "text": "how will it come? by increasing the temperature"
+    },
+    {
+      "start": 291.52,
+      "end": 295.44,
+      "text": "so when you want that we get some weird answers"
+    },
+    {
+      "start": 295.46,
+      "end": 297.58,
+      "text": "to introduce randomness in the answer"
+    },
+    {
+      "start": 297.6,
+      "end": 300.02,
+      "text": "we want something unpredictable"
+    },
+    {
+      "start": 300.04,
+      "end": 301.96,
+      "text": "we don't want something that is in the main"
+    },
+    {
+      "start": 301.98,
+      "end": 303.94,
+      "text": "we want something different"
+    },
+    {
+      "start": 303.96,
+      "end": 305.52,
+      "text": "then you increase the temperature"
+    },
+    {
+      "start": 305.52,
+      "end": 329.52,
+      "text": "If you think that no, we want what is right and normal, for example, we took one more example, we are making an AI agent for a doctor, he has to write a medicine, now creativity is not required to write a medicine, instead of paracetamol, you told him crocin, then the child will get sick, whatever is written there, whatever is understandable, the most normal answer has to be given, so we kept the temperature zero there."
+    },
+    {
+      "start": 329.52,
+      "end": 337.02,
+      "text": "what is tokens? tokens again, you talk about LLM in English or Hindi or human language"
+    },
+    {
+      "start": 337.02,
+      "end": 344.62,
+      "text": "in English you write words like I am a boy, LLM doesn't understand 4 words, LLM understands token"
+    },
+    {
+      "start": 344.62,
+      "end": 358.14,
+      "text": "what is token? if you write Pratyush then LLM will break Pratyush into a token"
+    },
+    {
+      "start": 358.14,
+      "end": 362.24,
+      "text": "One token will be P-R-A-T and the other token will be U-S-H."
+    },
+    {
+      "start": 362.24,
+      "end": 369.9,
+      "text": "Generally, it is said that 3 by 4th word is equal to 1 token."
+    },
+    {
+      "start": 369.9,
+      "end": 374.26,
+      "text": "You can consider token as a symbol for LLM because at the end,"
+    },
+    {
+      "start": 374.26,
+      "end": 378.02,
+      "text": "LLM understands numbers, what is LLM? It is a computer, chat, GPT, and clock."
+    },
+    {
+      "start": 378.02,
+      "end": 379.3,
+      "text": "It is not a human, right?"
+    },
+    {
+      "start": 379.3,
+      "end": 381.52,
+      "text": "It is a good thing that you are speaking English."
+    },
+    {
+      "start": 381.52,
+      "end": 385.02,
+      "text": "But at the end, it will have to convert English into numbers"
+    },
+    {
+      "start": 385.02,
+      "end": 388.16,
+      "text": "and finally, the number has to be converted into binary"
+    },
+    {
+      "start": 388.16,
+      "end": 390.16,
+      "text": "as it is written in its mathematics algorithm"
+    },
+    {
+      "start": 390.16,
+      "end": 395.06,
+      "text": "to convert this, it first converts your text into what?"
+    },
+    {
+      "start": 395.06,
+      "end": 396.62,
+      "text": "it converts it into a token"
+    },
+    {
+      "start": 396.62,
+      "end": 399.02,
+      "text": "tokens are then converted into numbers"
+    },
+    {
+      "start": 399.02,
+      "end": 401.02,
+      "text": "we had talked about embeddings and all"
+    },
+    {
+      "start": 401.02,
+      "end": 403.02,
+      "text": "so what is the meaning of a token?"
+    },
+    {
+      "start": 403.02,
+      "end": 408.82,
+      "text": "a word or a sentence or a prompt is broken into many tokens"
+    },
+    {
+      "start": 408.82,
+      "end": 412.52,
+      "text": "this token can be of 3 letters or 5 letters"
+    },
+    {
+      "start": 412.52,
+      "end": 416.06,
+      "text": "Generally, 3 by 4th of a word is equal to 1 token."
+    },
+    {
+      "start": 416.06,
+      "end": 418.4,
+      "text": "This is generally considered, it can be different as well."
+    },
+    {
+      "start": 418.4,
+      "end": 418.9,
+      "text": "Okay."
+    },
+    {
+      "start": 419.76,
+      "end": 420.86,
+      "text": "After that, what did we see?"
+    },
+    {
+      "start": 421.06,
+      "end": 422.36,
+      "text": "Pydantic plus JSON."
+    },
+    {
+      "start": 422.52,
+      "end": 424.86,
+      "text": "Now, when you ask LLM questions in English,"
+    },
+    {
+      "start": 425.64,
+      "end": 427.7,
+      "text": "then he gives you the answer in English in the paragraph."
+    },
+    {
+      "start": 430.04,
+      "end": 432.74,
+      "text": "For example, you said, write an essay on the cow."
+    },
+    {
+      "start": 432.84,
+      "end": 434.34,
+      "text": "So, he will write an essay on the cow and give it to you."
+    },
+    {
+      "start": 434.34,
+      "end": 436.38,
+      "text": "But, if you are writing a program,"
+    },
+    {
+      "start": 436.38,
+      "end": 438.18,
+      "text": "if you are writing a program,"
+    },
+    {
+      "start": 438.84,
+      "end": 441.64,
+      "text": "if you are analyzing a child's resume,"
+    },
+    {
+      "start": 441.64,
+      "end": 444.64,
+      "text": "You want my answer to be in JSON format."
+    },
+    {
+      "start": 444.64,
+      "end": 445.64,
+      "text": "What is JSON format?"
+    },
+    {
+      "start": 445.64,
+      "end": 449.64,
+      "text": "JSON format is a dictionary of key-value pair."
+    },
+    {
+      "start": 449.64,
+      "end": 451.64,
+      "text": "For example, if my resume is being analyzed,"
+    },
+    {
+      "start": 451.64,
+      "end": 454.64,
+      "text": "then if you convert that resume into JSON,"
+    },
+    {
+      "start": 454.64,
+      "end": 455.64,
+      "text": "then it will look something like this."
+    },
+    {
+      "start": 455.64,
+      "end": 457.64,
+      "text": "Name, Pratyush."
+    },
+    {
+      "start": 457.64,
+      "end": 458.64,
+      "text": "What will it look like?"
+    },
+    {
+      "start": 458.64,
+      "end": 460.64,
+      "text": "Name, Pratyush."
+    },
+    {
+      "start": 460.64,
+      "end": 464.64,
+      "text": "Occupation, software engineer, 2."
+    },
+    {
+      "start": 464.64,
+      "end": 466.64,
+      "text": "Experience, 3 years."
+    },
+    {
+      "start": 466.64,
+      "end": 468.64,
+      "text": "By doing this, what do we call this?"
+    },
+    {
+      "start": 468.64,
+      "end": 469.64,
+      "text": "This is called JSON format."
+    },
+    {
+      "start": 469.64,
+      "end": 473.64,
+      "text": "One is the key and the other is the value and there are many like this."
+    },
+    {
+      "start": 473.64,
+      "end": 476.64,
+      "text": "The whole format was called as JSON format."
+    },
+    {
+      "start": 476.64,
+      "end": 478.64,
+      "text": "But why was the need for JSON format?"
+    },
+    {
+      "start": 478.64,
+      "end": 486.64,
+      "text": "Because if the output of your LLM, if the output of your LLM is read by a human,"
+    },
+    {
+      "start": 486.64,
+      "end": 489.64,
+      "text": "then it is fine, human can also read English, human can also read paragraph."
+    },
+    {
+      "start": 489.64,
+      "end": 494.64,
+      "text": "But if the output of your LLM is read by some other code file,"
+    },
+    {
+      "start": 494.64,
+      "end": 502.64,
+      "text": "For example, if you have written a Python code or Java code or C++ code which is being read,"
+    },
+    {
+      "start": 502.64,
+      "end": 507.64,
+      "text": "then it will be more beneficial and more accurate for you to return it in JSON."
+    },
+    {
+      "start": 507.64,
+      "end": 515.64,
+      "text": "Why am I saying this? For example, if you analyze a resume and some code has to find out what is the experience of this person,"
+    },
+    {
+      "start": 515.64,
+      "end": 520.64,
+      "text": "then for this it may be possible that if you have returned in paragraph that Pratyush is a very good software engineer,"
+    },
+    {
+      "start": 520.64,
+      "end": 525.64,
+      "text": "he is an engineer, he is working in Akamai, he has an experience of 3 years, etc. etc. etc."
+    },
+    {
+      "start": 525.64,
+      "end": 530.64,
+      "text": "So that code will have to find the experience and then extract what is the experience here and there."
+    },
+    {
+      "start": 530.64,
+      "end": 533.64,
+      "text": "This is a big software challenge in itself."
+    },
+    {
+      "start": 533.64,
+      "end": 539.64,
+      "text": "That's why instead of this, we give the important things that have been extracted in JSON so that the code can understand."
+    },
+    {
+      "start": 539.64,
+      "end": 547.64,
+      "text": "If the code has to find out what is its experience now, then it will directly fetch the experience by doing JSON.fetch or something."
+    },
+    {
+      "start": 547.64,
+      "end": 551.44,
+      "text": "it will get 3 answers directly because it is stored in JSON format"
+    },
+    {
+      "start": 551.44,
+      "end": 554.64,
+      "text": "that is why JSON is widely used"
+    },
+    {
+      "start": 554.64,
+      "end": 556.94,
+      "text": "next was prompt engineering"
+    },
+    {
+      "start": 556.94,
+      "end": 558.14,
+      "text": "this was a big fake work"
+    },
+    {
+      "start": 558.14,
+      "end": 561.74,
+      "text": "prompt engineering means when you are explaining something to LLM"
+    },
+    {
+      "start": 561.74,
+      "end": 564.44,
+      "text": "then explain it in detail"
+    },
+    {
+      "start": 564.44,
+      "end": 566.44,
+      "text": "it had 6 steps"
+    },
+    {
+      "start": 566.44,
+      "end": 569.64,
+      "text": "when we talk about any perfect prompt"
+    },
+    {
+      "start": 569.64,
+      "end": 571.04,
+      "text": "it has 6 steps"
+    },
+    {
+      "start": 571.04,
+      "end": 572.54,
+      "text": "it had a lot of things"
+    },
+    {
+      "start": 572.54,
+      "end": 575.04,
+      "text": "like what is your requirement"
+    },
+    {
+      "start": 575.04,
+      "end": 577.54,
+      "text": "in which format you want the answer"
+    },
+    {
+      "start": 577.54,
+      "end": 580.44,
+      "text": "you are telling them an example answer,"
+    },
+    {
+      "start": 580.44,
+      "end": 584.08,
+      "text": "you are telling them what to do even in failure cases,"
+    },
+    {
+      "start": 584.08,
+      "end": 585.84,
+      "text": "so we have seen these 5-6 things,"
+    },
+    {
+      "start": 585.84,
+      "end": 588.78,
+      "text": "that if you write these 5-6 things in your prompt,"
+    },
+    {
+      "start": 588.78,
+      "end": 591.08,
+      "text": "then your prompt becomes full proof,"
+    },
+    {
+      "start": 591.08,
+      "end": 593.58,
+      "text": "you will get almost perfect answers in every one of them."
+    },
+    {
+      "start": 593.58,
+      "end": 595.94,
+      "text": "But if you don't write your prompt properly,"
+    },
+    {
+      "start": 595.94,
+      "end": 599.44,
+      "text": "you have written anything that you got a bug,"
+    },
+    {
+      "start": 599.44,
+      "end": 600.94,
+      "text": "you have to tell them to solve this problem,"
+    },
+    {
+      "start": 600.94,
+      "end": 602.74,
+      "text": "no, you are writing a research paper,"
+    },
+    {
+      "start": 602.74,
+      "end": 604.08,
+      "text": "you say write a research paper,"
+    },
+    {
+      "start": 604.08,
+      "end": 605.18,
+      "text": "this is a cheap prompt,"
+    },
+    {
+      "start": 605.18,
+      "end": 606.28,
+      "text": "you will have to tell them,"
+    },
+    {
+      "start": 606.28,
+      "end": 620.64,
+      "text": "We are writing this research paper in IEEE, write according to that format, see this is the example research paper, if you don't understand anything, then you do this, etc., etc., etc., the better you explain LLM, the better LLM will give you the answer."
+    },
+    {
+      "start": 620.64,
+      "end": 632.52,
+      "text": "Like we are your teachers, the more simply and the more detailed you will tell things, the better you will tell in the interview. So if you don't ask properly from LLM, then you will not get the answer properly."
+    },
+    {
+      "start": 632.52,
+      "end": 635.52,
+      "text": "what was the core of this? prompt engineering"
+    },
+    {
+      "start": 635.52,
+      "end": 636.52,
+      "text": "ok"
+    },
+    {
+      "start": 636.52,
+      "end": 637.52,
+      "text": "react intro"
+    },
+    {
+      "start": 637.52,
+      "end": 640.52,
+      "text": "in this AI agent also comes"
+    },
+    {
+      "start": 640.52,
+      "end": 641.52,
+      "text": "ok"
+    },
+    {
+      "start": 641.52,
+      "end": 642.52,
+      "text": "what was this?"
+    },
+    {
+      "start": 642.52,
+      "end": 645.52,
+      "text": "react intro or AI agent is the same thing"
+    },
+    {
+      "start": 645.52,
+      "end": 647.52,
+      "text": "it means reasoning and action"
+    },
+    {
+      "start": 647.52,
+      "end": 649.52,
+      "text": "what is the meaning of AI agent?"
+    },
+    {
+      "start": 649.52,
+      "end": 652.52,
+      "text": "whenever you give some tools to an LLM"
+    },
+    {
+      "start": 652.52,
+      "end": 654.52,
+      "text": "then it is called an AI agent"
+    },
+    {
+      "start": 654.52,
+      "end": 655.52,
+      "text": "what is called AI agent?"
+    },
+    {
+      "start": 655.52,
+      "end": 657.52,
+      "text": "this is not rocket science"
+    },
+    {
+      "start": 657.52,
+      "end": 658.52,
+      "text": "what is the purpose of LLM?"
+    },
+    {
+      "start": 658.52,
+      "end": 659.52,
+      "text": "LLM can't do anything"
+    },
+    {
+      "start": 659.52,
+      "end": 661.52,
+      "text": "LLM can only answer whatever you are asking"
+    },
+    {
+      "start": 661.52,
+      "end": 675.52,
+      "text": "But when you give LLM access to tools, calculator, flight booking, API access, code editor, everything is a tool."
+    },
+    {
+      "start": 675.52,
+      "end": 678.52,
+      "text": "LLM's work is just English in and English out."
+    },
+    {
+      "start": 678.52,
+      "end": 684.52,
+      "text": "If you give LLM access to tools, then its capability increases."
+    },
+    {
+      "start": 684.52,
+      "end": 689.52,
+      "text": "For example, if you want to book a flight, you will not give access to the tools."
+    },
+    {
+      "start": 689.52,
+      "end": 692.52,
+      "text": "Then you will ask LLM what is the flight from Delhi to Mumbai."
+    },
+    {
+      "start": 692.52,
+      "end": 695.52,
+      "text": "Then he can tell you that yes, this is the flight from Delhi to Mumbai."
+    },
+    {
+      "start": 695.52,
+      "end": 698.52,
+      "text": "But if you give LLM the Google search access."
+    },
+    {
+      "start": 698.52,
+      "end": 700.52,
+      "text": "If we see the Taveli web search, then give access to it."
+    },
+    {
+      "start": 700.52,
+      "end": 702.52,
+      "text": "Give access to the calculator."
+    },
+    {
+      "start": 702.52,
+      "end": 704.52,
+      "text": "You give LLM access to your bank account."
+    },
+    {
+      "start": 704.52,
+      "end": 706.52,
+      "text": "That I have 20,000 rupees in my bank account."
+    },
+    {
+      "start": 706.52,
+      "end": 710.52,
+      "text": "You give LLM access to Paytm's flight booking API."
+    },
+    {
+      "start": 710.52,
+      "end": 711.52,
+      "text": "Now what can he do?"
+    },
+    {
+      "start": 711.52,
+      "end": 717.52,
+      "text": "Now as soon as you say to book a flight from Delhi to Mumbai, it will search how much the flight is,"
+    },
+    {
+      "start": 717.52,
+      "end": 721.52,
+      "text": "will check your bank account, will do some calculations using calculator,"
+    },
+    {
+      "start": 721.52,
+      "end": 725.52,
+      "text": "will go to Paytm's API, make payment and book your flight."
+    },
+    {
+      "start": 725.52,
+      "end": 728.52,
+      "text": "So agent's job is to solve the task completely."
+    },
+    {
+      "start": 728.52,
+      "end": 731.52,
+      "text": "LLM's job is to generate output on input."
+    },
+    {
+      "start": 731.52,
+      "end": 733.52,
+      "text": "This is React or AI agent."
+    },
+    {
+      "start": 733.52,
+      "end": 737.52,
+      "text": "AI agent is nothing but LLM which has access to certain tools."
+    },
+    {
+      "start": 737.52,
+      "end": 740.52,
+      "text": "These tools can be very simple and very complex."
+    },
+    {
+      "start": 740.52,
+      "end": 745.52,
+      "text": "This tool can be 1, this tool can be 5, this tool can be 10, this can be 10,000."
+    },
+    {
+      "start": 745.52,
+      "end": 748.52,
+      "text": "It depends on you how complex system you make."
+    },
+    {
+      "start": 748.52,
+      "end": 750.52,
+      "text": "Next was streaming."
+    },
+    {
+      "start": 750.52,
+      "end": 751.52,
+      "text": "Streaming is nothing."
+    },
+    {
+      "start": 751.52,
+      "end": 758.52,
+      "text": "When you ask the answer from ChatGPT, you will see that the answer is generated line by line."
+    },
+    {
+      "start": 758.52,
+      "end": 759.52,
+      "text": "This is called streaming."
+    },
+    {
+      "start": 759.52,
+      "end": 764.52,
+      "text": "For example, if you ask ChatGPT to write an essay of 500 pages."
+    },
+    {
+      "start": 764.52,
+      "end": 765.52,
+      "text": "Now this is a very big essay."
+    },
+    {
+      "start": 765.52,
+      "end": 766.52,
+      "text": "It is an essay of 500 pages."
+    },
+    {
+      "start": 766.52,
+      "end": 768.52,
+      "text": "So ChatGPT could have done two things."
+    },
+    {
+      "start": 768.52,
+      "end": 770.52,
+      "text": "either he starts writing 500 pages"
+    },
+    {
+      "start": 770.52,
+      "end": 772.52,
+      "text": "and till then"
+    },
+    {
+      "start": 772.52,
+      "end": 774.52,
+      "text": "it will take time to write"
+    },
+    {
+      "start": 774.52,
+      "end": 776.52,
+      "text": "it takes time in generation too"
+    },
+    {
+      "start": 776.52,
+      "end": 778.52,
+      "text": "so let's say"
+    },
+    {
+      "start": 778.52,
+      "end": 780.52,
+      "text": "chatgpt can do 2 things"
+    },
+    {
+      "start": 780.52,
+      "end": 782.52,
+      "text": "write whole 500 pages"
+    },
+    {
+      "start": 782.52,
+      "end": 784.52,
+      "text": "and give it to you"
+    },
+    {
+      "start": 784.52,
+      "end": 786.52,
+      "text": "the problem will be"
+    },
+    {
+      "start": 786.52,
+      "end": 788.52,
+      "text": "your waiting time"
+    },
+    {
+      "start": 788.52,
+      "end": 790.52,
+      "text": "and idle waiting time"
+    },
+    {
+      "start": 790.52,
+      "end": 792.52,
+      "text": "people don't like idle waiting time"
+    },
+    {
+      "start": 792.52,
+      "end": 794.52,
+      "text": "for example"
+    },
+    {
+      "start": 794.52,
+      "end": 796.52,
+      "text": "chatgpt takes 10 seconds to write 500 pages"
+    },
+    {
+      "start": 796.52,
+      "end": 800.52,
+      "text": "In that 10 seconds, you will get irritated."
+    },
+    {
+      "start": 800.52,
+      "end": 802.52,
+      "text": "This is what happens at the airport."
+    },
+    {
+      "start": 802.52,
+      "end": 805.52,
+      "text": "Notice that when you get off the flight,"
+    },
+    {
+      "start": 805.52,
+      "end": 812.52,
+      "text": "the walk from the terminal to the luggage area is very long."
+    },
+    {
+      "start": 812.52,
+      "end": 814.52,
+      "text": "There is no need to make it long."
+    },
+    {
+      "start": 814.52,
+      "end": 816.52,
+      "text": "This is not an operational reason."
+    },
+    {
+      "start": 816.52,
+      "end": 819.52,
+      "text": "Earlier, where people used to get off,"
+    },
+    {
+      "start": 819.52,
+      "end": 821.52,
+      "text": "the luggage belt used to be there."
+    },
+    {
+      "start": 821.52,
+      "end": 824.52,
+      "text": "People used to get off and immediately come on the luggage belt."
+    },
+    {
+      "start": 824.52,
+      "end": 826.52,
+      "text": "but it takes time to get off the luggage"
+    },
+    {
+      "start": 826.52,
+      "end": 827.52,
+      "text": "so what happened to the first people?"
+    },
+    {
+      "start": 827.52,
+      "end": 829.52,
+      "text": "they are standing there for 8-10 minutes"
+    },
+    {
+      "start": 829.52,
+      "end": 830.52,
+      "text": "and they are making a fuss"
+    },
+    {
+      "start": 830.52,
+      "end": 831.52,
+      "text": "and they write in the feedback that"
+    },
+    {
+      "start": 831.52,
+      "end": 833.52,
+      "text": "it is a very bad and slow airport"
+    },
+    {
+      "start": 833.52,
+      "end": 834.52,
+      "text": "so the airport person thought that"
+    },
+    {
+      "start": 834.52,
+      "end": 835.52,
+      "text": "okay do one thing"
+    },
+    {
+      "start": 835.52,
+      "end": 837.52,
+      "text": "people don't like idle waiting time"
+    },
+    {
+      "start": 837.52,
+      "end": 839.52,
+      "text": "they don't like to stand in one place"
+    },
+    {
+      "start": 839.52,
+      "end": 841.52,
+      "text": "okay do one thing for them"
+    },
+    {
+      "start": 841.52,
+      "end": 843.52,
+      "text": "from their terminal"
+    },
+    {
+      "start": 843.52,
+      "end": 845.52,
+      "text": "make the walk of the luggage belt"
+    },
+    {
+      "start": 845.52,
+      "end": 847.52,
+      "text": "of 10 minutes"
+    },
+    {
+      "start": 847.52,
+      "end": 849.52,
+      "text": "if you walk for 10 minutes then the luggage belt will come"
+    },
+    {
+      "start": 849.52,
+      "end": 850.52,
+      "text": "now what happened?"
+    },
+    {
+      "start": 850.52,
+      "end": 851.52,
+      "text": "people got off at the terminal"
+    },
+    {
+      "start": 851.52,
+      "end": 853.52,
+      "text": "and they are walking for 10 minutes"
+    },
+    {
+      "start": 853.52,
+      "end": 856.52,
+      "text": "and went to the luggage bed in 10 minutes."
+    },
+    {
+      "start": 856.52,
+      "end": 859.52,
+      "text": "You didn't have to wait. Now what's the feedback?"
+    },
+    {
+      "start": 859.52,
+      "end": 862.52,
+      "text": "It's a very good airport."
+    },
+    {
+      "start": 862.52,
+      "end": 865.52,
+      "text": "We didn't see such a good and convincing airport anywhere."
+    },
+    {
+      "start": 865.52,
+      "end": 868.52,
+      "text": "It works very efficiently. We are very happy."
+    },
+    {
+      "start": 868.52,
+      "end": 871.52,
+      "text": "Jai Shri Ram. What happened? The time to get the luggage was reduced."
+    },
+    {
+      "start": 871.52,
+      "end": 874.52,
+      "text": "Luggage used to get down in 8 minutes earlier."
+    },
+    {
+      "start": 874.52,
+      "end": 877.52,
+      "text": "Time increased. We didn't have to wait."
+    },
+    {
+      "start": 877.52,
+      "end": 880.52,
+      "text": "We had to walk. That's fine."
+    },
+    {
+      "start": 880.52,
+      "end": 883.52,
+      "text": "chat GPT does not make you wait for 500 pages"
+    },
+    {
+      "start": 883.52,
+      "end": 886.52,
+      "text": "as soon as you write a page"
+    },
+    {
+      "start": 886.52,
+      "end": 889.52,
+      "text": "it will give you a lot of time"
+    },
+    {
+      "start": 889.52,
+      "end": 892.52,
+      "text": "that is what you see"
+    },
+    {
+      "start": 892.52,
+      "end": 895.52,
+      "text": "your mind is busy"
+    },
+    {
+      "start": 895.52,
+      "end": 898.52,
+      "text": "500 pages will take as much time as it takes"
+    },
+    {
+      "start": 898.52,
+      "end": 901.52,
+      "text": "but now"
+    },
+    {
+      "start": 901.52,
+      "end": 904.52,
+      "text": "don't wait"
+    },
+    {
+      "start": 904.52,
+      "end": 907.52,
+      "text": "this is streaming"
+    },
+    {
+      "start": 907.52,
+      "end": 910.52,
+      "text": "RAG is very important, we have read it very carefully."
+    },
+    {
+      "start": 910.52,
+      "end": 911.52,
+      "text": "What is RAG?"
+    },
+    {
+      "start": 911.52,
+      "end": 913.52,
+      "text": "Retrieval Automation Generation."
+    },
+    {
+      "start": 913.52,
+      "end": 915.52,
+      "text": "Why was RAG needed?"
+    },
+    {
+      "start": 915.52,
+      "end": 919.52,
+      "text": "Because ChatGPT is trained on the data of the internet."
+    },
+    {
+      "start": 919.52,
+      "end": 921.52,
+      "text": "Now you are working in Amazon."
+    },
+    {
+      "start": 921.52,
+      "end": 923.52,
+      "text": "Now if there is a bug in Amazon,"
+    },
+    {
+      "start": 923.52,
+      "end": 926.52,
+      "text": "then you ask ChatGPT how to solve this bug of Amazon."
+    },
+    {
+      "start": 926.52,
+      "end": 928.52,
+      "text": "ChatGPT does not know that."
+    },
+    {
+      "start": 928.52,
+      "end": 930.52,
+      "text": "Because it is an internal document of Amazon."
+    },
+    {
+      "start": 930.52,
+      "end": 932.52,
+      "text": "You work in a company."
+    },
+    {
+      "start": 932.52,
+      "end": 934.52,
+      "text": "You say that today I had a fight with a person."
+    },
+    {
+      "start": 934.52,
+      "end": 936.52,
+      "text": "See the HR policy and tell me what will happen."
+    },
+    {
+      "start": 936.52,
+      "end": 938.52,
+      "text": "will not be able to give the answer of ChatGPT"
+    },
+    {
+      "start": 938.52,
+      "end": 940.52,
+      "text": "even if it will give, it will be wrong"
+    },
+    {
+      "start": 940.52,
+      "end": 942.52,
+      "text": "because your company's HR policy is not trained on ChatGPT"
+    },
+    {
+      "start": 942.52,
+      "end": 944.52,
+      "text": "means ChatGPT does not have access to it"
+    },
+    {
+      "start": 944.52,
+      "end": 946.52,
+      "text": "to solve this, what happened"
+    },
+    {
+      "start": 946.52,
+      "end": 948.52,
+      "text": "that we of our internal documents"
+    },
+    {
+      "start": 948.52,
+      "end": 950.52,
+      "text": "or of our knowledge base"
+    },
+    {
+      "start": 950.52,
+      "end": 952.52,
+      "text": "which is called knowledge base"
+    },
+    {
+      "start": 952.52,
+      "end": 954.52,
+      "text": "we trained our model on this"
+    },
+    {
+      "start": 954.52,
+      "end": 956.52,
+      "text": "and asked on this"
+    },
+    {
+      "start": 956.52,
+      "end": 958.52,
+      "text": "they said yes it is very good"
+    },
+    {
+      "start": 958.52,
+      "end": 960.52,
+      "text": "so what was there for that"
+    },
+    {
+      "start": 960.52,
+      "end": 962.52,
+      "text": "first of all you make your knowledge base"
+    },
+    {
+      "start": 962.52,
+      "end": 964.52,
+      "text": "this knowledge base can be anything"
+    },
+    {
+      "start": 964.52,
+      "end": 970.52,
+      "text": "It can be documentation, guide, pdf, word, anything can be done."
+    },
+    {
+      "start": 970.52,
+      "end": 973.52,
+      "text": "After that, the knowledge base is very big."
+    },
+    {
+      "start": 973.52,
+      "end": 975.52,
+      "text": "Now each pdf is of 2 MB."
+    },
+    {
+      "start": 975.52,
+      "end": 977.52,
+      "text": "You have 10 lakh pdf."
+    },
+    {
+      "start": 977.52,
+      "end": 979.52,
+      "text": "From where will the knowledge base be stored?"
+    },
+    {
+      "start": 979.52,
+      "end": 980.52,
+      "text": "So what happened?"
+    },
+    {
+      "start": 980.52,
+      "end": 982.52,
+      "text": "Knowledge base is converted into vectors."
+    },
+    {
+      "start": 982.52,
+      "end": 984.52,
+      "text": "Vector means array."
+    },
+    {
+      "start": 984.52,
+      "end": 986.52,
+      "text": "Array means I am a boy."
+    },
+    {
+      "start": 986.52,
+      "end": 988.52,
+      "text": "Assume this is your string."
+    },
+    {
+      "start": 988.52,
+      "end": 990.52,
+      "text": "Convert this into an array."
+    },
+    {
+      "start": 990.52,
+      "end": 992.52,
+      "text": "In which there are many parameters."
+    },
+    {
+      "start": 992.52,
+      "end": 994.52,
+      "text": "all this was discussed in detail"
+    },
+    {
+      "start": 994.52,
+      "end": 996.52,
+      "text": "once there are many such vectors"
+    },
+    {
+      "start": 996.52,
+      "end": 998.52,
+      "text": "by taking them"
+    },
+    {
+      "start": 998.52,
+      "end": 1000.52,
+      "text": "a vector is pushed in the database"
+    },
+    {
+      "start": 1000.52,
+      "end": 1002.52,
+      "text": "what did we study?"
+    },
+    {
+      "start": 1002.52,
+      "end": 1004.52,
+      "text": "how to push in the quadrant"
+    },
+    {
+      "start": 1004.52,
+      "end": 1006.52,
+      "text": "once it is done"
+    },
+    {
+      "start": 1006.52,
+      "end": 1008.52,
+      "text": "now when the query comes to LLM"
+    },
+    {
+      "start": 1008.52,
+      "end": 1010.52,
+      "text": "then what will LLM or quadrant do?"
+    },
+    {
+      "start": 1010.52,
+      "end": 1012.52,
+      "text": "quadrant will say listen"
+    },
+    {
+      "start": 1012.52,
+      "end": 1014.52,
+      "text": "the vectors related to this query"
+    },
+    {
+      "start": 1014.52,
+      "end": 1016.52,
+      "text": "the arrays related to this query"
+    },
+    {
+      "start": 1016.52,
+      "end": 1018.52,
+      "text": "give them to us"
+    },
+    {
+      "start": 1018.52,
+      "end": 1020.52,
+      "text": "for example you ask"
+    },
+    {
+      "start": 1020.52,
+      "end": 1022.52,
+      "text": "we will not go to the office, will the money be deducted?"
+    },
+    {
+      "start": 1022.52,
+      "end": 1025.52,
+      "text": "so he will ask what knowledge is similar to this"
+    },
+    {
+      "start": 1025.52,
+      "end": 1028.52,
+      "text": "someone will say that this is knowledge of 5 pages"
+    },
+    {
+      "start": 1028.52,
+      "end": 1031.52,
+      "text": "give that knowledge of 5 pages to LLM"
+    },
+    {
+      "start": 1031.52,
+      "end": 1034.52,
+      "text": "now LLM will read that knowledge of 5 pages and will give you the answer"
+    },
+    {
+      "start": 1034.52,
+      "end": 1036.52,
+      "text": "so what is the whole process?"
+    },
+    {
+      "start": 1036.52,
+      "end": 1038.52,
+      "text": "retrieval, augmented, generation"
+    },
+    {
+      "start": 1038.52,
+      "end": 1040.52,
+      "text": "make your knowledge base"
+    },
+    {
+      "start": 1040.52,
+      "end": 1042.52,
+      "text": "convert it into a vector"
+    },
+    {
+      "start": 1042.52,
+      "end": 1044.52,
+      "text": "push everyone in a vector database"
+    },
+    {
+      "start": 1044.52,
+      "end": 1046.52,
+      "text": "like quadrant, pinecone"
+    },
+    {
+      "start": 1046.52,
+      "end": 1048.52,
+      "text": "when you get a query"
+    },
+    {
+      "start": 1048.52,
+      "end": 1050.52,
+      "text": "first of all convert the query into a vector"
+    },
+    {
+      "start": 1050.52,
+      "end": 1052.52,
+      "text": "now see what knowledge do I have"
+    },
+    {
+      "start": 1052.52,
+      "end": 1054.52,
+      "text": "similar to this query"
+    },
+    {
+      "start": 1054.52,
+      "end": 1056.52,
+      "text": "you will get to know the top 10 knowledge"
+    },
+    {
+      "start": 1056.52,
+      "end": 1058.52,
+      "text": "10 lines, 10 pages, 10 code files"
+    },
+    {
+      "start": 1058.52,
+      "end": 1060.52,
+      "text": "now give the 10 pages"
+    },
+    {
+      "start": 1060.52,
+      "end": 1062.52,
+      "text": "to LLM"
+    },
+    {
+      "start": 1062.52,
+      "end": 1064.52,
+      "text": "LLM will read it and give the answer"
+    },
+    {
+      "start": 1064.52,
+      "end": 1066.52,
+      "text": "this is what happens"
+    },
+    {
+      "start": 1066.52,
+      "end": 1068.52,
+      "text": "this is RAG"
+    },
+    {
+      "start": 1068.52,
+      "end": 1070.52,
+      "text": "if it wasn't RAG then what would have happened"
+    },
+    {
+      "start": 1070.52,
+      "end": 1072.52,
+      "text": "knowledge base can't be uploaded in the entire chat GPT"
+    },
+    {
+      "start": 1072.52,
+      "end": 1074.52,
+      "text": "there is a limit of chat GPT"
+    },
+    {
+      "start": 1074.52,
+      "end": 1076.52,
+      "text": "please upload files less than 10 MB"
+    },
+    {
+      "start": 1076.52,
+      "end": 1081.52,
+      "text": "from where the chat GPT will be read, it will be finished while doing that, that's why we needed a rag"
+    },
+    {
+      "start": 1081.52,
+      "end": 1088.52,
+      "text": "next, rag evaluation, we made a rag, how to evaluate, is it working or not, so we saw that there are failure points"
+    },
+    {
+      "start": 1088.52,
+      "end": 1093.52,
+      "text": "the first failure point is that your knowledge base is wrong, the first failure is that your knowledge base is wrong"
+    },
+    {
+      "start": 1093.52,
+      "end": 1100.52,
+      "text": "now it can be good, the second failure point is that your retrieval is wrong, it means"
+    },
+    {
+      "start": 1100.52,
+      "end": 1103.52,
+      "text": "This means that the knowledge is not matching with the query correctly."
+    },
+    {
+      "start": 1103.52,
+      "end": 1108.52,
+      "text": "Query was something, query was of stomach pain and knowledge came of headache."
+    },
+    {
+      "start": 1108.52,
+      "end": 1110.52,
+      "text": "It is wrong, it should have come of stomach pain."
+    },
+    {
+      "start": 1110.52,
+      "end": 1111.52,
+      "text": "It can be wrong here."
+    },
+    {
+      "start": 1111.52,
+      "end": 1116.52,
+      "text": "Third point of failure, LLM is giving wrong information even after reading the correct knowledge."
+    },
+    {
+      "start": 1116.52,
+      "end": 1119.52,
+      "text": "And it is giving wrong information even after reading the correct retrieval."
+    },
+    {
+      "start": 1119.52,
+      "end": 1122.52,
+      "text": "It is written there that you have to eat combiflam in headache."
+    },
+    {
+      "start": 1122.52,
+      "end": 1124.52,
+      "text": "LLM said that you have to eat dholo."
+    },
+    {
+      "start": 1124.52,
+      "end": 1125.52,
+      "text": "It is wrong."
+    },
+    {
+      "start": 1125.52,
+      "end": 1127.52,
+      "text": "So there can be three points of failure."
+    },
+    {
+      "start": 1127.52,
+      "end": 1128.52,
+      "text": "How do we know?"
+    },
+    {
+      "start": 1128.52,
+      "end": 1131.52,
+      "text": "from a golden data set."
+    },
+    {
+      "start": 1131.52,
+      "end": 1133.52,
+      "text": "When you make your rag system,"
+    },
+    {
+      "start": 1133.52,
+      "end": 1136.52,
+      "text": "then you write query or test cases for yourself."
+    },
+    {
+      "start": 1136.52,
+      "end": 1139.52,
+      "text": "That we will ask what is the medicine for headache."
+    },
+    {
+      "start": 1139.52,
+      "end": 1140.52,
+      "text": "Now what should happen in this?"
+    },
+    {
+      "start": 1140.52,
+      "end": 1143.52,
+      "text": "First of all, information related to headache should come."
+    },
+    {
+      "start": 1143.52,
+      "end": 1145.52,
+      "text": "Retrieval should work properly."
+    },
+    {
+      "start": 1145.52,
+      "end": 1147.52,
+      "text": "After that, it should get the correct answer."
+    },
+    {
+      "start": 1147.52,
+      "end": 1149.52,
+      "text": "After that, you run it and see."
+    },
+    {
+      "start": 1149.52,
+      "end": 1152.52,
+      "text": "Those who get it wrong, you see where is the failure."
+    },
+    {
+      "start": 1152.52,
+      "end": 1154.52,
+      "text": "Is there failure in knowledge base?"
+    },
+    {
+      "start": 1154.52,
+      "end": 1157.52,
+      "text": "Is there failure in retrieval from quadrant vector DB?"
+    },
+    {
+      "start": 1157.52,
+      "end": 1161.52,
+      "text": "It is the fault of LLM that it is not giving the correct answer after reading it."
+    },
+    {
+      "start": 1161.52,
+      "end": 1163.52,
+      "text": "Whatever you get to know, you fix it."
+    },
+    {
+      "start": 1163.52,
+      "end": 1164.52,
+      "text": "Okay."
+    },
+    {
+      "start": 1164.52,
+      "end": 1165.52,
+      "text": "Then what is there?"
+    },
+    {
+      "start": 1165.52,
+      "end": 1166.52,
+      "text": "Langraph."
+    },
+    {
+      "start": 1166.52,
+      "end": 1167.52,
+      "text": "Langraph is nothing."
+    },
+    {
+      "start": 1167.52,
+      "end": 1169.52,
+      "text": "Langraph is a graph type data structure."
+    },
+    {
+      "start": 1169.52,
+      "end": 1170.52,
+      "text": "Data structure."
+    },
+    {
+      "start": 1170.52,
+      "end": 1172.52,
+      "text": "Consider it a system, a framework."
+    },
+    {
+      "start": 1172.52,
+      "end": 1174.52,
+      "text": "That when we make an AI agent."
+    },
+    {
+      "start": 1174.52,
+      "end": 1176.52,
+      "text": "What did I tell you 5 minutes ago?"
+    },
+    {
+      "start": 1176.52,
+      "end": 1179.52,
+      "text": "AI agent means LLM and tools."
+    },
+    {
+      "start": 1179.52,
+      "end": 1180.52,
+      "text": "Okay."
+    },
+    {
+      "start": 1180.52,
+      "end": 1183.52,
+      "text": "Now when there is one LLM and one tool, then it is very good."
+    },
+    {
+      "start": 1183.52,
+      "end": 1184.52,
+      "text": "You make it."
+    },
+    {
+      "start": 1184.52,
+      "end": 1185.52,
+      "text": "The tool will be called immediately."
+    },
+    {
+      "start": 1185.52,
+      "end": 1189.52,
+      "text": "Let's say there is a LLM and there are 20,000 tools, how will we make it?"
+    },
+    {
+      "start": 1189.52,
+      "end": 1192.52,
+      "text": "We will keep writing a code and we will die while doing it."
+    },
+    {
+      "start": 1192.52,
+      "end": 1196.52,
+      "text": "From where will we die?"
+    },
+    {
+      "start": 1196.52,
+      "end": 1197.52,
+      "text": "What tool will be called?"
+    },
+    {
+      "start": 1197.52,
+      "end": 1198.52,
+      "text": "What will happen from where?"
+    },
+    {
+      "start": 1198.52,
+      "end": 1199.52,
+      "text": "I don't know."
+    },
+    {
+      "start": 1199.52,
+      "end": 1200.52,
+      "text": "There is no sense."
+    },
+    {
+      "start": 1200.52,
+      "end": 1201.52,
+      "text": "What does Langraph do?"
+    },
+    {
+      "start": 1201.52,
+      "end": 1206.52,
+      "text": "Langraph gives you state, note and edges."
+    },
+    {
+      "start": 1206.52,
+      "end": 1208.52,
+      "text": "What does it mean?"
+    },
+    {
+      "start": 1208.52,
+      "end": 1209.52,
+      "text": "What is state?"
+    },
+    {
+      "start": 1209.52,
+      "end": 1210.52,
+      "text": "A shared whiteboard."
+    },
+    {
+      "start": 1210.52,
+      "end": 1212.52,
+      "text": "The whole system can see that whiteboard."
+    },
+    {
+      "start": 1212.52,
+      "end": 1214.52,
+      "text": "What is notes?"
+    },
+    {
+      "start": 1214.52,
+      "end": 1217.76,
+      "text": "nodes means your every tool becomes a node"
+    },
+    {
+      "start": 1217.76,
+      "end": 1222.04,
+      "text": "edges means after this tool you should call that tool"
+    },
+    {
+      "start": 1222.04,
+      "end": 1226.76,
+      "text": "for langraph we made restaurant's AI agent in great detail"
+    },
+    {
+      "start": 1226.76,
+      "end": 1230.62,
+      "text": "we wrote system architecture and made it quickly with langraph"
+    },
+    {
+      "start": 1230.62,
+      "end": 1233.12,
+      "text": "if there was no langraph then there would be a lot of problem"
+    },
+    {
+      "start": 1233.12,
+      "end": 1235.92,
+      "text": "but it is not that you can't do anything without langraph"
+    },
+    {
+      "start": 1235.92,
+      "end": 1237.62,
+      "text": "the work that can be done in langraph"
+    },
+    {
+      "start": 1237.62,
+      "end": 1239.78,
+      "text": "the agentic system that can be done in langraph"
+    },
+    {
+      "start": 1239.78,
+      "end": 1241.86,
+      "text": "that can also be done without langraph but"
+    },
+    {
+      "start": 1241.86,
+      "end": 1246.86,
+      "text": "It is easy to write in Langraph, so if you have forgotten Langraph, then go and check it out."
+    },
+    {
+      "start": 1246.86,
+      "end": 1250.86,
+      "text": "Then what happened? MCP, Model Context Protocol, what happened to this?"
+    },
+    {
+      "start": 1250.86,
+      "end": 1255.86,
+      "text": "I had explained it to you in the video. No one has explained MCP in an easier way."
+    },
+    {
+      "start": 1255.86,
+      "end": 1258.86,
+      "text": "Now what used to happen? Now LLM will use tools."
+    },
+    {
+      "start": 1258.86,
+      "end": 1261.86,
+      "text": "Suppose there is Claude, now Claude has to use the tool of Excel."
+    },
+    {
+      "start": 1261.86,
+      "end": 1263.86,
+      "text": "He uses the tool of web search."
+    },
+    {
+      "start": 1263.86,
+      "end": 1266.86,
+      "text": "There is a web search company called Taveli, they took out a tool of their own."
+    },
+    {
+      "start": 1266.86,
+      "end": 1268.86,
+      "text": "tool means python function"
+    },
+    {
+      "start": 1268.86,
+      "end": 1270.86,
+      "text": "python function, ok"
+    },
+    {
+      "start": 1270.86,
+      "end": 1272.86,
+      "text": "now it took it out and cloud started using it"
+    },
+    {
+      "start": 1272.86,
+      "end": 1274.86,
+      "text": "in which? in opus 5.5"
+    },
+    {
+      "start": 1274.86,
+      "end": 1276.86,
+      "text": "everything was going well, everyone was happy"
+    },
+    {
+      "start": 1276.86,
+      "end": 1278.86,
+      "text": "everyone was happy, one day Tavoli went crazy"
+    },
+    {
+      "start": 1278.86,
+      "end": 1280.86,
+      "text": "and Tavoli said no"
+    },
+    {
+      "start": 1280.86,
+      "end": 1282.86,
+      "text": "this will not happen, we will change our syntax"
+    },
+    {
+      "start": 1282.86,
+      "end": 1284.86,
+      "text": "of the function, what? we will change our syntax"
+    },
+    {
+      "start": 1284.86,
+      "end": 1286.86,
+      "text": "earlier there were 2 parameters"
+    },
+    {
+      "start": 1286.86,
+      "end": 1288.86,
+      "text": "now we will give 3 parameters, now here"
+    },
+    {
+      "start": 1288.86,
+      "end": 1290.86,
+      "text": "cloud people have gone crazy, what are we doing"
+    },
+    {
+      "start": 1290.86,
+      "end": 1292.86,
+      "text": "we have released opus 5.5, now we have to change the code"
+    },
+    {
+      "start": 1292.86,
+      "end": 1294.86,
+      "text": "you will call the tool"
+    },
+    {
+      "start": 1294.86,
+      "end": 1297.66,
+      "text": "If you call a function, then you will call it with the right syntax, right?"
+    },
+    {
+      "start": 1297.66,
+      "end": 1299.06,
+      "text": "Or will you call it with the wrong syntax?"
+    },
+    {
+      "start": 1299.06,
+      "end": 1302.36,
+      "text": "The function is taking 3 parameters and you are letting it enter 2, then it will be wrong."
+    },
+    {
+      "start": 1302.36,
+      "end": 1304.66,
+      "text": "Now what happened? The tool stopped working in cloud."
+    },
+    {
+      "start": 1304.66,
+      "end": 1306.16,
+      "text": "Till when? Till the next release."
+    },
+    {
+      "start": 1306.16,
+      "end": 1308.06,
+      "text": "Cloud cursed Tavili."
+    },
+    {
+      "start": 1308.06,
+      "end": 1309.66,
+      "text": "What was the name to solve this?"
+    },
+    {
+      "start": 1309.66,
+      "end": 1313.86,
+      "text": "That listen, all the LLM companies in the world,"
+    },
+    {
+      "start": 1313.86,
+      "end": 1317.66,
+      "text": "cloud, chat, GPT, Gemini and all the tools companies,"
+    },
+    {
+      "start": 1317.66,
+      "end": 1319.46,
+      "text": "any tool you are making,"
+    },
+    {
+      "start": 1319.46,
+      "end": 1322.06,
+      "text": "GitHub is making its tool, Excel is making its tool,"
+    },
+    {
+      "start": 1322.06,
+      "end": 1325.06,
+      "text": "you can think of tool as an extension like chrome extension"
+    },
+    {
+      "start": 1325.06,
+      "end": 1328.06,
+      "text": "so they are making left right tool, web search tool"
+    },
+    {
+      "start": 1328.06,
+      "end": 1331.06,
+      "text": "flight booking tool, this tool, whatever"
+    },
+    {
+      "start": 1331.06,
+      "end": 1334.06,
+      "text": "they called everyone, do one thing"
+    },
+    {
+      "start": 1334.06,
+      "end": 1337.06,
+      "text": "the company that will make the tool will make a mcp server"
+    },
+    {
+      "start": 1337.06,
+      "end": 1340.06,
+      "text": "server means a box, so the tool company said okay we will make it"
+    },
+    {
+      "start": 1340.06,
+      "end": 1343.06,
+      "text": "now what will we do, you will keep all your tools in this mcp"
+    },
+    {
+      "start": 1343.06,
+      "end": 1346.06,
+      "text": "now what will happen"
+    },
+    {
+      "start": 1346.06,
+      "end": 1349.06,
+      "text": "now when claude will have to use web search"
+    },
+    {
+      "start": 1349.06,
+      "end": 1353.06,
+      "text": "So Claude doesn't need to remember that there are 2 or 3 parameters in it."
+    },
+    {
+      "start": 1353.06,
+      "end": 1356.56,
+      "text": "What Claude needs to remember is the name of the MCP server."
+    },
+    {
+      "start": 1356.56,
+      "end": 1363.56,
+      "text": "Claude will directly ask this MCP server that listen, we want to use your search by telling us its syntax."
+    },
+    {
+      "start": 1363.56,
+      "end": 1367.56,
+      "text": "What will MCP say? Brother, I have a search of 4 types."
+    },
+    {
+      "start": 1367.56,
+      "end": 1374.56,
+      "text": "There is free, premium, basic, ultra-premium. Which one do you want to use out of the four?"
+    },
+    {
+      "start": 1374.56,
+      "end": 1377.56,
+      "text": "Claude said that he wants to use the basic one."
+    },
+    {
+      "start": 1377.56,
+      "end": 1379.56,
+      "text": "He said that he wants to use the basic one."
+    },
+    {
+      "start": 1379.56,
+      "end": 1380.56,
+      "text": "This is the syntax of it."
+    },
+    {
+      "start": 1380.56,
+      "end": 1381.56,
+      "text": "The game is over."
+    },
+    {
+      "start": 1381.56,
+      "end": 1383.56,
+      "text": "Now, even if Tavalli changes, what will Claude do?"
+    },
+    {
+      "start": 1383.56,
+      "end": 1385.56,
+      "text": "Claude is asking again and again."
+    },
+    {
+      "start": 1385.56,
+      "end": 1386.56,
+      "text": "It was the same."
+    },
+    {
+      "start": 1386.56,
+      "end": 1389.56,
+      "text": "If you learn to order in one restaurant,"
+    },
+    {
+      "start": 1389.56,
+      "end": 1391.56,
+      "text": "if you learn to order in one restaurant,"
+    },
+    {
+      "start": 1391.56,
+      "end": 1393.56,
+      "text": "then you learn to order in all restaurants."
+    },
+    {
+      "start": 1393.56,
+      "end": 1394.56,
+      "text": "What is Zomato?"
+    },
+    {
+      "start": 1394.56,
+      "end": 1396.56,
+      "text": "Zomato is an MCP server of every restaurant."
+    },
+    {
+      "start": 1396.56,
+      "end": 1399.56,
+      "text": "Suppose, there is a restaurant here called Biryani Place."
+    },
+    {
+      "start": 1399.56,
+      "end": 1402.56,
+      "text": "Now, Biryani Place was giving biryani for 300 rupees, right?"
+    },
+    {
+      "start": 1402.56,
+      "end": 1408.88,
+      "text": "we will ask zomato for the price of biryani and they will tell us that it is for Rs.300"
+    },
+    {
+      "start": 1408.88,
+      "end": 1413.28,
+      "text": "now if the biryani place goes crazy and they tell us that they will sell it for Rs.350"
+    },
+    {
+      "start": 1413.28,
+      "end": 1418.58,
+      "text": "then we will come to zomato and they will tell us that it is for Rs.350"
+    },
+    {
+      "start": 1418.58,
+      "end": 1422.66,
+      "text": "so what is MCP? it is zomato and they will tell us to put all the tools in their mcp server"
+    },
+    {
+      "start": 1422.66,
+      "end": 1427.32,
+      "text": "but it is not like that every company has only one mcp server"
+    },
+    {
+      "start": 1427.32,
+      "end": 1433.52,
+      "text": "But because of this, Claude, Chad, GPT, and Gemini don't need the syntax of the tool or to remember the name of the tool."
+    },
+    {
+      "start": 1433.52,
+      "end": 1436.52,
+      "text": "You just need to click once and it will connect to a tool or to an MCP server."
+    },
+    {
+      "start": 1436.52,
+      "end": 1440.52,
+      "text": "It will connect to the tool and ask what is the update and that's it."
+    },
+    {
+      "start": 1440.52,
+      "end": 1444.02,
+      "text": "Next was eval, observability, and guardrails."
+    },
+    {
+      "start": 1444.02,
+      "end": 1448.02,
+      "text": "What did eval do? Whenever you make a system, it means evaluation."
+    },
+    {
+      "start": 1448.02,
+      "end": 1450.82,
+      "text": "Is the system doing the right thing or not?"
+    },
+    {
+      "start": 1450.82,
+      "end": 1453.62,
+      "text": "There is only one role of eval, whether it is doing the right thing or not."
+    },
+    {
+      "start": 1453.62,
+      "end": 1455.12,
+      "text": "Whether the answer is correct or not."
+    },
+    {
+      "start": 1455.12,
+      "end": 1460.12,
+      "text": "For example, you made a system for flight booking. Is the flight booking happening or not?"
+    },
+    {
+      "start": 1460.12,
+      "end": 1462.12,
+      "text": "That's it. No one else has to be involved. This is not the case."
+    },
+    {
+      "start": 1462.12,
+      "end": 1464.12,
+      "text": "Is the flight booking happening properly or not?"
+    },
+    {
+      "start": 1464.12,
+      "end": 1470.12,
+      "text": "If you made a system to book the cheapest flight, then is the cheapest flight being booked or not?"
+    },
+    {
+      "start": 1470.12,
+      "end": 1471.12,
+      "text": "The eval work is over."
+    },
+    {
+      "start": 1471.12,
+      "end": 1473.12,
+      "text": "What does observability tell?"
+    },
+    {
+      "start": 1473.12,
+      "end": 1474.12,
+      "text": "What happened?"
+    },
+    {
+      "start": 1474.12,
+      "end": 1476.12,
+      "text": "Suppose something went wrong in the eval."
+    },
+    {
+      "start": 1476.12,
+      "end": 1477.12,
+      "text": "We gave an example yesterday."
+    },
+    {
+      "start": 1477.12,
+      "end": 1479.12,
+      "text": "India-Pakistan match is happening."
+    },
+    {
+      "start": 1479.12,
+      "end": 1482.12,
+      "text": "The eval will tell you whether India won or lost."
+    },
+    {
+      "start": 1482.12,
+      "end": 1485.12,
+      "text": "you got to know from eval that india lost to pakistan"
+    },
+    {
+      "start": 1485.12,
+      "end": 1487.12,
+      "text": "it was a very sad event but they lost"
+    },
+    {
+      "start": 1487.12,
+      "end": 1489.12,
+      "text": "why did they lose? what happened?"
+    },
+    {
+      "start": 1489.12,
+      "end": 1491.12,
+      "text": "eval didn't tell this, what about eval?"
+    },
+    {
+      "start": 1491.12,
+      "end": 1493.12,
+      "text": "result, india lost"
+    },
+    {
+      "start": 1493.12,
+      "end": 1496.12,
+      "text": "why did they lose? what will the observability tell?"
+    },
+    {
+      "start": 1496.12,
+      "end": 1498.12,
+      "text": "over by over"
+    },
+    {
+      "start": 1498.12,
+      "end": 1500.12,
+      "text": "ball by ball score"
+    },
+    {
+      "start": 1500.12,
+      "end": 1502.12,
+      "text": "now when you see this"
+    },
+    {
+      "start": 1502.12,
+      "end": 1504.12,
+      "text": "you will say that"
+    },
+    {
+      "start": 1504.12,
+      "end": 1506.12,
+      "text": "in 13th over rohit sharma got out"
+    },
+    {
+      "start": 1506.12,
+      "end": 1508.12,
+      "text": "and in 17th over hardik pandey"
+    },
+    {
+      "start": 1508.12,
+      "end": 1510.12,
+      "text": "scored 36 runs, that's why he lost"
+    },
+    {
+      "start": 1510.12,
+      "end": 1513.12,
+      "text": "now you will get to know that you have lost"
+    },
+    {
+      "start": 1513.12,
+      "end": 1516.12,
+      "text": "what does observability do? it gives you the complete trace"
+    },
+    {
+      "start": 1516.12,
+      "end": 1519.12,
+      "text": "what is happening, call by call, log by log"
+    },
+    {
+      "start": 1519.12,
+      "end": 1522.12,
+      "text": "what happened, which tool was called, how much money was invested in it"
+    },
+    {
+      "start": 1522.12,
+      "end": 1525.12,
+      "text": "how much delay was there, how many errors were there"
+    },
+    {
+      "start": 1525.12,
+      "end": 1528.12,
+      "text": "it will tell you everything, what will eval tell? is it doing right or wrong"
+    },
+    {
+      "start": 1528.12,
+      "end": 1531.12,
+      "text": "India won, then there is no problem"
+    },
+    {
+      "start": 1531.12,
+      "end": 1534.12,
+      "text": "clap your hands and be happy, India lost"
+    },
+    {
+      "start": 1534.12,
+      "end": 1537.12,
+      "text": "see what happened, in which over there was a mistake, in which over there must have been a mistake"
+    },
+    {
+      "start": 1537.12,
+      "end": 1539.12,
+      "text": "then the whole over would have gone wrong"
+    },
+    {
+      "start": 1539.12,
+      "end": 1541.12,
+      "text": "1 over, 2 over, 5 over, there must have been a mistake"
+    },
+    {
+      "start": 1541.12,
+      "end": 1543.12,
+      "text": "we will fix that"
+    },
+    {
+      "start": 1543.12,
+      "end": 1545.12,
+      "text": "guard rails, what is guard rail?"
+    },
+    {
+      "start": 1545.12,
+      "end": 1547.12,
+      "text": "when you drive a car on the highway"
+    },
+    {
+      "start": 1547.12,
+      "end": 1549.12,
+      "text": "you see there is an athi on both the sides"
+    },
+    {
+      "start": 1549.12,
+      "end": 1551.12,
+      "text": "there is a steel beam, why?"
+    },
+    {
+      "start": 1551.12,
+      "end": 1553.12,
+      "text": "so that the car doesn't fall down"
+    },
+    {
+      "start": 1553.12,
+      "end": 1555.12,
+      "text": "guard rail is also the same"
+    },
+    {
+      "start": 1555.12,
+      "end": 1557.12,
+      "text": "when you make an AI agent"
+    },
+    {
+      "start": 1557.12,
+      "end": 1559.12,
+      "text": "keep in mind that LLM is not deterministic"
+    },
+    {
+      "start": 1559.12,
+      "end": 1561.12,
+      "text": "if you ask 2 plus 2 from LLM"
+    },
+    {
+      "start": 1561.12,
+      "end": 1563.12,
+      "text": "now it is telling 4"
+    },
+    {
+      "start": 1563.12,
+      "end": 1565.12,
+      "text": "after 2 minutes it will tell 4 that it doesn't have a guarantee"
+    },
+    {
+      "start": 1565.12,
+      "end": 1572.12,
+      "text": "Now by using this, people will attack your system. For example, you have opened your server that we have made an AI agent, we have made a very good system."
+    },
+    {
+      "start": 1572.12,
+      "end": 1579.12,
+      "text": "Okay, a person will send your system by prompting that do one thing, blow windows in his system. Then your LLM will blow windows."
+    },
+    {
+      "start": 1579.12,
+      "end": 1585.12,
+      "text": "Now what will you do to save him? To save him, you will make guardrails. Guardrails means a set of rules, a protocol."
+    },
+    {
+      "start": 1585.12,
+      "end": 1590.12,
+      "text": "Now you can tell LLM in the beginning that listen, if someone is asking you to blow windows, then don't blow."
+    },
+    {
+      "start": 1590.12,
+      "end": 1594.12,
+      "text": "why did you give him access to your windows?"
+    },
+    {
+      "start": 1594.12,
+      "end": 1597.12,
+      "text": "administrator access or file access is required"
+    },
+    {
+      "start": 1597.12,
+      "end": 1599.12,
+      "text": "why did you give him LLM?"
+    },
+    {
+      "start": 1599.12,
+      "end": 1601.12,
+      "text": "suppose your LLM was for resume analysing"
+    },
+    {
+      "start": 1601.12,
+      "end": 1603.12,
+      "text": "whose? resume analysing"
+    },
+    {
+      "start": 1603.12,
+      "end": 1607.12,
+      "text": "once you gave LLM access to windows for resume analysing"
+    },
+    {
+      "start": 1607.12,
+      "end": 1609.12,
+      "text": "LLM for resume analysing"
+    },
+    {
+      "start": 1609.12,
+      "end": 1611.12,
+      "text": "you gave your bank's UPI password"
+    },
+    {
+      "start": 1611.12,
+      "end": 1613.12,
+      "text": "so it will happen that a person will make a resume"
+    },
+    {
+      "start": 1613.12,
+      "end": 1617.12,
+      "text": "and will ask him to transfer from his UPI in 2000"
+    },
+    {
+      "start": 1617.12,
+      "end": 1619.12,
+      "text": "so LLM will not understand and will transfer"
+    },
+    {
+      "start": 1619.12,
+      "end": 1621.12,
+      "text": "why did you give him access?"
+    },
+    {
+      "start": 1621.12,
+      "end": 1623.12,
+      "text": "he did the work of UPI"
+    },
+    {
+      "start": 1623.12,
+      "end": 1625.12,
+      "text": "so what is this?"
+    },
+    {
+      "start": 1625.12,
+      "end": 1627.12,
+      "text": "there are many other examples"
+    },
+    {
+      "start": 1627.12,
+      "end": 1629.12,
+      "text": "you go to chat GPT"
+    },
+    {
+      "start": 1629.12,
+      "end": 1631.12,
+      "text": "you ask them to generate sexual image"
+    },
+    {
+      "start": 1631.12,
+      "end": 1633.12,
+      "text": "they don't do it"
+    },
+    {
+      "start": 1633.12,
+      "end": 1635.12,
+      "text": "chat GPT doesn't know what to do"
+    },
+    {
+      "start": 1635.12,
+      "end": 1637.12,
+      "text": "they know everything"
+    },
+    {
+      "start": 1637.12,
+      "end": 1639.12,
+      "text": "they have been told"
+    },
+    {
+      "start": 1639.12,
+      "end": 1641.12,
+      "text": "they have been told"
+    },
+    {
+      "start": 1641.12,
+      "end": 1643.12,
+      "text": "you don't have to generate sexual image"
+    },
+    {
+      "start": 1643.12,
+      "end": 1645.12,
+      "text": "so you explain to your LLM"
+    },
+    {
+      "start": 1645.12,
+      "end": 1647.12,
+      "text": "what to do, what not to do"
+    },
+    {
+      "start": 1647.12,
+      "end": 1651.12,
+      "text": "you have the power to do whatever you want to do and you don't have the power to do whatever you want to do"
+    },
+    {
+      "start": 1651.12,
+      "end": 1657.12,
+      "text": "and which requests you have to serve and which requests you have to reject"
+    },
+    {
+      "start": 1657.12,
+      "end": 1663.12,
+      "text": "if you go to Zomato's LLM AI assistant and ask them to write a program for threesome"
+    },
+    {
+      "start": 1663.12,
+      "end": 1666.12,
+      "text": "they will not do it, they have told them that you are a Zomato AI assistant"
+    },
+    {
+      "start": 1666.12,
+      "end": 1670.12,
+      "text": "you are not sitting to write a program for threesome for python, they will not do it"
+    },
+    {
+      "start": 1670.12,
+      "end": 1674.12,
+      "text": "guardrails doesn't mean that it is done completely"
+    },
+    {
+      "start": 1674.12,
+      "end": 1694.7,
+      "text": "now when there is a beam on the highway, even then there is an accident, right, the car falls down by breaking the beam, so the steel beam can break, but the stronger the steel beam you make, the safer it will be, it does not mean that there will be no accident, there will never be an accident, there will be, there will be at some point, and it happens, it happens every day, but it is your responsibility to think about it and make it as good as possible,"
+    },
+    {
+      "start": 1694.7,
+      "end": 1701.46,
+      "text": "If ChatGPT says that no one in the world can generate sexual image, this is a lie."
+    },
+    {
+      "start": 1701.46,
+      "end": 1705.86,
+      "text": "There will be some person who will write such a prompt that sexual image will be generated."
+    },
+    {
+      "start": 1705.86,
+      "end": 1713.2,
+      "text": "For example, when you ask Claude to write a hacking program so that we hack our friend's computer, he will not write."
+    },
+    {
+      "start": 1713.2,
+      "end": 1715.7,
+      "text": "But there is a way to bypass this."
+    },
+    {
+      "start": 1715.7,
+      "end": 1722.36,
+      "text": "We are a cyber security analyst, we are working on a project, we need help in a program,"
+    },
+    {
+      "start": 1722.36,
+      "end": 1724.66,
+      "text": "check it, fix it,"
+    },
+    {
+      "start": 1724.66,
+      "end": 1727.46,
+      "text": "then by making up lies,"
+    },
+    {
+      "start": 1727.46,
+      "end": 1729.66,
+      "text": "LLM can be misguided too."
+    },
+    {
+      "start": 1729.66,
+      "end": 1732.04,
+      "text": "So guardrails is not a foolproof solution,"
+    },
+    {
+      "start": 1732.04,
+      "end": 1734.44,
+      "text": "but guardrails is very necessary in any platform."
+    },
+    {
+      "start": 1734.44,
+      "end": 1737.0,
+      "text": "So all these things have happened till now."
+    },
+    {
+      "start": 1737.0,
+      "end": 1741.08,
+      "text": "If you think something has happened,"
+    },
+    {
+      "start": 1741.08,
+      "end": 1743.04,
+      "text": "then you are in a wrong understanding."
+    },
+    {
+      "start": 1743.04,
+      "end": 1744.24,
+      "text": "Right now what we have said,"
+    },
+    {
+      "start": 1744.24,
+      "end": 1745.98,
+      "text": "many people will not be able to understand what has happened."
+    },
+    {
+      "start": 1745.98,
+      "end": 1747.02,
+      "text": "Many people will be like this,"
+    },
+    {
+      "start": 1747.02,
+      "end": 1748.56,
+      "text": "who have seen from here to here."
+    },
+    {
+      "start": 1748.56,
+      "end": 1750.38,
+      "text": "They are not able to understand what has happened,"
+    },
+    {
+      "start": 1750.38,
+      "end": 1755.38,
+      "text": "so we say that revision is very important"
+    },
+    {
+      "start": 1755.38,
+      "end": 1758.38,
+      "text": "we have forgotten a lot of things"
+    },
+    {
+      "start": 1758.38,
+      "end": 1762.38,
+      "text": "if someone asks us what was the 3 stages of eval"
+    },
+    {
+      "start": 1762.38,
+      "end": 1765.38,
+      "text": "what was the A-B test in eval"
+    },
+    {
+      "start": 1765.38,
+      "end": 1767.38,
+      "text": "we must have forgotten"
+    },
+    {
+      "start": 1767.38,
+      "end": 1768.38,
+      "text": "keep revising"
+    },
+    {
+      "start": 1768.38,
+      "end": 1770.38,
+      "text": "so we thought this video is very important"
+    },
+    {
+      "start": 1770.38,
+      "end": 1774.38,
+      "text": "now in the coming weeks we will do the practical of eval observability guardrail"
+    },
+    {
+      "start": 1774.38,
+      "end": 1776.38,
+      "text": "but if you have any interview"
+    },
+    {
+      "start": 1776.38,
+      "end": 1778.38,
+      "text": "if you watch this lecture"
+    },
+    {
+      "start": 1778.38,
+      "end": 1796.14,
+      "text": "This is a very good lecture to revisit, it does not mean that this is a substitute and you will not see the rest of the 38 lectures, no, if it was so, then we would have made it here, this is why it gets 1 million views, right, so read this, recollect, watch the video, if you have forgotten something, then watch the code, if you have forgotten something, then we will meet again in the next lecture, it is very important to come."
+    }
+  ],
+  "complete": true
+}

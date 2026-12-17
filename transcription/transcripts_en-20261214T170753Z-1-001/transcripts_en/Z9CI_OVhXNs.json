@@ -1,0 +1,1645 @@
+{
+  "lecture": 21,
+  "video_id": "Z9CI_OVhXNs",
+  "title": "I converted my 60 Hour DSA Playlist to a RAG!",
+  "playlist_id": "PLW4OpyGE0RdY",
+  "model": "large-v3",
+  "source_language": "hi",
+  "language": "en",
+  "task": "translate",
+  "sample_only": false,
+  "duration": 1046.61625,
+  "segments": [
+    {
+      "start": 0.27,
+      "end": 6.27,
+      "text": "How are you? So, all the people who have seen my DSA playlist, DSA patterned or not,"
+    },
+    {
+      "start": 6.27,
+      "end": 9.27,
+      "text": "or all the people who have seen Stryver, Lovebubber or any of them,"
+    },
+    {
+      "start": 9.27,
+      "end": 12.27,
+      "text": "we get the most doubt in the comments."
+    },
+    {
+      "start": 12.27,
+      "end": 14.27,
+      "text": "That there is a problem in revision because you don't make notes."
+    },
+    {
+      "start": 14.27,
+      "end": 17.27,
+      "text": "We are tired of talking but you don't make notes."
+    },
+    {
+      "start": 17.27,
+      "end": 20.27,
+      "text": "You understand after watching the video that yes, I understood."
+    },
+    {
+      "start": 20.27,
+      "end": 24.27,
+      "text": "The problem happens when 127 videos are collected here,"
+    },
+    {
+      "start": 24.27,
+      "end": 27.27,
+      "text": "the total length is 60 hours, there are more videos of Stryver,"
+    },
+    {
+      "start": 27.27,
+      "end": 29.27,
+      "text": "there are 500, 600, 1000 videos of Stryver."
+    },
+    {
+      "start": 29.27,
+      "end": 35.27,
+      "text": "now you make a question and you remember that you had to do this question"
+    },
+    {
+      "start": 35.27,
+      "end": 38.27,
+      "text": "you remember that somewhere someone had told you"
+    },
+    {
+      "start": 38.27,
+      "end": 40.27,
+      "text": "in which video they had told you"
+    },
+    {
+      "start": 40.27,
+      "end": 43.27,
+      "text": "because in every video it is not written that what has been told there"
+    },
+    {
+      "start": 43.27,
+      "end": 48.27,
+      "text": "in one video if there are 6 questions then it is not possible to write in every video that these are 6"
+    },
+    {
+      "start": 48.27,
+      "end": 50.27,
+      "text": "so this is the biggest problem"
+    },
+    {
+      "start": 50.27,
+      "end": 52.27,
+      "text": "now how to solve this problem"
+    },
+    {
+      "start": 52.27,
+      "end": 55.27,
+      "text": "so that's why we are studying AI that use AI to solve"
+    },
+    {
+      "start": 55.27,
+      "end": 57.27,
+      "text": "computer is not just for playing games"
+    },
+    {
+      "start": 57.27,
+      "end": 61.15,
+      "text": "we have solved the rag in this playlist"
+    },
+    {
+      "start": 61.15,
+      "end": 65.27,
+      "text": "by making a rag of the whole video and here you can ask your simple query"
+    },
+    {
+      "start": 65.27,
+      "end": 70.03,
+      "text": "it will tell you that this thing is here, you can see it here on YouTube, there is no need to go to YouTube"
+    },
+    {
+      "start": 70.03,
+      "end": 76.13,
+      "text": "now first of all, let's tell you how to run it, those who are not interested in making it, let me tell you how to run it in 3 lines"
+    },
+    {
+      "start": 76.13,
+      "end": 81.83,
+      "text": "those who are interested in making it, you have done it for your video, we have to do it for the video of striver"
+    },
+    {
+      "start": 81.83,
+      "end": 85.37,
+      "text": "Not for DSA, we have to do it for something else, we will tell you that too."
+    },
+    {
+      "start": 85.37,
+      "end": 87.97,
+      "text": "So now see, how to run it first?"
+    },
+    {
+      "start": 87.97,
+      "end": 90.97,
+      "text": "It is very easy, it is a 3 line code, you don't have to do anything."
+    },
+    {
+      "start": 90.97,
+      "end": 100.37,
+      "text": "The hard work that was done in this, how to transcribe it, how to put GPU in it, how to make sound, we will do all that and give it to you in GIT."
+    },
+    {
+      "start": 100.37,
+      "end": 108.57,
+      "text": "So first of all, you come here and first of all make a new folder, first of all make a new folder here, we will clean it."
+    },
+    {
+      "start": 108.57,
+      "end": 115.57,
+      "text": "So first of all, you make a new folder, let's open a new window and close it."
+    },
+    {
+      "start": 115.57,
+      "end": 120.57,
+      "text": "There is no need to have a new window in VS Code, there is Python in the new window."
+    },
+    {
+      "start": 120.57,
+      "end": 124.57,
+      "text": "After that, we will open a new folder, open any folder according to you."
+    },
+    {
+      "start": 124.57,
+      "end": 129.57,
+      "text": "We have made a folder by doing demo revision, so we open this demo revision."
+    },
+    {
+      "start": 129.57,
+      "end": 131.57,
+      "text": "We will show you by increasing it."
+    },
+    {
+      "start": 131.57,
+      "end": 136.57,
+      "text": "After that, you have to open its terminal."
+    },
+    {
+      "start": 136.57,
+      "end": 141.41,
+      "text": "First of all, you have to clone my repository, we will give you all this in the description."
+    },
+    {
+      "start": 141.41,
+      "end": 145.73,
+      "text": "First of all, clone it, it will be cloned in a minute."
+    },
+    {
+      "start": 145.73,
+      "end": 148.27,
+      "text": "After that, go to this directory, in which?"
+    },
+    {
+      "start": 148.27,
+      "end": 154.57,
+      "text": "In Padhavit Pratyush's AI Engineer's week 3 YT scraper, because this is also a week 3 project."
+    },
+    {
+      "start": 154.57,
+      "end": 159.07,
+      "text": "We have gone to YT scraper, after that just run one command, uvsync."
+    },
+    {
+      "start": 159.07,
+      "end": 159.73,
+      "text": "Which one?"
+    },
+    {
+      "start": 159.73,
+      "end": 160.73,
+      "text": "uvsync."
+    },
+    {
+      "start": 160.73,
+      "end": 163.23,
+      "text": "Okay, that's a good thing, what will we do after that?"
+    },
+    {
+      "start": 163.23,
+      "end": 169.23,
+      "text": "As soon as you run uvsync, everything will come to your computer."
+    },
+    {
+      "start": 169.23,
+      "end": 171.23,
+      "text": "After that, you just need one thing."
+    },
+    {
+      "start": 171.23,
+      "end": 175.23,
+      "text": "You need your GROK or Gemini key for LLM."
+    },
+    {
+      "start": 175.23,
+      "end": 179.23,
+      "text": "For that, you will do CPENV."
+    },
+    {
+      "start": 179.23,
+      "end": 183.23,
+      "text": "As soon as you do this, you will have an ENV file ready."
+    },
+    {
+      "start": 183.23,
+      "end": 185.23,
+      "text": "Look at this."
+    },
+    {
+      "start": 185.23,
+      "end": 188.23,
+      "text": "This ENV file is inside the YT scraper."
+    },
+    {
+      "start": 188.23,
+      "end": 191.23,
+      "text": "Here you will paste your GROK API key."
+    },
+    {
+      "start": 191.23,
+      "end": 221.21,
+      "text": "We will show you our API, nothing will happen to it, we will paste our API here, you have to paste your API, which you are running, it is a very good thing, once this is also done, after that you have to do this command, uv run ytrag load, what will happen by loading, we will tell you later, but what will happen by loading, the data that I have, we have stored my video as a data, as a text file, it will be loaded in you, it will not take much time, the pre-built index will be loaded, in this you do not need a quadrant, nor do you need a vector database,"
+    },
+    {
+      "start": 221.21,
+      "end": 227.71,
+      "text": "Let's assume that you are using everything of mine, you don't need to set up anything in it."
+    },
+    {
+      "start": 227.71,
+      "end": 231.71,
+      "text": "Okay, all this will come, let the warning come, there is no problem with the warning."
+    },
+    {
+      "start": 231.71,
+      "end": 236.21,
+      "text": "Once this is done, let it happen, it should not take more than a minute."
+    },
+    {
+      "start": 236.21,
+      "end": 240.71,
+      "text": "So see, we are showing you this project because this is the real project."
+    },
+    {
+      "start": 240.71,
+      "end": 243.21,
+      "text": "Oh, we forgot to save it."
+    },
+    {
+      "start": 243.21,
+      "end": 245.21,
+      "text": "Save it, okay, we have saved it."
+    },
+    {
+      "start": 245.21,
+      "end": 247.71,
+      "text": "After that, you will run uvrun ytrag serve."
+    },
+    {
+      "start": 247.71,
+      "end": 250.71,
+      "text": "As soon as you run it, the localhost will open."
+    },
+    {
+      "start": 250.71,
+      "end": 280.23,
+      "text": "If you ever need to do revision, then you don't need to do this much, once you have done this much, then you just have to run this command, which is uv run yt write serve, as soon as you do it, oh what happened, is it open somewhere else, no, okay, let's close it, sorry, sorry, close it, first close it, then open it, yes, okay, run it again, serve, okay, as soon as you do serve, a link will open for you, copy this link, either open it here or open it on chrome for convenience, let's open it for convenience, let's see."
+    },
+    {
+      "start": 280.71,
+      "end": 283.41,
+      "text": "It will open. Let's open it on Chrome."
+    },
+    {
+      "start": 283.41,
+      "end": 284.91,
+      "text": "Now you have opened it on Chrome."
+    },
+    {
+      "start": 284.91,
+      "end": 287.11,
+      "text": "Now this is the rag of my video."
+    },
+    {
+      "start": 287.11,
+      "end": 290.51,
+      "text": "Let's assume that we are sitting here and we will tell you exactly."
+    },
+    {
+      "start": 290.51,
+      "end": 293.21,
+      "text": "You can ask anything in Hindi, English,"
+    },
+    {
+      "start": 293.21,
+      "end": 294.91,
+      "text": "like we ask you something and show it to you."
+    },
+    {
+      "start": 294.91,
+      "end": 297.41,
+      "text": "Suppose you had to solve this problem."
+    },
+    {
+      "start": 297.41,
+      "end": 300.41,
+      "text": "Suppose you were solving the ransom note."
+    },
+    {
+      "start": 300.41,
+      "end": 302.21,
+      "text": "You forgot where the ransom note was."
+    },
+    {
+      "start": 302.21,
+      "end": 305.91,
+      "text": "Now where is the ransom note solved?"
+    },
+    {
+      "start": 305.91,
+      "end": 307.91,
+      "text": "Where is it solved? And enter it."
+    },
+    {
+      "start": 307.91,
+      "end": 309.41,
+      "text": "Now see what it will tell you."
+    },
+    {
+      "start": 309.41,
+      "end": 317.79,
+      "text": "It will give you a small summary here and will tell you the exact video and timestamp where the ransom was done."
+    },
+    {
+      "start": 317.79,
+      "end": 333.41,
+      "text": "See this, it will tell you exactly, now suppose you are asking when to use the hash map,"
+    },
+    {
+      "start": 333.41,
+      "end": 337.41,
+      "text": "Look at this, when to use hash map, ask and see what it tells you."
+    },
+    {
+      "start": 337.41,
+      "end": 338.41,
+      "text": "Look at this."
+    },
+    {
+      "start": 338.41,
+      "end": 342.41,
+      "text": "This is a basic sign, now let's come to when to use hash map."
+    },
+    {
+      "start": 342.41,
+      "end": 345.41,
+      "text": "See, I told you exactly when to use hash map."
+    },
+    {
+      "start": 345.41,
+      "end": 346.41,
+      "text": "So this is its benefit."
+    },
+    {
+      "start": 346.41,
+      "end": 348.41,
+      "text": "Now you don't need to go around, whatever you are doing,"
+    },
+    {
+      "start": 348.41,
+      "end": 350.41,
+      "text": "if you are having any doubt,"
+    },
+    {
+      "start": 350.41,
+      "end": 353.41,
+      "text": "if you are asking what is the variable size window in the sliding window,"
+    },
+    {
+      "start": 353.41,
+      "end": 355.41,
+      "text": "anything, any doubt,"
+    },
+    {
+      "start": 355.41,
+      "end": 357.41,
+      "text": "what is the variable size window in the sliding window,"
+    },
+    {
+      "start": 357.41,
+      "end": 358.41,
+      "text": "ask and see."
+    },
+    {
+      "start": 358.41,
+      "end": 360.41,
+      "text": "And it will tell you the choices."
+    },
+    {
+      "start": 360.41,
+      "end": 362.41,
+      "text": "now it may not be so exact"
+    },
+    {
+      "start": 362.41,
+      "end": 364.41,
+      "text": "like if you can see 546 here"
+    },
+    {
+      "start": 364.41,
+      "end": 366.41,
+      "text": "it may be here and there"
+    },
+    {
+      "start": 366.41,
+      "end": 368.41,
+      "text": "but it will give you that range"
+    },
+    {
+      "start": 368.41,
+      "end": 370.41,
+      "text": "you have to do it here and there"
+    },
+    {
+      "start": 370.41,
+      "end": 372.41,
+      "text": "now see what it tells here"
+    },
+    {
+      "start": 372.41,
+      "end": 374.41,
+      "text": "it is fixed"
+    },
+    {
+      "start": 374.41,
+      "end": 376.41,
+      "text": "it is not changing the window size"
+    },
+    {
+      "start": 376.41,
+      "end": 378.41,
+      "text": "see, so exactly"
+    },
+    {
+      "start": 378.41,
+      "end": 380.41,
+      "text": "it will work in 99% cases"
+    },
+    {
+      "start": 380.41,
+      "end": 382.41,
+      "text": "now suppose you are asking something"
+    },
+    {
+      "start": 382.41,
+      "end": 384.41,
+      "text": "which we have not studied in DSA playlist"
+    },
+    {
+      "start": 384.41,
+      "end": 386.41,
+      "text": "we will tell you"
+    },
+    {
+      "start": 386.41,
+      "end": 388.41,
+      "text": "what is react.js"
+    },
+    {
+      "start": 388.41,
+      "end": 397.41,
+      "text": "It may be possible to tell something, but it should not be told, it should not be told by law, see, this topic has not been covered in the lecture, so what we have not covered will not tell you."
+    },
+    {
+      "start": 397.41,
+      "end": 405.41,
+      "text": "You can assume that this is the full rag of my YouTube playlist, you have to ask anything at any time, you can ask by going here."
+    },
+    {
+      "start": 405.41,
+      "end": 413.41,
+      "text": "So this is understood, this is the way to run it, so those who are not interested in making it, they want to run it, you run it, you stop the video."
+    },
+    {
+      "start": 413.41,
+      "end": 417.41,
+      "text": "Those who are interested in making it, listen to me further."
+    },
+    {
+      "start": 417.41,
+      "end": 419.41,
+      "text": "So see, why did we make this project?"
+    },
+    {
+      "start": 419.41,
+      "end": 421.41,
+      "text": "This project came from your problem."
+    },
+    {
+      "start": 421.41,
+      "end": 423.41,
+      "text": "This is your personal problem."
+    },
+    {
+      "start": 423.41,
+      "end": 427.41,
+      "text": "ChatGPT, Claude and Gemini can never give you the idea of this project."
+    },
+    {
+      "start": 427.41,
+      "end": 429.41,
+      "text": "Because they don't know this problem."
+    },
+    {
+      "start": 429.41,
+      "end": 431.41,
+      "text": "This is your problem."
+    },
+    {
+      "start": 431.41,
+      "end": 433.41,
+      "text": "This project is so good."
+    },
+    {
+      "start": 433.41,
+      "end": 436.41,
+      "text": "It fulfills all three principles of the project."
+    },
+    {
+      "start": 436.41,
+      "end": 438.41,
+      "text": "What, how and why?"
+    },
+    {
+      "start": 438.41,
+      "end": 440.41,
+      "text": "What? What did we make?"
+    },
+    {
+      "start": 440.41,
+      "end": 443.91,
+      "text": "If you want to study DSA, then we have made a rag for revision."
+    },
+    {
+      "start": 443.91,
+      "end": 445.91,
+      "text": "How? How? We will tell you that now."
+    },
+    {
+      "start": 445.91,
+      "end": 448.91,
+      "text": "Why? Because such a product does not exist."
+    },
+    {
+      "start": 448.91,
+      "end": 450.41,
+      "text": "There is no such product anywhere."
+    },
+    {
+      "start": 450.41,
+      "end": 453.41,
+      "text": "We needed it, we were studying, we were not able to do revision."
+    },
+    {
+      "start": 453.41,
+      "end": 455.41,
+      "text": "It was taking time, that's why we made it."
+    },
+    {
+      "start": 455.41,
+      "end": 459.41,
+      "text": "So make such a project that the interviewer also feels that yes,"
+    },
+    {
+      "start": 459.41,
+      "end": 460.41,
+      "text": "there is strength in the boy."
+    },
+    {
+      "start": 460.41,
+      "end": 461.91,
+      "text": "Learn problem solving."
+    },
+    {
+      "start": 461.91,
+      "end": 463.41,
+      "text": "Nowadays, the college boy is crying."
+    },
+    {
+      "start": 463.41,
+      "end": 465.91,
+      "text": "Crying, crying, crying in the comments."
+    },
+    {
+      "start": 465.91,
+      "end": 467.91,
+      "text": "Brother, there is a problem in revision."
+    },
+    {
+      "start": 467.91,
+      "end": 471.41,
+      "text": "I don't remember the syntax that you taught me."
+    },
+    {
+      "start": 471.41,
+      "end": 473.41,
+      "text": "Don't focus on the wrong problem."
+    },
+    {
+      "start": 473.41,
+      "end": 474.91,
+      "text": "I don't remember the syntax."
+    },
+    {
+      "start": 474.91,
+      "end": 476.91,
+      "text": "I don't know how to write for loop."
+    },
+    {
+      "start": 476.91,
+      "end": 478.91,
+      "text": "You think that there is a problem."
+    },
+    {
+      "start": 478.91,
+      "end": 481.41,
+      "text": "How can the problem be solved?"
+    },
+    {
+      "start": 481.41,
+      "end": 482.41,
+      "text": "Focus on that."
+    },
+    {
+      "start": 482.41,
+      "end": 483.91,
+      "text": "If in today's world,"
+    },
+    {
+      "start": 483.91,
+      "end": 485.41,
+      "text": "when there is AI everywhere."
+    },
+    {
+      "start": 485.41,
+      "end": 486.91,
+      "text": "Now the whole code of this."
+    },
+    {
+      "start": 486.91,
+      "end": 487.91,
+      "text": "This is not the code."
+    },
+    {
+      "start": 487.91,
+      "end": 489.41,
+      "text": "Look, it is such a big code."
+    },
+    {
+      "start": 489.41,
+      "end": 490.91,
+      "text": "It is a code of 80,000 lines."
+    },
+    {
+      "start": 490.91,
+      "end": 492.41,
+      "text": "By combining all the libraries."
+    },
+    {
+      "start": 492.41,
+      "end": 493.91,
+      "text": "We have not written this code."
+    },
+    {
+      "start": 493.91,
+      "end": 494.91,
+      "text": "This code has been written by Claude."
+    },
+    {
+      "start": 494.91,
+      "end": 496.91,
+      "text": "But how to think?"
+    },
+    {
+      "start": 496.91,
+      "end": 526.89,
+      "text": "what you have to do, do you apply what you are studying or not, learn that, so see, to make this, we tell you what you have to do, we tell you the steps from top to top, and we hope that you will follow it, so see, first of all, what is happening in this, first of all, you need a source, first of all, you need a source, now this source is mine, this is my YouTube lecture, suppose you want us to make this thing of the striver's DSA playlist, make this thing of the striver's DSA playlist, okay, so first of all, you have to learn this,"
+    },
+    {
+      "start": 526.89,
+      "end": 530.89,
+      "text": "Now see in which form is striver's DSA playlist?"
+    },
+    {
+      "start": 530.89,
+      "end": 531.89,
+      "text": "It is in video format."
+    },
+    {
+      "start": 531.89,
+      "end": 533.89,
+      "text": "Mine is also in video format."
+    },
+    {
+      "start": 533.89,
+      "end": 535.89,
+      "text": "Does the computer understand video?"
+    },
+    {
+      "start": 535.89,
+      "end": 537.89,
+      "text": "No, the computer doesn't understand video."
+    },
+    {
+      "start": 537.89,
+      "end": 538.89,
+      "text": "Very good."
+    },
+    {
+      "start": 538.89,
+      "end": 539.89,
+      "text": "So what will we do now?"
+    },
+    {
+      "start": 539.89,
+      "end": 542.89,
+      "text": "First of all, we will pull that video."
+    },
+    {
+      "start": 542.89,
+      "end": 545.89,
+      "text": "For this, there is a tool called YTDLP."
+    },
+    {
+      "start": 545.89,
+      "end": 546.89,
+      "text": "What is its name?"
+    },
+    {
+      "start": 546.89,
+      "end": 547.89,
+      "text": "YTDLP."
+    },
+    {
+      "start": 547.89,
+      "end": 549.89,
+      "text": "YTDLP is an API."
+    },
+    {
+      "start": 549.89,
+      "end": 550.89,
+      "text": "Let me show you."
+    },
+    {
+      "start": 550.89,
+      "end": 552.89,
+      "text": "YTDLP is an API."
+    },
+    {
+      "start": 552.89,
+      "end": 554.89,
+      "text": "Let me show you."
+    },
+    {
+      "start": 554.89,
+      "end": 556.89,
+      "text": "YTDLP API."
+    },
+    {
+      "start": 556.89,
+      "end": 562.19,
+      "text": "You can download any YouTube video from YTDLP."
+    },
+    {
+      "start": 562.19,
+      "end": 564.39,
+      "text": "We are showing this lecture on our video."
+    },
+    {
+      "start": 564.39,
+      "end": 568.39,
+      "text": "It doesn't matter if you download or use my video."
+    },
+    {
+      "start": 568.39,
+      "end": 570.39,
+      "text": "It shouldn't matter to others."
+    },
+    {
+      "start": 570.39,
+      "end": 572.39,
+      "text": "That's why we are not showing their video here."
+    },
+    {
+      "start": 572.39,
+      "end": 576.39,
+      "text": "Because they will say that he is doing something wrong."
+    },
+    {
+      "start": 576.39,
+      "end": 578.39,
+      "text": "You will see."
+    },
+    {
+      "start": 578.39,
+      "end": 580.39,
+      "text": "If you will do it, they will not mind."
+    },
+    {
+      "start": 580.39,
+      "end": 584.39,
+      "text": "YTDLP downloads your YouTube video."
+    },
+    {
+      "start": 584.39,
+      "end": 587.39,
+      "text": "but don't download it in video format"
+    },
+    {
+      "start": 587.39,
+      "end": 590.39,
+      "text": "video doesn't mean anything to you"
+    },
+    {
+      "start": 590.39,
+      "end": 593.39,
+      "text": "because whether it is my video or striver's video"
+    },
+    {
+      "start": 593.39,
+      "end": 596.39,
+      "text": "whatever we explain, we explain it by speaking"
+    },
+    {
+      "start": 596.39,
+      "end": 599.39,
+      "text": "it is not like we are drawing for 2 minutes"
+    },
+    {
+      "start": 599.39,
+      "end": 602.39,
+      "text": "or making a graph for 2 minutes"
+    },
+    {
+      "start": 602.39,
+      "end": 605.39,
+      "text": "we are constantly speaking"
+    },
+    {
+      "start": 605.39,
+      "end": 608.39,
+      "text": "what do you have to download?"
+    },
+    {
+      "start": 608.39,
+      "end": 611.39,
+      "text": "you have to download audio"
+    },
+    {
+      "start": 611.39,
+      "end": 613.39,
+      "text": "good thing"
+    },
+    {
+      "start": 613.39,
+      "end": 615.39,
+      "text": "now"
+    },
+    {
+      "start": 615.39,
+      "end": 617.39,
+      "text": "what language will that audio be in?"
+    },
+    {
+      "start": 617.39,
+      "end": 619.39,
+      "text": "if you see striver"
+    },
+    {
+      "start": 619.39,
+      "end": 621.39,
+      "text": "it will be in english language"
+    },
+    {
+      "start": 621.39,
+      "end": 623.39,
+      "text": "mine is in english language"
+    },
+    {
+      "start": 623.39,
+      "end": 625.39,
+      "text": "or majorly in hindi"
+    },
+    {
+      "start": 625.39,
+      "end": 627.39,
+      "text": "hindi means mix"
+    },
+    {
+      "start": 627.39,
+      "end": 629.39,
+      "text": "so either it will be in english or full english"
+    },
+    {
+      "start": 629.39,
+      "end": 631.39,
+      "text": "now what you have to do is"
+    },
+    {
+      "start": 631.39,
+      "end": 633.39,
+      "text": "convert that audio"
+    },
+    {
+      "start": 633.39,
+      "end": 635.39,
+      "text": "to text"
+    },
+    {
+      "start": 635.39,
+      "end": 637.39,
+      "text": "what you can use for this"
+    },
+    {
+      "start": 637.39,
+      "end": 639.39,
+      "text": "whisper free model"
+    },
+    {
+      "start": 639.39,
+      "end": 651.39,
+      "text": "But it needs a GPU like I had 127 videos and 68 hours of audio."
+    },
+    {
+      "start": 651.39,
+      "end": 664.39,
+      "text": "I have an RTX 550 GPU and it took 8 hours to convert the audio into text."
+    },
+    {
+      "start": 664.39,
+      "end": 667.47,
+      "text": "If your GPU is a little weak, then it will take more time."
+    },
+    {
+      "start": 667.47,
+      "end": 670.51,
+      "text": "So this process of data collection,"
+    },
+    {
+      "start": 670.51,
+      "end": 673.89,
+      "text": "you can assume that it will take 1-2 days."
+    },
+    {
+      "start": 673.89,
+      "end": 676.13,
+      "text": "Now the question is, how will we do all this?"
+    },
+    {
+      "start": 676.13,
+      "end": 678.63,
+      "text": "We don't know YTDLP, we don't know Whisper,"
+    },
+    {
+      "start": 678.63,
+      "end": 680.89,
+      "text": "we don't know either, this is all a framework."
+    },
+    {
+      "start": 680.89,
+      "end": 684.13,
+      "text": "Ask Claude, how do we do it?"
+    },
+    {
+      "start": 684.13,
+      "end": 686.13,
+      "text": "How will we do YTDLP?"
+    },
+    {
+      "start": 686.13,
+      "end": 688.13,
+      "text": "How will we run Whisper?"
+    },
+    {
+      "start": 688.13,
+      "end": 692.19,
+      "text": "Claude says, it will take 1-2 days to transcribe this."
+    },
+    {
+      "start": 692.19,
+      "end": 694.19,
+      "text": "What if the internet runs in between?"
+    },
+    {
+      "start": 694.19,
+      "end": 696.19,
+      "text": "if there is a power outage in between"
+    },
+    {
+      "start": 696.19,
+      "end": 698.19,
+      "text": "if the laptop is off in between"
+    },
+    {
+      "start": 698.19,
+      "end": 700.19,
+      "text": "pay attention to all these things"
+    },
+    {
+      "start": 700.19,
+      "end": 702.19,
+      "text": "don't pay attention to the command"
+    },
+    {
+      "start": 702.19,
+      "end": 704.19,
+      "text": "to run whisper"
+    },
+    {
+      "start": 704.19,
+      "end": 706.19,
+      "text": "no one asks for whisper"
+    },
+    {
+      "start": 706.19,
+      "end": 708.19,
+      "text": "talk to cloud"
+    },
+    {
+      "start": 708.19,
+      "end": 710.19,
+      "text": "or chatgpt"
+    },
+    {
+      "start": 710.19,
+      "end": 712.19,
+      "text": "first of all download the extension"
+    },
+    {
+      "start": 712.19,
+      "end": 714.19,
+      "text": "in your vs code"
+    },
+    {
+      "start": 714.19,
+      "end": 716.19,
+      "text": "after that talk to cloud"
+    },
+    {
+      "start": 716.19,
+      "end": 718.19,
+      "text": "that we have to do all this"
+    },
+    {
+      "start": 718.19,
+      "end": 720.19,
+      "text": "tell cloud what is my gpu"
+    },
+    {
+      "start": 720.19,
+      "end": 722.19,
+      "text": "which laptop do I have"
+    },
+    {
+      "start": 722.19,
+      "end": 727.19,
+      "text": "it may take 1-2 days, what will you do if the internet runs out in between, will you continue it,"
+    },
+    {
+      "start": 727.19,
+      "end": 732.19,
+      "text": "what will you do if my laptop gets shut down, Claude will tell you all this, Claude's job is an assistant,"
+    },
+    {
+      "start": 732.19,
+      "end": 737.19,
+      "text": "Claude leaves the syntax work on him, you tell him your ideas, what we want to do,"
+    },
+    {
+      "start": 737.19,
+      "end": 744.19,
+      "text": "now once you have this whole text, now you don't have to convert the whole text as it is in the rag,"
+    },
+    {
+      "start": 744.19,
+      "end": 748.19,
+      "text": "What do we do about this? We do chunking. What does chunking mean?"
+    },
+    {
+      "start": 748.19,
+      "end": 754.19,
+      "text": "Now, how have we done chunking? In every 75 seconds, one chunk, in every 75 seconds, one chunk."
+    },
+    {
+      "start": 754.19,
+      "end": 761.19,
+      "text": "What does this mean? If any video is of 30 minutes, let's say a text file of a whole video is made,"
+    },
+    {
+      "start": 761.19,
+      "end": 764.19,
+      "text": "which is a text file of 100 lines, of a whole 30 minutes."
+    },
+    {
+      "start": 764.19,
+      "end": 769.19,
+      "text": "Not the whole 100 lines in one vector, because we are focusing on different concepts as well."
+    },
+    {
+      "start": 769.19,
+      "end": 771.19,
+      "text": "suppose there is a video of HashMap"
+    },
+    {
+      "start": 771.19,
+      "end": 773.19,
+      "text": "in which 4 questions have been taught"
+    },
+    {
+      "start": 773.19,
+      "end": 776.19,
+      "text": "so we will not make only one vector for 4 questions"
+    },
+    {
+      "start": 776.19,
+      "end": 777.19,
+      "text": "we will do chunking"
+    },
+    {
+      "start": 777.19,
+      "end": 778.19,
+      "text": "so what we have done is"
+    },
+    {
+      "start": 778.19,
+      "end": 779.19,
+      "text": "in every 75 seconds"
+    },
+    {
+      "start": 779.19,
+      "end": 781.19,
+      "text": "we have cut the text file from the middle"
+    },
+    {
+      "start": 781.19,
+      "end": 783.19,
+      "text": "in every 75 seconds"
+    },
+    {
+      "start": 783.19,
+      "end": 785.19,
+      "text": "we have cut the text file from the middle again"
+    },
+    {
+      "start": 785.19,
+      "end": 787.19,
+      "text": "after this when it is done"
+    },
+    {
+      "start": 787.19,
+      "end": 789.19,
+      "text": "now what you have to do is"
+    },
+    {
+      "start": 789.19,
+      "end": 790.19,
+      "text": "embedding"
+    },
+    {
+      "start": 790.19,
+      "end": 791.19,
+      "text": "how?"
+    },
+    {
+      "start": 791.19,
+      "end": 792.19,
+      "text": "with miniLLM"
+    },
+    {
+      "start": 792.19,
+      "end": 794.19,
+      "text": "we have taught you how to embed"
+    },
+    {
+      "start": 794.19,
+      "end": 795.19,
+      "text": "means"
+    },
+    {
+      "start": 795.19,
+      "end": 798.19,
+      "text": "in which you have to convert every text chunk"
+    },
+    {
+      "start": 798.19,
+      "end": 802.19,
+      "text": "after that once it is done"
+    },
+    {
+      "start": 802.19,
+      "end": 804.19,
+      "text": "where to upload it?"
+    },
+    {
+      "start": 804.19,
+      "end": 806.19,
+      "text": "it has to be uploaded in quadrant vector db"
+    },
+    {
+      "start": 806.19,
+      "end": 808.19,
+      "text": "where?"
+    },
+    {
+      "start": 808.19,
+      "end": 810.19,
+      "text": "it has to be uploaded in quadrant vector db"
+    },
+    {
+      "start": 810.19,
+      "end": 812.19,
+      "text": "like we have done"
+    },
+    {
+      "start": 812.19,
+      "end": 814.19,
+      "text": "once it is uploaded"
+    },
+    {
+      "start": 814.19,
+      "end": 816.19,
+      "text": "after that what to do?"
+    },
+    {
+      "start": 816.19,
+      "end": 818.19,
+      "text": "now whatever query you will ask"
+    },
+    {
+      "start": 818.19,
+      "end": 820.19,
+      "text": "now your rag is ready"
+    },
+    {
+      "start": 820.19,
+      "end": 822.19,
+      "text": "query has to be converted in array"
+    },
+    {
+      "start": 822.19,
+      "end": 824.19,
+      "text": "after that"
+    },
+    {
+      "start": 824.19,
+      "end": 826.19,
+      "text": "you have to ask quadrant"
+    },
+    {
+      "start": 826.19,
+      "end": 833.19,
+      "text": "You have to ask the quadrant, where is the text that is similar to this, where is the text that is similar to this."
+    },
+    {
+      "start": 833.19,
+      "end": 838.19,
+      "text": "Quadrant will tell you 5 texts, you have to give it to your LLM."
+    },
+    {
+      "start": 838.19,
+      "end": 845.19,
+      "text": "What will LLM do? LLM will give you the answer with the video, with the video."
+    },
+    {
+      "start": 845.19,
+      "end": 851.19,
+      "text": "Now the question will come, how is this video running here? Claude has run it, tell Claude, tell Claude."
+    },
+    {
+      "start": 851.19,
+      "end": 860.19,
+      "text": "In every text, in every audio, tell Claude that what to do in audio, when you want to extract audio, what to do in it, that do this."
+    },
+    {
+      "start": 860.19,
+      "end": 869.19,
+      "text": "Assume you tell Claude that when you want to extract audio, then maintain video id and timestamp in it."
+    },
+    {
+      "start": 869.19,
+      "end": 872.19,
+      "text": "So what will happen with this? Your 1 will become chunk 1."
+    },
+    {
+      "start": 872.19,
+      "end": 876.19,
+      "text": "Chunk 1's video title will be the best way to start DSA."
+    },
+    {
+      "start": 876.19,
+      "end": 880.19,
+      "text": "Let's say this is the first video. Now its timestamp will be the beginning timestamp."
+    },
+    {
+      "start": 880.19,
+      "end": 883.19,
+      "text": "From 00 to 00. After this, chunk 2 will be created."
+    },
+    {
+      "start": 883.19,
+      "end": 887.19,
+      "text": "This will also be the same video. The best way to start DSA."
+    },
+    {
+      "start": 887.19,
+      "end": 892.19,
+      "text": "But its timestamp will be 00, sorry, 01 and 15."
+    },
+    {
+      "start": 892.19,
+      "end": 896.19,
+      "text": "After 75 seconds. So tell all this to the cloud that we need all this"
+    },
+    {
+      "start": 896.19,
+      "end": 900.19,
+      "text": "so that we can play our video there. Once you have done this,"
+    },
+    {
+      "start": 900.19,
+      "end": 904.19,
+      "text": "then you can do this thing for anyone. All you have to do is give the link of its playlist"
+    },
+    {
+      "start": 904.19,
+      "end": 906.19,
+      "text": "which is available on YouTube."
+    },
+    {
+      "start": 906.19,
+      "end": 909.19,
+      "text": "You have to use YTDLP to get audio."
+    },
+    {
+      "start": 909.19,
+      "end": 911.19,
+      "text": "You have to convert audio into text with whisper."
+    },
+    {
+      "start": 911.19,
+      "end": 913.19,
+      "text": "You have to make an embedding of everything."
+    },
+    {
+      "start": 913.19,
+      "end": 915.19,
+      "text": "You have to put every embedding in a rag."
+    },
+    {
+      "start": 915.19,
+      "end": 917.19,
+      "text": "After that, you have to ask a simple question from LLM."
+    },
+    {
+      "start": 917.19,
+      "end": 919.19,
+      "text": "So, in this project, see where is any rocket science"
+    },
+    {
+      "start": 919.19,
+      "end": 921.19,
+      "text": "which we have been studying for 3 weeks."
+    },
+    {
+      "start": 921.19,
+      "end": 923.19,
+      "text": "Yes, now we don't know the framework."
+    },
+    {
+      "start": 923.19,
+      "end": 925.19,
+      "text": "We don't know YTDLP."
+    },
+    {
+      "start": 925.19,
+      "end": 927.19,
+      "text": "Nobody knows."
+    },
+    {
+      "start": 927.19,
+      "end": 928.19,
+      "text": "Search, search."
+    },
+    {
+      "start": 928.19,
+      "end": 930.19,
+      "text": "Learn to solve the problem."
+    },
+    {
+      "start": 930.19,
+      "end": 932.19,
+      "text": "If you are not doing this,"
+    },
+    {
+      "start": 932.19,
+      "end": 933.19,
+      "text": "if you are not thinking,"
+    },
+    {
+      "start": 933.19,
+      "end": 939.19,
+      "text": "many people are afraid that AI won't replace us"
+    },
+    {
+      "start": 939.19,
+      "end": 941.19,
+      "text": "there was a book in world war 1"
+    },
+    {
+      "start": 941.19,
+      "end": 945.19,
+      "text": "it was said that people who used to go to the battlefield"
+    },
+    {
+      "start": 945.19,
+      "end": 947.19,
+      "text": "it was said that they are already dead"
+    },
+    {
+      "start": 947.19,
+      "end": 950.19,
+      "text": "it's just a matter of time when they actually die"
+    },
+    {
+      "start": 950.19,
+      "end": 953.19,
+      "text": "so if you don't think, if you don't do problem solving"
+    },
+    {
+      "start": 953.19,
+      "end": 956.19,
+      "text": "if you don't know what to do"
+    },
+    {
+      "start": 956.19,
+      "end": 958.19,
+      "text": "then you are already replaced"
+    },
+    {
+      "start": 958.19,
+      "end": 961.19,
+      "text": "it just takes some time, it will take 2-3 months"
+    },
+    {
+      "start": 961.19,
+      "end": 967.19,
+      "text": "Assume that your game is over, so solve your own problem with whatever you are studying."
+    },
+    {
+      "start": 967.19,
+      "end": 972.19,
+      "text": "This is the strongest project because if someone asks you to explain a project, you will explain it with your heart."
+    },
+    {
+      "start": 972.19,
+      "end": 977.19,
+      "text": "Because this is my personal project. Now make a library management system, make a hospital management system."
+    },
+    {
+      "start": 977.19,
+      "end": 982.19,
+      "text": "What do you do with all this? Whose problem are you solving? So go and try this."
+    },
+    {
+      "start": 982.19,
+      "end": 986.19,
+      "text": "It is not that much, at least make a rough version of it."
+    },
+    {
+      "start": 986.19,
+      "end": 993.19,
+      "text": "so we don't want to teach you everything line by line"
+    },
+    {
+      "start": 993.19,
+      "end": 998.19,
+      "text": "if any tutorial is stopping you from doing what we are saying"
+    },
+    {
+      "start": 998.19,
+      "end": 1002.19,
+      "text": "then that tutorial is useless"
+    },
+    {
+      "start": 1002.19,
+      "end": 1004.19,
+      "text": "so solve this problem"
+    },
+    {
+      "start": 1004.19,
+      "end": 1006.19,
+      "text": "those who don't want to do this"
+    },
+    {
+      "start": 1006.19,
+      "end": 1008.19,
+      "text": "then use it on your laptop"
+    },
+    {
+      "start": 1008.19,
+      "end": 1010.19,
+      "text": "when your laptop is done"
+    },
+    {
+      "start": 1010.19,
+      "end": 1012.19,
+      "text": "then turn it off"
+    },
+    {
+      "start": 1012.19,
+      "end": 1014.19,
+      "text": "we will serve uv run by t-rex"
+    },
+    {
+      "start": 1014.19,
+      "end": 1016.19,
+      "text": "it will open in chrome"
+    },
+    {
+      "start": 1016.19,
+      "end": 1018.19,
+      "text": "after that start asking questions"
+    },
+    {
+      "start": 1018.19,
+      "end": 1020.19,
+      "text": "here you will get youtube video"
+    },
+    {
+      "start": 1020.19,
+      "end": 1022.19,
+      "text": "read it from here and do your work"
+    },
+    {
+      "start": 1022.19,
+      "end": 1024.19,
+      "text": "did you understand or not"
+    },
+    {
+      "start": 1024.19,
+      "end": 1026.19,
+      "text": "if you have doubt"
+    },
+    {
+      "start": 1026.19,
+      "end": 1028.19,
+      "text": "ask in comments"
+    },
+    {
+      "start": 1028.19,
+      "end": 1030.19,
+      "text": "if you don't do it yourself"
+    },
+    {
+      "start": 1030.19,
+      "end": 1032.19,
+      "text": "then you won't learn"
+    },
+    {
+      "start": 1032.19,
+      "end": 1034.19,
+      "text": "no matter how much we speak"
+    },
+    {
+      "start": 1034.19,
+      "end": 1036.19,
+      "text": "it won't help"
+    },
+    {
+      "start": 1036.19,
+      "end": 1038.19,
+      "text": "do your work"
+    },
+    {
+      "start": 1038.19,
+      "end": 1040.19,
+      "text": "learn from mistakes"
+    },
+    {
+      "start": 1040.19,
+      "end": 1044.19,
+      "text": "No, this approach is wrong. Make a better one. Who is stopping you?"
+    },
+    {
+      "start": 1044.19,
+      "end": 1046.19,
+      "text": "Okay, so let's meet in the next video."
+    }
+  ],
+  "complete": true
+}

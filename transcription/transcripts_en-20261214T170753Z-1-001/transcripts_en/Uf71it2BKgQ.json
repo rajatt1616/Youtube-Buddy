@@ -1,0 +1,2810 @@
+{
+  "lecture": 32,
+  "video_id": "Uf71it2BKgQ",
+  "title": "Build Multi-Agent Ai system From Scratch | Ai Engineer Series",
+  "playlist_id": "PLW4OpyGE0RdY",
+  "model": "large-v3",
+  "source_language": "hi",
+  "language": "en",
+  "task": "translate",
+  "sample_only": false,
+  "duration": 2148.608,
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 3.4,
+      "text": "Hello guys, sorry for the delay in uploading the video."
+    },
+    {
+      "start": 3.4,
+      "end": 5.4,
+      "text": "My load was a bit increased."
+    },
+    {
+      "start": 5.4,
+      "end": 8.4,
+      "text": "In the first video, we learned what is a multi-agent system."
+    },
+    {
+      "start": 8.4,
+      "end": 9.4,
+      "text": "We explained a little theory to you."
+    },
+    {
+      "start": 9.4,
+      "end": 11.4,
+      "text": "Today we will understand its implementation."
+    },
+    {
+      "start": 11.4,
+      "end": 13.4,
+      "text": "And there was a lot of doubt in its comment."
+    },
+    {
+      "start": 13.4,
+      "end": 15.4,
+      "text": "That too is cleared today."
+    },
+    {
+      "start": 15.4,
+      "end": 17.4,
+      "text": "Look, to recap once again."
+    },
+    {
+      "start": 17.4,
+      "end": 19.4,
+      "text": "Listen calmly once again."
+    },
+    {
+      "start": 19.4,
+      "end": 21.4,
+      "text": "What is multi-agent in Hindi first of all?"
+    },
+    {
+      "start": 21.4,
+      "end": 22.4,
+      "text": "Many people had doubts."
+    },
+    {
+      "start": 22.4,
+      "end": 23.4,
+      "text": "What is LLM?"
+    },
+    {
+      "start": 23.4,
+      "end": 25.4,
+      "text": "You are saying that there will be another LLM."
+    },
+    {
+      "start": 25.4,
+      "end": 26.4,
+      "text": "So what does it mean?"
+    },
+    {
+      "start": 26.4,
+      "end": 28.4,
+      "text": "It means that there is an LLM of GROK."
+    },
+    {
+      "start": 28.4,
+      "end": 29.4,
+      "text": "There is an LLM of 4GPT."
+    },
+    {
+      "start": 29.4,
+      "end": 34.4,
+      "text": "or brock has a different model or a different client, what will happen? nothing will happen, see"
+    },
+    {
+      "start": 34.4,
+      "end": 39.4,
+      "text": "what is multi agent? now for example my youtube channel, now we run this youtube channel alone"
+    },
+    {
+      "start": 39.4,
+      "end": 45.4,
+      "text": "means we are making videos, we are teaching, after that we also edit and we also upload"
+    },
+    {
+      "start": 45.4,
+      "end": 50.4,
+      "text": "so everyone is doing it alone, what is this? this is a single agent system, we are the only one, right?"
+    },
+    {
+      "start": 50.4,
+      "end": 55.4,
+      "text": "we are doing everything, teaching, editing, uploading, whatever we understand, we do it like this"
+    },
+    {
+      "start": 55.4,
+      "end": 57.4,
+      "text": "what will be multi agent?"
+    },
+    {
+      "start": 57.4,
+      "end": 59.4,
+      "text": "a manager will come up"
+    },
+    {
+      "start": 59.4,
+      "end": 61.4,
+      "text": "the work is the same"
+    },
+    {
+      "start": 61.4,
+      "end": 63.4,
+      "text": "a manager will come up"
+    },
+    {
+      "start": 63.4,
+      "end": 65.4,
+      "text": "the manager gets a task"
+    },
+    {
+      "start": 65.4,
+      "end": 67.4,
+      "text": "suppose the manager gets a task"
+    },
+    {
+      "start": 67.4,
+      "end": 69.4,
+      "text": "that the multi agent's video"
+    },
+    {
+      "start": 69.4,
+      "end": 71.4,
+      "text": "the multi agent's video has to be uploaded today"
+    },
+    {
+      "start": 71.4,
+      "end": 73.4,
+      "text": "today has to be uploaded"
+    },
+    {
+      "start": 73.4,
+      "end": 75.4,
+      "text": "today has to be uploaded the multi agent's video"
+    },
+    {
+      "start": 75.4,
+      "end": 77.4,
+      "text": "now under the manager"
+    },
+    {
+      "start": 77.4,
+      "end": 79.4,
+      "text": "3 tools or 3 people came"
+    },
+    {
+      "start": 79.4,
+      "end": 81.4,
+      "text": "one is the teacher of Padovit Pratyush"
+    },
+    {
+      "start": 81.4,
+      "end": 83.4,
+      "text": "one is the editor of Padovit Pratyush"
+    },
+    {
+      "start": 83.4,
+      "end": 85.9,
+      "text": "One is uploader of PADHOVIT PRATYUSH."
+    },
+    {
+      "start": 85.9,
+      "end": 86.9,
+      "text": "What is the work of the teacher?"
+    },
+    {
+      "start": 86.9,
+      "end": 88.4,
+      "text": "To make them study."
+    },
+    {
+      "start": 88.4,
+      "end": 89.4,
+      "text": "What is the work of the editor?"
+    },
+    {
+      "start": 89.4,
+      "end": 91.9,
+      "text": "To add the clip and prepare the final video."
+    },
+    {
+      "start": 91.9,
+      "end": 93.4,
+      "text": "What is the work of the uploader?"
+    },
+    {
+      "start": 93.4,
+      "end": 94.9,
+      "text": "To upload it on YouTube."
+    },
+    {
+      "start": 94.9,
+      "end": 96.9,
+      "text": "There are three different works."
+    },
+    {
+      "start": 96.9,
+      "end": 97.9,
+      "text": "Now what will the manager do?"
+    },
+    {
+      "start": 97.9,
+      "end": 99.4,
+      "text": "Now the manager will think."
+    },
+    {
+      "start": 99.4,
+      "end": 100.9,
+      "text": "Now to upload the video,"
+    },
+    {
+      "start": 100.9,
+      "end": 103.9,
+      "text": "will the manager call the uploader first?"
+    },
+    {
+      "start": 103.9,
+      "end": 104.4,
+      "text": "No."
+    },
+    {
+      "start": 104.4,
+      "end": 106.4,
+      "text": "If there is no video, then what will the uploader upload?"
+    },
+    {
+      "start": 106.4,
+      "end": 107.4,
+      "text": "He won't."
+    },
+    {
+      "start": 107.4,
+      "end": 109.9,
+      "text": "Will the manager ask the editor to edit first?"
+    },
+    {
+      "start": 109.9,
+      "end": 110.9,
+      "text": "What will he edit?"
+    },
+    {
+      "start": 110.9,
+      "end": 112.4,
+      "text": "If someone will give the video, then it will be edited."
+    },
+    {
+      "start": 112.4,
+      "end": 120.4,
+      "text": "So the manager will call the teacher first and will ask the teacher to make a video of the multi-agent."
+    },
+    {
+      "start": 120.4,
+      "end": 124.4,
+      "text": "So the teacher will make a video of the multi-agent and give it to the manager."
+    },
+    {
+      "start": 124.4,
+      "end": 126.4,
+      "text": "Suppose the video is in raw form."
+    },
+    {
+      "start": 126.4,
+      "end": 130.4,
+      "text": "Suppose these three videos are given and they need to be added."
+    },
+    {
+      "start": 130.4,
+      "end": 132.4,
+      "text": "So what will the manager do after this?"
+    },
+    {
+      "start": 132.4,
+      "end": 136.4,
+      "text": "He will not give all the three videos to the uploader and ask him to upload them."
+    },
+    {
+      "start": 136.4,
+      "end": 138.4,
+      "text": "The uploader needs the final video."
+    },
+    {
+      "start": 138.4,
+      "end": 140.4,
+      "text": "The manager will call the editor."
+    },
+    {
+      "start": 140.4,
+      "end": 145.4,
+      "text": "editor will take all three videos and edit them and give them back to the manager"
+    },
+    {
+      "start": 145.4,
+      "end": 148.4,
+      "text": "now it is possible that the editor got some mistake in this"
+    },
+    {
+      "start": 148.4,
+      "end": 151.4,
+      "text": "that Pratyush brother told something wrong in this"
+    },
+    {
+      "start": 151.4,
+      "end": 154.4,
+      "text": "so the manager will again ask the teacher to correct this"
+    },
+    {
+      "start": 154.4,
+      "end": 157.4,
+      "text": "teacher will correct it again and then the video will go"
+    },
+    {
+      "start": 157.4,
+      "end": 160.4,
+      "text": "manager will again send the editor to final edit"
+    },
+    {
+      "start": 160.4,
+      "end": 162.4,
+      "text": "when the editor will give the final edit"
+    },
+    {
+      "start": 162.4,
+      "end": 165.4,
+      "text": "means the final video which is ready to go with thumbnail"
+    },
+    {
+      "start": 165.4,
+      "end": 169.4,
+      "text": "after that manager will call the uploader to upload it on youtube"
+    },
+    {
+      "start": 169.4,
+      "end": 171.4,
+      "text": "this is multi agent system"
+    },
+    {
+      "start": 171.4,
+      "end": 173.4,
+      "text": "when we were alone, we were doing everything"
+    },
+    {
+      "start": 173.4,
+      "end": 175.4,
+      "text": "we were teaching, if there was any mistake in teaching"
+    },
+    {
+      "start": 175.4,
+      "end": 177.4,
+      "text": "then we did it again"
+    },
+    {
+      "start": 177.4,
+      "end": 179.4,
+      "text": "if there was any mistake in editing then we did it again"
+    },
+    {
+      "start": 179.4,
+      "end": 181.4,
+      "text": "after editing, we made a thumbnail"
+    },
+    {
+      "start": 181.4,
+      "end": 183.4,
+      "text": "we uploaded the final"
+    },
+    {
+      "start": 183.4,
+      "end": 185.4,
+      "text": "now this work is done by 3 different people"
+    },
+    {
+      "start": 185.4,
+      "end": 187.4,
+      "text": "and one manager is handling them"
+    },
+    {
+      "start": 187.4,
+      "end": 189.4,
+      "text": "so in total this is multi agent system"
+    },
+    {
+      "start": 189.4,
+      "end": 191.4,
+      "text": "now what does it mean in the sense of LLM"
+    },
+    {
+      "start": 191.4,
+      "end": 193.4,
+      "text": "so in the sense of LLM"
+    },
+    {
+      "start": 193.4,
+      "end": 195.4,
+      "text": "the example which is given on the face is fine"
+    },
+    {
+      "start": 195.4,
+      "end": 197.4,
+      "text": "this is from youtube, what is LLM"
+    },
+    {
+      "start": 197.4,
+      "end": 199.4,
+      "text": "when you made a single agent, what did you do?"
+    },
+    {
+      "start": 199.4,
+      "end": 201.4,
+      "text": "remember what we did"
+    },
+    {
+      "start": 201.4,
+      "end": 203.4,
+      "text": "we made a simple function of askllm"
+    },
+    {
+      "start": 203.4,
+      "end": 205.4,
+      "text": "and"
+    },
+    {
+      "start": 205.4,
+      "end": 207.4,
+      "text": "we made tools in python"
+    },
+    {
+      "start": 207.4,
+      "end": 209.4,
+      "text": "when we were making web search"
+    },
+    {
+      "start": 209.4,
+      "end": 211.4,
+      "text": "you only had two tools"
+    },
+    {
+      "start": 211.4,
+      "end": 213.4,
+      "text": "one was web search for which a table was used"
+    },
+    {
+      "start": 213.4,
+      "end": 215.4,
+      "text": "and one was your calculator function"
+    },
+    {
+      "start": 215.4,
+      "end": 217.4,
+      "text": "now what used to happen in this"
+    },
+    {
+      "start": 217.4,
+      "end": 219.4,
+      "text": "you used to send your final requirement in askllm"
+    },
+    {
+      "start": 219.4,
+      "end": 221.4,
+      "text": "that what do we want"
+    },
+    {
+      "start": 221.4,
+      "end": 223.4,
+      "text": "for example you are asking us"
+    },
+    {
+      "start": 223.4,
+      "end": 225.4,
+      "text": "who got eliminated in big boss"
+    },
+    {
+      "start": 225.4,
+      "end": 229.4,
+      "text": "The ASK LLM used to take the decision on its own what tool to call."
+    },
+    {
+      "start": 229.4,
+      "end": 233.4,
+      "text": "It might have found out who got eliminated in Bigg Boss today."
+    },
+    {
+      "start": 233.4,
+      "end": 235.4,
+      "text": "It will search the web and give the result."
+    },
+    {
+      "start": 235.4,
+      "end": 239.4,
+      "text": "If you are asking what is 400x19,"
+    },
+    {
+      "start": 239.4,
+      "end": 244.4,
+      "text": "then the ASK LLM is thinking that it will be done by the calculator."
+    },
+    {
+      "start": 244.4,
+      "end": 246.4,
+      "text": "So it called the calculator and told you."
+    },
+    {
+      "start": 246.4,
+      "end": 250.4,
+      "text": "If there is a question in which multiple tools are used,"
+    },
+    {
+      "start": 250.4,
+      "end": 280.38,
+      "text": "For example, we had done one thing, tell me the price of gold today, tell me the price of 100 grams of gold today, and whatever the price is, if I have 1 crore rupees, then how many grams of gold will we be able to buy, now both the tools will be used in this, why both the tools will be used, because what is the price of gold today of 100 grams, you will have to search on the web, for this you have to google, because it changes every day, changes every 6 hours, and suppose you will know that today's price is 2 lakh rupees, how much? 2 lakh rupees, now we are asking that I have 1 crore rupees,"
+    },
+    {
+      "start": 280.38,
+      "end": 310.36,
+      "text": "If the price of 100 grams is 2 lakhs, then tell us how much grams we can buy, then you will have to do a division in this, you will have to do some division by doing this, then only you will know how much grams you can buy, both tools were used in this, so all this one function used to think on its own, like when we are making a video, we are thinking on our own, we are studying, if there is a mistake, then we are correcting it, we are editing, if there is something wrong in the edit, then we did it again, if there is an issue in the upload, then we did something different again, means whatever you have to think, you can do it."
+    },
+    {
+      "start": 310.38,
+      "end": 312.38,
+      "text": "we are understanding that in our mind."
+    },
+    {
+      "start": 312.38,
+      "end": 315.38,
+      "text": "Now what happens when manager comes?"
+    },
+    {
+      "start": 315.38,
+      "end": 318.38,
+      "text": "Client will be same, model will be same,"
+    },
+    {
+      "start": 318.38,
+      "end": 320.38,
+      "text": "everything will be same."
+    },
+    {
+      "start": 320.38,
+      "end": 323.38,
+      "text": "You will have different ask LLM."
+    },
+    {
+      "start": 323.38,
+      "end": 325.38,
+      "text": "Now what does this mean?"
+    },
+    {
+      "start": 325.38,
+      "end": 328.38,
+      "text": "You will have one ask manager LLM."
+    },
+    {
+      "start": 328.38,
+      "end": 330.38,
+      "text": "See, I am explaining it to you very simply."
+    },
+    {
+      "start": 330.38,
+      "end": 332.38,
+      "text": "It is not necessary that this happens,"
+    },
+    {
+      "start": 332.38,
+      "end": 334.38,
+      "text": "but I am explaining it to understand."
+    },
+    {
+      "start": 334.38,
+      "end": 337.38,
+      "text": "You will have one manager LLM."
+    },
+    {
+      "start": 337.38,
+      "end": 339.38,
+      "text": "You will send your question to him."
+    },
+    {
+      "start": 339.38,
+      "end": 344.38,
+      "text": "Whatever question you have in your mind, you will send Ask Manager LLM."
+    },
+    {
+      "start": 344.38,
+      "end": 351.38,
+      "text": "Now there will be a function named Ask Search LLM."
+    },
+    {
+      "start": 351.38,
+      "end": 359.38,
+      "text": "This Search LLM has access to only web search tools."
+    },
+    {
+      "start": 359.38,
+      "end": 364.38,
+      "text": "Ask Search LLM does not have access to Calculator."
+    },
+    {
+      "start": 364.38,
+      "end": 372.22,
+      "text": "There will be one more function named as Ask Calculator or Ask Math LLM."
+    },
+    {
+      "start": 372.22,
+      "end": 376.18,
+      "text": "Math LLM has only the access of Calculator."
+    },
+    {
+      "start": 376.18,
+      "end": 380.68,
+      "text": "If any query goes to Math LLM, it will not be able to search the web."
+    },
+    {
+      "start": 380.68,
+      "end": 386.48,
+      "text": "Similarly, if any calculation goes to Ask Search LLM, it will not be able to search the web."
+    },
+    {
+      "start": 386.48,
+      "end": 392.78,
+      "text": "Ask Manager LLM has no access to any tool."
+    },
+    {
+      "start": 392.78,
+      "end": 400.18,
+      "text": "Just like my manager, my YouTube manager, did he know how to teach? No."
+    },
+    {
+      "start": 400.18,
+      "end": 402.58,
+      "text": "Did he know how to edit? No."
+    },
+    {
+      "start": 402.58,
+      "end": 406.58,
+      "text": "Did he know how to upload a video? Nothing."
+    },
+    {
+      "start": 406.58,
+      "end": 409.88,
+      "text": "What was his job? To give his job to everyone."
+    },
+    {
+      "start": 409.88,
+      "end": 412.08,
+      "text": "What does an office manager do? He doesn't do anything."
+    },
+    {
+      "start": 412.08,
+      "end": 416.08,
+      "text": "He sits on a chair, you make this, you do that, you do that."
+    },
+    {
+      "start": 416.08,
+      "end": 419.78,
+      "text": "What does an entrepreneur do? An entrepreneur doesn't know how to do ironing, plumbing, nothing."
+    },
+    {
+      "start": 419.78,
+      "end": 421.58,
+      "text": "What does an entrepreneur know? You do this."
+    },
+    {
+      "start": 421.58,
+      "end": 426.12,
+      "text": "Okay, you do this, you made a mistake, you do that, it was just a matter of giving work."
+    },
+    {
+      "start": 426.12,
+      "end": 433.88,
+      "text": "Accordingly, my Ask Manager LLM does not have access to any tool, it does not know anything, it only has one work."
+    },
+    {
+      "start": 433.88,
+      "end": 441.18,
+      "text": "Keep this in mind and keep calling one of these two LLMs."
+    },
+    {
+      "start": 441.18,
+      "end": 444.18,
+      "text": "For example, if we ask Ask Manager LLM,"
+    },
+    {
+      "start": 444.18,
+      "end": 447.98,
+      "text": "Brother, tell me, what is the price of 100 grams of gold today?"
+    },
+    {
+      "start": 447.98,
+      "end": 451.08,
+      "text": "And if I have 1 crore, how many grams of gold will we get?"
+    },
+    {
+      "start": 451.08,
+      "end": 455.68,
+      "text": "So now we have to think that first we have to find the gold price."
+    },
+    {
+      "start": 455.68,
+      "end": 458.38,
+      "text": "Which LLM can we find the gold price?"
+    },
+    {
+      "start": 458.38,
+      "end": 460.38,
+      "text": "Search LLM can find it."
+    },
+    {
+      "start": 460.38,
+      "end": 464.78,
+      "text": "So this search LLM will give only one task that listen search LLM,"
+    },
+    {
+      "start": 464.78,
+      "end": 466.98,
+      "text": "find the gold price and tell us."
+    },
+    {
+      "start": 466.98,
+      "end": 469.98,
+      "text": "Search LLM doesn't know any other story."
+    },
+    {
+      "start": 469.98,
+      "end": 471.78,
+      "text": "Just like, just like,"
+    },
+    {
+      "start": 471.78,
+      "end": 474.88,
+      "text": "if the manager thinks that he wants to make a video of multi-agent"
+    },
+    {
+      "start": 474.88,
+      "end": 476.08,
+      "text": "and we are the teacher,"
+    },
+    {
+      "start": 476.08,
+      "end": 478.28,
+      "text": "then he will give us only one task that listen,"
+    },
+    {
+      "start": 478.28,
+      "end": 480.18,
+      "text": "make a video on multi-agent and give it to us."
+    },
+    {
+      "start": 480.18,
+      "end": 486.26,
+      "text": "how it will be edited, how the thumbnail will be made and at what time it will be uploaded, we don't care about that"
+    },
+    {
+      "start": 486.26,
+      "end": 489.58,
+      "text": "I just have one work, I know how to teach, I will teach and give you the video"
+    },
+    {
+      "start": 489.58,
+      "end": 491.58,
+      "text": "after that you think what to do"
+    },
+    {
+      "start": 491.58,
+      "end": 496.78,
+      "text": "when search llm, suppose someone gave it, today's price of gold is 2 lakhs"
+    },
+    {
+      "start": 496.78,
+      "end": 500.88,
+      "text": "now what manager llm will do, he will maintain a notes diary"
+    },
+    {
+      "start": 500.88,
+      "end": 502.88,
+      "text": "who will maintain a notes diary"
+    },
+    {
+      "start": 502.88,
+      "end": 506.18,
+      "text": "in that notes diary he will write that it is 2 lakhs"
+    },
+    {
+      "start": 506.18,
+      "end": 510.78,
+      "text": "Now the next task is that if I have 1 crore rupees, then how many grams of gold will I get?"
+    },
+    {
+      "start": 510.78,
+      "end": 515.88,
+      "text": "Now for whom is this work? Is this the work of search LLM? No, this is the work of calculator LLM."
+    },
+    {
+      "start": 515.88,
+      "end": 520.88,
+      "text": "This calculator will call Ask Math LLM and it will have only one work."
+    },
+    {
+      "start": 520.88,
+      "end": 528.38,
+      "text": "Do one work, if you have 1 crore rupees and if you are getting in 2 lakh rupees, then tell me how many grams."
+    },
+    {
+      "start": 528.38,
+      "end": 532.78,
+      "text": "Means, just divide it by 2, don't use your brain too much."
+    },
+    {
+      "start": 532.78,
+      "end": 539.28,
+      "text": "Just like, once a teacher gives a video, the editor will get a video to edit."
+    },
+    {
+      "start": 539.28,
+      "end": 547.78,
+      "text": "The editor doesn't know what the video was about, why the video was made, how much money will be earned from the video, and at what time the video will be uploaded."
+    },
+    {
+      "start": 547.78,
+      "end": 556.78,
+      "text": "Similarly, when an uploader gets a final video to upload on YouTube, he also doesn't know what the video is, what the multi-agent system is, and what to give to the uploader."
+    },
+    {
+      "start": 556.78,
+      "end": 557.78,
+      "text": "It's just a job."
+    },
+    {
+      "start": 557.78,
+      "end": 561.28,
+      "text": "Similarly, this is the multi-agent system."
+    },
+    {
+      "start": 561.28,
+      "end": 564.78,
+      "text": "Now, the question was, which LLM client will be in all three?"
+    },
+    {
+      "start": 564.78,
+      "end": 567.08,
+      "text": "You can use the same client."
+    },
+    {
+      "start": 567.08,
+      "end": 568.58,
+      "text": "What is an LLM client?"
+    },
+    {
+      "start": 568.58,
+      "end": 572.28,
+      "text": "LLM client is the window of ChatGPT."
+    },
+    {
+      "start": 572.28,
+      "end": 575.28,
+      "text": "When you open the window of ChatGPT, it becomes an LLM client."
+    },
+    {
+      "start": 575.28,
+      "end": 579.78,
+      "text": "Similarly, you can use the same client model in this."
+    },
+    {
+      "start": 579.78,
+      "end": 580.78,
+      "text": "It's your choice."
+    },
+    {
+      "start": 580.78,
+      "end": 586.28,
+      "text": "If you want, you can use different clients and models in this."
+    },
+    {
+      "start": 586.28,
+      "end": 588.58,
+      "text": "Why do you need to use different models?"
+    },
+    {
+      "start": 588.58,
+      "end": 589.58,
+      "text": "It can be done."
+    },
+    {
+      "start": 589.58,
+      "end": 593.44,
+      "text": "For example, there are two tasks, search and math."
+    },
+    {
+      "start": 593.44,
+      "end": 594.94,
+      "text": "These are both simple tasks."
+    },
+    {
+      "start": 594.94,
+      "end": 599.78,
+      "text": "But, suppose in two tasks, one task requires high reasoning."
+    },
+    {
+      "start": 599.78,
+      "end": 602.28,
+      "text": "One task requires you to research it."
+    },
+    {
+      "start": 602.28,
+      "end": 605.18,
+      "text": "For example, you are making a research system."
+    },
+    {
+      "start": 605.18,
+      "end": 607.78,
+      "text": "So, one LLM's task is to research."
+    },
+    {
+      "start": 607.78,
+      "end": 609.38,
+      "text": "What do you do? Research."
+    },
+    {
+      "start": 609.38,
+      "end": 614.28,
+      "text": "And one LLM's task is to write an email on the result of the research."
+    },
+    {
+      "start": 614.28,
+      "end": 616.98,
+      "text": "Now tell me one thing, research and email,"
+    },
+    {
+      "start": 616.98,
+      "end": 618.68,
+      "text": "are these two the same kind of work?"
+    },
+    {
+      "start": 618.68,
+      "end": 622.68,
+      "text": "No, we need reasoning power to do research, we don't need anything to write an email."
+    },
+    {
+      "start": 622.68,
+      "end": 628.68,
+      "text": "So it can also happen that when we make a multi-agent, then we use its model Opus 5.5"
+    },
+    {
+      "start": 628.68,
+      "end": 634.68,
+      "text": "and because writing the mail is a very useless work, so we use the Sonnet model or the free model to write the mail."
+    },
+    {
+      "start": 634.68,
+      "end": 638.68,
+      "text": "So in this way, it is up to you whether you want to change the model or not."
+    },
+    {
+      "start": 638.68,
+      "end": 640.68,
+      "text": "If you don't want to change it, there is no problem."
+    },
+    {
+      "start": 640.68,
+      "end": 645.68,
+      "text": "Some people may also think that we ask manager LLM because he is the manager."
+    },
+    {
+      "start": 645.68,
+      "end": 649.68,
+      "text": "If the manager is not able to take the right decision, then the whole work will be ruined."
+    },
+    {
+      "start": 649.68,
+      "end": 655.68,
+      "text": "If my YouTube manager did not take the right decision, if, let's say, without telling the teacher,"
+    },
+    {
+      "start": 655.68,
+      "end": 658.68,
+      "text": "he told the editor to do it, then what will the editor do? He will not be able to do anything."
+    },
+    {
+      "start": 658.68,
+      "end": 666.68,
+      "text": "So you can also say that we will make his model smart, we will run it on Fable so that he can make good decisions."
+    },
+    {
+      "start": 666.68,
+      "end": 669.68,
+      "text": "Do you understand what I am saying? All this is on you."
+    },
+    {
+      "start": 669.68,
+      "end": 672.68,
+      "text": "whether you want to do the same model or a different model"
+    },
+    {
+      "start": 672.68,
+      "end": 675.68,
+      "text": "or keep two the same or three the same"
+    },
+    {
+      "start": 675.68,
+      "end": 677.68,
+      "text": "it all depends on you."
+    },
+    {
+      "start": 677.68,
+      "end": 679.68,
+      "text": "It all depends on the problem statement."
+    },
+    {
+      "start": 679.68,
+      "end": 681.68,
+      "text": "For now, let's assume that"
+    },
+    {
+      "start": 681.68,
+      "end": 683.68,
+      "text": "the same LLM client will work in all three"
+    },
+    {
+      "start": 683.68,
+      "end": 685.68,
+      "text": "the same model will work, everything will work the same"
+    },
+    {
+      "start": 685.68,
+      "end": 687.68,
+      "text": "but all three have different roles."
+    },
+    {
+      "start": 687.68,
+      "end": 689.68,
+      "text": "What is the role of the manager?"
+    },
+    {
+      "start": 689.68,
+      "end": 691.68,
+      "text": "Which one of these two LLMs"
+    },
+    {
+      "start": 691.68,
+      "end": 693.68,
+      "text": "do you want to call? That is the manager's call."
+    },
+    {
+      "start": 693.68,
+      "end": 695.68,
+      "text": "What is the role of Ask Search LLM?"
+    },
+    {
+      "start": 695.68,
+      "end": 697.68,
+      "text": "You have to search and give."
+    },
+    {
+      "start": 697.68,
+      "end": 701.68,
+      "text": "we have to search what we have got because we don't know anything else"
+    },
+    {
+      "start": 701.68,
+      "end": 703.68,
+      "text": "what is the role of Ask Math LLM?"
+    },
+    {
+      "start": 703.68,
+      "end": 707.68,
+      "text": "we have to do the calculation, it doesn't matter to anyone what is happening in the world"
+    },
+    {
+      "start": 707.68,
+      "end": 710.68,
+      "text": "if we get the calculation, we will do the calculation and give it"
+    },
+    {
+      "start": 710.68,
+      "end": 712.68,
+      "text": "do you understand? this is how it works"
+    },
+    {
+      "start": 712.68,
+      "end": 715.68,
+      "text": "and when we will write the code, you will understand"
+    },
+    {
+      "start": 715.68,
+      "end": 718.68,
+      "text": "and for now, what was the second thing?"
+    },
+    {
+      "start": 718.68,
+      "end": 720.68,
+      "text": "why do we have to make this multi agent?"
+    },
+    {
+      "start": 720.68,
+      "end": 723.68,
+      "text": "earlier only LLM was doing this work, web search and calculator"
+    },
+    {
+      "start": 723.68,
+      "end": 725.68,
+      "text": "why do we have to make it? I had told you"
+    },
+    {
+      "start": 725.68,
+      "end": 730.68,
+      "text": "It depends on evaluation."
+    },
+    {
+      "start": 730.68,
+      "end": 735.68,
+      "text": "There is a rule, if single agent is going well,"
+    },
+    {
+      "start": 735.68,
+      "end": 739.68,
+      "text": "if single agent is going well,"
+    },
+    {
+      "start": 739.68,
+      "end": 741.68,
+      "text": "then don't make multi-agent."
+    },
+    {
+      "start": 741.68,
+      "end": 744.68,
+      "text": "If it is not going well, then make it."
+    },
+    {
+      "start": 744.68,
+      "end": 748.68,
+      "text": "If it is going well, then its accuracy is around 85%,"
+    },
+    {
+      "start": 748.68,
+      "end": 749.68,
+      "text": "then leave it."
+    },
+    {
+      "start": 749.68,
+      "end": 752.68,
+      "text": "We will learn how to calculate accuracy later."
+    },
+    {
+      "start": 752.68,
+      "end": 757.68,
+      "text": "For today, assume that you want to make a multi-agent and that is why you are making a multi-agent."
+    },
+    {
+      "start": 757.68,
+      "end": 761.68,
+      "text": "But it is not made like this, it does not work according to your mind."
+    },
+    {
+      "start": 761.68,
+      "end": 764.68,
+      "text": "If wishes were horses, then beggars would ride."
+    },
+    {
+      "start": 764.68,
+      "end": 766.68,
+      "text": "So the system is not made according to the mind."
+    },
+    {
+      "start": 766.68,
+      "end": 770.68,
+      "text": "If the system is working well in single, then leave it, don't make it."
+    },
+    {
+      "start": 770.68,
+      "end": 777.68,
+      "text": "If it is not working well or if you think that the three or four things that we want to do are very different."
+    },
+    {
+      "start": 777.68,
+      "end": 782.68,
+      "text": "Like in my case, teaching is a different thing, editing is a different thing, uploading is a different thing, then you can make it."
+    },
+    {
+      "start": 782.68,
+      "end": 791.68,
+      "text": "Now what is the danger of making it? Token usage increases. What? Token usage. I told you, token usage increases. Why does it increase?"
+    },
+    {
+      "start": 791.68,
+      "end": 799.68,
+      "text": "Because now see, how much information is being provided. When we used to make videos alone, then we didn't have to ask anyone."
+    },
+    {
+      "start": 799.68,
+      "end": 806.68,
+      "text": "We were not dependent on anyone. We are making videos, editing, uploading. It means we don't need to tell anyone what we have read."
+    },
+    {
+      "start": 806.68,
+      "end": 809.68,
+      "text": "We know what we are teaching and what we are editing."
+    },
+    {
+      "start": 809.68,
+      "end": 815.68,
+      "text": "But when there is a manager, the teacher teaches something from his mind."
+    },
+    {
+      "start": 815.68,
+      "end": 821.68,
+      "text": "Now the teacher's video goes to the manager and the video goes to the manager."
+    },
+    {
+      "start": 821.68,
+      "end": 823.68,
+      "text": "Now the manager sends this video to the editor."
+    },
+    {
+      "start": 823.68,
+      "end": 825.68,
+      "text": "He will write somewhere that this is the video."
+    },
+    {
+      "start": 825.68,
+      "end": 827.68,
+      "text": "The editor sends it back to the manager."
+    },
+    {
+      "start": 827.68,
+      "end": 829.68,
+      "text": "Now the video goes to the uploader."
+    },
+    {
+      "start": 829.68,
+      "end": 834.68,
+      "text": "So you can see how much communication has increased."
+    },
+    {
+      "start": 834.68,
+      "end": 838.68,
+      "text": "For example, what is the price of gold today?"
+    },
+    {
+      "start": 838.68,
+      "end": 843.68,
+      "text": "If there was only one LLM, then it would not have to write so much about the price of gold today."
+    },
+    {
+      "start": 843.68,
+      "end": 844.68,
+      "text": "But now it will have to."
+    },
+    {
+      "start": 844.68,
+      "end": 846.68,
+      "text": "Now it has sent 2 lakhs."
+    },
+    {
+      "start": 846.68,
+      "end": 848.68,
+      "text": "Now these 2 lakhs will be written somewhere."
+    },
+    {
+      "start": 848.68,
+      "end": 851.68,
+      "text": "These 2 lakhs will go to this math person."
+    },
+    {
+      "start": 851.68,
+      "end": 853.68,
+      "text": "The answer of the math person will come."
+    },
+    {
+      "start": 853.68,
+      "end": 855.68,
+      "text": "It is possible that this answer will also be written somewhere."
+    },
+    {
+      "start": 855.68,
+      "end": 857.68,
+      "text": "This answer will go somewhere else."
+    },
+    {
+      "start": 857.68,
+      "end": 859.68,
+      "text": "That is why it is sitting with a diary of notes."
+    },
+    {
+      "start": 859.68,
+      "end": 862.68,
+      "text": "That whatever it is saying, I should write it and tick it."
+    },
+    {
+      "start": 862.68,
+      "end": 877.68,
+      "text": "The editor makes a 45-minute video, the editor makes a 30-minute video, the uploader says that the thumbnail is wrong, let's see what the thumbnail was, the editor made a thumbnail of 2MB, it is not allowed."
+    },
+    {
+      "start": 877.68,
+      "end": 884.68,
+      "text": "So the hassle is increasing. This hassle will increase whenever you are a multi-agent. That's why it is said that don't make a multi-agent in the beginning."
+    },
+    {
+      "start": 884.68,
+      "end": 904.68,
+      "text": "If something is working, then leave it. If it is not working and you feel that there should be a division or you feel that there is a need for a high model for some things and a need for a low model for some things, then it will increase."
+    },
+    {
+      "start": 904.68,
+      "end": 909.68,
+      "text": "and when you create a multi-agent, your token usage will definitely increase."
+    },
+    {
+      "start": 909.68,
+      "end": 911.68,
+      "text": "If the token usage increases, then what will increase?"
+    },
+    {
+      "start": 911.68,
+      "end": 914.68,
+      "text": "Your cost will increase. What will increase? Cost will increase."
+    },
+    {
+      "start": 914.68,
+      "end": 918.68,
+      "text": "When we write the program, we will print it and show you how the token usage is increasing."
+    },
+    {
+      "start": 918.68,
+      "end": 921.68,
+      "text": "Do you understand? Now let's explain the code."
+    },
+    {
+      "start": 921.68,
+      "end": 923.68,
+      "text": "Let's explain the code and get it written from the code cloud."
+    },
+    {
+      "start": 923.68,
+      "end": 926.68,
+      "text": "If someone asks you, you can tell them what happens in the interview."
+    },
+    {
+      "start": 926.68,
+      "end": 929.68,
+      "text": "Let's start writing the prompt in the IA code."
+    },
+    {
+      "start": 929.68,
+      "end": 933.68,
+      "text": "Create a folder of week 5, create a multi-agent, activate your VENV."
+    },
+    {
+      "start": 933.68,
+      "end": 938.68,
+      "text": "Now, before writing the prompt, we will tell you what we are going to write and we want you to write it yourself."
+    },
+    {
+      "start": 938.68,
+      "end": 941.68,
+      "text": "The prompt is in English, so no one can say that it doesn't work."
+    },
+    {
+      "start": 941.68,
+      "end": 946.68,
+      "text": "First of all, we will tell Claude that we need a single agent system which has one LLM and two tools."
+    },
+    {
+      "start": 946.68,
+      "end": 949.68,
+      "text": "Which one? One for web search and one for calculator. Very good."
+    },
+    {
+      "start": 949.68,
+      "end": 953.68,
+      "text": "Then we will tell Claude to give him a task and see the token consumption of that task."
+    },
+    {
+      "start": 953.68,
+      "end": 956.68,
+      "text": "See how much token is being used and how much Aadhan is being given."
+    },
+    {
+      "start": 956.68,
+      "end": 959.68,
+      "text": "Convert it to multi-agent without Langraph."
+    },
+    {
+      "start": 959.68,
+      "end": 962.68,
+      "text": "multi-agent means that make an orchestrator or a manager"
+    },
+    {
+      "start": 962.68,
+      "end": 966.68,
+      "text": "and make two LLM and give a search tool to one LLM"
+    },
+    {
+      "start": 966.68,
+      "end": 968.68,
+      "text": "and give a calculator tool to one LLM"
+    },
+    {
+      "start": 968.68,
+      "end": 969.68,
+      "text": "what will be the manager's job?"
+    },
+    {
+      "start": 969.68,
+      "end": 971.68,
+      "text": "to see which function to call"
+    },
+    {
+      "start": 971.68,
+      "end": 975.68,
+      "text": "solve it and see how much is its token usage"
+    },
+    {
+      "start": 975.68,
+      "end": 977.68,
+      "text": "then we will understand how much is the token usage"
+    },
+    {
+      "start": 977.68,
+      "end": 979.68,
+      "text": "we will leave the evaluation for now"
+    },
+    {
+      "start": 979.68,
+      "end": 981.68,
+      "text": "so the prompt is written by itself and those who haven't written it"
+    },
+    {
+      "start": 981.68,
+      "end": 983.68,
+      "text": "so come let's print it"
+    },
+    {
+      "start": 983.68,
+      "end": 988.68,
+      "text": "I want to make a multi-agent system"
+    },
+    {
+      "start": 988.68,
+      "end": 996.68,
+      "text": "First, I want to make a single agent system."
+    },
+    {
+      "start": 996.68,
+      "end": 1001.68,
+      "text": "It will have one LLM."
+    },
+    {
+      "start": 1001.68,
+      "end": 1004.68,
+      "text": "Let's call it GROK."
+    },
+    {
+      "start": 1004.68,
+      "end": 1006.68,
+      "text": "And you will understand which model of GROK to use."
+    },
+    {
+      "start": 1006.68,
+      "end": 1008.68,
+      "text": "It is OpenAI's GPT OSS."
+    },
+    {
+      "start": 1008.68,
+      "end": 1011.68,
+      "text": "You will understand because they have been using it for a long time."
+    },
+    {
+      "start": 1011.68,
+      "end": 1012.68,
+      "text": "It's a good thing."
+    },
+    {
+      "start": 1012.68,
+      "end": 1013.68,
+      "text": "So there will be one LLM."
+    },
+    {
+      "start": 1013.68,
+      "end": 1016.68,
+      "text": "It will have two tools."
+    },
+    {
+      "start": 1016.68,
+      "end": 1031.56,
+      "text": "one web search using tabily you will find all api's key in env file another will be a"
+    },
+    {
+      "start": 1031.56,
+      "end": 1050.66,
+      "text": "a calculator. There will be one askLLM function. LLM will decide which tools to use and how"
+    },
+    {
+      "start": 1050.66,
+      "end": 1058.7,
+      "text": "many times and there will be a max attempt of 5. Why do we keep max attempt? Because"
+    },
+    {
+      "start": 1058.7,
+      "end": 1061.7,
+      "text": "If you don't give max attempt, you will have to stop at some point."
+    },
+    {
+      "start": 1061.7,
+      "end": 1063.7,
+      "text": "If you keep doing tool call,"
+    },
+    {
+      "start": 1063.7,
+      "end": 1066.7,
+      "text": "then if you give any impossible or infinite work,"
+    },
+    {
+      "start": 1066.7,
+      "end": 1067.7,
+      "text": "then it will keep running."
+    },
+    {
+      "start": 1067.7,
+      "end": 1069.7,
+      "text": "So, it will have to stop at some point that it is not working."
+    },
+    {
+      "start": 1069.7,
+      "end": 1070.7,
+      "text": "Is it a good thing?"
+    },
+    {
+      "start": 1070.7,
+      "end": 1071.7,
+      "text": "Okay."
+    },
+    {
+      "start": 1071.7,
+      "end": 1080.7,
+      "text": "Then we will convert this to a multi-agent system without langraph."
+    },
+    {
+      "start": 1080.7,
+      "end": 1081.7,
+      "text": "We will not use langraph in this."
+    },
+    {
+      "start": 1081.7,
+      "end": 1083.7,
+      "text": "Because now let's see how it is made."
+    },
+    {
+      "start": 1083.7,
+      "end": 1084.7,
+      "text": "It can be made with langraph too."
+    },
+    {
+      "start": 1084.7,
+      "end": 1087.7,
+      "text": "But for simplicity, langraph without langraph."
+    },
+    {
+      "start": 1087.7,
+      "end": 1101.74,
+      "text": "in the multi agent there will be three ask LLM functions first will be of"
+    },
+    {
+      "start": 1101.74,
+      "end": 1114.38,
+      "text": "manager LLM its only job is to decide which helper LLM to use second will be"
+    },
+    {
+      "start": 1114.38,
+      "end": 1126.74,
+      "text": "ask search LLM which has access to only the search tool okay third will be the"
+    },
+    {
+      "start": 1126.74,
+      "end": 1138.38,
+      "text": "ask maths LLM which will have access to calculator tool okay the role of each"
+    },
+    {
+      "start": 1138.38,
+      "end": 1144.38,
+      "text": "Each asked LLM can be given by a system prompt."
+    },
+    {
+      "start": 1144.38,
+      "end": 1147.38,
+      "text": "It's a good thing, system prompt will explain what your role is."
+    },
+    {
+      "start": 1147.38,
+      "end": 1149.38,
+      "text": "Like you have to explain to the manager that you are a manager,"
+    },
+    {
+      "start": 1149.38,
+      "end": 1151.38,
+      "text": "what is your role, what do you have to do,"
+    },
+    {
+      "start": 1151.38,
+      "end": 1153.38,
+      "text": "do you have to choose from here or there."
+    },
+    {
+      "start": 1153.38,
+      "end": 1155.38,
+      "text": "Explain all this with a system prompt."
+    },
+    {
+      "start": 1155.38,
+      "end": 1163.38,
+      "text": "Manager LLM will also have a notes file"
+    },
+    {
+      "start": 1163.38,
+      "end": 1170.54,
+      "text": "where it will keep track of the responses by the helper LLM."
+    },
+    {
+      "start": 1170.54,
+      "end": 1173.42,
+      "text": "Why? You will have to understand, my YouTube manager will have to understand"
+    },
+    {
+      "start": 1173.42,
+      "end": 1175.88,
+      "text": "that the teacher gave this file, we gave it to the editor,"
+    },
+    {
+      "start": 1175.88,
+      "end": 1177.88,
+      "text": "the editor gave this, the uploader gave that."
+    },
+    {
+      "start": 1177.88,
+      "end": 1179.58,
+      "text": "At some point, he will have to keep track of it."
+    },
+    {
+      "start": 1179.58,
+      "end": 1181.08,
+      "text": "This is how the token cost increases."
+    },
+    {
+      "start": 1181.08,
+      "end": 1189.08,
+      "text": "Okay. Finally, we will have token usage in this also."
+    },
+    {
+      "start": 1189.08,
+      "end": 1203.58,
+      "text": "In the end, we will compare both the systems and see which uses more tokens for test."
+    },
+    {
+      "start": 1203.58,
+      "end": 1217.58,
+      "text": "Prepare a little complex query which involves search and calculator maybe more than once."
+    },
+    {
+      "start": 1217.58,
+      "end": 1223.58,
+      "text": "What does more than once mean? Once you have searched, you have calculated, then you have to search again, then you have to calculate again."
+    },
+    {
+      "start": 1223.58,
+      "end": 1225.58,
+      "text": "It's a bit complex, isn't it?"
+    },
+    {
+      "start": 1225.58,
+      "end": 1229.58,
+      "text": "Maybe more than once. Okay?"
+    },
+    {
+      "start": 1229.58,
+      "end": 1232.58,
+      "text": "If you have doubts then ask."
+    },
+    {
+      "start": 1232.58,
+      "end": 1236.58,
+      "text": "Prompt.md is over. Now open your cloud."
+    },
+    {
+      "start": 1236.58,
+      "end": 1239.58,
+      "text": "And start telling it to read prompt.md."
+    },
+    {
+      "start": 1239.58,
+      "end": 1241.58,
+      "text": "And write my code."
+    },
+    {
+      "start": 1241.58,
+      "end": 1245.58,
+      "text": "Read prompt.md and write the code."
+    },
+    {
+      "start": 1245.58,
+      "end": 1252.08,
+      "text": "Now you can sit comfortably and do your work."
+    },
+    {
+      "start": 1252.08,
+      "end": 1254.08,
+      "text": "Now let's see what he does."
+    },
+    {
+      "start": 1254.08,
+      "end": 1258.08,
+      "text": "He asks some questions and we have already told him everything."
+    },
+    {
+      "start": 1258.08,
+      "end": 1263.08,
+      "text": "He has told us what will happen and what will not happen."
+    },
+    {
+      "start": 1263.08,
+      "end": 1266.08,
+      "text": "Now let him walk."
+    },
+    {
+      "start": 1266.08,
+      "end": 1270.08,
+      "text": "We are making a video, so he will have to sit."
+    },
+    {
+      "start": 1270.08,
+      "end": 1273.08,
+      "text": "But you can do some work and come."
+    },
+    {
+      "start": 1273.08,
+      "end": 1280.08,
+      "text": "Or speed up the video, we will not do anything till then what will we tell you."
+    },
+    {
+      "start": 1280.08,
+      "end": 1285.08,
+      "text": "So speed up the video for a while, go when he writes, so let's see."
+    },
+    {
+      "start": 1285.08,
+      "end": 1290.08,
+      "text": "Writing the code, writing everything, writing comparison runner, means he will tell us everything,"
+    },
+    {
+      "start": 1290.08,
+      "end": 1293.08,
+      "text": "Comparison will tell everything that where, what is used, okay."
+    },
+    {
+      "start": 1293.08,
+      "end": 1297.08,
+      "text": "So you will always have to do this, because if you work in any office, then this should not be your answer,"
+    },
+    {
+      "start": 1297.08,
+      "end": 1303.08,
+      "text": "it should not be that we should make multi agents because we can make it, we can make a lot of things, it is not necessary to make everything,"
+    },
+    {
+      "start": 1303.08,
+      "end": 1309.08,
+      "text": "so when we will read the evaluation, it will be more understandable, but for now it is fine, make it to learn for now,"
+    },
+    {
+      "start": 1309.08,
+      "end": 1316.08,
+      "text": "something is doing, wrote single agent dot pi, let's see what is written, yes, see, wrote single agent pi, let's see what is written,"
+    },
+    {
+      "start": 1316.08,
+      "end": 1329.46,
+      "text": "I have given max attempt pass, search tool, calculator tool, ok, ok, ok, what else did I do?"
+    },
+    {
+      "start": 1329.46,
+      "end": 1333.46,
+      "text": "where did I write ask llm?"
+    },
+    {
+      "start": 1333.46,
+      "end": 1339.25,
+      "text": "what is it sending in ask llm?"
+    },
+    {
+      "start": 1339.25,
+      "end": 1350.25,
+      "text": "it is sending the whole tool, means this is the only llm that is deciding everything, like we are doing the whole work of youtube, we are deciding everything, when, what to do, how many times to do, with whom to do, we are doing everything, everything is going on in my mind."
+    },
+    {
+      "start": 1350.25,
+      "end": 1360.25,
+      "text": "so it reduces the complications and the cost is less, basically it takes less time, we don't have to tell anyone else that we did this, now you do this,"
+    },
+    {
+      "start": 1360.25,
+      "end": 1368.25,
+      "text": "when many people make a project together, then this happens, if one person is making the whole project, then he will make it according to him,"
+    },
+    {
+      "start": 1368.25,
+      "end": 1374.25,
+      "text": "that today we make this, tomorrow we make this, he will also remember that yesterday we made this, now if five people are making together,"
+    },
+    {
+      "start": 1374.25,
+      "end": 1378.25,
+      "text": "If someone is making a backend, frontend, database, payment, postgres, everything,"
+    },
+    {
+      "start": 1378.25,
+      "end": 1380.25,
+      "text": "then everyone will have to coordinate."
+    },
+    {
+      "start": 1380.25,
+      "end": 1383.25,
+      "text": "The backend person will have to tell that we opened this PR, we did that,"
+    },
+    {
+      "start": 1383.25,
+      "end": 1385.25,
+      "text": "look at this, sync with this."
+    },
+    {
+      "start": 1385.25,
+      "end": 1388.25,
+      "text": "The frontend person will say that we made this button, made this button,"
+    },
+    {
+      "start": 1388.25,
+      "end": 1391.25,
+      "text": "the payment person will say that we used Paytm,"
+    },
+    {
+      "start": 1391.25,
+      "end": 1393.25,
+      "text": "you can see it on the razor in the UI."
+    },
+    {
+      "start": 1393.25,
+      "end": 1395.25,
+      "text": "That means a lot of hassle increases."
+    },
+    {
+      "start": 1395.25,
+      "end": 1400.25,
+      "text": "That's why the multi-agent system can't be blindly preferred."
+    },
+    {
+      "start": 1400.25,
+      "end": 1402.25,
+      "text": "Yes, when the system is very complex,"
+    },
+    {
+      "start": 1402.25,
+      "end": 1404.81,
+      "text": "multi-agent is never used in two tools"
+    },
+    {
+      "start": 1404.81,
+      "end": 1406.65,
+      "text": "now if there are 200 tools"
+    },
+    {
+      "start": 1406.65,
+      "end": 1409.23,
+      "text": "50 tools are of some kind"
+    },
+    {
+      "start": 1409.23,
+      "end": 1412.37,
+      "text": "70 tools are of some other kind"
+    },
+    {
+      "start": 1412.37,
+      "end": 1414.69,
+      "text": "then obviously you will have to do that"
+    },
+    {
+      "start": 1414.69,
+      "end": 1417.11,
+      "text": "as you will work like this"
+    },
+    {
+      "start": 1417.11,
+      "end": 1419.11,
+      "text": "if you think it is a complexity"
+    },
+    {
+      "start": 1419.11,
+      "end": 1421.11,
+      "text": "then that should be your decision"
+    },
+    {
+      "start": 1421.11,
+      "end": 1425.35,
+      "text": "we say again and again that the AI engineering we are teaching is a very vague topic"
+    },
+    {
+      "start": 1425.35,
+      "end": 1427.15,
+      "text": "this is not a very deterministic topic"
+    },
+    {
+      "start": 1427.15,
+      "end": 1428.15,
+      "text": "that this is what happens"
+    },
+    {
+      "start": 1428.15,
+      "end": 1430.15,
+      "text": "like in DSM what we are telling is what happens"
+    },
+    {
+      "start": 1430.15,
+      "end": 1439.15,
+      "text": "here there is nothing like that, here nobody tells you that this is that, in software engineering in general there is no one way to solve anything"
+    },
+    {
+      "start": 1439.15,
+      "end": 1449.15,
+      "text": "there are a lot of approaches, it is called architecture, architecture means that write all the approaches line by line and judge them and choose an approach according to you"
+    },
+    {
+      "start": 1449.15,
+      "end": 1456.15,
+      "text": "any approach is working for any problem, it doesn't mean that it will work for every problem, do you understand or not?"
+    },
+    {
+      "start": 1456.15,
+      "end": 1465.15,
+      "text": "The model keeps trying to call tools even with none passed, since the history is..."
+    },
+    {
+      "start": 1465.15,
+      "end": 1467.15,
+      "text": "What does this mean?"
+    },
+    {
+      "start": 1467.15,
+      "end": 1470.15,
+      "text": "The model keeps with none passed."
+    },
+    {
+      "start": 1470.15,
+      "end": 1473.15,
+      "text": "Okay, so what does none mean?"
+    },
+    {
+      "start": 1473.15,
+      "end": 1474.15,
+      "text": "What did we say about the manager?"
+    },
+    {
+      "start": 1474.15,
+      "end": 1476.15,
+      "text": "How many tools does the manager have access to?"
+    },
+    {
+      "start": 1476.15,
+      "end": 1478.15,
+      "text": "No, the manager doesn't have to call the tool himself."
+    },
+    {
+      "start": 1478.15,
+      "end": 1481.15,
+      "text": "But he is saying that the manager ignored him and the manager was calling the tool."
+    },
+    {
+      "start": 1481.15,
+      "end": 1482.15,
+      "text": "Do you understand?"
+    },
+    {
+      "start": 1482.15,
+      "end": 1483.15,
+      "text": "Why?"
+    },
+    {
+      "start": 1483.15,
+      "end": 1514.54,
+      "text": "So this model ignores tool choice none, so the manager is also calling the tool, it should not be allowed, did you understand, did you write it, okay, okay, okay, he is doing comparison, he will tell, see, he will tell, so he also runs, so you have to run, one more big problem is coming, as they are developing, they are trying to reduce human intervention as much as possible, you remember when you used to use cloud or codex a year ago, then you had to do something again and again, press ok,"
+    },
+    {
+      "start": 1514.56,
+      "end": 1517.56,
+      "text": "permission, yes, no, yes, no"
+    },
+    {
+      "start": 1517.56,
+      "end": 1518.56,
+      "text": "so you had to stay there"
+    },
+    {
+      "start": 1518.56,
+      "end": 1520.56,
+      "text": "as it is increasing"
+    },
+    {
+      "start": 1520.56,
+      "end": 1522.56,
+      "text": "they are doing such a thing"
+    },
+    {
+      "start": 1522.56,
+      "end": 1524.56,
+      "text": "that you write something and go to sleep"
+    },
+    {
+      "start": 1524.56,
+      "end": 1526.56,
+      "text": "he will do everything, he will tell you"
+    },
+    {
+      "start": 1526.56,
+      "end": 1528.56,
+      "text": "so this is a very dangerous work"
+    },
+    {
+      "start": 1528.56,
+      "end": 1530.56,
+      "text": "we are doing this, we are making a video"
+    },
+    {
+      "start": 1530.56,
+      "end": 1532.56,
+      "text": "so we are doing it to save time"
+    },
+    {
+      "start": 1532.56,
+      "end": 1534.56,
+      "text": "but it is very dangerous"
+    },
+    {
+      "start": 1534.56,
+      "end": 1536.56,
+      "text": "that the less your involvement is in it"
+    },
+    {
+      "start": 1536.56,
+      "end": 1538.56,
+      "text": "the more you will be behind"
+    },
+    {
+      "start": 1538.56,
+      "end": 1540.56,
+      "text": "so the less you will see in it"
+    },
+    {
+      "start": 1540.56,
+      "end": 1542.56,
+      "text": "that you say something"
+    },
+    {
+      "start": 1542.56,
+      "end": 1544.56,
+      "text": "and then ask them to make it and they made it"
+    },
+    {
+      "start": 1544.56,
+      "end": 1546.56,
+      "text": "now you are not able to understand what is being made"
+    },
+    {
+      "start": 1546.56,
+      "end": 1548.56,
+      "text": "and you are not able to see what is being made"
+    },
+    {
+      "start": 1548.56,
+      "end": 1550.56,
+      "text": "and you are not able to understand what is being made"
+    },
+    {
+      "start": 1550.56,
+      "end": 1552.56,
+      "text": "so this is very dangerous"
+    },
+    {
+      "start": 1552.56,
+      "end": 1554.56,
+      "text": "so try that"
+    },
+    {
+      "start": 1554.56,
+      "end": 1556.56,
+      "text": "it is not possible to read the whole code"
+    },
+    {
+      "start": 1556.56,
+      "end": 1558.56,
+      "text": "whatever he is doing"
+    },
+    {
+      "start": 1558.56,
+      "end": 1560.56,
+      "text": "keep an eye on it"
+    },
+    {
+      "start": 1560.56,
+      "end": 1562.56,
+      "text": "don't give it and go to sleep"
+    },
+    {
+      "start": 1562.56,
+      "end": 1564.56,
+      "text": "and go out to play"
+    },
+    {
+      "start": 1564.56,
+      "end": 1566.56,
+      "text": "don't do this"
+    },
+    {
+      "start": 1566.56,
+      "end": 1568.56,
+      "text": "so take care of this"
+    },
+    {
+      "start": 1568.56,
+      "end": 1583.5,
+      "text": "It is running, it will take some time to run, if there is a lot of call in LLM then it takes time, it doesn't happen immediately."
+    },
+    {
+      "start": 1583.5,
+      "end": 1591.29,
+      "text": "So it is running according to itself, till then this was a bug or there was another bug."
+    },
+    {
+      "start": 1591.29,
+      "end": 1602.7,
+      "text": "So let it run, let's see what happens."
+    },
+    {
+      "start": 1602.7,
+      "end": 1631.7,
+      "text": "according to me, it should be more in multi agent, if not, then let's see why it didn't come, but generally in multi agent, the token cost comes more, it can come equally, it should not come less, according to me, we are able to understand this thing, it should not come less, it may come more or more, it may come equally because it is a very small task, generally it comes more, because it is a very natural thing that the more people are involved, the more communication you will have to do, but it is a natural thing that it should come more, let's see what happens."
+    },
+    {
+      "start": 1632.7,
+      "end": 1651.68,
+      "text": "We are also sitting in the morning and it hurts a lot sitting in front of the screen."
+    },
+    {
+      "start": 1651.68,
+      "end": 1655.54,
+      "text": "It becomes very strange."
+    },
+    {
+      "start": 1655.54,
+      "end": 1662.24,
+      "text": "What is he doing?"
+    },
+    {
+      "start": 1662.24,
+      "end": 1670.18,
+      "text": "He has written in multi-agent. Let's see the multi-agent file."
+    },
+    {
+      "start": 1670.18,
+      "end": 1675.59,
+      "text": "What is written in multi-agent?"
+    },
+    {
+      "start": 1675.59,
+      "end": 1678.59,
+      "text": "See, it has made search lm."
+    },
+    {
+      "start": 1678.59,
+      "end": 1686.91,
+      "text": "And its math prompt is math specialist, you only have the calculate tool, use calculate for every step, never compute in your head."
+    },
+    {
+      "start": 1686.91,
+      "end": 1692.37,
+      "text": "We made that video that AI never does math on its own, it always does it with the help of a calculator."
+    },
+    {
+      "start": 1692.37,
+      "end": 1712.12,
+      "text": "He said, ask math llm, okay, okay, okay, this is search llm, what did he do, this is the math prompt, this is the math llm."
+    },
+    {
+      "start": 1712.12,
+      "end": 1715.56,
+      "text": "This is manager prompt."
+    },
+    {
+      "start": 1715.56,
+      "end": 1718.8,
+      "text": "You are a manager, etc etc etc."
+    },
+    {
+      "start": 1718.8,
+      "end": 1720.28,
+      "text": "In helper tools, it is okay."
+    },
+    {
+      "start": 1720.28,
+      "end": 1721.28,
+      "text": "So json is made."
+    },
+    {
+      "start": 1721.28,
+      "end": 1722.68,
+      "text": "Write note for manager."
+    },
+    {
+      "start": 1722.68,
+      "end": 1724.94,
+      "text": "Ask manager for ALM."
+    },
+    {
+      "start": 1724.94,
+      "end": 1725.94,
+      "text": "Okay."
+    },
+    {
+      "start": 1725.94,
+      "end": 1728.36,
+      "text": "Number of rounds."
+    },
+    {
+      "start": 1728.36,
+      "end": 1730.06,
+      "text": "So manager will have 5 rounds."
+    },
+    {
+      "start": 1730.06,
+      "end": 1731.22,
+      "text": "He will do this."
+    },
+    {
+      "start": 1731.22,
+      "end": 1734.86,
+      "text": "He will add the usage of this response in his tracker."
+    },
+    {
+      "start": 1734.86,
+      "end": 1735.86,
+      "text": "Okay."
+    },
+    {
+      "start": 1735.86,
+      "end": 1738.21,
+      "text": "It should be done."
+    },
+    {
+      "start": 1738.21,
+      "end": 1739.21,
+      "text": "Oh man!"
+    },
+    {
+      "start": 1739.21,
+      "end": 1742.21,
+      "text": "He is saying that now it is over."
+    },
+    {
+      "start": 1742.21,
+      "end": 1745.68,
+      "text": "How will it end?"
+    },
+    {
+      "start": 1745.68,
+      "end": 1752.97,
+      "text": "The limit is of 8000 tokens per minute."
+    },
+    {
+      "start": 1752.97,
+      "end": 1753.97,
+      "text": "How did this happen?"
+    },
+    {
+      "start": 1753.97,
+      "end": 1766.4,
+      "text": "Okay, let it be. What can we do?"
+    },
+    {
+      "start": 1766.4,
+      "end": 1768.4,
+      "text": "The limit is over."
+    },
+    {
+      "start": 1768.4,
+      "end": 1770.4,
+      "text": "This is a problem in the free tier."
+    },
+    {
+      "start": 1770.4,
+      "end": 1785.95,
+      "text": "It's better to run after 4.29 seconds."
+    },
+    {
+      "start": 1785.95,
+      "end": 1792.85,
+      "text": "Is the model using it properly?"
+    },
+    {
+      "start": 1792.85,
+      "end": 1793.85,
+      "text": "It didn't work before."
+    },
+    {
+      "start": 1793.85,
+      "end": 1812.2,
+      "text": "Models used it wrongly."
+    },
+    {
+      "start": 1812.2,
+      "end": 1813.2,
+      "text": "What?"
+    },
+    {
+      "start": 1813.2,
+      "end": 1814.2,
+      "text": "Where is the model written?"
+    },
+    {
+      "start": 1814.2,
+      "end": 1816.2,
+      "text": "OpenAI GPT OSS 120 billion."
+    },
+    {
+      "start": 1816.2,
+      "end": 1817.2,
+      "text": "Okay."
+    },
+    {
+      "start": 1817.2,
+      "end": 1844.22,
+      "text": "It's running."
+    },
+    {
+      "start": 1844.22,
+      "end": 1846.46,
+      "text": "Okay, till the time it runs, you guys will have to wait."
+    },
+    {
+      "start": 1846.46,
+      "end": 1848.46,
+      "text": "You guys will skip it, but we will have to wait."
+    },
+    {
+      "start": 1848.46,
+      "end": 1863.9,
+      "text": "So, let's wait."
+    },
+    {
+      "start": 1863.9,
+      "end": 1868.65,
+      "text": "What is he doing?"
+    },
+    {
+      "start": 1868.65,
+      "end": 1880.02,
+      "text": "Usages."
+    },
+    {
+      "start": 1880.02,
+      "end": 1883.02,
+      "text": "Let's tell him that if the usage is going out, then it should be small."
+    },
+    {
+      "start": 1884.02,
+      "end": 1886.02,
+      "text": "There is no need to do a big thing."
+    },
+    {
+      "start": 1886.02,
+      "end": 1900.33,
+      "text": "What is he saying?"
+    },
+    {
+      "start": 1900.33,
+      "end": 1910.74,
+      "text": "GPT OSS occasionally invents an invalid browser-style tool call that the GROK rejects."
+    },
+    {
+      "start": 1911.74,
+      "end": 1912.74,
+      "text": "Hmm."
+    },
+    {
+      "start": 1912.74,
+      "end": 1918.64,
+      "text": "Okay."
+    },
+    {
+      "start": 1918.64,
+      "end": 1925.87,
+      "text": "Okay, he made such a test so that the limit ends."
+    },
+    {
+      "start": 1925.87,
+      "end": 1927.87,
+      "text": "Yes, this is it."
+    },
+    {
+      "start": 1927.87,
+      "end": 1932.33,
+      "text": "Sorry."
+    },
+    {
+      "start": 1932.33,
+      "end": 1935.54,
+      "text": "Test query."
+    },
+    {
+      "start": 1935.54,
+      "end": 1936.54,
+      "text": "Okay."
+    },
+    {
+      "start": 1936.54,
+      "end": 1938.54,
+      "text": "Yes, see this test is written."
+    },
+    {
+      "start": 1938.54,
+      "end": 1939.54,
+      "text": "Let's read the test."
+    },
+    {
+      "start": 1939.54,
+      "end": 1941.54,
+      "text": "See what is written in the test."
+    },
+    {
+      "start": 1941.54,
+      "end": 1945.54,
+      "text": "Search the height in meters of the Eiffel Tower and of the Burj Khalifa."
+    },
+    {
+      "start": 1945.54,
+      "end": 1947.54,
+      "text": "So this is of web search."
+    },
+    {
+      "start": 1947.54,
+      "end": 1948.54,
+      "text": "Then calculate."
+    },
+    {
+      "start": 1948.54,
+      "end": 1949.54,
+      "text": "One."
+    },
+    {
+      "start": 1949.54,
+      "end": 1950.54,
+      "text": "Once."
+    },
+    {
+      "start": 1950.54,
+      "end": 1953.54,
+      "text": "What percentage of the Burj Khalifa's height the Eiffel Tower is?"
+    },
+    {
+      "start": 1953.54,
+      "end": 1954.54,
+      "text": "Calculation."
+    },
+    {
+      "start": 1954.54,
+      "end": 1955.54,
+      "text": "And two."
+    },
+    {
+      "start": 1955.54,
+      "end": 1956.54,
+      "text": "One more."
+    },
+    {
+      "start": 1956.54,
+      "end": 1961.54,
+      "text": "How many Eiffel Towers tagged on top of each other would reach the Burj Khalifa's height?"
+    },
+    {
+      "start": 1961.54,
+      "end": 1965.26,
+      "text": "Do you understand? 1 for search and 2 for maths."
+    },
+    {
+      "start": 1965.26,
+      "end": 1970.26,
+      "text": "So this is how he has made his test."
+    },
+    {
+      "start": 1970.26,
+      "end": 1972.42,
+      "text": "He has run away again."
+    },
+    {
+      "start": 1972.42,
+      "end": 1974.46,
+      "text": "How was GPT made into AGI?"
+    },
+    {
+      "start": 1974.46,
+      "end": 1978.92,
+      "text": "GPT OSS keeps trying to call calculate even after flattening."
+    },
+    {
+      "start": 1978.92,
+      "end": 1992.22,
+      "text": "Oh, okay."
+    },
+    {
+      "start": 1992.22,
+      "end": 1997.6,
+      "text": "Find the facts you are asked for, reply with the search each fact once and take the first reasonable number."
+    },
+    {
+      "start": 1997.6,
+      "end": 1999.98,
+      "text": "Do not re-verify. Reply with only 2."
+    },
+    {
+      "start": 1999.98,
+      "end": 2003.68,
+      "text": "so what was happening after verifying again and again is that the attempt will be over"
+    },
+    {
+      "start": 2003.68,
+      "end": 2008.24,
+      "text": "what he was doing was that he searched and then re-verified it and then he will see it again"
+    },
+    {
+      "start": 2008.24,
+      "end": 2012.24,
+      "text": "so in this only 3-4 attempts will be over, the max attempt is 5 that we can do it 5 times"
+    },
+    {
+      "start": 2012.24,
+      "end": 2015.64,
+      "text": "let's see what he will do"
+    },
+    {
+      "start": 2015.64,
+      "end": 2025.6,
+      "text": "so see here, we were talking about exactly this thing that your intervention is being reduced as much as your knowledge is being reduced"
+    },
+    {
+      "start": 2025.6,
+      "end": 2032.1,
+      "text": "now see here, this bug is also looking at itself, it is solving itself, it is not asking you, before it used to ask that this is a bug, what do you have to do"
+    },
+    {
+      "start": 2032.1,
+      "end": 2034.1,
+      "text": "So you are thinking that if there is a bug then what to do?"
+    },
+    {
+      "start": 2034.1,
+      "end": 2036.1,
+      "text": "Nothing is happening, you are seeing what is happening"
+    },
+    {
+      "start": 2036.1,
+      "end": 2038.1,
+      "text": "This is happening, bug is coming"
+    },
+    {
+      "start": 2038.1,
+      "end": 2040.1,
+      "text": "So let's do this, if this is not done then let's do this"
+    },
+    {
+      "start": 2040.1,
+      "end": 2042.1,
+      "text": "You get the final result"
+    },
+    {
+      "start": 2042.1,
+      "end": 2044.1,
+      "text": "You don't understand anything in between"
+    },
+    {
+      "start": 2044.1,
+      "end": 2046.1,
+      "text": "What happened, what process went on"
+    },
+    {
+      "start": 2046.1,
+      "end": 2048.1,
+      "text": "It's like you are watching a tutorial"
+    },
+    {
+      "start": 2048.1,
+      "end": 2050.1,
+      "text": "And you are seeing that from the beginning it was installed"
+    },
+    {
+      "start": 2050.1,
+      "end": 2052.1,
+      "text": "And in the end you don't understand anything"
+    },
+    {
+      "start": 2052.1,
+      "end": 2054.1,
+      "text": "He is coding something"
+    },
+    {
+      "start": 2054.1,
+      "end": 2056.1,
+      "text": "And in the end it became a website"
+    },
+    {
+      "start": 2056.1,
+      "end": 2058.1,
+      "text": "You watched the website and you thought that we watched the tutorial"
+    },
+    {
+      "start": 2058.1,
+      "end": 2060.1,
+      "text": "No, you didn't watch the tutorial"
+    },
+    {
+      "start": 2060.1,
+      "end": 2062.1,
+      "text": "watch a video of that person and learn from him."
+    },
+    {
+      "start": 2062.1,
+      "end": 2064.1,
+      "text": "So, in the middle, you don't understand anything,"
+    },
+    {
+      "start": 2064.1,
+      "end": 2066.1,
+      "text": "what bug he got, what he thought, what he said."
+    },
+    {
+      "start": 2066.1,
+      "end": 2068.1,
+      "text": "So, a person is sitting quietly and"
+    },
+    {
+      "start": 2068.1,
+      "end": 2072.09,
+      "text": "the website is made. Okay?"
+    },
+    {
+      "start": 2072.09,
+      "end": 2075.34,
+      "text": "Okay."
+    },
+    {
+      "start": 2075.34,
+      "end": 2080.44,
+      "text": "What has come here?"
+    },
+    {
+      "start": 2080.44,
+      "end": 2082.44,
+      "text": "The agent."
+    },
+    {
+      "start": 2082.44,
+      "end": 2084.44,
+      "text": "Yes, see. The result has come."
+    },
+    {
+      "start": 2084.44,
+      "end": 2086.44,
+      "text": "See. The result has come. Okay."
+    },
+    {
+      "start": 2086.44,
+      "end": 2088.44,
+      "text": "Let's see here too."
+    },
+    {
+      "start": 2088.44,
+      "end": 2090.44,
+      "text": "Okay. The single"
+    },
+    {
+      "start": 2090.44,
+      "end": 2092.44,
+      "text": "agent used fewer tokens."
+    },
+    {
+      "start": 2092.44,
+      "end": 2094.44,
+      "text": "And it is natural that the single agent will always use fewer"
+    },
+    {
+      "start": 2094.44,
+      "end": 2097.44,
+      "text": "And this is a very simple program of only two tools."
+    },
+    {
+      "start": 2097.44,
+      "end": 2101.44,
+      "text": "Even then, you can see that there is a difference of at least 1500 tokens in both."
+    },
+    {
+      "start": 2101.44,
+      "end": 2103.44,
+      "text": "Why? Because of communication."
+    },
+    {
+      "start": 2103.44,
+      "end": 2105.44,
+      "text": "There is constant communication between 2 and 4."
+    },
+    {
+      "start": 2105.44,
+      "end": 2107.44,
+      "text": "Okay?"
+    },
+    {
+      "start": 2107.44,
+      "end": 2112.44,
+      "text": "Multi-agent uses almost 20% more tokens because it made almost twice as many LLM coins."
+    },
+    {
+      "start": 2112.44,
+      "end": 2114.44,
+      "text": "Do you understand this?"
+    },
+    {
+      "start": 2114.44,
+      "end": 2116.44,
+      "text": "So this is the multi-agent system."
+    },
+    {
+      "start": 2116.44,
+      "end": 2117.44,
+      "text": "Do you understand this?"
+    },
+    {
+      "start": 2117.44,
+      "end": 2122.44,
+      "text": "That is why multi-agent is not made first because it costs more."
+    },
+    {
+      "start": 2122.44,
+      "end": 2129.44,
+      "text": "20%, 30%, 40% more token cost will come, then your cost will be doubled."
+    },
+    {
+      "start": 2129.44,
+      "end": 2133.44,
+      "text": "So always remember that the cost will come in multi-token."
+    },
+    {
+      "start": 2133.44,
+      "end": 2136.44,
+      "text": "Make it, try it, experiment."
+    },
+    {
+      "start": 2136.44,
+      "end": 2140.44,
+      "text": "See you in the next video in which we will study agent evaluation."
+    },
+    {
+      "start": 2140.44,
+      "end": 2143.44,
+      "text": "We will teach you how to evaluate something."
+    },
+    {
+      "start": 2143.44,
+      "end": 2146.44,
+      "text": "Just like the evaluation of RAG, the evaluation of agent also happens."
+    },
+    {
+      "start": 2146.44,
+      "end": 2148.44,
+      "text": "Okay, see you in the next video."
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,3030 @@
+{
+  "lecture": 22,
+  "video_id": "bm_0jH5ve8U",
+  "title": "Chunking Strategies for RAG | Free AI Engineer Course | 8 Weeks",
+  "playlist_id": "PLW4OpyGE0RdY",
+  "model": "large-v3",
+  "source_language": "hi",
+  "language": "en",
+  "task": "translate",
+  "sample_only": false,
+  "duration": 1732.2026875,
+  "segments": [
+    {
+      "start": 0.21,
+      "end": 4.21,
+      "text": "Hello guys, we are meeting after a long time, not long, it's been 3-4 days."
+    },
+    {
+      "start": 4.21,
+      "end": 8.21,
+      "text": "Today we will teach you about chunking."
+    },
+    {
+      "start": 8.21,
+      "end": 14.21,
+      "text": "Till now we have learned how to make a rag and how to use it."
+    },
+    {
+      "start": 14.21,
+      "end": 19.21,
+      "text": "What is a rag? It is a document or a knowledge base."
+    },
+    {
+      "start": 19.21,
+      "end": 23.21,
+      "text": "You used to convert it into a vector which is called embedding in technical language."
+    },
+    {
+      "start": 23.21,
+      "end": 28.21,
+      "text": "When you used to get a query, you used to convert that query into embedding."
+    },
+    {
+      "start": 28.21,
+      "end": 30.21,
+      "text": "i.e. we used to convert that query into an array"
+    },
+    {
+      "start": 30.21,
+      "end": 34.21,
+      "text": "then you used to see which array is getting more from my query"
+    },
+    {
+      "start": 34.21,
+      "end": 37.21,
+      "text": "i.e. which of the top 3 arrays is getting more from my query"
+    },
+    {
+      "start": 37.21,
+      "end": 39.21,
+      "text": "how? by cosine similarity"
+    },
+    {
+      "start": 39.21,
+      "end": 41.21,
+      "text": "you used to give those top 3 arrays to LLM"
+    },
+    {
+      "start": 41.21,
+      "end": 42.21,
+      "text": "LLM used to answer you"
+    },
+    {
+      "start": 42.21,
+      "end": 44.21,
+      "text": "this is the meaning of rag"
+    },
+    {
+      "start": 44.21,
+      "end": 45.21,
+      "text": "now"
+    },
+    {
+      "start": 45.21,
+      "end": 46.21,
+      "text": "there is a problem in this"
+    },
+    {
+      "start": 46.21,
+      "end": 47.21,
+      "text": "chunking"
+    },
+    {
+      "start": 47.21,
+      "end": 48.21,
+      "text": "now what is chunking?"
+    },
+    {
+      "start": 48.21,
+      "end": 49.21,
+      "text": "see"
+    },
+    {
+      "start": 49.21,
+      "end": 52.21,
+      "text": "chunking is not something that we will remind you"
+    },
+    {
+      "start": 52.21,
+      "end": 54.21,
+      "text": "we will tell you to do this chunking"
+    },
+    {
+      "start": 54.21,
+      "end": 55.21,
+      "text": "no"
+    },
+    {
+      "start": 55.21,
+      "end": 56.21,
+      "text": "chunking is like DSA"
+    },
+    {
+      "start": 56.21,
+      "end": 57.21,
+      "text": "how? like DSA"
+    },
+    {
+      "start": 57.21,
+      "end": 64.21,
+      "text": "you have to decide which data structure to use to solve a problem"
+    },
+    {
+      "start": 64.21,
+      "end": 66.21,
+      "text": "you can understand this from experience"
+    },
+    {
+      "start": 66.21,
+      "end": 70.21,
+      "text": "when you solve a lot of problems"
+    },
+    {
+      "start": 70.21,
+      "end": 72.21,
+      "text": "this comes from your intuition"
+    },
+    {
+      "start": 72.21,
+      "end": 74.21,
+      "text": "intuition means"
+    },
+    {
+      "start": 74.21,
+      "end": 79.21,
+      "text": "to solve a problem you have to use an array or a linked list"
+    },
+    {
+      "start": 79.21,
+      "end": 80.21,
+      "text": "you have to decide this"
+    },
+    {
+      "start": 80.21,
+      "end": 85.21,
+      "text": "no one will remind you that this is an array for 100 problems and heap for 200 problems"
+    },
+    {
+      "start": 85.21,
+      "end": 87.21,
+      "text": "Chunking is exactly the same."
+    },
+    {
+      "start": 87.21,
+      "end": 89.21,
+      "text": "Just understand chunking."
+    },
+    {
+      "start": 89.21,
+      "end": 91.21,
+      "text": "Now what is chunking?"
+    },
+    {
+      "start": 91.21,
+      "end": 93.21,
+      "text": "The knowledge base we were using"
+    },
+    {
+      "start": 93.21,
+      "end": 95.21,
+      "text": "was very simple."
+    },
+    {
+      "start": 95.21,
+      "end": 97.21,
+      "text": "It had 6 lines."
+    },
+    {
+      "start": 97.21,
+      "end": 99.21,
+      "text": "1,2,3,4,5,6"
+    },
+    {
+      "start": 99.21,
+      "end": 101.21,
+      "text": "6 lines."
+    },
+    {
+      "start": 101.21,
+      "end": 103.21,
+      "text": "Every 6 lines had their own meaning."
+    },
+    {
+      "start": 103.21,
+      "end": 105.21,
+      "text": "So what did we do?"
+    },
+    {
+      "start": 105.21,
+      "end": 107.21,
+      "text": "We converted every line into an array."
+    },
+    {
+      "start": 107.21,
+      "end": 109.21,
+      "text": "It was very simple."
+    },
+    {
+      "start": 109.21,
+      "end": 111.21,
+      "text": "But real world document"
+    },
+    {
+      "start": 111.21,
+      "end": 113.21,
+      "text": "is not like that."
+    },
+    {
+      "start": 113.21,
+      "end": 121.21,
+      "text": "The real world document is not so simple that it will give you 6 lines and each line will have its own meaning so you can do it in fun."
+    },
+    {
+      "start": 121.21,
+      "end": 122.21,
+      "text": "No."
+    },
+    {
+      "start": 122.21,
+      "end": 124.21,
+      "text": "Real world document can be anything."
+    },
+    {
+      "start": 124.21,
+      "end": 128.21,
+      "text": "When you talk about knowledge then anything can be done in knowledge."
+    },
+    {
+      "start": 128.21,
+      "end": 132.21,
+      "text": "In knowledge it can be that you have to take a whole novel in the rag."
+    },
+    {
+      "start": 132.21,
+      "end": 133.21,
+      "text": "A whole novel."
+    },
+    {
+      "start": 133.21,
+      "end": 134.21,
+      "text": "There is a novel of 300 pages."
+    },
+    {
+      "start": 134.21,
+      "end": 137.21,
+      "text": "Who says put the novel in the rag?"
+    },
+    {
+      "start": 137.21,
+      "end": 140.21,
+      "text": "It can be that you have a very big code file."
+    },
+    {
+      "start": 140.21,
+      "end": 142.21,
+      "text": "Someone said make a rag of this code file."
+    },
+    {
+      "start": 142.21,
+      "end": 144.21,
+      "text": "you can have a variety of things."
+    },
+    {
+      "start": 144.21,
+      "end": 148.21,
+      "text": "It means that no one will give you a knowledge base of 6 things and 6 lines."
+    },
+    {
+      "start": 148.21,
+      "end": 151.21,
+      "text": "You can have anything in the real knowledge base."
+    },
+    {
+      "start": 151.21,
+      "end": 152.21,
+      "text": "So what happened in this?"
+    },
+    {
+      "start": 152.21,
+      "end": 154.21,
+      "text": "Now suppose you have a novel."
+    },
+    {
+      "start": 154.21,
+      "end": 157.21,
+      "text": "You have a novel of 300 pages."
+    },
+    {
+      "start": 157.21,
+      "end": 158.21,
+      "text": "How much page?"
+    },
+    {
+      "start": 158.21,
+      "end": 160.21,
+      "text": "You have a very big novel of 300 pages."
+    },
+    {
+      "start": 160.21,
+      "end": 162.21,
+      "text": "How do you convert that into a diary?"
+    },
+    {
+      "start": 162.21,
+      "end": 166.21,
+      "text": "Suppose you have 100,000 words in the whole novel."
+    },
+    {
+      "start": 166.21,
+      "end": 168.21,
+      "text": "How many 100,000 words are there in total?"
+    },
+    {
+      "start": 168.21,
+      "end": 171.21,
+      "text": "And there are 20,000 lines."
+    },
+    {
+      "start": 171.21,
+      "end": 175.21,
+      "text": "and suppose there are 700 paragraphs in this"
+    },
+    {
+      "start": 175.21,
+      "end": 179.21,
+      "text": "and 300 pages means this is such a big book"
+    },
+    {
+      "start": 179.21,
+      "end": 182.21,
+      "text": "means someone tells you that this is a book"
+    },
+    {
+      "start": 182.21,
+      "end": 184.21,
+      "text": "now you are told that this book is your rag"
+    },
+    {
+      "start": 184.21,
+      "end": 186.21,
+      "text": "take this book we will give you in pdf"
+    },
+    {
+      "start": 186.21,
+      "end": 187.21,
+      "text": "make its rag"
+    },
+    {
+      "start": 187.21,
+      "end": 188.21,
+      "text": "then what will you do"
+    },
+    {
+      "start": 188.21,
+      "end": 191.21,
+      "text": "now will you make an array of this whole book"
+    },
+    {
+      "start": 191.21,
+      "end": 193.21,
+      "text": "it is possible you can make it at your will"
+    },
+    {
+      "start": 193.21,
+      "end": 195.21,
+      "text": "made an array of the whole book"
+    },
+    {
+      "start": 195.21,
+      "end": 198.21,
+      "text": "means whatever is written in the whole book"
+    },
+    {
+      "start": 198.21,
+      "end": 201.21,
+      "text": "made an array of all 384 size"
+    },
+    {
+      "start": 201.21,
+      "end": 203.21,
+      "text": "you can do it, it's your choice"
+    },
+    {
+      "start": 203.21,
+      "end": 206.21,
+      "text": "or you can say that we won't like this work"
+    },
+    {
+      "start": 206.21,
+      "end": 208.21,
+      "text": "we will make an array of every page"
+    },
+    {
+      "start": 208.21,
+      "end": 211.21,
+      "text": "we will take this page and make an array of whatever is written on this page"
+    },
+    {
+      "start": 211.21,
+      "end": 213.21,
+      "text": "so how many pages are there in this book?"
+    },
+    {
+      "start": 213.21,
+      "end": 215.21,
+      "text": "there are 794 pages in this book"
+    },
+    {
+      "start": 215.21,
+      "end": 217.21,
+      "text": "so you will have 794 pages"
+    },
+    {
+      "start": 217.21,
+      "end": 219.21,
+      "text": "someone will say that no, that is also not right"
+    },
+    {
+      "start": 219.21,
+      "end": 221.21,
+      "text": "we will make an array of every two pages"
+    },
+    {
+      "start": 221.21,
+      "end": 222.21,
+      "text": "he will have less arrays"
+    },
+    {
+      "start": 222.21,
+      "end": 225.21,
+      "text": "someone will say that we will make an array of every half page"
+    },
+    {
+      "start": 225.21,
+      "end": 227.21,
+      "text": "it means that if you give a book to someone"
+    },
+    {
+      "start": 227.21,
+      "end": 230.21,
+      "text": "then different people will make an array according to themselves"
+    },
+    {
+      "start": 230.21,
+      "end": 260.19,
+      "text": "this will not work, something should be there, something should be there in the format, no brother, you don't have to do that, you have to do it this way, it is called chunking, when you have a knowledge base, when you have a very big knowledge base, which is not that it is in 1, 2, 3, 4, 5, 6 lines, it is a knowledge base, there is a lot of text written, how do you break it, how do you break it, how do you break it so that every part has its own array, every part has its own array, this is chunking,"
+    },
+    {
+      "start": 260.19,
+      "end": 272.19,
+      "text": "chunk of land is called chunk of land"
+    },
+    {
+      "start": 272.19,
+      "end": 276.19,
+      "text": "chunk of land is a knowledge base"
+    },
+    {
+      "start": 276.19,
+      "end": 280.19,
+      "text": "how you can break it into pieces"
+    },
+    {
+      "start": 280.19,
+      "end": 282.19,
+      "text": "so that you can make an array of every piece"
+    },
+    {
+      "start": 282.19,
+      "end": 284.19,
+      "text": "this is called chunking"
+    },
+    {
+      "start": 284.19,
+      "end": 288.19,
+      "text": "and there are some ways called chunking strategies"
+    },
+    {
+      "start": 288.19,
+      "end": 297.79,
+      "text": "now when this problem came, everyone was saying break according to me, 1 page, 1.5 page, 2 page, 10 page, according to you"
+    },
+    {
+      "start": 297.79,
+      "end": 306.07,
+      "text": "so one person came and said listen, we will tell you what to do, keep fixed size, do fixed size chunking"
+    },
+    {
+      "start": 306.07,
+      "end": 312.43,
+      "text": "what was the meaning of saying that, suppose there is an example in book, so that person said listen to me"
+    },
+    {
+      "start": 312.43,
+      "end": 323.43,
+      "text": "In every 50 words, make a chunk and give it in one array."
+    },
+    {
+      "start": 323.43,
+      "end": 325.43,
+      "text": "Some people said that it is a good thing."
+    },
+    {
+      "start": 325.43,
+      "end": 328.43,
+      "text": "Fixed size chunking."
+    },
+    {
+      "start": 328.43,
+      "end": 330.43,
+      "text": "There was a lot of problem in this."
+    },
+    {
+      "start": 330.43,
+      "end": 332.43,
+      "text": "First of all, from where did you get this 50?"
+    },
+    {
+      "start": 332.43,
+      "end": 334.43,
+      "text": "How did you think of this 50?"
+    },
+    {
+      "start": 334.43,
+      "end": 336.43,
+      "text": "The person said that he doesn't know how to think of 50."
+    },
+    {
+      "start": 336.43,
+      "end": 337.43,
+      "text": "I just thought of it and told him."
+    },
+    {
+      "start": 337.43,
+      "end": 338.43,
+      "text": "He said that it won't work."
+    },
+    {
+      "start": 338.43,
+      "end": 339.43,
+      "text": "Why won't it work?"
+    },
+    {
+      "start": 339.43,
+      "end": 350.43,
+      "text": "Because fixed size chunking is a very strange type of chunking. Fixed size chunking means that you are following a very strict rule."
+    },
+    {
+      "start": 350.43,
+      "end": 362.43,
+      "text": "Suppose you have followed a chunking of 50 words. You have made a swing. You will say that a person will climb 4 feet in this."
+    },
+    {
+      "start": 362.43,
+      "end": 366.43,
+      "text": "now suppose a man comes of 6 feet"
+    },
+    {
+      "start": 366.43,
+      "end": 371.43,
+      "text": "you cut that man from the middle in 4 feet"
+    },
+    {
+      "start": 371.43,
+      "end": 374.43,
+      "text": "you send this 4 feet separately"
+    },
+    {
+      "start": 374.43,
+      "end": 377.43,
+      "text": "and you send the cut down man separately"
+    },
+    {
+      "start": 377.43,
+      "end": 380.43,
+      "text": "shouldn't you be a little linear"
+    },
+    {
+      "start": 380.43,
+      "end": 383.43,
+      "text": "4 feet is 6 feet, let's let 6 feet go"
+    },
+    {
+      "start": 383.43,
+      "end": 387.43,
+      "text": "does a person do this that he cuts him from the middle in 4 feet"
+    },
+    {
+      "start": 387.43,
+      "end": 389.43,
+      "text": "this is the problem of strict chunking"
+    },
+    {
+      "start": 389.43,
+      "end": 391.43,
+      "text": "because it is very strict"
+    },
+    {
+      "start": 391.43,
+      "end": 395.43,
+      "text": "When you start doing this, the meaning of your sentence will get lost."
+    },
+    {
+      "start": 395.43,
+      "end": 401.43,
+      "text": "Suppose your sentence was very crucial and you wanted it to be in one chunk."
+    },
+    {
+      "start": 401.43,
+      "end": 403.43,
+      "text": "Let me show you a sentence."
+    },
+    {
+      "start": 403.43,
+      "end": 412.43,
+      "text": "The man who did the crime was John."
+    },
+    {
+      "start": 412.43,
+      "end": 416.43,
+      "text": "Suppose this is the sentence. This is the most important sentence of the book."
+    },
+    {
+      "start": 416.43,
+      "end": 421.43,
+      "text": "Let's say it's a mystery book and the most important thing is the plot twist."
+    },
+    {
+      "start": 421.43,
+      "end": 424.43,
+      "text": "Now what happened in the chunking?"
+    },
+    {
+      "start": 424.43,
+      "end": 427.43,
+      "text": "You cut this and made it a chunk."
+    },
+    {
+      "start": 427.43,
+      "end": 431.43,
+      "text": "The man who did what the crime was, you made it a chunk."
+    },
+    {
+      "start": 431.43,
+      "end": 433.43,
+      "text": "You made it array 1."
+    },
+    {
+      "start": 433.43,
+      "end": 437.43,
+      "text": "And John was saved, so you made John array 2."
+    },
+    {
+      "start": 437.43,
+      "end": 440.43,
+      "text": "Now tell me, will you be able to make the meaning of both the arrays?"
+    },
+    {
+      "start": 440.43,
+      "end": 441.43,
+      "text": "You won't be able to."
+    },
+    {
+      "start": 441.43,
+      "end": 445.43,
+      "text": "Let's say someone asks a query, who did the crime?"
+    },
+    {
+      "start": 445.43,
+      "end": 454.11,
+      "text": "now for who did the crime, the man who did the crime will go to the LLM"
+    },
+    {
+      "start": 454.11,
+      "end": 458.31,
+      "text": "will the LLM read this line and know who did the crime? no"
+    },
+    {
+      "start": 458.31,
+      "end": 463.55,
+      "text": "why? because the one who was the main, John, did the crime, he cut John"
+    },
+    {
+      "start": 463.55,
+      "end": 466.31,
+      "text": "so will the LLM give you an answer? no"
+    },
+    {
+      "start": 466.31,
+      "end": 471.51,
+      "text": "now tell me one thing, who did the crime and John, there is no similarity between them"
+    },
+    {
+      "start": 471.51,
+      "end": 474.35,
+      "text": "So, will this John ever reach your LLM?"
+    },
+    {
+      "start": 474.35,
+      "end": 475.45,
+      "text": "No, it won't."
+    },
+    {
+      "start": 475.45,
+      "end": 477.45,
+      "text": "So, will your LLM work on this query?"
+    },
+    {
+      "start": 477.45,
+      "end": 478.37,
+      "text": "No, it won't."
+    },
+    {
+      "start": 478.37,
+      "end": 480.67,
+      "text": "So, your LLM failed on the most important query."
+    },
+    {
+      "start": 480.67,
+      "end": 481.21,
+      "text": "Why?"
+    },
+    {
+      "start": 481.21,
+      "end": 482.45,
+      "text": "Because you were very strict."
+    },
+    {
+      "start": 482.45,
+      "end": 484.67,
+      "text": "You said, no, I will only do 50."
+    },
+    {
+      "start": 484.67,
+      "end": 486.77,
+      "text": "Your limit of 50 ended on the crime was."
+    },
+    {
+      "start": 486.77,
+      "end": 488.25,
+      "text": "You cut it there."
+    },
+    {
+      "start": 488.25,
+      "end": 489.81,
+      "text": "That's why fixed size didn't work."
+    },
+    {
+      "start": 489.81,
+      "end": 491.51,
+      "text": "Fixed size is very strict chunking."
+    },
+    {
+      "start": 491.51,
+      "end": 494.87,
+      "text": "Fixed size destroys the meaning of the sentence."
+    },
+    {
+      "start": 494.87,
+      "end": 495.45,
+      "text": "Whose?"
+    },
+    {
+      "start": 495.45,
+      "end": 498.07,
+      "text": "This person destroys the meaning of the sentence."
+    },
+    {
+      "start": 498.07,
+      "end": 499.45,
+      "text": "Fixed size didn't work."
+    },
+    {
+      "start": 499.45,
+      "end": 500.67,
+      "text": "And there is a problem in this."
+    },
+    {
+      "start": 500.67,
+      "end": 507.97,
+      "text": "Now someone said that we will do it on 50, so someone asked why will you do it on 50, why won't you do it on 500, now there is a problem in this too."
+    },
+    {
+      "start": 508.17,
+      "end": 515.47,
+      "text": "If your chunk is too small, how much? Too small, suppose someone said that we will do chunking on every 10 words, this is too small."
+    },
+    {
+      "start": 515.67,
+      "end": 521.27,
+      "text": "Those 10 words will not be able to collect any meaning in themselves. Suppose this line is an example of too small."
+    },
+    {
+      "start": 521.47,
+      "end": 528.17,
+      "text": "The man who did the crime was, is this line giving you meaningful information? No, this line is leaving you in suspense."
+    },
+    {
+      "start": 528.17,
+      "end": 529.51,
+      "text": "whose example is this?"
+    },
+    {
+      "start": 529.51,
+      "end": 532.81,
+      "text": "too small, your chunk is too small, we need to increase it"
+    },
+    {
+      "start": 532.81,
+      "end": 535.93,
+      "text": "too big, another problem came, too big"
+    },
+    {
+      "start": 535.93,
+      "end": 540.73,
+      "text": "if someone says that you are doing it at 50, we will do chunking at 5000 words"
+    },
+    {
+      "start": 540.73,
+      "end": 543.21,
+      "text": "now when you will do chunking at 5000 words"
+    },
+    {
+      "start": 543.21,
+      "end": 547.01,
+      "text": "then it is possible that in that 5000 words"
+    },
+    {
+      "start": 547.01,
+      "end": 551.61,
+      "text": "there are 10 concepts, 10 concepts or 10 plot twists"
+    },
+    {
+      "start": 551.61,
+      "end": 552.81,
+      "text": "this is also a problem"
+    },
+    {
+      "start": 552.81,
+      "end": 555.63,
+      "text": "now what are you doing? what happened in too small in the first?"
+    },
+    {
+      "start": 555.63,
+      "end": 556.97,
+      "text": "chunk was cut from the middle"
+    },
+    {
+      "start": 556.97,
+      "end": 562.21,
+      "text": "What happened in 2pig is that the chunk got so big that it was difficult to find meaningful information in it."
+    },
+    {
+      "start": 562.21,
+      "end": 567.97,
+      "text": "The bigger the chunk you will make, the bigger the array you will have to take for embedding."
+    },
+    {
+      "start": 567.97,
+      "end": 575.77,
+      "text": "Now you will try to embed 5000 word chunk in an array of 10 sizes and it will not work."
+    },
+    {
+      "start": 575.77,
+      "end": 578.97,
+      "text": "So these problems started happening in fixed size chunking."
+    },
+    {
+      "start": 578.97,
+      "end": 583.97,
+      "text": "First of all, it was of strict size, second was that how are you choosing whether it will be 50 or 500?"
+    },
+    {
+      "start": 583.97,
+      "end": 585.97,
+      "text": "What will you do? So people started fighting in this."
+    },
+    {
+      "start": 585.97,
+      "end": 591.97,
+      "text": "But this didn't work out, so another intelligent person came and said that we won't keep the fixed size, we won't keep it according to you."
+    },
+    {
+      "start": 591.97,
+      "end": 599.97,
+      "text": "We will make it separator based. What will we do? Separator based or paragraph based. Yes, paragraph based."
+    },
+    {
+      "start": 599.97,
+      "end": 606.97,
+      "text": "Okay, someone said that what is this? So someone said that okay, suppose you are reading a novel, now there is paragraph in the novel."
+    },
+    {
+      "start": 606.97,
+      "end": 612.97,
+      "text": "There is paragraph in the novel. Now this is not a novel, it is a textbook. But in this paragraph is given."
+    },
+    {
+      "start": 612.97,
+      "end": 615.97,
+      "text": "there is a paragraph in this, so if someone says do one thing"
+    },
+    {
+      "start": 615.97,
+      "end": 618.97,
+      "text": "the problem in the first one was that the meaning gets lost"
+    },
+    {
+      "start": 618.97,
+      "end": 621.97,
+      "text": "so what we will do is we will make each paragraph"
+    },
+    {
+      "start": 621.97,
+      "end": 624.97,
+      "text": "a chunk, we will make each paragraph"
+    },
+    {
+      "start": 624.97,
+      "end": 627.97,
+      "text": "a chunk, we will make each chunk"
+    },
+    {
+      "start": 627.97,
+      "end": 630.97,
+      "text": "this will not destroy the meaning, now the above example"
+    },
+    {
+      "start": 630.97,
+      "end": 633.97,
+      "text": "the man who did the crime was john, so obviously"
+    },
+    {
+      "start": 633.97,
+      "end": 636.97,
+      "text": "if someone will write this knowledge then he will write it in one paragraph"
+    },
+    {
+      "start": 636.97,
+      "end": 639.97,
+      "text": "it is not like after crime was, he will change the paragraph and write john"
+    },
+    {
+      "start": 639.97,
+      "end": 642.97,
+      "text": "No one does this. It will start with the next line."
+    },
+    {
+      "start": 642.97,
+      "end": 645.97,
+      "text": "Why did John do the crime? It can be that."
+    },
+    {
+      "start": 645.97,
+      "end": 648.97,
+      "text": "But no one will split this line in two paragraphs."
+    },
+    {
+      "start": 648.97,
+      "end": 651.97,
+      "text": "So someone said, okay, do it in paragraph. What will happen with two paragraphs?"
+    },
+    {
+      "start": 651.97,
+      "end": 654.97,
+      "text": "The meaning will also remain. And it will be easy."
+    },
+    {
+      "start": 654.97,
+      "end": 657.97,
+      "text": "So you are reading the paragraph. So as soon as the paragraph ends,"
+    },
+    {
+      "start": 657.97,
+      "end": 660.97,
+      "text": "you will chunk it. So this went on for some time."
+    },
+    {
+      "start": 660.97,
+      "end": 663.97,
+      "text": "For some time, people said, yes, it's a good thing."
+    },
+    {
+      "start": 663.97,
+      "end": 666.97,
+      "text": "What problem did they face? Now they faced Shakespeare."
+    },
+    {
+      "start": 666.97,
+      "end": 669.97,
+      "text": "first paragraph should be of 20 lines"
+    },
+    {
+      "start": 669.97,
+      "end": 672.97,
+      "text": "and second paragraph should be of 2000 lines"
+    },
+    {
+      "start": 672.97,
+      "end": 675.97,
+      "text": "people are thinking that when will you finish the paragraph"
+    },
+    {
+      "start": 675.97,
+      "end": 678.97,
+      "text": "he says that we will write according to our own"
+    },
+    {
+      "start": 678.97,
+      "end": 681.97,
+      "text": "we will write according to our own"
+    },
+    {
+      "start": 681.97,
+      "end": 684.97,
+      "text": "so Shakespeare is writing one paragraph of 20 lines"
+    },
+    {
+      "start": 684.97,
+      "end": 687.97,
+      "text": "and second paragraph is of 2000 lines"
+    },
+    {
+      "start": 687.97,
+      "end": 690.97,
+      "text": "so you have made one chunk of 20 lines"
+    },
+    {
+      "start": 690.97,
+      "end": 693.97,
+      "text": "and one more chunk of 2000 lines"
+    },
+    {
+      "start": 693.97,
+      "end": 695.97,
+      "text": "the problem is too small too big"
+    },
+    {
+      "start": 695.97,
+      "end": 697.97,
+      "text": "there is no information in the first chunk"
+    },
+    {
+      "start": 697.97,
+      "end": 699.97,
+      "text": "the first chunk says that there is yellow paint in the house"
+    },
+    {
+      "start": 699.97,
+      "end": 701.97,
+      "text": "and in the second chunk"
+    },
+    {
+      "start": 701.97,
+      "end": 703.97,
+      "text": "there is information of half a book"
+    },
+    {
+      "start": 703.97,
+      "end": 705.97,
+      "text": "so there is so much information in the second chunk"
+    },
+    {
+      "start": 705.97,
+      "end": 707.97,
+      "text": "that it becomes difficult to find it"
+    },
+    {
+      "start": 707.97,
+      "end": 709.97,
+      "text": "same problem came too small too big"
+    },
+    {
+      "start": 709.97,
+      "end": 711.97,
+      "text": "there is no size of the paragraph"
+    },
+    {
+      "start": 711.97,
+      "end": 713.97,
+      "text": "the person who wants to write the paragraph"
+    },
+    {
+      "start": 713.97,
+      "end": 715.97,
+      "text": "will not write by asking you"
+    },
+    {
+      "start": 715.97,
+      "end": 717.97,
+      "text": "that if you are making a rack then we are following a rule"
+    },
+    {
+      "start": 717.97,
+      "end": 719.97,
+      "text": "no, whoever wants to do it will do it"
+    },
+    {
+      "start": 719.97,
+      "end": 721.97,
+      "text": "so paragraph chunking failed here"
+    },
+    {
+      "start": 721.97,
+      "end": 725.97,
+      "text": "Now he said that he will do recursive chunking."
+    },
+    {
+      "start": 725.97,
+      "end": 726.97,
+      "text": "What will he do?"
+    },
+    {
+      "start": 726.97,
+      "end": 727.97,
+      "text": "He will do recursive chunking."
+    },
+    {
+      "start": 727.97,
+      "end": 730.97,
+      "text": "He said okay, you tell me what will you do in recursive?"
+    },
+    {
+      "start": 730.97,
+      "end": 732.97,
+      "text": "He said that what were you doing earlier?"
+    },
+    {
+      "start": 732.97,
+      "end": 733.97,
+      "text": "You were splitting on paragraph."
+    },
+    {
+      "start": 733.97,
+      "end": 735.97,
+      "text": "On which paragraph were you splitting?"
+    },
+    {
+      "start": 735.97,
+      "end": 736.97,
+      "text": "Okay."
+    },
+    {
+      "start": 736.97,
+      "end": 739.97,
+      "text": "The recursive one said that we will also split on paragraph."
+    },
+    {
+      "start": 739.97,
+      "end": 741.97,
+      "text": "He said okay, then what is your problem?"
+    },
+    {
+      "start": 741.97,
+      "end": 745.97,
+      "text": "He said that we will use a lot of separators."
+    },
+    {
+      "start": 745.97,
+      "end": 747.97,
+      "text": "We will use a lot of separators."
+    },
+    {
+      "start": 747.97,
+      "end": 748.97,
+      "text": "Someone said what does that mean?"
+    },
+    {
+      "start": 748.97,
+      "end": 749.97,
+      "text": "I said I will tell you."
+    },
+    {
+      "start": 749.97,
+      "end": 757.97,
+      "text": "We will use separator. My first separator will be end line and my second separator will be end line."
+    },
+    {
+      "start": 757.97,
+      "end": 760.97,
+      "text": "What does it mean? Let's explain."
+    },
+    {
+      "start": 760.97,
+      "end": 764.97,
+      "text": "Suppose these are two paragraphs. This paragraph is of 20 lines. This is one paragraph."
+    },
+    {
+      "start": 764.97,
+      "end": 768.97,
+      "text": "And below this, there is a very big paragraph of 2000 lines."
+    },
+    {
+      "start": 768.97,
+      "end": 771.97,
+      "text": "This was the problem in the paragraph. It was 20, it was 2000."
+    },
+    {
+      "start": 771.97,
+      "end": 774.97,
+      "text": "So the recursive one said, listen, what will we do?"
+    },
+    {
+      "start": 774.97,
+      "end": 778.97,
+      "text": "First, we will do separator in the order of their priority."
+    },
+    {
+      "start": 778.97,
+      "end": 783.97,
+      "text": "we will find the end line or paragraph end"
+    },
+    {
+      "start": 783.97,
+      "end": 786.97,
+      "text": "so he will know that paragraph end is happening here"
+    },
+    {
+      "start": 786.97,
+      "end": 789.97,
+      "text": "he will say that we will give it in one chunk"
+    },
+    {
+      "start": 789.97,
+      "end": 792.97,
+      "text": "after that he said that we will do the same for the next chunk"
+    },
+    {
+      "start": 792.97,
+      "end": 795.97,
+      "text": "now we will know that his paragraph is ending here"
+    },
+    {
+      "start": 795.97,
+      "end": 799.97,
+      "text": "but we will see that is the size increasing or not"
+    },
+    {
+      "start": 799.97,
+      "end": 802.97,
+      "text": "so he will see that yes the size of the second paragraph is increasing by 2000"
+    },
+    {
+      "start": 802.97,
+      "end": 804.97,
+      "text": "we don't want this much"
+    },
+    {
+      "start": 804.97,
+      "end": 810.97,
+      "text": "He said that we will keep a max size, suppose my max size is around 500, we will keep that."
+    },
+    {
+      "start": 810.97,
+      "end": 814.97,
+      "text": "So he came to know that the second paragraph is of 2000 lines, this will not work."
+    },
+    {
+      "start": 814.97,
+      "end": 817.97,
+      "text": "Now he said that we will keep another separator."
+    },
+    {
+      "start": 817.97,
+      "end": 821.97,
+      "text": "Suppose his second separator is full stop."
+    },
+    {
+      "start": 821.97,
+      "end": 825.97,
+      "text": "Now he will see that how to further break this paragraph that we have got."
+    },
+    {
+      "start": 825.97,
+      "end": 832.97,
+      "text": "So suppose he got a full stop here and this chunk from here to this whole chunk,"
+    },
+    {
+      "start": 832.97,
+      "end": 838.97,
+      "text": "202 lines or 402 lines."
+    },
+    {
+      "start": 838.97,
+      "end": 841.97,
+      "text": "Now he said that he will split it."
+    },
+    {
+      "start": 841.97,
+      "end": 844.97,
+      "text": "Recursive chunking is a separator."
+    },
+    {
+      "start": 844.97,
+      "end": 847.97,
+      "text": "It will find the paragraph first."
+    },
+    {
+      "start": 847.97,
+      "end": 850.97,
+      "text": "If it finds a good paragraph which is"
+    },
+    {
+      "start": 850.97,
+      "end": 855.97,
+      "text": "around 500 lines or 490 lines or 510 lines,"
+    },
+    {
+      "start": 855.97,
+      "end": 857.97,
+      "text": "it will split it."
+    },
+    {
+      "start": 857.97,
+      "end": 860.97,
+      "text": "But if it finds a paragraph which is 2000 lines"
+    },
+    {
+      "start": 860.97,
+      "end": 864.97,
+      "text": "which is not acceptable. Now what will he do? He will look for something else."
+    },
+    {
+      "start": 864.97,
+      "end": 868.97,
+      "text": "He will look for a full stop. He will find that there is a full stop here."
+    },
+    {
+      "start": 868.97,
+      "end": 873.97,
+      "text": "This one ends in 1000 lines. It is still not acceptable."
+    },
+    {
+      "start": 873.97,
+      "end": 876.97,
+      "text": "You don't have to make a chunk of 1000 lines. You have to make a chunk of around 500 lines."
+    },
+    {
+      "start": 876.97,
+      "end": 878.97,
+      "text": "He will look for something else. He will look for something else."
+    },
+    {
+      "start": 878.97,
+      "end": 881.97,
+      "text": "For example, he will look for page number, page number something like this."
+    },
+    {
+      "start": 881.97,
+      "end": 885.97,
+      "text": "He will know that this is of 505 lines. He will make a chunk of this."
+    },
+    {
+      "start": 885.97,
+      "end": 889.97,
+      "text": "This is called recursive splitting."
+    },
+    {
+      "start": 889.97,
+      "end": 899.97,
+      "text": "This is called recursive splitting. It works like this, suppose this is your text, A, B, C, D, E, F, G, full stop, H, I, J."
+    },
+    {
+      "start": 899.97,
+      "end": 903.97,
+      "text": "So what will recursive splitting do? It will find something, it will find some separator."
+    },
+    {
+      "start": 903.97,
+      "end": 908.97,
+      "text": "Suppose it wanted to find full stop, it will find from here to here, from here to here."
+    },
+    {
+      "start": 908.97,
+      "end": 912.97,
+      "text": "It will know that this is too big, it should not do such a big chunk."
+    },
+    {
+      "start": 912.97,
+      "end": 918.97,
+      "text": "It will find something else, suppose there is some other separator here, this symbol, it will find this."
+    },
+    {
+      "start": 918.97,
+      "end": 924.39,
+      "text": "He knows that the chunk A,B,C is acceptable to us, so he will make it a chunk."
+    },
+    {
+      "start": 924.39,
+      "end": 926.55,
+      "text": "After that, he will go and find something else."
+    },
+    {
+      "start": 926.55,
+      "end": 928.55,
+      "text": "Suppose he finds something else here."
+    },
+    {
+      "start": 928.55,
+      "end": 930.55,
+      "text": "Now he will make another chunk for D,E,F."
+    },
+    {
+      "start": 930.55,
+      "end": 932.55,
+      "text": "He will make another chunk for G."
+    },
+    {
+      "start": 932.55,
+      "end": 934.55,
+      "text": "So recursive splitting. What is this? He is doing recursive."
+    },
+    {
+      "start": 934.55,
+      "end": 935.55,
+      "text": "First he is looking for the paragraph."
+    },
+    {
+      "start": 935.55,
+      "end": 937.55,
+      "text": "Paragraph made the work, so it is done."
+    },
+    {
+      "start": 937.55,
+      "end": 938.55,
+      "text": "Otherwise, some other separator."
+    },
+    {
+      "start": 938.55,
+      "end": 939.55,
+      "text": "What is the meaning of separator?"
+    },
+    {
+      "start": 939.55,
+      "end": 941.55,
+      "text": "You understand it in the text, punctuation."
+    },
+    {
+      "start": 941.55,
+      "end": 942.55,
+      "text": "PUNCTUATION"
+    },
+    {
+      "start": 942.55,
+      "end": 944.55,
+      "text": "New line separator is done."
+    },
+    {
+      "start": 944.55,
+      "end": 946.55,
+      "text": "Separator can be anything."
+    },
+    {
+      "start": 946.55,
+      "end": 947.55,
+      "text": "Whatever you want."
+    },
+    {
+      "start": 947.55,
+      "end": 948.55,
+      "text": "Full stop separator is done."
+    },
+    {
+      "start": 948.55,
+      "end": 950.55,
+      "text": "Inverted comma is a separator."
+    },
+    {
+      "start": 950.55,
+      "end": 952.55,
+      "text": "There are many types of separators."
+    },
+    {
+      "start": 952.55,
+      "end": 953.55,
+      "text": "In code,"
+    },
+    {
+      "start": 953.55,
+      "end": 954.55,
+      "text": "there is a chunking of code too."
+    },
+    {
+      "start": 954.55,
+      "end": 956.55,
+      "text": "There will not be a chunking of novel every time."
+    },
+    {
+      "start": 956.55,
+      "end": 957.55,
+      "text": "In code,"
+    },
+    {
+      "start": 957.55,
+      "end": 959.55,
+      "text": "suppose this is a Python code."
+    },
+    {
+      "start": 959.55,
+      "end": 961.55,
+      "text": "This is a Python code that"
+    },
+    {
+      "start": 961.55,
+      "end": 963.55,
+      "text": "def sum and ab"
+    },
+    {
+      "start": 963.55,
+      "end": 965.55,
+      "text": "and it is written that"
+    },
+    {
+      "start": 965.55,
+      "end": 967.55,
+      "text": "it has taken one more variable"
+    },
+    {
+      "start": 967.55,
+      "end": 969.55,
+      "text": "and it is called c is equal to a plus b"
+    },
+    {
+      "start": 969.55,
+      "end": 971.55,
+      "text": "and return c."
+    },
+    {
+      "start": 971.55,
+      "end": 973.55,
+      "text": "Suppose this is its code."
+    },
+    {
+      "start": 973.55,
+      "end": 975.55,
+      "text": "Let's make it more complex."
+    },
+    {
+      "start": 975.55,
+      "end": 977.55,
+      "text": "Let's make it more complex that"
+    },
+    {
+      "start": 977.55,
+      "end": 981.03,
+      "text": "C mod 2 is equal to 0"
+    },
+    {
+      "start": 981.03,
+      "end": 983.03,
+      "text": "so return even"
+    },
+    {
+      "start": 983.03,
+      "end": 985.03,
+      "text": "do it like this"
+    },
+    {
+      "start": 985.03,
+      "end": 987.89,
+      "text": "else return odd"
+    },
+    {
+      "start": 987.89,
+      "end": 991.03,
+      "text": "suppose this is a dummy program written in python"
+    },
+    {
+      "start": 991.03,
+      "end": 992.03,
+      "text": "this is your program"
+    },
+    {
+      "start": 992.03,
+      "end": 994.03,
+      "text": "now you have to chunk it"
+    },
+    {
+      "start": 994.03,
+      "end": 995.03,
+      "text": "so what will happen in fixed size?"
+    },
+    {
+      "start": 995.03,
+      "end": 997.03,
+      "text": "fixed size will say break it in every two lines"
+    },
+    {
+      "start": 997.03,
+      "end": 998.03,
+      "text": "it won't think anything"
+    },
+    {
+      "start": 998.03,
+      "end": 999.03,
+      "text": "so break it in every two lines"
+    },
+    {
+      "start": 999.03,
+      "end": 1001.03,
+      "text": "so this became a chunk"
+    },
+    {
+      "start": 1001.03,
+      "end": 1002.03,
+      "text": "and this became a chunk"
+    },
+    {
+      "start": 1002.03,
+      "end": 1003.03,
+      "text": "and this became a chunk"
+    },
+    {
+      "start": 1003.03,
+      "end": 1005.03,
+      "text": "now tell me is there any value of this chunk?"
+    },
+    {
+      "start": 1005.03,
+      "end": 1006.03,
+      "text": "no"
+    },
+    {
+      "start": 1006.03,
+      "end": 1007.03,
+      "text": "what is it doing?"
+    },
+    {
+      "start": 1007.03,
+      "end": 1009.03,
+      "text": "will you understand what are these two lines?"
+    },
+    {
+      "start": 1009.03,
+      "end": 1011.03,
+      "text": "what are you doing? c is equal to a plus b"
+    },
+    {
+      "start": 1011.03,
+      "end": 1013.03,
+      "text": "you won't understand, ok"
+    },
+    {
+      "start": 1013.03,
+      "end": 1015.03,
+      "text": "what is paragraph chunk? give the whole function"
+    },
+    {
+      "start": 1015.03,
+      "end": 1017.03,
+      "text": "paragraph means function, what is the paragraph of code?"
+    },
+    {
+      "start": 1017.03,
+      "end": 1019.03,
+      "text": "function, what will paragraph say?"
+    },
+    {
+      "start": 1019.03,
+      "end": 1021.03,
+      "text": "send the whole function"
+    },
+    {
+      "start": 1021.03,
+      "end": 1023.03,
+      "text": "ok"
+    },
+    {
+      "start": 1023.03,
+      "end": 1025.03,
+      "text": "what is recursive?"
+    },
+    {
+      "start": 1025.03,
+      "end": 1027.03,
+      "text": "you will face the same problem in paragraph"
+    },
+    {
+      "start": 1027.03,
+      "end": 1029.03,
+      "text": "how many lines is this function? 7 lines"
+    },
+    {
+      "start": 1029.03,
+      "end": 1031.03,
+      "text": "suppose write a function of 7 lakh lines"
+    },
+    {
+      "start": 1031.03,
+      "end": 1033.03,
+      "text": "so 7 lines and 7 lakh lines"
+    },
+    {
+      "start": 1033.03,
+      "end": 1035.03,
+      "text": "are going together, chunk them both"
+    },
+    {
+      "start": 1035.03,
+      "end": 1039.03,
+      "text": "what is recursive? now it will search for its separator"
+    },
+    {
+      "start": 1039.03,
+      "end": 1042.03,
+      "text": "what can be a separator? def is a separator"
+    },
+    {
+      "start": 1042.03,
+      "end": 1044.03,
+      "text": "recursive thought that this is def"
+    },
+    {
+      "start": 1044.03,
+      "end": 1047.03,
+      "text": "now suppose the next function is written here"
+    },
+    {
+      "start": 1047.03,
+      "end": 1049.03,
+      "text": "so now one def here and one def here"
+    },
+    {
+      "start": 1049.03,
+      "end": 1051.03,
+      "text": "what did recursive get to know? this function"
+    },
+    {
+      "start": 1051.03,
+      "end": 1053.03,
+      "text": "now this function is very big"
+    },
+    {
+      "start": 1053.03,
+      "end": 1055.03,
+      "text": "suppose this function is very big we don't have to do this much"
+    },
+    {
+      "start": 1055.03,
+      "end": 1057.03,
+      "text": "next separator will find"
+    },
+    {
+      "start": 1057.03,
+      "end": 1059.03,
+      "text": "what can it find? colon"
+    },
+    {
+      "start": 1059.03,
+      "end": 1061.03,
+      "text": "see this it can find colon"
+    },
+    {
+      "start": 1061.03,
+      "end": 1063.03,
+      "text": "split it on colon means"
+    },
+    {
+      "start": 1063.03,
+      "end": 1065.03,
+      "text": "you can split it like this"
+    },
+    {
+      "start": 1065.03,
+      "end": 1067.03,
+      "text": "or you can find if"
+    },
+    {
+      "start": 1067.03,
+      "end": 1069.03,
+      "text": "if is the separator of code"
+    },
+    {
+      "start": 1069.03,
+      "end": 1071.03,
+      "text": "separator means the one who"
+    },
+    {
+      "start": 1071.03,
+      "end": 1073.03,
+      "text": "logically breaks things"
+    },
+    {
+      "start": 1073.03,
+      "end": 1075.03,
+      "text": "if we find it"
+    },
+    {
+      "start": 1075.03,
+      "end": 1077.03,
+      "text": "we chunk it from here"
+    },
+    {
+      "start": 1077.03,
+      "end": 1079.03,
+      "text": "if we find it"
+    },
+    {
+      "start": 1079.03,
+      "end": 1081.03,
+      "text": "we chunk it from here"
+    },
+    {
+      "start": 1081.03,
+      "end": 1083.03,
+      "text": "if we find it"
+    },
+    {
+      "start": 1083.03,
+      "end": 1085.03,
+      "text": "we chunk it from here"
+    },
+    {
+      "start": 1085.03,
+      "end": 1087.03,
+      "text": "so recursive works like this"
+    },
+    {
+      "start": 1087.03,
+      "end": 1089.03,
+      "text": "you might be thinking that"
+    },
+    {
+      "start": 1089.03,
+      "end": 1091.03,
+      "text": "there is no sense in this"
+    },
+    {
+      "start": 1091.03,
+      "end": 1101.03,
+      "text": "first of all, find a good basic separator, if it is working, then it is good, if it is not working, then find another separator, if it is not working, then find another separator,"
+    },
+    {
+      "start": 1101.03,
+      "end": 1109.03,
+      "text": "keep doing this work, keep doing this work, so recursive has a list of separators, what is a list of separators,"
+    },
+    {
+      "start": 1109.03,
+      "end": 1111.03,
+      "text": "What is another thing in recursive?"
+    },
+    {
+      "start": 1111.03,
+      "end": 1113.03,
+      "text": "Overlap."
+    },
+    {
+      "start": 1113.03,
+      "end": 1115.03,
+      "text": "What is overlap?"
+    },
+    {
+      "start": 1115.03,
+      "end": 1117.03,
+      "text": "Let me explain again."
+    },
+    {
+      "start": 1117.03,
+      "end": 1119.03,
+      "text": "The man"
+    },
+    {
+      "start": 1119.03,
+      "end": 1121.03,
+      "text": "who"
+    },
+    {
+      "start": 1121.03,
+      "end": 1123.03,
+      "text": "did the"
+    },
+    {
+      "start": 1123.03,
+      "end": 1125.03,
+      "text": "crime"
+    },
+    {
+      "start": 1125.03,
+      "end": 1127.03,
+      "text": "was John."
+    },
+    {
+      "start": 1127.03,
+      "end": 1129.03,
+      "text": "Assume this is yours."
+    },
+    {
+      "start": 1129.03,
+      "end": 1131.03,
+      "text": "Assume recursive fails in this."
+    },
+    {
+      "start": 1131.03,
+      "end": 1133.03,
+      "text": "Recursive breaks it into two chunks."
+    },
+    {
+      "start": 1133.03,
+      "end": 1135.03,
+      "text": "The man who did the"
+    },
+    {
+      "start": 1135.03,
+      "end": 1137.03,
+      "text": "is broken into one chunk."
+    },
+    {
+      "start": 1137.03,
+      "end": 1141.53,
+      "text": "time was John in one chunk, the same problem has come, there are meaningless sentences,"
+    },
+    {
+      "start": 1141.53,
+      "end": 1146.21,
+      "text": "he will not be able to tell, but what does recursive do? Overlap, now assume that recursive"
+    },
+    {
+      "start": 1146.21,
+      "end": 1152.37,
+      "text": "has thought that we will overlap three words, then how will the chunk be, we will tell you,"
+    },
+    {
+      "start": 1152.37,
+      "end": 1160.27,
+      "text": "the first chunk will be the man who did the, the first chunk will be like this, but in"
+    },
+    {
+      "start": 1160.27,
+      "end": 1166.67,
+      "text": "In the second chunk, there will be three words of the last one."
+    },
+    {
+      "start": 1167.17,
+      "end": 1173.87,
+      "text": "Who did the crime was John."
+    },
+    {
+      "start": 1173.87,
+      "end": 1175.07,
+      "text": "What is this?"
+    },
+    {
+      "start": 1175.27,
+      "end": 1176.47,
+      "text": "This is an overlap."
+    },
+    {
+      "start": 1176.47,
+      "end": 1177.07,
+      "text": "Look at this."
+    },
+    {
+      "start": 1177.07,
+      "end": 1178.07,
+      "text": "This is an overlap."
+    },
+    {
+      "start": 1178.07,
+      "end": 1179.77,
+      "text": "This is an overlap of three words."
+    },
+    {
+      "start": 1179.97,
+      "end": 1181.17,
+      "text": "What will be the next chunk?"
+    },
+    {
+      "start": 1181.37,
+      "end": 1185.37,
+      "text": "The next chunk will take three words of this and put it in C3."
+    },
+    {
+      "start": 1185.37,
+      "end": 1187.27,
+      "text": "It will put it in C3."
+    },
+    {
+      "start": 1187.27,
+      "end": 1189.07,
+      "text": "Crime was John."
+    },
+    {
+      "start": 1189.07,
+      "end": 1191.07,
+      "text": "then some other sentence."
+    },
+    {
+      "start": 1191.07,
+      "end": 1193.07,
+      "text": "So, what happens with overlap?"
+    },
+    {
+      "start": 1193.07,
+      "end": 1196.07,
+      "text": "With overlap, all these things get solved."
+    },
+    {
+      "start": 1196.07,
+      "end": 1198.07,
+      "text": "This is called overlap."
+    },
+    {
+      "start": 1198.07,
+      "end": 1200.07,
+      "text": "Again, even if recursive breaks,"
+    },
+    {
+      "start": 1200.07,
+      "end": 1202.07,
+      "text": "your things get solved to a great extent with overlap."
+    },
+    {
+      "start": 1202.07,
+      "end": 1204.07,
+      "text": "So, what is the best thing till now?"
+    },
+    {
+      "start": 1204.07,
+      "end": 1205.07,
+      "text": "Recursive."
+    },
+    {
+      "start": 1205.07,
+      "end": 1206.07,
+      "text": "It is not fixed."
+    },
+    {
+      "start": 1206.07,
+      "end": 1207.07,
+      "text": "There is no paragraph either."
+    },
+    {
+      "start": 1207.07,
+      "end": 1209.07,
+      "text": "Recursive is an enhanced version of paragraph,"
+    },
+    {
+      "start": 1209.07,
+      "end": 1211.07,
+      "text": "in which overlap is also available"
+    },
+    {
+      "start": 1211.07,
+      "end": 1213.07,
+      "text": "and multiple separators are also available."
+    },
+    {
+      "start": 1213.07,
+      "end": 1215.07,
+      "text": "Now, let's move on."
+    },
+    {
+      "start": 1215.07,
+      "end": 1216.07,
+      "text": "What is the fourth method?"
+    },
+    {
+      "start": 1216.07,
+      "end": 1217.07,
+      "text": "Semantic search."
+    },
+    {
+      "start": 1217.07,
+      "end": 1222.07,
+      "text": "Semantic means meaning-based. Meaning-based means"
+    },
+    {
+      "start": 1222.07,
+      "end": 1227.07,
+      "text": "your text is chunking according to where it is changing its meaning."
+    },
+    {
+      "start": 1227.07,
+      "end": 1230.07,
+      "text": "It doesn't have size or overlap. For example,"
+    },
+    {
+      "start": 1230.07,
+      "end": 1234.07,
+      "text": "an Apple-iPhone report came that"
+    },
+    {
+      "start": 1234.07,
+      "end": 1242.07,
+      "text": "we launched iPhone 18. We launched iPhone 18 today."
+    },
+    {
+      "start": 1242.07,
+      "end": 1249.73,
+      "text": "Okay, it has, let's say, 200 MP, whatever camera, whatever they say, 2 MP camera, something like that."
+    },
+    {
+      "start": 1249.73,
+      "end": 1254.97,
+      "text": "And, Apple's revenue, this is the next paragraph, Apple's, let's say, it's not the next paragraph,"
+    },
+    {
+      "start": 1254.97,
+      "end": 1261.57,
+      "text": "it's in the same paragraph, that Apple's revenue went up, went up by 18%."
+    },
+    {
+      "start": 1261.57,
+      "end": 1265.67,
+      "text": "This is your text. What will Semantic Search do? Semantic will read it."
+    },
+    {
+      "start": 1265.67,
+      "end": 1269.27,
+      "text": "Semantic, you don't do it, Semantic is meaning-based, it's done by a tool."
+    },
+    {
+      "start": 1269.27,
+      "end": 1274.63,
+      "text": "you will see that this part is about iphone"
+    },
+    {
+      "start": 1274.63,
+      "end": 1277.83,
+      "text": "iphone 18 is launched and it has a camera of 200 megapixels"
+    },
+    {
+      "start": 1277.83,
+      "end": 1279.51,
+      "text": "it will make a chunk"
+    },
+    {
+      "start": 1279.51,
+      "end": 1284.51,
+      "text": "and this is apple's financial"
+    },
+    {
+      "start": 1284.51,
+      "end": 1286.51,
+      "text": "both of these are written on the side"
+    },
+    {
+      "start": 1286.51,
+      "end": 1288.51,
+      "text": "but what is the meaning?"
+    },
+    {
+      "start": 1288.51,
+      "end": 1290.51,
+      "text": "when you read it, what do you understand?"
+    },
+    {
+      "start": 1290.51,
+      "end": 1292.51,
+      "text": "these two lines about iphone"
+    },
+    {
+      "start": 1292.51,
+      "end": 1294.51,
+      "text": "about iphone's technical specification"
+    },
+    {
+      "start": 1294.51,
+      "end": 1298.51,
+      "text": "this line is about apple company's financial report"
+    },
+    {
+      "start": 1298.51,
+      "end": 1302.51,
+      "text": "What will it do? It will make this chunk 1 and this chunk 2."
+    },
+    {
+      "start": 1302.51,
+      "end": 1304.51,
+      "text": "So this is called semantic searching."
+    },
+    {
+      "start": 1304.51,
+      "end": 1306.51,
+      "text": "Now see, there are many more ways."
+    },
+    {
+      "start": 1306.51,
+      "end": 1308.51,
+      "text": "Not 4, there are 10 ways of chunking."
+    },
+    {
+      "start": 1308.51,
+      "end": 1311.51,
+      "text": "Chunking, you can do your own chunking too."
+    },
+    {
+      "start": 1311.51,
+      "end": 1313.51,
+      "text": "You can think of anything."
+    },
+    {
+      "start": 1313.51,
+      "end": 1315.51,
+      "text": "Like when you work on a rag,"
+    },
+    {
+      "start": 1315.51,
+      "end": 1318.51,
+      "text": "then you will know what is my knowledge."
+    },
+    {
+      "start": 1318.51,
+      "end": 1320.51,
+      "text": "There is no chunking in the world"
+    },
+    {
+      "start": 1320.51,
+      "end": 1323.51,
+      "text": "which you will remember and it will get stuck in your rag"
+    },
+    {
+      "start": 1323.51,
+      "end": 1325.51,
+      "text": "and you will start enjoying it. No, it is not like that."
+    },
+    {
+      "start": 1325.51,
+      "end": 1327.77,
+      "text": "chunking is what you decide"
+    },
+    {
+      "start": 1327.77,
+      "end": 1329.77,
+      "text": "what chunking you want to do"
+    },
+    {
+      "start": 1329.77,
+      "end": 1331.77,
+      "text": "how you want to break"
+    },
+    {
+      "start": 1331.77,
+      "end": 1333.77,
+      "text": "if someone thinks no"
+    },
+    {
+      "start": 1333.77,
+      "end": 1334.77,
+      "text": "it can be done with fixed size"
+    },
+    {
+      "start": 1334.77,
+      "end": 1336.77,
+      "text": "if we keep 50 size it will be done with fixed size"
+    },
+    {
+      "start": 1336.77,
+      "end": 1337.77,
+      "text": "absolutely do it"
+    },
+    {
+      "start": 1337.77,
+      "end": 1338.77,
+      "text": "its your use case"
+    },
+    {
+      "start": 1338.77,
+      "end": 1340.77,
+      "text": "if someone thinks no"
+    },
+    {
+      "start": 1340.77,
+      "end": 1342.77,
+      "text": "if we do it in paragraph it will be done"
+    },
+    {
+      "start": 1342.77,
+      "end": 1344.77,
+      "text": "my entire paragraph is of same size"
+    },
+    {
+      "start": 1344.77,
+      "end": 1345.77,
+      "text": "very good"
+    },
+    {
+      "start": 1345.77,
+      "end": 1346.77,
+      "text": "if someone thinks no"
+    },
+    {
+      "start": 1346.77,
+      "end": 1348.77,
+      "text": "if we do recursive then my work will be done"
+    },
+    {
+      "start": 1348.77,
+      "end": 1349.77,
+      "text": "if someone thinks no"
+    },
+    {
+      "start": 1349.77,
+      "end": 1351.77,
+      "text": "whatever we do it won't work"
+    },
+    {
+      "start": 1351.77,
+      "end": 1352.77,
+      "text": "we will have to do semantic"
+    },
+    {
+      "start": 1352.77,
+      "end": 1353.77,
+      "text": "it is good"
+    },
+    {
+      "start": 1353.77,
+      "end": 1355.77,
+      "text": "if you think that you can't do chunking"
+    },
+    {
+      "start": 1355.77,
+      "end": 1358.77,
+      "text": "if you do chunking then your data will break"
+    },
+    {
+      "start": 1358.77,
+      "end": 1359.77,
+      "text": "then don't do chunking"
+    },
+    {
+      "start": 1359.77,
+      "end": 1361.77,
+      "text": "chunking is on you"
+    },
+    {
+      "start": 1361.77,
+      "end": 1366.77,
+      "text": "chunking shows how well your rag is performing"
+    },
+    {
+      "start": 1366.77,
+      "end": 1368.77,
+      "text": "how will you know how well your rag is performing?"
+    },
+    {
+      "start": 1368.77,
+      "end": 1370.77,
+      "text": "this is called eval"
+    },
+    {
+      "start": 1370.77,
+      "end": 1371.77,
+      "text": "this will be discussed in upcoming lectures"
+    },
+    {
+      "start": 1371.77,
+      "end": 1373.77,
+      "text": "but rag eval means"
+    },
+    {
+      "start": 1373.77,
+      "end": 1375.77,
+      "text": "what is the accuracy of your rag"
+    },
+    {
+      "start": 1375.77,
+      "end": 1378.77,
+      "text": "the better you chunk"
+    },
+    {
+      "start": 1378.77,
+      "end": 1380.77,
+      "text": "the better your rag's accuracy will be"
+    },
+    {
+      "start": 1380.77,
+      "end": 1381.77,
+      "text": "chunking is very hard"
+    },
+    {
+      "start": 1381.77,
+      "end": 1385.77,
+      "text": "if you don't do the chunking properly then your rag won't work properly"
+    },
+    {
+      "start": 1385.77,
+      "end": 1388.77,
+      "text": "let me show you in the code what all happens but"
+    },
+    {
+      "start": 1388.77,
+      "end": 1392.77,
+      "text": "if someone asks you what is the best chunking strategy"
+    },
+    {
+      "start": 1392.77,
+      "end": 1394.77,
+      "text": "there is no best chunking strategy"
+    },
+    {
+      "start": 1394.77,
+      "end": 1396.77,
+      "text": "it depends on the use case"
+    },
+    {
+      "start": 1396.77,
+      "end": 1398.77,
+      "text": "it depends on the specific use case you are trying to handle"
+    },
+    {
+      "start": 1398.77,
+      "end": 1401.77,
+      "text": "so never say that recursive is the best"
+    },
+    {
+      "start": 1401.77,
+      "end": 1403.77,
+      "text": "for someone fixed is the best"
+    },
+    {
+      "start": 1403.77,
+      "end": 1406.77,
+      "text": "it is a question of which is the best data structure"
+    },
+    {
+      "start": 1406.77,
+      "end": 1408.77,
+      "text": "is it a stupid question what is the best data structure"
+    },
+    {
+      "start": 1408.77,
+      "end": 1410.77,
+      "text": "every data structure is working differently"
+    },
+    {
+      "start": 1410.77,
+      "end": 1413.77,
+      "text": "so there is no best in that"
+    },
+    {
+      "start": 1413.77,
+      "end": 1416.77,
+      "text": "so in the same way there is no best in chunking"
+    },
+    {
+      "start": 1416.77,
+      "end": 1419.77,
+      "text": "let's see in the code"
+    },
+    {
+      "start": 1419.77,
+      "end": 1422.77,
+      "text": "my laptop is a bit bad today so I will show you on google collab"
+    },
+    {
+      "start": 1422.77,
+      "end": 1425.77,
+      "text": "so it is very simple today there is only chunking"
+    },
+    {
+      "start": 1425.77,
+      "end": 1428.77,
+      "text": "no LLM no RAG"
+    },
+    {
+      "start": 1428.77,
+      "end": 1431.77,
+      "text": "first of all you have to install this"
+    },
+    {
+      "start": 1431.77,
+      "end": 1434.77,
+      "text": "where did it go"
+    },
+    {
+      "start": 1434.77,
+      "end": 1437.77,
+      "text": "don't pip"
+    },
+    {
+      "start": 1437.77,
+      "end": 1442.27,
+      "text": "And this land chain text splitter does all these things."
+    },
+    {
+      "start": 1442.27,
+      "end": 1445.27,
+      "text": "As we have discussed that this happens and that happens, there is a whole mode in this."
+    },
+    {
+      "start": 1445.27,
+      "end": 1450.77,
+      "text": "First of all, you have to do two things, character text splitter and recursive character text splitter."
+    },
+    {
+      "start": 1450.77,
+      "end": 1456.27,
+      "text": "Character text is used in your fixed and paragraph and recursive is used in your recursive."
+    },
+    {
+      "start": 1456.27,
+      "end": 1459.27,
+      "text": "And it already knows the separator of normal text."
+    },
+    {
+      "start": 1459.27,
+      "end": 1464.27,
+      "text": "You don't have to tell it that space is a separator and comma is a separator and full stop."
+    },
+    {
+      "start": 1464.27,
+      "end": 1465.27,
+      "text": "It knows all these things."
+    },
+    {
+      "start": 1465.27,
+      "end": 1469.51,
+      "text": "You have to tell the separator when you start coding specific separators."
+    },
+    {
+      "start": 1469.51,
+      "end": 1473.01,
+      "text": "Now, he won't know about the code if it is a defex separator or else."
+    },
+    {
+      "start": 1473.01,
+      "end": 1476.31,
+      "text": "He will know about the normal text if it is a full stop separator."
+    },
+    {
+      "start": 1476.31,
+      "end": 1478.31,
+      "text": "There is no need to tell you about that."
+    },
+    {
+      "start": 1478.31,
+      "end": 1481.11,
+      "text": "So, how do we do chunking? First of all, make a text."
+    },
+    {
+      "start": 1481.11,
+      "end": 1484.61,
+      "text": "And see, in this, there are three things in character text separator."
+    },
+    {
+      "start": 1484.61,
+      "end": 1487.93,
+      "text": "Separator is nothing. There is no separator. So, it is fixed size."
+    },
+    {
+      "start": 1487.93,
+      "end": 1492.43,
+      "text": "Chunk size is 100. This is its boundary that if it goes above 100, it will cut it from the middle."
+    },
+    {
+      "start": 1492.43,
+      "end": 1495.23,
+      "text": "It won't care about what is happening and what is not happening."
+    },
+    {
+      "start": 1495.23,
+      "end": 1498.03,
+      "text": "Chunk overlap is 0."
+    },
+    {
+      "start": 1498.03,
+      "end": 1503.03,
+      "text": "When you will print it, it will go to this text and will count 100 characters."
+    },
+    {
+      "start": 1503.03,
+      "end": 1509.83,
+      "text": "100 means 1 letter, 2 letters, 3 letters, 4 letters."
+    },
+    {
+      "start": 1509.83,
+      "end": 1511.63,
+      "text": "As soon as it is 100, it will cut it."
+    },
+    {
+      "start": 1511.63,
+      "end": 1512.63,
+      "text": "See, what is the output of fix?"
+    },
+    {
+      "start": 1512.63,
+      "end": 1514.23,
+      "text": "This is the output of fix."
+    },
+    {
+      "start": 1514.23,
+      "end": 1516.23,
+      "text": "Chunk 1 is here."
+    },
+    {
+      "start": 1516.23,
+      "end": 1517.43,
+      "text": "Chunk 2 is here."
+    },
+    {
+      "start": 1517.43,
+      "end": 1518.43,
+      "text": "See, what did it do?"
+    },
+    {
+      "start": 1518.43,
+      "end": 1519.83,
+      "text": "It cut the windows too."
+    },
+    {
+      "start": 1519.83,
+      "end": 1521.83,
+      "text": "Windows was one word, it shouldn't have been cut."
+    },
+    {
+      "start": 1521.83,
+      "end": 1523.33,
+      "text": "It was also cut."
+    },
+    {
+      "start": 1523.33,
+      "end": 1524.47,
+      "text": "4 feet is allowed."
+    },
+    {
+      "start": 1524.47,
+      "end": 1527.13,
+      "text": "And a man of 6 feet came, so it was cut in the middle."
+    },
+    {
+      "start": 1527.13,
+      "end": 1529.63,
+      "text": "So this is useless, so this is how fixed size will work."
+    },
+    {
+      "start": 1529.63,
+      "end": 1531.13,
+      "text": "How will paragraph work?"
+    },
+    {
+      "start": 1531.13,
+      "end": 1534.33,
+      "text": "Paragraph will also use character text operator, but"
+    },
+    {
+      "start": 1534.33,
+      "end": 1536.13,
+      "text": "what is given in its separator?"
+    },
+    {
+      "start": 1536.13,
+      "end": 1537.83,
+      "text": "End line. What is this? End line."
+    },
+    {
+      "start": 1537.83,
+      "end": 1540.43,
+      "text": "It tells that paragraph has come."
+    },
+    {
+      "start": 1540.43,
+      "end": 1542.13,
+      "text": "End line means paragraph."
+    },
+    {
+      "start": 1542.13,
+      "end": 1544.43,
+      "text": "If a paragraph ends, then see how it ends."
+    },
+    {
+      "start": 1544.93,
+      "end": 1546.83,
+      "text": "Whenever a paragraph ends,"
+    },
+    {
+      "start": 1546.83,
+      "end": 1549.03,
+      "text": "then paragraph ends, a full stop comes."
+    },
+    {
+      "start": 1549.03,
+      "end": 1552.03,
+      "text": "end line means author leaves another line on the next line"
+    },
+    {
+      "start": 1552.03,
+      "end": 1555.03,
+      "text": "see here one line is left, this is called end line"
+    },
+    {
+      "start": 1555.03,
+      "end": 1558.03,
+      "text": "this is end line, code reads it as end line"
+    },
+    {
+      "start": 1558.03,
+      "end": 1561.03,
+      "text": "so what did we tell him? that how will you recognize paragraph?"
+    },
+    {
+      "start": 1561.03,
+      "end": 1564.03,
+      "text": "two end line, one end line will come when full stop will come"
+    },
+    {
+      "start": 1564.03,
+      "end": 1567.03,
+      "text": "from end line to next line and next line will also remain empty"
+    },
+    {
+      "start": 1567.03,
+      "end": 1570.03,
+      "text": "so you can assume that in every paragraph there is a gap of one line"
+    },
+    {
+      "start": 1570.03,
+      "end": 1573.03,
+      "text": "he said okay, understood, after that"
+    },
+    {
+      "start": 1573.03,
+      "end": 1576.03,
+      "text": "it is same, chunk size is 100 and chunk overlap is 0"
+    },
+    {
+      "start": 1576.03,
+      "end": 1580.03,
+      "text": "paragraph chunking. Remember one thing, paragraph also has chunk size."
+    },
+    {
+      "start": 1580.03,
+      "end": 1584.03,
+      "text": "Paragraph also has chunk size. If you don't get the chunk size of paragraph"
+    },
+    {
+      "start": 1584.03,
+      "end": 1588.03,
+      "text": "these days if you get chunk size then paragraph will cut it from the middle."
+    },
+    {
+      "start": 1588.03,
+      "end": 1592.03,
+      "text": "If a paragraph comes and you see that there are 2000 lines, not 2000 lines but 100 lines"
+    },
+    {
+      "start": 1592.03,
+      "end": 1596.03,
+      "text": "in that paragraph, it will cut it from the middle. If a paragraph is of 20 lines"
+    },
+    {
+      "start": 1596.03,
+      "end": 1600.03,
+      "text": "then it's a good thing. If it's of 80 lines then it's a good thing. So what will it do?"
+    },
+    {
+      "start": 1600.03,
+      "end": 1604.03,
+      "text": "If your paragraph is bigger than 100 lines, it will cut it from the middle without thinking."
+    },
+    {
+      "start": 1604.03,
+      "end": 1609.17,
+      "text": "so now the chunk size has come, when the paragraph started, it was not chunk size, paragraph means paragraph wise"
+    },
+    {
+      "start": 1609.17,
+      "end": 1613.39,
+      "text": "but now if you get a paragraph of 200 lines, then it will be cut from the middle, why?"
+    },
+    {
+      "start": 1613.39,
+      "end": 1618.79,
+      "text": "for the problem of too big, it will be too big, you don't know how many lines a paragraph has, very good"
+    },
+    {
+      "start": 1618.79,
+      "end": 1623.83,
+      "text": "now came recursive chunking, don't give any separator in recursive chunking, it knows what a sub-separator is"
+    },
+    {
+      "start": 1623.83,
+      "end": 1629.37,
+      "text": "first it will find the paragraph, then it will find the full stop, then it will find the comma, by doing this it will do the recursive"
+    },
+    {
+      "start": 1629.37,
+      "end": 1631.87,
+      "text": "Give chunk size and give chunk overlap."
+    },
+    {
+      "start": 1631.87,
+      "end": 1633.29,
+      "text": "What does chunk overlap mean?"
+    },
+    {
+      "start": 1633.29,
+      "end": 1637.97,
+      "text": "Overlap means the last three words of the first chunk will be in the first three words of the next chunk."
+    },
+    {
+      "start": 1637.97,
+      "end": 1639.37,
+      "text": "So, we will show you the overlap."
+    },
+    {
+      "start": 1639.37,
+      "end": 1640.27,
+      "text": "Where did the recursive go?"
+    },
+    {
+      "start": 1640.27,
+      "end": 1641.07,
+      "text": "See this."
+    },
+    {
+      "start": 1641.07,
+      "end": 1644.07,
+      "text": "The detective entered a room where silent and the."
+    },
+    {
+      "start": 1644.07,
+      "end": 1646.07,
+      "text": "Now see, silent and the."
+    },
+    {
+      "start": 1646.07,
+      "end": 1646.97,
+      "text": "Where did it come from?"
+    },
+    {
+      "start": 1646.97,
+      "end": 1648.57,
+      "text": "It came from chunk 2."
+    },
+    {
+      "start": 1648.57,
+      "end": 1650.57,
+      "text": "Blood stained letter that."
+    },
+    {
+      "start": 1650.57,
+      "end": 1651.27,
+      "text": "Letter that."
+    },
+    {
+      "start": 1651.27,
+      "end": 1651.97,
+      "text": "Where did it come from?"
+    },
+    {
+      "start": 1651.97,
+      "end": 1652.47,
+      "text": "Letter that."
+    },
+    {
+      "start": 1652.47,
+      "end": 1654.47,
+      "text": "Because we have given an overlap of 20 characters."
+    },
+    {
+      "start": 1654.47,
+      "end": 1655.97,
+      "text": "Not number of words but 20 characters."
+    },
+    {
+      "start": 1655.97,
+      "end": 1659.17,
+      "text": "So, where 20 characters will be there, it will overlap it."
+    },
+    {
+      "start": 1659.17,
+      "end": 1663.97,
+      "text": "So this is a small program. What does it do? It makes you chunk. Why is it important to learn chunking?"
+    },
+    {
+      "start": 1663.97,
+      "end": 1668.27,
+      "text": "When you make an array in your rag, then whose array will you make? You will make a chunk."
+    },
+    {
+      "start": 1668.27,
+      "end": 1671.77,
+      "text": "It will not make an array of the whole text. This is a novel, right?"
+    },
+    {
+      "start": 1671.77,
+      "end": 1675.17,
+      "text": "It will not make an array of the whole text. It will make an array of every chunk."
+    },
+    {
+      "start": 1675.17,
+      "end": 1678.07,
+      "text": "Before that, you will have to learn how to do chunking."
+    },
+    {
+      "start": 1678.07,
+      "end": 1681.17,
+      "text": "So experiment on this. Write whatever you want. Write your own chunk."
+    },
+    {
+      "start": 1681.17,
+      "end": 1685.77,
+      "text": "You can write your own chunk. You may think that we will do it on full stop."
+    },
+    {
+      "start": 1685.77,
+      "end": 1687.77,
+      "text": "put full stop in paragraph"
+    },
+    {
+      "start": 1687.77,
+      "end": 1689.77,
+      "text": "put full stop in paragraph"
+    },
+    {
+      "start": 1689.77,
+      "end": 1691.77,
+      "text": "remove it and put full stop"
+    },
+    {
+      "start": 1691.77,
+      "end": 1693.77,
+      "text": "now what will happen"
+    },
+    {
+      "start": 1693.77,
+      "end": 1695.77,
+      "text": "every line will be chunked"
+    },
+    {
+      "start": 1695.77,
+      "end": 1697.77,
+      "text": "someone thinks that full stop will not work"
+    },
+    {
+      "start": 1697.77,
+      "end": 1699.77,
+      "text": "we will do comma"
+    },
+    {
+      "start": 1699.77,
+      "end": 1701.77,
+      "text": "put comma here"
+    },
+    {
+      "start": 1701.77,
+      "end": 1703.77,
+      "text": "paragraph is a way to identify"
+    },
+    {
+      "start": 1703.77,
+      "end": 1705.77,
+      "text": "put anything in next line"
+    },
+    {
+      "start": 1705.77,
+      "end": 1707.77,
+      "text": "according to you put anything separated"
+    },
+    {
+      "start": 1707.77,
+      "end": 1709.77,
+      "text": "someone is coding"
+    },
+    {
+      "start": 1709.77,
+      "end": 1711.77,
+      "text": "we will do curly bracket"
+    },
+    {
+      "start": 1711.77,
+      "end": 1713.77,
+      "text": "this open one"
+    },
+    {
+      "start": 1713.77,
+      "end": 1716.77,
+      "text": "so this is trial error"
+    },
+    {
+      "start": 1716.77,
+      "end": 1719.77,
+      "text": "while learning you will come to know that"
+    },
+    {
+      "start": 1719.77,
+      "end": 1722.77,
+      "text": "this chunk is not correct"
+    },
+    {
+      "start": 1722.77,
+      "end": 1725.77,
+      "text": "how will you know this? rag evaluation"
+    },
+    {
+      "start": 1725.77,
+      "end": 1728.77,
+      "text": "which we will study tomorrow"
+    },
+    {
+      "start": 1728.77,
+      "end": 1731.77,
+      "text": "thank you for watching and see you in the next lecture"
+    }
+  ],
+  "complete": true
+}

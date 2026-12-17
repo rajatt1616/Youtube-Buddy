@@ -1,0 +1,870 @@
+{
+  "lecture": 12,
+  "video_id": "8eACtzJnAoU",
+  "title": "Ep 11: You Have All The Tools Now | Here's Your Challenge | AI Enginner Series",
+  "playlist_id": "PLW4OpyGE0RdY",
+  "model": "large-v3",
+  "source_language": "hi",
+  "language": "en",
+  "task": "translate",
+  "sample_only": false,
+  "duration": 606.656,
+  "segments": [
+    {
+      "start": 0.75,
+      "end": 5.75,
+      "text": "Hello kids, two weeks are over and today we will talk about a mini project which we will make in this series."
+    },
+    {
+      "start": 5.75,
+      "end": 10.75,
+      "text": "But we will not complete this project today, we want you to try it yourself first."
+    },
+    {
+      "start": 10.75,
+      "end": 13.75,
+      "text": "Because it is important for you to learn, we will make it."
+    },
+    {
+      "start": 13.75,
+      "end": 14.75,
+      "text": "We know it, so we will make it."
+    },
+    {
+      "start": 14.75,
+      "end": 17.75,
+      "text": "You will copy and paste it, there will be nothing more than that."
+    },
+    {
+      "start": 17.75,
+      "end": 22.75,
+      "text": "So look at the project, we will make it using what we have learned till now."
+    },
+    {
+      "start": 22.75,
+      "end": 26.75,
+      "text": "Plus one or two additional things in which your help will be done by chat GPT or cloud."
+    },
+    {
+      "start": 26.75,
+      "end": 34.75,
+      "text": "It is a technology thing, not a concept thing, you know the concept, now see what we want from you."
+    },
+    {
+      "start": 34.75,
+      "end": 37.75,
+      "text": "Nowadays, if any child asks for a referral, then how does he ask for it?"
+    },
+    {
+      "start": 37.75,
+      "end": 41.75,
+      "text": "When you ask HR to refer us here or take us in this job, then what do you do?"
+    },
+    {
+      "start": 41.75,
+      "end": 45.75,
+      "text": "You send your resume in pdf word, a lot of people do that, right?"
+    },
+    {
+      "start": 45.75,
+      "end": 48.75,
+      "text": "So most of the people don't even open the resume and see it."
+    },
+    {
+      "start": 48.75,
+      "end": 52.75,
+      "text": "So what some children do better is that they send their portfolio, what is a portfolio?"
+    },
+    {
+      "start": 52.75,
+      "end": 61.75,
+      "text": "There is a website, if someone clicks on it, the portfolio opens, there is a project of the child, there is a CGP, that means there is a lot of website."
+    },
+    {
+      "start": 61.75,
+      "end": 68.75,
+      "text": "So portfolio works better than resume. If someone sends us a portfolio or a link, then whether we want to do it or not, whatever the child is,"
+    },
+    {
+      "start": 68.75,
+      "end": 74.75,
+      "text": "he opens it and looks at it out of curiosity to see what the website is. And if the website is good, then he might even do it."
+    },
+    {
+      "start": 74.75,
+      "end": 81.75,
+      "text": "Now take it one step forward. What we want from you is that you make your own AI."
+    },
+    {
+      "start": 81.75,
+      "end": 88.75,
+      "text": "For example, there is a website chatgpt.com, you make your portfolio AI for yourself, what will happen in that?"
+    },
+    {
+      "start": 88.75,
+      "end": 93.75,
+      "text": "Whenever you tell someone that we are interested in this job, sir, do something in this."
+    },
+    {
+      "start": 93.75,
+      "end": 100.75,
+      "text": "You will not send your resume, you will not send your portfolio, you will send the link of this AI chatbot to that person."
+    },
+    {
+      "start": 100.75,
+      "end": 105.75,
+      "text": "What will happen with that? As soon as that person clicks on it, then a page like chatgpt will open."
+    },
+    {
+      "start": 105.75,
+      "end": 114.75,
+      "text": "It is written there that AI will know everything about you, not your father's name, but about your technical and professional life."
+    },
+    {
+      "start": 114.75,
+      "end": 120.75,
+      "text": "And whoever has gone to that website, he doesn't need to find anything that what this kid did, what he didn't do."
+    },
+    {
+      "start": 120.75,
+      "end": 127.75,
+      "text": "He can simply ask AI, tell me what is the project about, tell me how much is its CGPA."
+    },
+    {
+      "start": 127.75,
+      "end": 133.75,
+      "text": "That person can upload a job description in a file and ask whether it is a match for this job role or not."
+    },
+    {
+      "start": 133.75,
+      "end": 136.79,
+      "text": "and you have to give all the answers to your AI"
+    },
+    {
+      "start": 136.79,
+      "end": 141.45,
+      "text": "we have never heard that a child has done this but if you will do this"
+    },
+    {
+      "start": 141.45,
+      "end": 145.19,
+      "text": "then think about how unique the project is and how unique the thing is"
+    },
+    {
+      "start": 145.19,
+      "end": 148.35,
+      "text": "that if you are sending this to any HR that sir please talk to my AI"
+    },
+    {
+      "start": 148.35,
+      "end": 152.15,
+      "text": "then whether he has to do it or not, whether the job opening is closed"
+    },
+    {
+      "start": 152.15,
+      "end": 154.15,
+      "text": "he will definitely go and see"
+    },
+    {
+      "start": 154.15,
+      "end": 156.69,
+      "text": "he will think that this child has done something or the other"
+    },
+    {
+      "start": 156.69,
+      "end": 160.15,
+      "text": "even if your project is very useless"
+    },
+    {
+      "start": 160.15,
+      "end": 166.15,
+      "text": "But the very fact that you have taken this effort will be very beneficial for you."
+    },
+    {
+      "start": 166.15,
+      "end": 171.15,
+      "text": "So what do we want from you? First of all, you have to make your candidate profile."
+    },
+    {
+      "start": 171.15,
+      "end": 175.15,
+      "text": "Upload your resume. We have already learned about resume parsing."
+    },
+    {
+      "start": 175.15,
+      "end": 178.15,
+      "text": "What else do you want to tell your AI apart from your resume?"
+    },
+    {
+      "start": 178.15,
+      "end": 183.15,
+      "text": "Tell them everything in detail. Either in a text file, in a PDF file, in a Word file."
+    },
+    {
+      "start": 183.15,
+      "end": 185.15,
+      "text": "Tell them whatever you want."
+    },
+    {
+      "start": 185.15,
+      "end": 189.15,
+      "text": "Your skills, achievements, college journey, this journey,"
+    },
+    {
+      "start": 189.15,
+      "end": 193.15,
+      "text": "professional experience i.e. tell the AI as much detail as possible"
+    },
+    {
+      "start": 193.15,
+      "end": 197.15,
+      "text": "because the more detail you tell, the better it will be able to answer"
+    },
+    {
+      "start": 197.15,
+      "end": 201.15,
+      "text": "after this, it is up to you whether you make a JSON of it or tell the AI to remember it"
+    },
+    {
+      "start": 201.15,
+      "end": 205.15,
+      "text": "it is up to you, we just want you to try"
+    },
+    {
+      "start": 205.15,
+      "end": 209.15,
+      "text": "then when we will make it tomorrow, you will see how much percent you will be able to do"
+    },
+    {
+      "start": 209.15,
+      "end": 213.15,
+      "text": "this is the first thing, after that, the second step is to choose LLM"
+    },
+    {
+      "start": 213.15,
+      "end": 217.15,
+      "text": "so keep using the LLM you are using for grok because"
+    },
+    {
+      "start": 217.15,
+      "end": 219.15,
+      "text": "it won't be a heavy usage"
+    },
+    {
+      "start": 219.15,
+      "end": 221.15,
+      "text": "it won't be like"
+    },
+    {
+      "start": 221.15,
+      "end": 223.15,
+      "text": "1000 hr in a day"
+    },
+    {
+      "start": 223.15,
+      "end": 225.15,
+      "text": "it won't be like that"
+    },
+    {
+      "start": 225.15,
+      "end": 227.15,
+      "text": "1 hr in a day, 1 hr in 2 days"
+    },
+    {
+      "start": 227.15,
+      "end": 229.15,
+      "text": "1 hr in a week"
+    },
+    {
+      "start": 229.15,
+      "end": 231.15,
+      "text": "so use the free one"
+    },
+    {
+      "start": 231.15,
+      "end": 233.15,
+      "text": "which we are using"
+    },
+    {
+      "start": 233.15,
+      "end": 235.15,
+      "text": "third step"
+    },
+    {
+      "start": 235.15,
+      "end": 237.15,
+      "text": "you have to write a system prompt"
+    },
+    {
+      "start": 237.15,
+      "end": 239.15,
+      "text": "and you have to tell the AI"
+    },
+    {
+      "start": 239.15,
+      "end": 241.15,
+      "text": "what is your work"
+    },
+    {
+      "start": 241.15,
+      "end": 243.15,
+      "text": "system prompt should be as detailed"
+    },
+    {
+      "start": 243.15,
+      "end": 245.15,
+      "text": "as possible"
+    },
+    {
+      "start": 245.15,
+      "end": 254.15,
+      "text": "In prompt engineering, you have to tell properly about your role, output format, constraints, and failbacks"
+    },
+    {
+      "start": 254.15,
+      "end": 257.15,
+      "text": "Write system prompt in as much detail as possible"
+    },
+    {
+      "start": 257.15,
+      "end": 260.15,
+      "text": "Tell it that you should never lie"
+    },
+    {
+      "start": 260.15,
+      "end": 261.15,
+      "text": "AI should not be like this"
+    },
+    {
+      "start": 261.15,
+      "end": 264.15,
+      "text": "If someone is asking that this kid has worked in IoT"
+    },
+    {
+      "start": 264.15,
+      "end": 265.15,
+      "text": "Then AI will say that yes, he has worked"
+    },
+    {
+      "start": 265.15,
+      "end": 266.15,
+      "text": "No, it should not be like this"
+    },
+    {
+      "start": 266.15,
+      "end": 268.15,
+      "text": "So you have to tell it in a lot of detail"
+    },
+    {
+      "start": 268.15,
+      "end": 270.15,
+      "text": "What you have to do and what not to do"
+    },
+    {
+      "start": 270.15,
+      "end": 271.15,
+      "text": "Be honest"
+    },
+    {
+      "start": 271.15,
+      "end": 273.15,
+      "text": "Most important thing is to be honest"
+    },
+    {
+      "start": 273.15,
+      "end": 274.15,
+      "text": "Okay"
+    },
+    {
+      "start": 274.15,
+      "end": 278.15,
+      "text": "After that, you have to make a back-end API for all this."
+    },
+    {
+      "start": 278.15,
+      "end": 281.15,
+      "text": "For this, we are still doing it in Python, so do it in Python only."
+    },
+    {
+      "start": 281.15,
+      "end": 282.15,
+      "text": "Fast API is one thing."
+    },
+    {
+      "start": 282.15,
+      "end": 286.15,
+      "text": "By combining this whole thing, which we are coding on VS code right now,"
+    },
+    {
+      "start": 286.15,
+      "end": 288.15,
+      "text": "like we write hello llm.py."
+    },
+    {
+      "start": 288.15,
+      "end": 292.15,
+      "text": "So understand it as a back-end in a way that it will run on your computer."
+    },
+    {
+      "start": 292.15,
+      "end": 294.15,
+      "text": "So this is fast API."
+    },
+    {
+      "start": 294.15,
+      "end": 297.15,
+      "text": "Once you will write this script that you have given your profile,"
+    },
+    {
+      "start": 297.15,
+      "end": 300.15,
+      "text": "you have given prompt and then you can ask any question."
+    },
+    {
+      "start": 300.15,
+      "end": 303.15,
+      "text": "If you get to know, that means once your .py file is ready,"
+    },
+    {
+      "start": 303.15,
+      "end": 307.15,
+      "text": "So ChatGPT will help you in making a backend in FastAPI"
+    },
+    {
+      "start": 307.15,
+      "end": 309.15,
+      "text": "in which the response will be streamed."
+    },
+    {
+      "start": 309.15,
+      "end": 312.15,
+      "text": "This is very easy. ChatGPT will help you in this."
+    },
+    {
+      "start": 312.15,
+      "end": 314.15,
+      "text": "No doubt, you can help in this."
+    },
+    {
+      "start": 314.15,
+      "end": 316.15,
+      "text": "This is not a new concept."
+    },
+    {
+      "start": 316.15,
+      "end": 318.15,
+      "text": "Once you do this, you will learn."
+    },
+    {
+      "start": 318.15,
+      "end": 320.15,
+      "text": "After that, you have to make a frontend."
+    },
+    {
+      "start": 320.15,
+      "end": 322.15,
+      "text": "What can you do in frontend?"
+    },
+    {
+      "start": 322.15,
+      "end": 324.15,
+      "text": "You can make a frontend from JavaScript."
+    },
+    {
+      "start": 324.15,
+      "end": 328.15,
+      "text": "Simply again go to ChatGPT and tell it that this is my work."
+    },
+    {
+      "start": 328.15,
+      "end": 331.15,
+      "text": "We need a frontend like ChatGPT which is connected to my backend."
+    },
+    {
+      "start": 331.15,
+      "end": 334.15,
+      "text": "means as soon as chatgpt.com opens"
+    },
+    {
+      "start": 334.15,
+      "end": 337.15,
+      "text": "it will be there, what all should be there"
+    },
+    {
+      "start": 337.15,
+      "end": 340.15,
+      "text": "chat window, input box"
+    },
+    {
+      "start": 340.15,
+      "end": 343.15,
+      "text": "send button, auto scroll"
+    },
+    {
+      "start": 343.15,
+      "end": 346.15,
+      "text": "conversation history, basic website"
+    },
+    {
+      "start": 346.15,
+      "end": 349.15,
+      "text": "there is no need to make a very beautiful website"
+    },
+    {
+      "start": 349.15,
+      "end": 352.15,
+      "text": "it will make a basic website"
+    },
+    {
+      "start": 352.15,
+      "end": 355.15,
+      "text": "after that you have to connect frontend and backend"
+    },
+    {
+      "start": 355.15,
+      "end": 358.15,
+      "text": "how to connect? when you made fast api"
+    },
+    {
+      "start": 358.15,
+      "end": 361.15,
+      "text": "it is called as chat GPT or streaming"
+    },
+    {
+      "start": 361.15,
+      "end": 364.15,
+      "text": "chat GPT works in the same way"
+    },
+    {
+      "start": 364.15,
+      "end": 367.15,
+      "text": "when you type something on the website"
+    },
+    {
+      "start": 367.15,
+      "end": 370.15,
+      "text": "then the question goes to the backend server"
+    },
+    {
+      "start": 370.15,
+      "end": 373.15,
+      "text": "where we used to write hello llm.py"
+    },
+    {
+      "start": 373.15,
+      "end": 376.15,
+      "text": "there chat GPT.py will be running"
+    },
+    {
+      "start": 376.15,
+      "end": 379.15,
+      "text": "from there the answer comes back to the frontend"
+    },
+    {
+      "start": 379.15,
+      "end": 382.15,
+      "text": "so frontend is a person and backend is a person"
+    },
+    {
+      "start": 382.15,
+      "end": 385.15,
+      "text": "what happens is that you ask a question from the frontend"
+    },
+    {
+      "start": 385.15,
+      "end": 388.15,
+      "text": "and if you get a reply from backend then that letter will be shown to you in frontend"
+    },
+    {
+      "start": 388.15,
+      "end": 393.15,
+      "text": "so this will also be done by Fetch API or chat GPT will help you in connecting"
+    },
+    {
+      "start": 393.15,
+      "end": 398.15,
+      "text": "and after that you enhance it on your prompt like add memory"
+    },
+    {
+      "start": 398.15,
+      "end": 403.15,
+      "text": "we had heard that there are three types of prompt, user, system and assistant prompt"
+    },
+    {
+      "start": 403.15,
+      "end": 407.15,
+      "text": "so it is very important that suppose an HR is coming and doing a big conversation"
+    },
+    {
+      "start": 407.15,
+      "end": 411.15,
+      "text": "HR asked the first question that explain me his three projects"
+    },
+    {
+      "start": 411.15,
+      "end": 421.15,
+      "text": "Now HR asks which of these was the most complex, until you add the assistant memory, what is the answer to which of these was the most complex, nothing happens."
+    },
+    {
+      "start": 421.15,
+      "end": 434.15,
+      "text": "So until he doesn't remember the whole conversation, he won't be able to talk. So you have to keep in mind that if there is a conversation, then every message of HR and every message of your assistant should go again and again."
+    },
+    {
+      "start": 434.15,
+      "end": 436.85,
+      "text": "We used to explain this to you when we were doing prompt chaining."
+    },
+    {
+      "start": 436.85,
+      "end": 441.25,
+      "text": "It used to happen that the message used to be feed back to it so that it remembers."
+    },
+    {
+      "start": 441.25,
+      "end": 442.95,
+      "text": "Do you understand? Okay."
+    },
+    {
+      "start": 442.95,
+      "end": 445.25,
+      "text": "After that, job description matching."
+    },
+    {
+      "start": 445.25,
+      "end": 449.65,
+      "text": "So you should have a feature that someone can upload a PDF or a word file."
+    },
+    {
+      "start": 449.65,
+      "end": 453.45,
+      "text": "And like we made a resume parsing that it used to match the job description."
+    },
+    {
+      "start": 453.45,
+      "end": 454.65,
+      "text": "The same work should also be done here."
+    },
+    {
+      "start": 454.65,
+      "end": 455.95,
+      "text": "So what will be the work of HR?"
+    },
+    {
+      "start": 455.95,
+      "end": 457.35,
+      "text": "Upload one file."
+    },
+    {
+      "start": 457.35,
+      "end": 460.55,
+      "text": "As soon as the file is uploaded, your backend will work."
+    },
+    {
+      "start": 460.55,
+      "end": 465.85,
+      "text": "and as we told you that 80% match, these things match and these things don't match"
+    },
+    {
+      "start": 465.85,
+      "end": 467.85,
+      "text": "the same thing should come here"
+    },
+    {
+      "start": 467.85,
+      "end": 470.25,
+      "text": "the last step will be to deploy it"
+    },
+    {
+      "start": 470.25,
+      "end": 472.75,
+      "text": "how to deploy it? there are two ways"
+    },
+    {
+      "start": 472.75,
+      "end": 475.15,
+      "text": "firstly, your backend should be deployed somewhere"
+    },
+    {
+      "start": 475.15,
+      "end": 480.45,
+      "text": "for this you can use render or you can use railway"
+    },
+    {
+      "start": 480.45,
+      "end": 482.15,
+      "text": "ask 4GBD, it will tell you"
+    },
+    {
+      "start": 482.15,
+      "end": 484.35,
+      "text": "it is free, as far as we know, it is free"
+    },
+    {
+      "start": 484.35,
+      "end": 485.55,
+      "text": "render or railway"
+    },
+    {
+      "start": 485.55,
+      "end": 487.55,
+      "text": "and to deploy frontend, there is Vercel"
+    },
+    {
+      "start": 487.55,
+      "end": 488.65,
+      "text": "Vercel is a free platform"
+    },
+    {
+      "start": 488.65,
+      "end": 498.15,
+      "text": "If you want to do a front-end website, then you can make a portfolio in Vercel.app and it will be free until you go for heavy usage."
+    },
+    {
+      "start": 498.15,
+      "end": 504.15,
+      "text": "It doesn't mean that you will buy a domain name and become a company, but it is enough for daily usage."
+    },
+    {
+      "start": 504.15,
+      "end": 507.15,
+      "text": "After that, push everything on GitHub."
+    },
+    {
+      "start": 507.15,
+      "end": 511.15,
+      "text": "If you do this project, then you can enhance it."
+    },
+    {
+      "start": 511.15,
+      "end": 518.15,
+      "text": "You won't have that much time, but after that you can do dark mode, mobile, and loading."
+    },
+    {
+      "start": 518.15,
+      "end": 522.15,
+      "text": "So you can make variety of design changes according to your needs."
+    },
+    {
+      "start": 522.15,
+      "end": 525.15,
+      "text": "So please use your brain to make this project."
+    },
+    {
+      "start": 525.15,
+      "end": 527.15,
+      "text": "Write down all the requirements in one place."
+    },
+    {
+      "start": 527.15,
+      "end": 530.15,
+      "text": "If you don't understand, ask Claude or ChatGPT."
+    },
+    {
+      "start": 530.15,
+      "end": 531.15,
+      "text": "He will help you."
+    },
+    {
+      "start": 531.15,
+      "end": 534.15,
+      "text": "And try to make it yourself as much as possible."
+    },
+    {
+      "start": 534.15,
+      "end": 537.15,
+      "text": "Even if you don't understand what is back-end and front-end."
+    },
+    {
+      "start": 537.15,
+      "end": 539.15,
+      "text": "At least try to make the script yourself."
+    },
+    {
+      "start": 539.15,
+      "end": 542.15,
+      "text": "The back-end script which is running LLM."
+    },
+    {
+      "start": 542.15,
+      "end": 544.15,
+      "text": "The .py file of the script."
+    },
+    {
+      "start": 544.15,
+      "end": 546.15,
+      "text": "At least make it yourself."
+    },
+    {
+      "start": 546.15,
+      "end": 559.15,
+      "text": "You can add your profile, resume, json profile, system prompt, conversation history assistant, etc."
+    },
+    {
+      "start": 559.15,
+      "end": 563.15,
+      "text": "You may not know how to do deployment and connection."
+    },
+    {
+      "start": 563.15,
+      "end": 565.15,
+      "text": "Don't worry about that."
+    },
+    {
+      "start": 565.15,
+      "end": 568.15,
+      "text": "If you are not able to do it, we will teach you tomorrow."
+    },
+    {
+      "start": 568.15,
+      "end": 578.15,
+      "text": "If you can do it, then post it on LinkedIn and we will rate it."
+    },
+    {
+      "start": 578.15,
+      "end": 585.15,
+      "text": "If you can do it and you don't want to post it on LinkedIn, then post it in the comments or message us."
+    },
+    {
+      "start": 585.15,
+      "end": 589.15,
+      "text": "We will open the front-end and see and try to remove bugs."
+    },
+    {
+      "start": 589.15,
+      "end": 595.15,
+      "text": "So make this. This will be a very solid project of your week 2 which will look very good in resume."
+    },
+    {
+      "start": 595.15,
+      "end": 597.15,
+      "text": "It also has a practical usage."
+    },
+    {
+      "start": 597.15,
+      "end": 599.15,
+      "text": "If it is made then you will not send it in resume."
+    },
+    {
+      "start": 599.15,
+      "end": 601.15,
+      "text": "You will send this link to someone."
+    },
+    {
+      "start": 601.15,
+      "end": 603.15,
+      "text": "And it will be very nice."
+    },
+    {
+      "start": 603.15,
+      "end": 605.15,
+      "text": "So let's meet in the next video."
+    },
+    {
+      "start": 605.15,
+      "end": 607.15,
+      "text": "Tomorrow we will make it and show you."
+    }
+  ],
+  "complete": true
+}

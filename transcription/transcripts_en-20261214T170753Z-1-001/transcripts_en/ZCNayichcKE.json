@@ -1,0 +1,3680 @@
+{
+  "lecture": 20,
+  "video_id": "ZCNayichcKE",
+  "title": "Multi-Tenant RAG with Qdrant | Free AI Engineer Course | 8 Weeks",
+  "playlist_id": "PLW4OpyGE0RdY",
+  "model": "large-v3",
+  "source_language": "hi",
+  "language": "en",
+  "task": "translate",
+  "sample_only": false,
+  "duration": 2241.344,
+  "segments": [
+    {
+      "start": 0.46,
+      "end": 2.46,
+      "text": "Hello guys, welcome to my channel."
+    },
+    {
+      "start": 2.46,
+      "end": 5.46,
+      "text": "If this is your first time here, then watch the entire video from the beginning."
+    },
+    {
+      "start": 5.46,
+      "end": 7.46,
+      "text": "Don't watch it from here, you won't understand."
+    },
+    {
+      "start": 7.46,
+      "end": 10.46,
+      "text": "Today we are going to discuss three things."
+    },
+    {
+      "start": 10.46,
+      "end": 12.46,
+      "text": "Filters, in which quadrant?"
+    },
+    {
+      "start": 12.46,
+      "end": 15.46,
+      "text": "HNSW, introduction, what is HNSW?"
+    },
+    {
+      "start": 15.46,
+      "end": 20.46,
+      "text": "And after this, we will give you the idea of the minor project of week 3."
+    },
+    {
+      "start": 20.46,
+      "end": 22.46,
+      "text": "First of all, listen to the idea of the minor project."
+    },
+    {
+      "start": 22.46,
+      "end": 24.46,
+      "text": "We will make that video tomorrow."
+    },
+    {
+      "start": 24.46,
+      "end": 29.46,
+      "text": "But in this minor project, you will have to make a YouTube Revisor."
+    },
+    {
+      "start": 29.46,
+      "end": 32.46,
+      "text": "many people when they follow my dsa course"
+    },
+    {
+      "start": 32.46,
+      "end": 35.46,
+      "text": "they get a common question that"
+    },
+    {
+      "start": 35.46,
+      "end": 38.46,
+      "text": "they have watched 100 videos"
+    },
+    {
+      "start": 38.46,
+      "end": 41.46,
+      "text": "now while revising they got stuck in this question"
+    },
+    {
+      "start": 41.46,
+      "end": 44.46,
+      "text": "you remember this question but in which video"
+    },
+    {
+      "start": 44.46,
+      "end": 47.46,
+      "text": "this question was asked"
+    },
+    {
+      "start": 47.46,
+      "end": 50.46,
+      "text": "question is of binary search but"
+    },
+    {
+      "start": 50.46,
+      "end": 53.46,
+      "text": "in which video of binary search"
+    },
+    {
+      "start": 53.46,
+      "end": 56.46,
+      "text": "in which minute this question was asked"
+    },
+    {
+      "start": 56.46,
+      "end": 60.46,
+      "text": "then there is no way to find out, so you have to go and open my video."
+    },
+    {
+      "start": 60.46,
+      "end": 65.46,
+      "text": "Suppose you understand after seeing the question, you remember that there was somewhere in binary search."
+    },
+    {
+      "start": 65.46,
+      "end": 70.46,
+      "text": "Now there are 6 videos in binary search, so you are opening every video and trying to find it by scrolling."
+    },
+    {
+      "start": 70.46,
+      "end": 75.46,
+      "text": "It takes time and effort. We will automate this thing. How will we automate?"
+    },
+    {
+      "start": 75.46,
+      "end": 80.46,
+      "text": "There is a transcribing option in YouTube. What does transcription mean?"
+    },
+    {
+      "start": 80.46,
+      "end": 83.46,
+      "text": "what is the option of transcription? if you watch any video"
+    },
+    {
+      "start": 83.46,
+      "end": 86.46,
+      "text": "then youtube transcribes the video"
+    },
+    {
+      "start": 86.46,
+      "end": 89.46,
+      "text": "what does it do? it transcribes"
+    },
+    {
+      "start": 89.46,
+      "end": 92.46,
+      "text": "transcribe means it converts the video into text"
+    },
+    {
+      "start": 92.46,
+      "end": 95.46,
+      "text": "means whatever we are telling you, it will convert it into transcription"
+    },
+    {
+      "start": 95.46,
+      "end": 98.46,
+      "text": "it can be in hindi, english or any other youtube algorithm"
+    },
+    {
+      "start": 98.46,
+      "end": 101.46,
+      "text": "but there is a free tool available"
+    },
+    {
+      "start": 101.46,
+      "end": 104.46,
+      "text": "you can convert any youtube video into text"
+    },
+    {
+      "start": 104.46,
+      "end": 107.46,
+      "text": "so suppose it is a 40 minute video"
+    },
+    {
+      "start": 107.46,
+      "end": 110.46,
+      "text": "YouTube converted 25 minutes into 3 page text"
+    },
+    {
+      "start": 110.46,
+      "end": 113.46,
+      "text": "every word that we are saying is converted into 3 page text"
+    },
+    {
+      "start": 113.46,
+      "end": 114.46,
+      "text": "that's good"
+    },
+    {
+      "start": 114.46,
+      "end": 116.46,
+      "text": "so what you have to do is"
+    },
+    {
+      "start": 116.46,
+      "end": 118.46,
+      "text": "first of all we have to do this on our channel"
+    },
+    {
+      "start": 118.46,
+      "end": 119.46,
+      "text": "we don't want any copyright"
+    },
+    {
+      "start": 119.46,
+      "end": 121.46,
+      "text": "whatever you want to do on my channel"
+    },
+    {
+      "start": 121.46,
+      "end": 122.46,
+      "text": "it's my content"
+    },
+    {
+      "start": 122.46,
+      "end": 124.46,
+      "text": "we will never put any copyright on you"
+    },
+    {
+      "start": 124.46,
+      "end": 126.46,
+      "text": "so we own that content"
+    },
+    {
+      "start": 126.46,
+      "end": 128.46,
+      "text": "you go to my YouTube DSA playlist"
+    },
+    {
+      "start": 128.46,
+      "end": 129.46,
+      "text": "on which?"
+    },
+    {
+      "start": 129.46,
+      "end": 131.46,
+      "text": "on YouTube DSA playlist"
+    },
+    {
+      "start": 131.46,
+      "end": 133.46,
+      "text": "now suppose there are 100 videos in it"
+    },
+    {
+      "start": 133.46,
+      "end": 134.46,
+      "text": "you will get a free tool"
+    },
+    {
+      "start": 134.46,
+      "end": 135.46,
+      "text": "ask Claude"
+    },
+    {
+      "start": 135.46,
+      "end": 138.46,
+      "text": "what is the tool to do transcription on youtube?"
+    },
+    {
+      "start": 138.46,
+      "end": 141.46,
+      "text": "if you put a link of my video on that tool"
+    },
+    {
+      "start": 141.46,
+      "end": 144.46,
+      "text": "you will get a transcription of 3 pages"
+    },
+    {
+      "start": 144.46,
+      "end": 147.46,
+      "text": "you will get a transcription of 3 pages"
+    },
+    {
+      "start": 147.46,
+      "end": 150.46,
+      "text": "you have done this for 100 videos"
+    },
+    {
+      "start": 150.46,
+      "end": 153.46,
+      "text": "now what will you do?"
+    },
+    {
+      "start": 153.46,
+      "end": 156.46,
+      "text": "you will make a rag of the whole transcription"
+    },
+    {
+      "start": 156.46,
+      "end": 159.46,
+      "text": "where will you upload it?"
+    },
+    {
+      "start": 159.46,
+      "end": 162.46,
+      "text": "you will upload it in quadrant"
+    },
+    {
+      "start": 162.46,
+      "end": 168.46,
+      "text": "So once you have made a collection in quadrant, you have pushed all the knowledge there and it has become a vector database."
+    },
+    {
+      "start": 168.46,
+      "end": 178.46,
+      "text": "Now if you ever need to revise while studying, if you ever need to know where this sliding window question is from,"
+    },
+    {
+      "start": 178.46,
+      "end": 182.46,
+      "text": "then you will not go and open my video and see what happened here minute by minute."
+    },
+    {
+      "start": 182.46,
+      "end": 187.46,
+      "text": "Who will you ask? You will ask your LLM. What will LLM do?"
+    },
+    {
+      "start": 187.46,
+      "end": 190.46,
+      "text": "LLM will use your RAG"
+    },
+    {
+      "start": 190.46,
+      "end": 193.46,
+      "text": "Quadrant will do all the work for you"
+    },
+    {
+      "start": 193.46,
+      "end": 196.46,
+      "text": "Quadrant will do all the work for you"
+    },
+    {
+      "start": 196.46,
+      "end": 198.46,
+      "text": "It will read the entire transcribe"
+    },
+    {
+      "start": 198.46,
+      "end": 199.46,
+      "text": "According to your query"
+    },
+    {
+      "start": 199.46,
+      "end": 201.46,
+      "text": "The better you write your query"
+    },
+    {
+      "start": 201.46,
+      "end": 203.46,
+      "text": "The matching of your query"
+    },
+    {
+      "start": 203.46,
+      "end": 205.46,
+      "text": "Whatever the transcription is"
+    },
+    {
+      "start": 205.46,
+      "end": 207.46,
+      "text": "Quadrant will return it to you"
+    },
+    {
+      "start": 207.46,
+      "end": 210.46,
+      "text": "And it will also give you the link of the video"
+    },
+    {
+      "start": 210.46,
+      "end": 211.46,
+      "text": "How will it give the link of the video?"
+    },
+    {
+      "start": 211.46,
+      "end": 212.46,
+      "text": "From the payload"
+    },
+    {
+      "start": 212.46,
+      "end": 214.46,
+      "text": "We will also enter the link of the video in the payload"
+    },
+    {
+      "start": 214.46,
+      "end": 216.46,
+      "text": "So you will also get the link of the video"
+    },
+    {
+      "start": 216.46,
+      "end": 221.16,
+      "text": "moreover, at what time did they talk about this? at what time stamp did they talk about this?"
+    },
+    {
+      "start": 221.16,
+      "end": 229.16,
+      "text": "suppose you ask about the concept of sliding window, quadrant thinks that they talked about this in video number 12"
+    },
+    {
+      "start": 229.16,
+      "end": 235.16,
+      "text": "and at what time? they talked about this at 30 minutes and 7 seconds, what do you have to do?"
+    },
+    {
+      "start": 235.16,
+      "end": 239.16,
+      "text": "you have to open the video and go and see that exact thing"
+    },
+    {
+      "start": 239.16,
+      "end": 243.16,
+      "text": "so how useful is this? this is a very unique idea, there is no such software till date"
+    },
+    {
+      "start": 243.16,
+      "end": 246.16,
+      "text": "this is also useful for you and the idea is also unique"
+    },
+    {
+      "start": 246.16,
+      "end": 251.16,
+      "text": "it is also good for me because you keep asking us how to revise and how to not revise"
+    },
+    {
+      "start": 251.16,
+      "end": 255.16,
+      "text": "so it is also good for me because we can't write all these things in the description of every video"
+    },
+    {
+      "start": 255.16,
+      "end": 258.16,
+      "text": "so you make this, how will you make this?"
+    },
+    {
+      "start": 258.16,
+      "end": 261.16,
+      "text": "after today's lecture you will fully understand how to make this"
+    },
+    {
+      "start": 261.16,
+      "end": 264.16,
+      "text": "so this is your rough idea, what is it?"
+    },
+    {
+      "start": 264.16,
+      "end": 268.16,
+      "text": "rough idea, implement this and make this"
+    },
+    {
+      "start": 268.16,
+      "end": 272.16,
+      "text": "The more I teach you about RAC, the more I can't teach you 100 videos."
+    },
+    {
+      "start": 272.16,
+      "end": 276.16,
+      "text": "Now, let's talk about these two things."
+    },
+    {
+      "start": 276.16,
+      "end": 278.16,
+      "text": "Filter and HNSW."
+    },
+    {
+      "start": 278.16,
+      "end": 279.16,
+      "text": "Yesterday, we studied Quadrant."
+    },
+    {
+      "start": 279.16,
+      "end": 281.16,
+      "text": "Yesterday, we did basic things in Quadrant."
+    },
+    {
+      "start": 281.16,
+      "end": 283.16,
+      "text": "What did we do? Let's revise it."
+    },
+    {
+      "start": 283.16,
+      "end": 285.16,
+      "text": "Yesterday, what did we do in Quadrant?"
+    },
+    {
+      "start": 285.16,
+      "end": 287.16,
+      "text": "First of all, we made a knowledge."
+    },
+    {
+      "start": 287.16,
+      "end": 288.16,
+      "text": "What did we make?"
+    },
+    {
+      "start": 288.16,
+      "end": 290.16,
+      "text": "Knowledge, which was a text file."
+    },
+    {
+      "start": 290.16,
+      "end": 292.16,
+      "text": "It had a text of 6 lines."
+    },
+    {
+      "start": 292.16,
+      "end": 293.16,
+      "text": "That's good."
+    },
+    {
+      "start": 293.16,
+      "end": 297.16,
+      "text": "After that, we made a collection in Quadrant."
+    },
+    {
+      "start": 297.16,
+      "end": 300.16,
+      "text": "We made a collection on a quadrant. What is a collection?"
+    },
+    {
+      "start": 300.16,
+      "end": 305.16,
+      "text": "Collection is a collection of points."
+    },
+    {
+      "start": 305.16,
+      "end": 310.16,
+      "text": "Just like there is a row in SQL, there is a point in a quadrant."
+    },
+    {
+      "start": 310.16,
+      "end": 314.16,
+      "text": "What is a point? Point is made up of three things."
+    },
+    {
+      "start": 314.16,
+      "end": 319.16,
+      "text": "First of all, ID, its vector and its payload."
+    },
+    {
+      "start": 319.16,
+      "end": 324.16,
+      "text": "What is ID? ID is the identifier of the number of points."
+    },
+    {
+      "start": 324.16,
+      "end": 338.66,
+      "text": "Vector means the array that you have made is of 384 size, what is payload? Actual data, from which the vector is made."
+    },
+    {
+      "start": 338.66,
+      "end": 353.16,
+      "text": "Now what did you do to these points? Upsert means upload plus insert, if this point is not there then upload it, if it is there then don't do anything, it is a good thing."
+    },
+    {
+      "start": 353.16,
+      "end": 357.82,
+      "text": "After that you used to write a search function."
+    },
+    {
+      "start": 357.82,
+      "end": 359.82,
+      "text": "What is a search function?"
+    },
+    {
+      "start": 359.82,
+      "end": 362.82,
+      "text": "Suppose a quadrant has a total of 6 vectors."
+    },
+    {
+      "start": 362.82,
+      "end": 364.82,
+      "text": "You get a query."
+    },
+    {
+      "start": 364.82,
+      "end": 366.82,
+      "text": "An array of that query is created."
+    },
+    {
+      "start": 366.82,
+      "end": 369.82,
+      "text": "In this query and in these 6 vectors,"
+    },
+    {
+      "start": 369.82,
+      "end": 371.82,
+      "text": "the most matching result,"
+    },
+    {
+      "start": 371.82,
+      "end": 372.82,
+      "text": "the best result,"
+    },
+    {
+      "start": 372.82,
+      "end": 374.82,
+      "text": "the most relevant result,"
+    },
+    {
+      "start": 374.82,
+      "end": 376.82,
+      "text": "the top k results,"
+    },
+    {
+      "start": 376.82,
+      "end": 378.82,
+      "text": "returns this."
+    },
+    {
+      "start": 378.82,
+      "end": 380.82,
+      "text": "Where does this top k result go?"
+    },
+    {
+      "start": 380.82,
+      "end": 382.82,
+      "text": "this is the top result"
+    },
+    {
+      "start": 382.82,
+      "end": 384.82,
+      "text": "it becomes the context"
+    },
+    {
+      "start": 384.82,
+      "end": 386.82,
+      "text": "ask LLM"
+    },
+    {
+      "start": 386.82,
+      "end": 388.82,
+      "text": "ask LLM and LLM finally"
+    },
+    {
+      "start": 388.82,
+      "end": 390.82,
+      "text": "gives you the answer"
+    },
+    {
+      "start": 390.82,
+      "end": 392.82,
+      "text": "in yesterday's quadrant this was covered"
+    },
+    {
+      "start": 392.82,
+      "end": 394.82,
+      "text": "and this is the actual drag"
+    },
+    {
+      "start": 394.82,
+      "end": 396.82,
+      "text": "now two things come"
+    },
+    {
+      "start": 396.82,
+      "end": 398.82,
+      "text": "filters and HNSW"
+    },
+    {
+      "start": 398.82,
+      "end": 400.82,
+      "text": "HNSW"
+    },
+    {
+      "start": 400.82,
+      "end": 402.82,
+      "text": "now what is HNSW"
+    },
+    {
+      "start": 402.82,
+      "end": 404.82,
+      "text": "I will tell you in short"
+    },
+    {
+      "start": 404.82,
+      "end": 406.82,
+      "text": "don't get into math"
+    },
+    {
+      "start": 406.82,
+      "end": 408.82,
+      "text": "understand what is HNSW"
+    },
+    {
+      "start": 408.82,
+      "end": 430.82,
+      "text": "hierarchical, navigable or navigation, small world, hnsw, hierarchical, navigable, small world"
+    },
+    {
+      "start": 430.82,
+      "end": 436.82,
+      "text": "this is a type of algorithm, now I will explain you what actually happens"
+    },
+    {
+      "start": 436.82,
+      "end": 441.82,
+      "text": "Now how will the quadrant search?"
+    },
+    {
+      "start": 441.82,
+      "end": 450.82,
+      "text": "The main work of quadrant is that if quadrant has 6 vectors"
+    },
+    {
+      "start": 450.82,
+      "end": 453.82,
+      "text": "and this is the array of your query."
+    },
+    {
+      "start": 453.82,
+      "end": 455.82,
+      "text": "So what is the work of quadrant?"
+    },
+    {
+      "start": 455.82,
+      "end": 461.82,
+      "text": "In this query and these vectors in your database"
+    },
+    {
+      "start": 461.82,
+      "end": 465.82,
+      "text": "out maximum similarity things."
+    },
+    {
+      "start": 465.82,
+      "end": 468.82,
+      "text": "Maximum similarity, which similarity?"
+    },
+    {
+      "start": 468.82,
+      "end": 470.82,
+      "text": "Cosine similarity. Which similarity?"
+    },
+    {
+      "start": 470.82,
+      "end": 472.82,
+      "text": "Cosine similarity."
+    },
+    {
+      "start": 472.82,
+      "end": 475.82,
+      "text": "Maximum similarity's top three things."
+    },
+    {
+      "start": 475.82,
+      "end": 477.82,
+      "text": "So, how will the quadrant do this?"
+    },
+    {
+      "start": 477.82,
+      "end": 479.82,
+      "text": "There is one method,"
+    },
+    {
+      "start": 479.82,
+      "end": 481.82,
+      "text": "that you take this query."
+    },
+    {
+      "start": 481.82,
+      "end": 483.82,
+      "text": "Make it a cosine similarity with this,"
+    },
+    {
+      "start": 483.82,
+      "end": 484.82,
+      "text": "it will give the scores."
+    },
+    {
+      "start": 484.82,
+      "end": 490.82,
+      "text": "Make it with this, make it with this."
+    },
+    {
+      "start": 490.82,
+      "end": 494.82,
+      "text": "If you get 6 scores, take the top 3 scores from that."
+    },
+    {
+      "start": 494.82,
+      "end": 496.82,
+      "text": "What is this? This is a linear search."
+    },
+    {
+      "start": 496.82,
+      "end": 499.82,
+      "text": "This is a linear search that you are looking at every vector."
+    },
+    {
+      "start": 499.82,
+      "end": 501.82,
+      "text": "It will work in small vectors."
+    },
+    {
+      "start": 501.82,
+      "end": 503.82,
+      "text": "There is no problem in 6 vectors, do it well."
+    },
+    {
+      "start": 503.82,
+      "end": 505.82,
+      "text": "Do it well in 100 vectors, do it well in 1000 vectors too."
+    },
+    {
+      "start": 505.82,
+      "end": 508.82,
+      "text": "But now when your vector size is 10 crores."
+    },
+    {
+      "start": 508.82,
+      "end": 510.82,
+      "text": "How many vectors do you have? 10 crores."
+    },
+    {
+      "start": 510.82,
+      "end": 513.82,
+      "text": "What is the size of every vector? 384."
+    },
+    {
+      "start": 513.82,
+      "end": 515.82,
+      "text": "Now if you have come down to do this linear search,"
+    },
+    {
+      "start": 515.82,
+      "end": 518.82,
+      "text": "that we will look at every vector and we will get the score of every vector,"
+    },
+    {
+      "start": 518.82,
+      "end": 526.82,
+      "text": "then you will keep doing this, your query will take 5-5 minutes and it will not work, so your time will be over, so this is not possible in 10 crores,"
+    },
+    {
+      "start": 526.82,
+      "end": 535.82,
+      "text": "we are saying less than 5 minutes, your query will start taking 20 minutes, your user will be completely frustrated, so this linear search is not possible to tackle this,"
+    },
+    {
+      "start": 535.82,
+      "end": 539.82,
+      "text": "What is HNSW?"
+    },
+    {
+      "start": 539.82,
+      "end": 551.82,
+      "text": "HNSW is the main concept of HNSW."
+    },
+    {
+      "start": 551.82,
+      "end": 556.82,
+      "text": "Its full form is Hierarchical Navigable Small World."
+    },
+    {
+      "start": 556.82,
+      "end": 567.82,
+      "text": "When you look at your real world from above, you think about your world from above, you think about our earth, then you think that it is very big."
+    },
+    {
+      "start": 567.82,
+      "end": 573.82,
+      "text": "You think that it is very big. You think that it is a very big earth. How big is India? Take India. How big is India?"
+    },
+    {
+      "start": 573.82,
+      "end": 580.82,
+      "text": "You think from above and see how big India is. How many places are there in India? There are millions of types of places. There are varieties of things of millions of types of people."
+    },
+    {
+      "start": 580.82,
+      "end": 582.82,
+      "text": "So India is very big."
+    },
+    {
+      "start": 582.82,
+      "end": 592.82,
+      "text": "Now suppose someone tells you that in India, in Delhi, in Delhi's Connaught Place,"
+    },
+    {
+      "start": 592.82,
+      "end": 596.82,
+      "text": "Do you know the Connaught Place in Delhi where the CJP event took place?"
+    },
+    {
+      "start": 596.82,
+      "end": 605.82,
+      "text": "There is a small shop in the Connaught Place in Delhi called Kalyan Jewellers."
+    },
+    {
+      "start": 605.82,
+      "end": 612.82,
+      "text": "If someone asks you to go the exact way of this, it means to reach here."
+    },
+    {
+      "start": 612.82,
+      "end": 615.82,
+      "text": "Now where are we sitting? We are sitting in Bangalore."
+    },
+    {
+      "start": 615.82,
+      "end": 621.82,
+      "text": "We are sitting in a small house in Bangalore."
+    },
+    {
+      "start": 621.82,
+      "end": 623.82,
+      "text": "Now if someone asks us to do one thing,"
+    },
+    {
+      "start": 623.82,
+      "end": 629.82,
+      "text": "you go to Kalyan Jewellers of Kanot Place in Delhi."
+    },
+    {
+      "start": 629.82,
+      "end": 633.82,
+      "text": "If you think about it from above, then you will feel that it is a very big task."
+    },
+    {
+      "start": 633.82,
+      "end": 637.82,
+      "text": "how far is it, how many places are there, means from Bangalore to Delhi"
+    },
+    {
+      "start": 637.82,
+      "end": 642.32,
+      "text": "there will be thousands of streets, thousands of shops, basically there will be lakhs of shops."
+    },
+    {
+      "start": 642.32,
+      "end": 646.32,
+      "text": "So when you see it from above, you will feel that this is a very unsolvable problem."
+    },
+    {
+      "start": 646.32,
+      "end": 649.82,
+      "text": "This is very big, means this will not be possible, we don't know this."
+    },
+    {
+      "start": 649.82,
+      "end": 655.32,
+      "text": "But what does HNSW say? That the world is not that big, the world is actually very small."
+    },
+    {
+      "start": 655.32,
+      "end": 659.82,
+      "text": "The world is actually very small. Now what does HNSW do?"
+    },
+    {
+      "start": 659.82,
+      "end": 661.82,
+      "text": "First, I will tell you what linear search does."
+    },
+    {
+      "start": 661.82,
+      "end": 663.82,
+      "text": "What does linear search do?"
+    },
+    {
+      "start": 663.82,
+      "end": 668.82,
+      "text": "We come out of our house from Bangalore."
+    },
+    {
+      "start": 668.82,
+      "end": 671.82,
+      "text": "The smallest lane in front of me,"
+    },
+    {
+      "start": 671.82,
+      "end": 673.82,
+      "text": "when we came out of the house, the lane turned."
+    },
+    {
+      "start": 673.82,
+      "end": 675.82,
+      "text": "We entered the lane."
+    },
+    {
+      "start": 675.82,
+      "end": 680.82,
+      "text": "Now we saw that there are 3 shops in the lane."
+    },
+    {
+      "start": 680.82,
+      "end": 683.82,
+      "text": "Now we started asking from each shop one by one."
+    },
+    {
+      "start": 683.82,
+      "end": 685.82,
+      "text": "Are you Kalyan Jewellers?"
+    },
+    {
+      "start": 685.82,
+      "end": 687.82,
+      "text": "They will say no, we are in Bangalore, not Delhi."
+    },
+    {
+      "start": 687.82,
+      "end": 688.82,
+      "text": "It is obvious that no."
+    },
+    {
+      "start": 688.82,
+      "end": 689.82,
+      "text": "You are Kalyan jewellers?"
+    },
+    {
+      "start": 689.82,
+      "end": 690.82,
+      "text": "No."
+    },
+    {
+      "start": 690.82,
+      "end": 691.82,
+      "text": "You are?"
+    },
+    {
+      "start": 691.82,
+      "end": 692.82,
+      "text": "No."
+    },
+    {
+      "start": 692.82,
+      "end": 697.82,
+      "text": "After that we will say that the first lane is over, enter the next lane, enter the next"
+    },
+    {
+      "start": 697.82,
+      "end": 699.82,
+      "text": "lane, enter the next lane, enter the right lane."
+    },
+    {
+      "start": 699.82,
+      "end": 703.82,
+      "text": "There are five shops there, they are roaming around, crying, asking in every shop that"
+    },
+    {
+      "start": 703.82,
+      "end": 704.82,
+      "text": "are you Kalyan?"
+    },
+    {
+      "start": 704.82,
+      "end": 705.82,
+      "text": "Are you Kalyan?"
+    },
+    {
+      "start": 705.82,
+      "end": 706.82,
+      "text": "Are you Kalyan?"
+    },
+    {
+      "start": 706.82,
+      "end": 711.82,
+      "text": "By doing this, by doing this, by doing this, by doing this, a time will come when we will"
+    },
+    {
+      "start": 711.82,
+      "end": 715.82,
+      "text": "ask the shops of the entire Bangalore, the same question that are you Kalyan or not?"
+    },
+    {
+      "start": 715.82,
+      "end": 716.82,
+      "text": "Are you Kalyan or not?"
+    },
+    {
+      "start": 716.82,
+      "end": 720.82,
+      "text": "No, every shop will refuse us from Bangalore that no, we are not Kalyan Jewellers from Delhi."
+    },
+    {
+      "start": 720.82,
+      "end": 724.82,
+      "text": "It's a good thing. Now, we are in the next city from Bangalore,"
+    },
+    {
+      "start": 724.82,
+      "end": 728.82,
+      "text": "going from Bangalore to Delhi in the next city, same work, same thing,"
+    },
+    {
+      "start": 728.82,
+      "end": 732.82,
+      "text": "in every street of every city, in every shop, we are asking, we are getting into someone's"
+    },
+    {
+      "start": 732.82,
+      "end": 736.82,
+      "text": "latrine, we are saying you are Kalyan Jewellers, they are saying no, they are not Kalyan Jewellers. This is"
+    },
+    {
+      "start": 736.82,
+      "end": 740.82,
+      "text": "linear search, so you see how useless the process is, what are you doing?"
+    },
+    {
+      "start": 740.82,
+      "end": 744.82,
+      "text": "You have to go to the cannot place of Delhi and in every street of Bangalore, in every shop,"
+    },
+    {
+      "start": 744.82,
+      "end": 748.82,
+      "text": "whether you are a Kalyan Jewellers or not. You will get an answer for this somewhere."
+    },
+    {
+      "start": 748.82,
+      "end": 752.82,
+      "text": "It will happen at some point that you will search the whole of India and at some point"
+    },
+    {
+      "start": 752.82,
+      "end": 756.82,
+      "text": "you will reach the real Kalyan Jewellers of Delhi. So you will get the answer."
+    },
+    {
+      "start": 756.82,
+      "end": 760.82,
+      "text": "But it will take a lot of time and it is a very useless process."
+    },
+    {
+      "start": 760.82,
+      "end": 764.82,
+      "text": "Exactly this is linear search. Exactly this is linear search."
+    },
+    {
+      "start": 764.82,
+      "end": 768.82,
+      "text": "From here, all the shops in between Delhi are being asked by everyone that are there Kalyan Jewellers?"
+    },
+    {
+      "start": 768.82,
+      "end": 772.82,
+      "text": "We are saying that we are not Kalyan Jewellers. What is this? This is a linear search."
+    },
+    {
+      "start": 772.82,
+      "end": 782.82,
+      "text": "HNSW doesn't tell you to do this. HNSW tells you to stop. First of all, you are in Bangalore."
+    },
+    {
+      "start": 782.82,
+      "end": 787.82,
+      "text": "Where is your destination? To go to Delhi. To go to Connaught Place in Delhi as well."
+    },
+    {
+      "start": 787.82,
+      "end": 795.82,
+      "text": "And to go to Kalyan Jewelers in Connaught Place as well. HNSW tells you to stop. The world is too small."
+    },
+    {
+      "start": 795.82,
+      "end": 801.82,
+      "text": "First of all, stop asking in the streets of Bangalore, stop reaching the streets of Bangalore."
+    },
+    {
+      "start": 801.82,
+      "end": 808.82,
+      "text": "When to start asking? When you reach as close as possible to Kalyan Jewellers."
+    },
+    {
+      "start": 808.82,
+      "end": 816.82,
+      "text": "When you reach as close as possible to Kalyan Jewellers, then you start this street thing."
+    },
+    {
+      "start": 816.82,
+      "end": 821.82,
+      "text": "What will we do to reach as close as possible? First of all, we don't have to do any work in Bangalore."
+    },
+    {
+      "start": 821.82,
+      "end": 825.82,
+      "text": "We don't have to do that. We have to directly leave Bangalore for the airport."
+    },
+    {
+      "start": 825.82,
+      "end": 830.82,
+      "text": "We have to ask one question in Bangalore that where is the airport of Bangalore?"
+    },
+    {
+      "start": 830.82,
+      "end": 833.82,
+      "text": "We don't have to ask Kalyanjewelers. We have forgotten Kalyanjewelers."
+    },
+    {
+      "start": 833.82,
+      "end": 837.82,
+      "text": "We have to ask one question in Bangalore. Where is the airport of Bangalore?"
+    },
+    {
+      "start": 837.82,
+      "end": 840.82,
+      "text": "Will anyone tell us? The airport is there. The airport has arrived."
+    },
+    {
+      "start": 840.82,
+      "end": 844.82,
+      "text": "We have to ask one question from the airport."
+    },
+    {
+      "start": 844.82,
+      "end": 848.82,
+      "text": "Which is the next flight to Delhi?"
+    },
+    {
+      "start": 848.82,
+      "end": 850.82,
+      "text": "We have to ask only one question."
+    },
+    {
+      "start": 850.82,
+      "end": 852.82,
+      "text": "Kalyanjewelers have completely forgotten."
+    },
+    {
+      "start": 852.82,
+      "end": 854.82,
+      "text": "They have left Kalyanjewelers."
+    },
+    {
+      "start": 854.82,
+      "end": 856.82,
+      "text": "Which is the next flight of Delhi?"
+    },
+    {
+      "start": 856.82,
+      "end": 858.82,
+      "text": "Which gate are they going to?"
+    },
+    {
+      "start": 858.82,
+      "end": 860.82,
+      "text": "They boarded the next flight of Delhi and landed at Delhi airport."
+    },
+    {
+      "start": 860.82,
+      "end": 862.82,
+      "text": "Where?"
+    },
+    {
+      "start": 862.82,
+      "end": 864.82,
+      "text": "At Delhi airport."
+    },
+    {
+      "start": 864.82,
+      "end": 866.82,
+      "text": "At Delhi airport."
+    },
+    {
+      "start": 866.82,
+      "end": 868.82,
+      "text": "We have to ask one thing."
+    },
+    {
+      "start": 868.82,
+      "end": 870.82,
+      "text": "Where is the way to Cannot Place?"
+    },
+    {
+      "start": 870.82,
+      "end": 872.82,
+      "text": "Tell us the way to Cannot Place."
+    },
+    {
+      "start": 872.82,
+      "end": 874.82,
+      "text": "We don't have to ask Kalyanjewelers."
+    },
+    {
+      "start": 874.82,
+      "end": 876.82,
+      "text": "Tell us the way to Cannot Place."
+    },
+    {
+      "start": 876.82,
+      "end": 885.82,
+      "text": "Now when you have reached the Cannot Place, then you have reached as close as possible."
+    },
+    {
+      "start": 885.82,
+      "end": 895.82,
+      "text": "Now you start roaming in every street of the Cannot Place and start asking every street shop that you are, you are, you are, you are."
+    },
+    {
+      "start": 895.82,
+      "end": 900.82,
+      "text": "What will happen? You will see 10 shops, you will get Kalyan Jewelers."
+    },
+    {
+      "start": 900.82,
+      "end": 907.26,
+      "text": "This is the intuition of HNSW. It says that you have to find something in your house."
+    },
+    {
+      "start": 907.26,
+      "end": 911.42,
+      "text": "Don't think that the world is so big and we will find everything and we will not find everything."
+    },
+    {
+      "start": 911.42,
+      "end": 914.78,
+      "text": "Reach as close as possible. The world is very small."
+    },
+    {
+      "start": 914.78,
+      "end": 920.26,
+      "text": "Someone knows someone. Every man and everything is connected to something."
+    },
+    {
+      "start": 920.26,
+      "end": 924.26,
+      "text": "Bangalore is connected to the airport. Airport is connected to Delhi airport."
+    },
+    {
+      "start": 924.26,
+      "end": 929.16,
+      "text": "Delhi airport is connected to Kanot place. Kanot place is connected to your Kalyan Jewellers."
+    },
+    {
+      "start": 929.16,
+      "end": 934.98,
+      "text": "So everything is connected, so take the benefit of the connection and take the hops."
+    },
+    {
+      "start": 934.98,
+      "end": 939.88,
+      "text": "Now see, we went to the airport from Bangalore, we skipped 1 lakh shops in one go,"
+    },
+    {
+      "start": 939.88,
+      "end": 943.4,
+      "text": "we removed 1 lakh shops in one go, that no, this will not happen."
+    },
+    {
+      "start": 943.4,
+      "end": 946.78,
+      "text": "We took a flight from the airport to Delhi airport, in one go,"
+    },
+    {
+      "start": 946.78,
+      "end": 949.54,
+      "text": "in all the cities that are coming in between, crores of shops,"
+    },
+    {
+      "start": 949.54,
+      "end": 952.62,
+      "text": "everything was skipped, no need to ask anyone."
+    },
+    {
+      "start": 952.62,
+      "end": 955.66,
+      "text": "We went to the Connaught Place from Delhi airport, we came in one go,"
+    },
+    {
+      "start": 955.66,
+      "end": 985.64,
+      "text": "then 1 lakh shops got skipped, once we reached the road place, we started our linear that you are there, you are there, you are there, you are there, we got it in 10-20 times, this is the intuition of HNSW, no one will ask you the math of this, they will ask you that what is HNSW, you have to explain it in the same way, what does HNSW do, that there is connection in vectors, there is connection in vectors, so when you have to find HNSW, that there is some query, which vector is closest to it,"
+    },
+    {
+      "start": 985.64,
+      "end": 988.14,
+      "text": "what is the closest vector from this?"
+    },
+    {
+      "start": 988.14,
+      "end": 990.14,
+      "text": "So, what does HNSW do?"
+    },
+    {
+      "start": 990.14,
+      "end": 993.14,
+      "text": "It checks if there is something in this query."
+    },
+    {
+      "start": 993.14,
+      "end": 997.14,
+      "text": "In which region will we get the closest vector of this query?"
+    },
+    {
+      "start": 997.14,
+      "end": 999.14,
+      "text": "It went directly to that region."
+    },
+    {
+      "start": 999.14,
+      "end": 1001.14,
+      "text": "It went directly to that vector of region."
+    },
+    {
+      "start": 1001.14,
+      "end": 1003.64,
+      "text": "Now, suppose there is one lakh vector in this region."
+    },
+    {
+      "start": 1003.64,
+      "end": 1006.64,
+      "text": "Again, it did the same thing that there is one lakh vector in this region."
+    },
+    {
+      "start": 1006.64,
+      "end": 1009.14,
+      "text": "In which region can it be found?"
+    },
+    {
+      "start": 1009.14,
+      "end": 1011.64,
+      "text": "It went directly to that sub region."
+    },
+    {
+      "start": 1011.64,
+      "end": 1020.64,
+      "text": "By repeating this process, we find the nearest vector HNSW, exactly what we did here."
+    },
+    {
+      "start": 1020.64,
+      "end": 1025.64,
+      "text": "If we want to go to Kalyan Jewelers, how will we go? How will we reach the closest?"
+    },
+    {
+      "start": 1025.64,
+      "end": 1028.64,
+      "text": "What is the region? We got to know that first of all, go to the airport,"
+    },
+    {
+      "start": 1028.64,
+      "end": 1031.64,
+      "text": "from the airport go to Delhi, from Delhi go to the region of Connaught Place,"
+    },
+    {
+      "start": 1031.64,
+      "end": 1036.64,
+      "text": "go there and continue your search. What is the name of this thing? HNSW."
+    },
+    {
+      "start": 1036.64,
+      "end": 1042.24,
+      "text": "And QuadrantDB uses HNSW to find top 3 for your query."
+    },
+    {
+      "start": 1042.24,
+      "end": 1044.64,
+      "text": "So, did you understand? Now let's move on to filter."
+    },
+    {
+      "start": 1044.64,
+      "end": 1050.64,
+      "text": "Next is filter. What is filter? Nothing. It is a fake thing."
+    },
+    {
+      "start": 1050.64,
+      "end": 1052.64,
+      "text": "Let's see what filter is."
+    },
+    {
+      "start": 1052.64,
+      "end": 1057.64,
+      "text": "Yesterday when we uploaded text in Quadrant, there were 6 lines."
+    },
+    {
+      "start": 1057.64,
+      "end": 1060.64,
+      "text": "But in real production, there are not 6 lines."
+    },
+    {
+      "start": 1060.64,
+      "end": 1067.64,
+      "text": "In real production, everything is in JSON format."
+    },
+    {
+      "start": 1067.64,
+      "end": 1071.64,
+      "text": "For example, if a company has an HR policy."
+    },
+    {
+      "start": 1071.64,
+      "end": 1078.64,
+      "text": "For example, one policy is 24 days of leave."
+    },
+    {
+      "start": 1078.64,
+      "end": 1080.64,
+      "text": "This is one policy."
+    },
+    {
+      "start": 1080.64,
+      "end": 1084.64,
+      "text": "It is possible that this is its text."
+    },
+    {
+      "start": 1084.64,
+      "end": 1088.64,
+      "text": "But there are many categories in HR policy."
+    },
+    {
+      "start": 1088.64,
+      "end": 1095.18,
+      "text": "leave policy, salary policy, working policy, posh policy, there are all types of HR policies"
+    },
+    {
+      "start": 1095.18,
+      "end": 1099.7,
+      "text": "so let's say you added category field in this, HR added their category field"
+    },
+    {
+      "start": 1099.7,
+      "end": 1106.58,
+      "text": "and wrote in category that this is vacation, yes, category is vacation"
+    },
+    {
+      "start": 1106.58,
+      "end": 1112.0,
+      "text": "and added another category in this, is active, is active, it is possible that"
+    },
+    {
+      "start": 1112.0,
+      "end": 1116.14,
+      "text": "some policy gets deprecated, it is possible that first company gave 24 days"
+    },
+    {
+      "start": 1116.14,
+      "end": 1122.14,
+      "text": "Now the company is saying that we will give it for 8 days, so the 24-day one will become non-active and HR will update it."
+    },
+    {
+      "start": 1122.14,
+      "end": 1125.14,
+      "text": "So, assume this active is written here as true."
+    },
+    {
+      "start": 1125.14,
+      "end": 1129.14,
+      "text": "This is one item of HR."
+    },
+    {
+      "start": 1129.14,
+      "end": 1131.14,
+      "text": "Suppose there is one more item of HR."
+    },
+    {
+      "start": 1131.14,
+      "end": 1140.14,
+      "text": "Its text is 8 hours of working per day."
+    },
+    {
+      "start": 1140.14,
+      "end": 1142.14,
+      "text": "Now, its category is not vacation."
+    },
+    {
+      "start": 1142.14,
+      "end": 1144.14,
+      "text": "What is its category?"
+    },
+    {
+      "start": 1144.14,
+      "end": 1147.14,
+      "text": "work-life balance"
+    },
+    {
+      "start": 1147.14,
+      "end": 1150.14,
+      "text": "it comes in work-life balance category"
+    },
+    {
+      "start": 1150.14,
+      "end": 1153.14,
+      "text": "and it also has is active"
+    },
+    {
+      "start": 1153.14,
+      "end": 1156.14,
+      "text": "is active is true"
+    },
+    {
+      "start": 1156.14,
+      "end": 1159.14,
+      "text": "now one more item"
+    },
+    {
+      "start": 1159.14,
+      "end": 1162.14,
+      "text": "one more item"
+    },
+    {
+      "start": 1162.14,
+      "end": 1165.14,
+      "text": "it has text 12 days of leave"
+    },
+    {
+      "start": 1165.14,
+      "end": 1168.14,
+      "text": "it has text 12 days of leave"
+    },
+    {
+      "start": 1168.14,
+      "end": 1171.14,
+      "text": "its category is also vacation"
+    },
+    {
+      "start": 1171.14,
+      "end": 1174.14,
+      "text": "this category is also a vacation"
+    },
+    {
+      "start": 1174.14,
+      "end": 1177.14,
+      "text": "but now you will say that here it is written 24 days"
+    },
+    {
+      "start": 1177.14,
+      "end": 1178.14,
+      "text": "that is why we are saying"
+    },
+    {
+      "start": 1178.14,
+      "end": 1180.14,
+      "text": "suppose this was of earlier"
+    },
+    {
+      "start": 1180.14,
+      "end": 1181.14,
+      "text": "this was 2 years earlier"
+    },
+    {
+      "start": 1181.14,
+      "end": 1182.14,
+      "text": "is active, false"
+    },
+    {
+      "start": 1182.14,
+      "end": 1183.14,
+      "text": "this is not active"
+    },
+    {
+      "start": 1183.14,
+      "end": 1185.14,
+      "text": "this is not removed from vector db"
+    },
+    {
+      "start": 1185.14,
+      "end": 1187.14,
+      "text": "but is active is updated"
+    },
+    {
+      "start": 1187.14,
+      "end": 1189.14,
+      "text": "so these 3 items are there"
+    },
+    {
+      "start": 1189.14,
+      "end": 1190.14,
+      "text": "these 3 items"
+    },
+    {
+      "start": 1190.14,
+      "end": 1192.14,
+      "text": "now where are these 3 items stored"
+    },
+    {
+      "start": 1192.14,
+      "end": 1194.14,
+      "text": "in your vector db"
+    },
+    {
+      "start": 1194.14,
+      "end": 1197.14,
+      "text": "or in your quadrant"
+    },
+    {
+      "start": 1197.14,
+      "end": 1199.14,
+      "text": "good thing"
+    },
+    {
+      "start": 1199.14,
+      "end": 1200.14,
+      "text": "now see"
+    },
+    {
+      "start": 1200.14,
+      "end": 1203.28,
+      "text": "Where is it stored? It is stored in the quadrant."
+    },
+    {
+      "start": 1203.28,
+      "end": 1205.28,
+      "text": "Now what is the meaning of filter?"
+    },
+    {
+      "start": 1205.28,
+      "end": 1208.28,
+      "text": "Someone asked a query"
+    },
+    {
+      "start": 1208.28,
+      "end": 1215.28,
+      "text": "How many days of leave?"
+    },
+    {
+      "start": 1215.28,
+      "end": 1218.28,
+      "text": "Yes, someone asked this question."
+    },
+    {
+      "start": 1218.28,
+      "end": 1223.28,
+      "text": "Now tell me one thing, after seeing this question"
+    },
+    {
+      "start": 1223.28,
+      "end": 1226.28,
+      "text": "Which category do you find this question?"
+    },
+    {
+      "start": 1226.28,
+      "end": 1229.28,
+      "text": "Do you find this question of vacation category?"
+    },
+    {
+      "start": 1229.28,
+      "end": 1232.28,
+      "text": "or do you think this is a question of work life balance category"
+    },
+    {
+      "start": 1232.28,
+      "end": 1235.28,
+      "text": "we think this is a question of vacation category"
+    },
+    {
+      "start": 1235.28,
+      "end": 1236.28,
+      "text": "that's a good thing"
+    },
+    {
+      "start": 1236.28,
+      "end": 1238.28,
+      "text": "so when we didn't have a filter"
+    },
+    {
+      "start": 1238.28,
+      "end": 1239.28,
+      "text": "so what used to happen in quadrant"
+    },
+    {
+      "start": 1239.28,
+      "end": 1241.28,
+      "text": "all the vectors used to be searched"
+    },
+    {
+      "start": 1241.28,
+      "end": 1243.28,
+      "text": "it used to be from HNSW but it used to be all"
+    },
+    {
+      "start": 1243.28,
+      "end": 1245.28,
+      "text": "considered all were done"
+    },
+    {
+      "start": 1245.28,
+      "end": 1247.28,
+      "text": "so all the vectors will be searched"
+    },
+    {
+      "start": 1247.28,
+      "end": 1249.28,
+      "text": "and whatever you will get you will get"
+    },
+    {
+      "start": 1249.28,
+      "end": 1251.28,
+      "text": "top 2 or top 3 whatever you want"
+    },
+    {
+      "start": 1251.28,
+      "end": 1253.28,
+      "text": "but you tell me one thing"
+    },
+    {
+      "start": 1253.28,
+      "end": 1255.28,
+      "text": "when you have this category"
+    },
+    {
+      "start": 1255.28,
+      "end": 1258.28,
+      "text": "this category was not given to grow"
+    },
+    {
+      "start": 1258.28,
+      "end": 1262.28,
+      "text": "If you want to write more then you can use this category"
+    },
+    {
+      "start": 1262.28,
+      "end": 1265.28,
+      "text": "If you have a field named category"
+    },
+    {
+      "start": 1265.28,
+      "end": 1269.28,
+      "text": "In which it is written that what is the knowledge of this category"
+    },
+    {
+      "start": 1269.28,
+      "end": 1271.28,
+      "text": "When you have the facility of this category"
+    },
+    {
+      "start": 1271.28,
+      "end": 1273.28,
+      "text": "Then why are you not using this category"
+    },
+    {
+      "start": 1273.28,
+      "end": 1275.28,
+      "text": "Why do you check the whole vector every time"
+    },
+    {
+      "start": 1275.28,
+      "end": 1276.28,
+      "text": "That we will check 1 crore"
+    },
+    {
+      "start": 1276.28,
+      "end": 1277.28,
+      "text": "No right"
+    },
+    {
+      "start": 1277.28,
+      "end": 1280.28,
+      "text": "So you have to use this category"
+    },
+    {
+      "start": 1280.28,
+      "end": 1282.28,
+      "text": "Assume that you have to use it in such a way"
+    },
+    {
+      "start": 1282.28,
+      "end": 1283.28,
+      "text": "Listen to one thing"
+    },
+    {
+      "start": 1283.28,
+      "end": 1298.28,
+      "text": "you have to search the same vector in which this category is of vacation"
+    },
+    {
+      "start": 1298.28,
+      "end": 1304.28,
+      "text": "you have to tell the quadrant to search the same vector in which this category is of vacation"
+    },
+    {
+      "start": 1304.28,
+      "end": 1310.28,
+      "text": "and search the same category whose is active true"
+    },
+    {
+      "start": 1310.28,
+      "end": 1312.28,
+      "text": "don't need old information"
+    },
+    {
+      "start": 1312.28,
+      "end": 1314.28,
+      "text": "don't need old information"
+    },
+    {
+      "start": 1314.28,
+      "end": 1316.28,
+      "text": "so suppose you have a method"
+    },
+    {
+      "start": 1316.28,
+      "end": 1318.28,
+      "text": "to tell quadrant that"
+    },
+    {
+      "start": 1318.28,
+      "end": 1320.28,
+      "text": "listen bro quadrant"
+    },
+    {
+      "start": 1320.28,
+      "end": 1322.28,
+      "text": "search the same category whose"
+    },
+    {
+      "start": 1322.28,
+      "end": 1324.28,
+      "text": "is active true"
+    },
+    {
+      "start": 1324.28,
+      "end": 1326.28,
+      "text": "now how will this be implemented"
+    },
+    {
+      "start": 1326.28,
+      "end": 1328.28,
+      "text": "you must have seen those who work in company"
+    },
+    {
+      "start": 1328.28,
+      "end": 1330.28,
+      "text": "or those who work in college"
+    },
+    {
+      "start": 1330.28,
+      "end": 1332.28,
+      "text": "there will be a website of your college"
+    },
+    {
+      "start": 1332.28,
+      "end": 1335.28,
+      "text": "there will be a website of your college"
+    },
+    {
+      "start": 1335.28,
+      "end": 1338.28,
+      "text": "there will be a section of FAQ"
+    },
+    {
+      "start": 1338.28,
+      "end": 1341.28,
+      "text": "there will be a section of FAQ"
+    },
+    {
+      "start": 1341.28,
+      "end": 1344.28,
+      "text": "now some companies are doing that"
+    },
+    {
+      "start": 1344.28,
+      "end": 1347.28,
+      "text": "there are sections in FAQ section"
+    },
+    {
+      "start": 1347.28,
+      "end": 1350.28,
+      "text": "one is"
+    },
+    {
+      "start": 1350.28,
+      "end": 1353.28,
+      "text": "you can search about leave"
+    },
+    {
+      "start": 1353.28,
+      "end": 1356.28,
+      "text": "one is you can search about salary"
+    },
+    {
+      "start": 1356.28,
+      "end": 1359.28,
+      "text": "one is you can search about work life balance"
+    },
+    {
+      "start": 1359.28,
+      "end": 1361.28,
+      "text": "you can also search for social life balance"
+    },
+    {
+      "start": 1361.28,
+      "end": 1363.28,
+      "text": "there is also a section"
+    },
+    {
+      "start": 1363.28,
+      "end": 1365.28,
+      "text": "now"
+    },
+    {
+      "start": 1365.28,
+      "end": 1367.28,
+      "text": "when this section is implemented"
+    },
+    {
+      "start": 1367.28,
+      "end": 1369.28,
+      "text": "if someone is asking a question in this category"
+    },
+    {
+      "start": 1369.28,
+      "end": 1371.28,
+      "text": "if someone is asking a question in leave category"
+    },
+    {
+      "start": 1371.28,
+      "end": 1373.28,
+      "text": "obviously that category is"
+    },
+    {
+      "start": 1373.28,
+      "end": 1375.28,
+      "text": "interested in leave category"
+    },
+    {
+      "start": 1375.28,
+      "end": 1377.28,
+      "text": "that's why he went there"
+    },
+    {
+      "start": 1377.28,
+      "end": 1379.28,
+      "text": "if someone is asking in leave category"
+    },
+    {
+      "start": 1379.28,
+      "end": 1381.28,
+      "text": "how much is my salary"
+    },
+    {
+      "start": 1381.28,
+      "end": 1383.28,
+      "text": "now if someone is asking in salary"
+    },
+    {
+      "start": 1383.28,
+      "end": 1385.28,
+      "text": "page"
+    },
+    {
+      "start": 1385.28,
+      "end": 1387.28,
+      "text": "how much is my pf"
+    },
+    {
+      "start": 1387.28,
+      "end": 1390.28,
+      "text": "obviously he is interested in the salary category"
+    },
+    {
+      "start": 1390.28,
+      "end": 1395.28,
+      "text": "no one will ask in the salary category that we have to work for 8 hours or 9 hours"
+    },
+    {
+      "start": 1395.28,
+      "end": 1397.28,
+      "text": "that's why it can be implemented"
+    },
+    {
+      "start": 1397.28,
+      "end": 1400.28,
+      "text": "now you should have a way that you have vacation and is active"
+    },
+    {
+      "start": 1400.28,
+      "end": 1402.28,
+      "text": "this thing is called filters"
+    },
+    {
+      "start": 1402.28,
+      "end": 1405.28,
+      "text": "this thing is called filters in quadrant"
+    },
+    {
+      "start": 1405.28,
+      "end": 1406.28,
+      "text": "it is very simple"
+    },
+    {
+      "start": 1406.28,
+      "end": 1408.28,
+      "text": "it is a game of syntax"
+    },
+    {
+      "start": 1408.28,
+      "end": 1410.28,
+      "text": "first of all what happens in quadrant"
+    },
+    {
+      "start": 1410.28,
+      "end": 1412.28,
+      "text": "first of all your collection is made"
+    },
+    {
+      "start": 1412.28,
+      "end": 1414.28,
+      "text": "first of all your collection is created"
+    },
+    {
+      "start": 1414.28,
+      "end": 1416.28,
+      "text": "your collection is created"
+    },
+    {
+      "start": 1416.28,
+      "end": 1420.28,
+      "text": "Assume that you have created a correction named knowledge."
+    },
+    {
+      "start": 1420.28,
+      "end": 1426.28,
+      "text": "Now, you should already know on which category you want to search."
+    },
+    {
+      "start": 1426.28,
+      "end": 1431.28,
+      "text": "That we will use the category in the filter or we will use this active."
+    },
+    {
+      "start": 1431.28,
+      "end": 1434.28,
+      "text": "Assume that there is a category called gender."
+    },
+    {
+      "start": 1434.28,
+      "end": 1440.28,
+      "text": "You already know that we don't want to use this category."
+    },
+    {
+      "start": 1440.28,
+      "end": 1443.28,
+      "text": "Then you don't need to include this."
+    },
+    {
+      "start": 1443.28,
+      "end": 1454.28,
+      "text": "If you think that we will use this category field in our filter, then you have to make an index."
+    },
+    {
+      "start": 1454.28,
+      "end": 1458.28,
+      "text": "What is an index? I will tell you in short."
+    },
+    {
+      "start": 1458.28,
+      "end": 1461.28,
+      "text": "Suppose there are 6 vectors in your quadrant."
+    },
+    {
+      "start": 1461.28,
+      "end": 1465.28,
+      "text": "1, 2, 3, 4, 5, 6 are on this ID."
+    },
+    {
+      "start": 1465.28,
+      "end": 1467.28,
+      "text": "All the vectors will go to the point, so they are on this ID."
+    },
+    {
+      "start": 1467.28,
+      "end": 1479.28,
+      "text": "Index means that the quadrant will remember from the beginning that the category of vacation has the vectors 1 and 4."
+    },
+    {
+      "start": 1479.28,
+      "end": 1485.28,
+      "text": "And the work-life balance category has the vectors 2, 3 and 5."
+    },
+    {
+      "start": 1485.28,
+      "end": 1488.28,
+      "text": "This quadrant will remember from the beginning."
+    },
+    {
+      "start": 1488.28,
+      "end": 1491.28,
+      "text": "You will tell him that you are making a collection."
+    },
+    {
+      "start": 1491.28,
+      "end": 1493.28,
+      "text": "Make an index."
+    },
+    {
+      "start": 1493.28,
+      "end": 1494.28,
+      "text": "On what?"
+    },
+    {
+      "start": 1494.28,
+      "end": 1495.28,
+      "text": "On two things."
+    },
+    {
+      "start": 1495.28,
+      "end": 1502.28,
+      "text": "make it on category and make it on is active"
+    },
+    {
+      "start": 1502.28,
+      "end": 1506.28,
+      "text": "so quadrant will remember what is in your category"
+    },
+    {
+      "start": 1506.28,
+      "end": 1509.28,
+      "text": "vacation work life balance is in this vector"
+    },
+    {
+      "start": 1509.28,
+      "end": 1511.28,
+      "text": "and what is in your is active"
+    },
+    {
+      "start": 1511.28,
+      "end": 1514.28,
+      "text": "true and false"
+    },
+    {
+      "start": 1514.28,
+      "end": 1516.28,
+      "text": "so which are the true vectors"
+    },
+    {
+      "start": 1516.28,
+      "end": 1520.28,
+      "text": "1,3,5 are true and false is 2,4,6 are false"
+    },
+    {
+      "start": 1520.28,
+      "end": 1522.28,
+      "text": "so quadrant will remember them from the beginning"
+    },
+    {
+      "start": 1522.28,
+      "end": 1524.28,
+      "text": "so that when you search"
+    },
+    {
+      "start": 1524.28,
+      "end": 1527.76,
+      "text": "so that it is convenient for him, he doesn't have to find out whose category is what"
+    },
+    {
+      "start": 1527.76,
+      "end": 1529.22,
+      "text": "or else he will have to find out"
+    },
+    {
+      "start": 1529.22,
+      "end": 1532.18,
+      "text": "so quadrant will do this work from the beginning"
+    },
+    {
+      "start": 1532.18,
+      "end": 1534.38,
+      "text": "when? when you do indexing"
+    },
+    {
+      "start": 1534.38,
+      "end": 1536.78,
+      "text": "index means the index page in the dictionary"
+    },
+    {
+      "start": 1536.78,
+      "end": 1540.26,
+      "text": "what? index page, index page, that is what indexing is"
+    },
+    {
+      "start": 1540.26,
+      "end": 1544.52,
+      "text": "so index means telling the quadrant that when we insert a point"
+    },
+    {
+      "start": 1544.52,
+      "end": 1546.02,
+      "text": "then you have to keep remembering"
+    },
+    {
+      "start": 1546.02,
+      "end": 1548.98,
+      "text": "we have chosen the category, so there are many things in the category"
+    },
+    {
+      "start": 1548.98,
+      "end": 1551.5,
+      "text": "vacation, work-life balance, you have to keep remembering that"
+    },
+    {
+      "start": 1551.5,
+      "end": 1554.08,
+      "text": "where is vacation, where is work-life balance"
+    },
+    {
+      "start": 1554.08,
+      "end": 1558.38,
+      "text": "which is true and which is false, so that you get the convenience later."
+    },
+    {
+      "start": 1558.38,
+      "end": 1559.98,
+      "text": "This is how to make an index."
+    },
+    {
+      "start": 1559.98,
+      "end": 1561.98,
+      "text": "Now how do we use this filter?"
+    },
+    {
+      "start": 1561.98,
+      "end": 1565.98,
+      "text": "We use this filter with three things."
+    },
+    {
+      "start": 1565.98,
+      "end": 1569.48,
+      "text": "These are, first is must."
+    },
+    {
+      "start": 1569.48,
+      "end": 1570.88,
+      "text": "First is must."
+    },
+    {
+      "start": 1570.88,
+      "end": 1573.28,
+      "text": "After that is must not."
+    },
+    {
+      "start": 1573.28,
+      "end": 1574.58,
+      "text": "Must not."
+    },
+    {
+      "start": 1574.58,
+      "end": 1576.08,
+      "text": "Must not."
+    },
+    {
+      "start": 1576.08,
+      "end": 1578.08,
+      "text": "And one more is should."
+    },
+    {
+      "start": 1578.08,
+      "end": 1579.08,
+      "text": "Should."
+    },
+    {
+      "start": 1579.08,
+      "end": 1581.08,
+      "text": "Now how do we write them?"
+    },
+    {
+      "start": 1581.08,
+      "end": 1582.88,
+      "text": "I will show you in code in syntax."
+    },
+    {
+      "start": 1582.88,
+      "end": 1587.82,
+      "text": "must means you can write more than one condition"
+    },
+    {
+      "start": 1587.82,
+      "end": 1594.0,
+      "text": "suppose you want that my category should be vacation"
+    },
+    {
+      "start": 1594.0,
+      "end": 1597.62,
+      "text": "and my is active should be true"
+    },
+    {
+      "start": 1597.62,
+      "end": 1600.38,
+      "text": "these are your two conditions"
+    },
+    {
+      "start": 1600.38,
+      "end": 1608.72,
+      "text": "must means both should be true"
+    },
+    {
+      "start": 1608.72,
+      "end": 1614.22,
+      "text": "Means the same vector will be seen whose category is Vacation and is active true."
+    },
+    {
+      "start": 1614.22,
+      "end": 1618.22,
+      "text": "What does must not mean?"
+    },
+    {
+      "start": 1618.22,
+      "end": 1622.72,
+      "text": "If you write a condition in must not, category Vacation,"
+    },
+    {
+      "start": 1622.72,
+      "end": 1627.22,
+      "text": "then the one whose category is not Vacation will be seen only."
+    },
+    {
+      "start": 1627.22,
+      "end": 1628.72,
+      "text": "So what does must not mean?"
+    },
+    {
+      "start": 1628.72,
+      "end": 1631.22,
+      "text": "Not, the one whose category is not Vacation,"
+    },
+    {
+      "start": 1631.22,
+      "end": 1634.22,
+      "text": "to see that means to remove it."
+    },
+    {
+      "start": 1634.22,
+      "end": 1636.22,
+      "text": "Must means this should happen."
+    },
+    {
+      "start": 1636.22,
+      "end": 1639.22,
+      "text": "If there are three conditions written, then there should be three of them."
+    },
+    {
+      "start": 1639.22,
+      "end": 1643.22,
+      "text": "Must not means if there is any condition written, then it should not be there."
+    },
+    {
+      "start": 1643.22,
+      "end": 1645.22,
+      "text": "Whatever the other category is, look at it."
+    },
+    {
+      "start": 1645.22,
+      "end": 1647.22,
+      "text": "What is the meaning of should?"
+    },
+    {
+      "start": 1647.22,
+      "end": 1651.22,
+      "text": "Suppose you write two conditions in should."
+    },
+    {
+      "start": 1651.22,
+      "end": 1658.22,
+      "text": "That my category should be vacation and my is active should be true."
+    },
+    {
+      "start": 1658.22,
+      "end": 1665.22,
+      "text": "If one of these two is true, then it will search."
+    },
+    {
+      "start": 1665.22,
+      "end": 1667.22,
+      "text": "So what is the meaning of should in computer science?"
+    },
+    {
+      "start": 1667.22,
+      "end": 1669.22,
+      "text": "What is the meaning of should?"
+    },
+    {
+      "start": 1669.22,
+      "end": 1670.22,
+      "text": "OR operator"
+    },
+    {
+      "start": 1670.22,
+      "end": 1671.22,
+      "text": "OR operator"
+    },
+    {
+      "start": 1671.22,
+      "end": 1672.22,
+      "text": "Have you read bitwise?"
+    },
+    {
+      "start": 1672.22,
+      "end": 1673.22,
+      "text": "OR operator"
+    },
+    {
+      "start": 1673.22,
+      "end": 1674.22,
+      "text": "What is the meaning of must?"
+    },
+    {
+      "start": 1674.22,
+      "end": 1675.22,
+      "text": "AND operator"
+    },
+    {
+      "start": 1675.22,
+      "end": 1677.22,
+      "text": "All should be true"
+    },
+    {
+      "start": 1677.22,
+      "end": 1678.22,
+      "text": "What is the meaning of must not?"
+    },
+    {
+      "start": 1678.22,
+      "end": 1679.22,
+      "text": "NOT operator"
+    },
+    {
+      "start": 1679.22,
+      "end": 1681.22,
+      "text": "This should not happen at all"
+    },
+    {
+      "start": 1681.22,
+      "end": 1682.22,
+      "text": "This is the filter"
+    },
+    {
+      "start": 1682.22,
+      "end": 1685.22,
+      "text": "While searching pass your filter"
+    },
+    {
+      "start": 1685.22,
+      "end": 1686.22,
+      "text": "Take this filter"
+    },
+    {
+      "start": 1686.22,
+      "end": 1688.22,
+      "text": "According to this filter search and tell us"
+    },
+    {
+      "start": 1688.22,
+      "end": 1690.22,
+      "text": "Earlier everyone was searching"
+    },
+    {
+      "start": 1690.22,
+      "end": 1691.22,
+      "text": "No"
+    },
+    {
+      "start": 1691.22,
+      "end": 1692.22,
+      "text": "Take this condition"
+    },
+    {
+      "start": 1692.22,
+      "end": 1693.22,
+      "text": "Take this condition"
+    },
+    {
+      "start": 1693.22,
+      "end": 1696.22,
+      "text": "Take this condition, the vector which matches with this condition."
+    },
+    {
+      "start": 1696.22,
+      "end": 1698.22,
+      "text": "Suppose 10 vectors match with this condition."
+    },
+    {
+      "start": 1698.22,
+      "end": 1700.22,
+      "text": "Out of them, tell top 3."
+    },
+    {
+      "start": 1700.22,
+      "end": 1701.22,
+      "text": "Earlier what were you doing?"
+    },
+    {
+      "start": 1701.22,
+      "end": 1705.22,
+      "text": "You were looking at 1 crore vector and from that top 3 and so on."
+    },
+    {
+      "start": 1705.22,
+      "end": 1706.22,
+      "text": "No."
+    },
+    {
+      "start": 1706.22,
+      "end": 1707.22,
+      "text": "Apply this condition first."
+    },
+    {
+      "start": 1707.22,
+      "end": 1710.22,
+      "text": "Out of top 10, tell us."
+    },
+    {
+      "start": 1710.22,
+      "end": 1713.22,
+      "text": "In real production, this is how implementation is done."
+    },
+    {
+      "start": 1713.22,
+      "end": 1715.22,
+      "text": "So that people have convenience and time is less."
+    },
+    {
+      "start": 1715.22,
+      "end": 1717.22,
+      "text": "Now time is less in this."
+    },
+    {
+      "start": 1717.22,
+      "end": 1722.22,
+      "text": "If we apply HNSW, then HNSW on 1 crore vector will be slower than HNSW on 10 vectors."
+    },
+    {
+      "start": 1722.22,
+      "end": 1725.22,
+      "text": "that's why we use filter"
+    },
+    {
+      "start": 1725.22,
+      "end": 1728.22,
+      "text": "let's see the code"
+    },
+    {
+      "start": 1728.22,
+      "end": 1731.22,
+      "text": "syntax"
+    },
+    {
+      "start": 1731.22,
+      "end": 1734.22,
+      "text": "don't worry"
+    },
+    {
+      "start": 1734.22,
+      "end": 1737.22,
+      "text": "simple code"
+    },
+    {
+      "start": 1737.22,
+      "end": 1740.22,
+      "text": "syntax"
+    },
+    {
+      "start": 1740.22,
+      "end": 1743.22,
+      "text": "syntax"
+    },
+    {
+      "start": 1743.22,
+      "end": 1746.22,
+      "text": "syntax"
+    },
+    {
+      "start": 1746.22,
+      "end": 1749.22,
+      "text": "syntax"
+    },
+    {
+      "start": 1749.22,
+      "end": 1752.22,
+      "text": "syntax"
+    },
+    {
+      "start": 1752.22,
+      "end": 1755.22,
+      "text": "First of all, make a folder and add all these things."
+    },
+    {
+      "start": 1755.22,
+      "end": 1756.22,
+      "text": "What are the things?"
+    },
+    {
+      "start": 1756.22,
+      "end": 1757.22,
+      "text": "UV Add Quadrant Client."
+    },
+    {
+      "start": 1757.22,
+      "end": 1758.22,
+      "text": "Let's increase it a little."
+    },
+    {
+      "start": 1758.22,
+      "end": 1759.22,
+      "text": "UV Add Quadrant Client."
+    },
+    {
+      "start": 1759.22,
+      "end": 1761.22,
+      "text": "Do all this and add it."
+    },
+    {
+      "start": 1761.22,
+      "end": 1764.22,
+      "text": "After that, we will explain you part by part that what is happening."
+    },
+    {
+      "start": 1764.22,
+      "end": 1765.22,
+      "text": "The step you tell is the same step."
+    },
+    {
+      "start": 1765.22,
+      "end": 1767.22,
+      "text": "First of all, copy yesterday's code."
+    },
+    {
+      "start": 1767.22,
+      "end": 1768.22,
+      "text": "Look at knowledge."
+    },
+    {
+      "start": 1768.22,
+      "end": 1769.22,
+      "text": "What was yesterday?"
+    },
+    {
+      "start": 1769.22,
+      "end": 1770.22,
+      "text": "Knowledge.txt."
+    },
+    {
+      "start": 1770.22,
+      "end": 1771.22,
+      "text": "What is today?"
+    },
+    {
+      "start": 1771.22,
+      "end": 1772.22,
+      "text": "Knowledge.json."
+    },
+    {
+      "start": 1772.22,
+      "end": 1774.22,
+      "text": "So we have made this json for you."
+    },
+    {
+      "start": 1774.22,
+      "end": 1775.22,
+      "text": "Copy this."
+    },
+    {
+      "start": 1775.22,
+      "end": 1776.22,
+      "text": "See what is in this."
+    },
+    {
+      "start": 1776.22,
+      "end": 1779.22,
+      "text": "Text is there, category is there and is active."
+    },
+    {
+      "start": 1779.22,
+      "end": 1781.22,
+      "text": "Text is there, category is there and is active."
+    },
+    {
+      "start": 1781.22,
+      "end": 1783.22,
+      "text": "So what is in the text?"
+    },
+    {
+      "start": 1783.22,
+      "end": 1785.22,
+      "text": "It is the normal text"
+    },
+    {
+      "start": 1785.22,
+      "end": 1787.22,
+      "text": "In the category, it is of the leave category"
+    },
+    {
+      "start": 1787.22,
+      "end": 1789.22,
+      "text": "And is active means it is true"
+    },
+    {
+      "start": 1789.22,
+      "end": 1791.22,
+      "text": "Now see, everything is active"
+    },
+    {
+      "start": 1791.22,
+      "end": 1793.22,
+      "text": "So now see what is in the category"
+    },
+    {
+      "start": 1793.22,
+      "end": 1795.22,
+      "text": "Leave, workplace"
+    },
+    {
+      "start": 1795.22,
+      "end": 1797.22,
+      "text": "Reimbursement and career"
+    },
+    {
+      "start": 1797.22,
+      "end": 1799.22,
+      "text": "So there are 4 types of categories"
+    },
+    {
+      "start": 1799.22,
+      "end": 1801.22,
+      "text": "Now see, first of all"
+    },
+    {
+      "start": 1801.22,
+      "end": 1803.22,
+      "text": "Import everything"
+    },
+    {
+      "start": 1803.22,
+      "end": 1805.22,
+      "text": "Now you have to import all these things from the quadrant"
+    },
+    {
+      "start": 1805.22,
+      "end": 1807.22,
+      "text": "Because all these things are used in which?"
+    },
+    {
+      "start": 1807.22,
+      "end": 1809.22,
+      "text": "When you start filtering"
+    },
+    {
+      "start": 1809.22,
+      "end": 1811.22,
+      "text": "yesterday so many things were not imported"
+    },
+    {
+      "start": 1811.22,
+      "end": 1815.22,
+      "text": "yesterday only distance, vector parameter and point structure were imported"
+    },
+    {
+      "start": 1815.22,
+      "end": 1817.22,
+      "text": "for distance, cosine"
+    },
+    {
+      "start": 1817.22,
+      "end": 1819.22,
+      "text": "for vector parameter, to make vector"
+    },
+    {
+      "start": 1819.22,
+      "end": 1821.22,
+      "text": "and for point structure, to make point"
+    },
+    {
+      "start": 1821.22,
+      "end": 1823.22,
+      "text": "today you have to import extra"
+    },
+    {
+      "start": 1823.22,
+      "end": 1825.22,
+      "text": "filter, field condition, match value, match any"
+    },
+    {
+      "start": 1825.22,
+      "end": 1827.22,
+      "text": "and payload schema type"
+    },
+    {
+      "start": 1827.22,
+      "end": 1829.22,
+      "text": "you have to import all these things"
+    },
+    {
+      "start": 1829.22,
+      "end": 1831.22,
+      "text": "first of all"
+    },
+    {
+      "start": 1831.22,
+      "end": 1833.22,
+      "text": "import key"
+    },
+    {
+      "start": 1833.22,
+      "end": 1835.22,
+      "text": "first of all make quadrant client"
+    },
+    {
+      "start": 1835.22,
+      "end": 1837.22,
+      "text": "connect with quadrant client"
+    },
+    {
+      "start": 1837.22,
+      "end": 1840.22,
+      "text": "so we have made a new collection of quadrant"
+    },
+    {
+      "start": 1840.22,
+      "end": 1843.22,
+      "text": "so what have we made? knowledge and filter embedding size"
+    },
+    {
+      "start": 1843.22,
+      "end": 1846.22,
+      "text": "384, why? because we are using mini llm"
+    },
+    {
+      "start": 1846.22,
+      "end": 1849.22,
+      "text": "delete collection if it is already there"
+    },
+    {
+      "start": 1849.22,
+      "end": 1852.22,
+      "text": "delete it and make a new one"
+    },
+    {
+      "start": 1852.22,
+      "end": 1855.22,
+      "text": "and create collection, till here it is same as yesterday"
+    },
+    {
+      "start": 1855.22,
+      "end": 1858.22,
+      "text": "now see this, payload index"
+    },
+    {
+      "start": 1858.22,
+      "end": 1861.22,
+      "text": "as we said you have to make index, if you don't make then it won't work"
+    },
+    {
+      "start": 1861.22,
+      "end": 1864.22,
+      "text": "of your filter, you have to tell quadrant"
+    },
+    {
+      "start": 1864.22,
+      "end": 1866.22,
+      "text": "what you want to do"
+    },
+    {
+      "start": 1866.22,
+      "end": 1868.22,
+      "text": "we have said that we want to use"
+    },
+    {
+      "start": 1868.22,
+      "end": 1870.22,
+      "text": "filtering on category"
+    },
+    {
+      "start": 1870.22,
+      "end": 1872.22,
+      "text": "there is a lot of things in it"
+    },
+    {
+      "start": 1872.22,
+      "end": 1874.22,
+      "text": "but for now we don't want it"
+    },
+    {
+      "start": 1874.22,
+      "end": 1876.22,
+      "text": "in this collection we have to"
+    },
+    {
+      "start": 1876.22,
+      "end": 1878.22,
+      "text": "run our filter and condition on category"
+    },
+    {
+      "start": 1878.22,
+      "end": 1880.22,
+      "text": "so what does it do"
+    },
+    {
+      "start": 1880.22,
+      "end": 1882.22,
+      "text": "it makes your index on category"
+    },
+    {
+      "start": 1882.22,
+      "end": 1884.22,
+      "text": "so what will quadrant do"
+    },
+    {
+      "start": 1884.22,
+      "end": 1886.22,
+      "text": "your category is reimbursement"
+    },
+    {
+      "start": 1886.22,
+      "end": 1888.22,
+      "text": "it will see which is the vector of reimbursement"
+    },
+    {
+      "start": 1888.22,
+      "end": 1890.22,
+      "text": "so reimbursement has 4 or 5 vector"
+    },
+    {
+      "start": 1890.22,
+      "end": 1892.22,
+      "text": "which is of career"
+    },
+    {
+      "start": 1892.22,
+      "end": 1896.22,
+      "text": "So when you upload a point, the quadrant will already start maintaining it."
+    },
+    {
+      "start": 1896.22,
+      "end": 1900.22,
+      "text": "So make an index and then load your knowledge."
+    },
+    {
+      "start": 1900.22,
+      "end": 1903.22,
+      "text": "Now yesterday we had to convert the text into JSON."
+    },
+    {
+      "start": 1903.22,
+      "end": 1905.22,
+      "text": "Today we already have JSON."
+    },
+    {
+      "start": 1905.22,
+      "end": 1909.22,
+      "text": "Open it as it is and load your JSON in the documents."
+    },
+    {
+      "start": 1909.22,
+      "end": 1911.22,
+      "text": "After that make an embedding."
+    },
+    {
+      "start": 1911.22,
+      "end": 1913.22,
+      "text": "Embedding on what? On text."
+    },
+    {
+      "start": 1913.22,
+      "end": 1915.22,
+      "text": "Now knowledge has a lot of things."
+    },
+    {
+      "start": 1915.22,
+      "end": 1916.22,
+      "text": "It has category and is active too."
+    },
+    {
+      "start": 1916.22,
+      "end": 1918.22,
+      "text": "But all this is its payload."
+    },
+    {
+      "start": 1918.22,
+      "end": 1919.22,
+      "text": "What is the actual vector?"
+    },
+    {
+      "start": 1919.22,
+      "end": 1921.22,
+      "text": "What knowledge are you actually searching for?"
+    },
+    {
+      "start": 1921.22,
+      "end": 1924.22,
+      "text": "we are searching text of document"
+    },
+    {
+      "start": 1924.22,
+      "end": 1927.22,
+      "text": "so what did we do? we took out text"
+    },
+    {
+      "start": 1927.22,
+      "end": 1930.22,
+      "text": "document text for documenting documents"
+    },
+    {
+      "start": 1930.22,
+      "end": 1933.22,
+      "text": "read this document and took out all its text and converted it into an array"
+    },
+    {
+      "start": 1933.22,
+      "end": 1936.22,
+      "text": "so we got text"
+    },
+    {
+      "start": 1936.22,
+      "end": 1939.22,
+      "text": "we made text embedding and stored it"
+    },
+    {
+      "start": 1939.22,
+      "end": 1942.22,
+      "text": "so we got a vector of every text line in embedding"
+    },
+    {
+      "start": 1942.22,
+      "end": 1945.22,
+      "text": "after that we made quadrant point"
+    },
+    {
+      "start": 1945.22,
+      "end": 1948.22,
+      "text": "how to make quadrant point? we read it and how to make point?"
+    },
+    {
+      "start": 1948.22,
+      "end": 1950.22,
+      "text": "vector and payload."
+    },
+    {
+      "start": 1950.22,
+      "end": 1952.22,
+      "text": "Where do we get vector from? From embedding."
+    },
+    {
+      "start": 1952.22,
+      "end": 1954.22,
+      "text": "Payload means whatever is in the document"
+    },
+    {
+      "start": 1954.22,
+      "end": 1956.22,
+      "text": "everything is its payload."
+    },
+    {
+      "start": 1956.22,
+      "end": 1958.22,
+      "text": "Whatever is in the document means these three things."
+    },
+    {
+      "start": 1958.22,
+      "end": 1960.22,
+      "text": "This whole thing is its payload. And what is vector?"
+    },
+    {
+      "start": 1960.22,
+      "end": 1962.22,
+      "text": "The vector that was made from the text"
+    },
+    {
+      "start": 1962.22,
+      "end": 1964.22,
+      "text": "is your vector. Point is uploaded"
+    },
+    {
+      "start": 1964.22,
+      "end": 1966.22,
+      "text": "and we have uploaded the point in the quadrant."
+    },
+    {
+      "start": 1966.22,
+      "end": 1968.22,
+      "text": "How? Upsert."
+    },
+    {
+      "start": 1968.22,
+      "end": 1970.22,
+      "text": "Upsert means upload plus insert."
+    },
+    {
+      "start": 1970.22,
+      "end": 1972.22,
+      "text": "Now your collection is ready."
+    },
+    {
+      "start": 1972.22,
+      "end": 1974.22,
+      "text": "Now, we had written this search yesterday."
+    },
+    {
+      "start": 1974.22,
+      "end": 1976.22,
+      "text": "This search was written yesterday."
+    },
+    {
+      "start": 1976.22,
+      "end": 1983.22,
+      "text": "Today we have written a new search in which there is one more parameter which is called QueryFilter."
+    },
+    {
+      "start": 1983.22,
+      "end": 1987.22,
+      "text": "If someone does not pass QueryFilter then it is none, there is no filter."
+    },
+    {
+      "start": 1987.22,
+      "end": 1992.22,
+      "text": "If someone passes QueryFilter then one more will be added to it."
+    },
+    {
+      "start": 1992.22,
+      "end": 1997.22,
+      "text": "QueryFilter is equal to QueryFilter means tell the top 3 according to this QueryFilter."
+    },
+    {
+      "start": 1997.22,
+      "end": 2004.22,
+      "text": "Means if we are saying that we want the vacation one in the category then tell the top 3 from the vacation vectors, not from all."
+    },
+    {
+      "start": 2004.22,
+      "end": 2008.22,
+      "text": "Now, how do we make a filter in actual?"
+    },
+    {
+      "start": 2008.22,
+      "end": 2010.22,
+      "text": "We make it like this."
+    },
+    {
+      "start": 2010.22,
+      "end": 2011.22,
+      "text": "First of all, see this."
+    },
+    {
+      "start": 2011.22,
+      "end": 2012.22,
+      "text": "What does it mean?"
+    },
+    {
+      "start": 2012.22,
+      "end": 2013.22,
+      "text": "Understand it line by line."
+    },
+    {
+      "start": 2013.22,
+      "end": 2015.22,
+      "text": "First of all, filter and this bracket."
+    },
+    {
+      "start": 2015.22,
+      "end": 2016.22,
+      "text": "Must."
+    },
+    {
+      "start": 2016.22,
+      "end": 2017.22,
+      "text": "We told you that there are three types of things."
+    },
+    {
+      "start": 2017.22,
+      "end": 2019.22,
+      "text": "Must, must not and should."
+    },
+    {
+      "start": 2019.22,
+      "end": 2023.22,
+      "text": "Now, inside must, inside must, you can write a lot of things."
+    },
+    {
+      "start": 2023.22,
+      "end": 2025.22,
+      "text": "You can give a lot of field conditions."
+    },
+    {
+      "start": 2025.22,
+      "end": 2027.22,
+      "text": "So, this is one field condition."
+    },
+    {
+      "start": 2027.22,
+      "end": 2031.22,
+      "text": "You can write another field condition by giving a comma in it."
+    },
+    {
+      "start": 2031.22,
+      "end": 2033.22,
+      "text": "You can write another field condition."
+    },
+    {
+      "start": 2033.22,
+      "end": 2035.22,
+      "text": "what is the meaning of this field condition?"
+    },
+    {
+      "start": 2035.22,
+      "end": 2037.22,
+      "text": "its key is category"
+    },
+    {
+      "start": 2037.22,
+      "end": 2039.22,
+      "text": "means this one"
+    },
+    {
+      "start": 2039.22,
+      "end": 2041.22,
+      "text": "so quadrant will check that"
+    },
+    {
+      "start": 2041.22,
+      "end": 2043.22,
+      "text": "the category which you have given in the key"
+    },
+    {
+      "start": 2043.22,
+      "end": 2045.22,
+      "text": "did you make its index?"
+    },
+    {
+      "start": 2045.22,
+      "end": 2047.22,
+      "text": "so it will say yes"
+    },
+    {
+      "start": 2047.22,
+      "end": 2049.22,
+      "text": "match is equal to match value"
+    },
+    {
+      "start": 2049.22,
+      "end": 2051.22,
+      "text": "value is equal to reimbursement"
+    },
+    {
+      "start": 2051.22,
+      "end": 2053.22,
+      "text": "means the points"
+    },
+    {
+      "start": 2053.22,
+      "end": 2055.22,
+      "text": "whose category is reimbursement"
+    },
+    {
+      "start": 2055.22,
+      "end": 2057.22,
+      "text": "those vectors"
+    },
+    {
+      "start": 2057.22,
+      "end": 2059.22,
+      "text": "or those points you have to include in this filter"
+    },
+    {
+      "start": 2059.22,
+      "end": 2061.22,
+      "text": "if someone wants to make"
+    },
+    {
+      "start": 2061.22,
+      "end": 2064.22,
+      "text": "if you want to make another field condition then you will write"
+    },
+    {
+      "start": 2064.22,
+      "end": 2067.22,
+      "text": "isActive in key and"
+    },
+    {
+      "start": 2067.22,
+      "end": 2070.22,
+      "text": "in matchValue you will say value is equal to isActive"
+    },
+    {
+      "start": 2070.22,
+      "end": 2073.22,
+      "text": "so what will happen in must"
+    },
+    {
+      "start": 2073.22,
+      "end": 2076.22,
+      "text": "its category should be reimbursement and"
+    },
+    {
+      "start": 2076.22,
+      "end": 2079.22,
+      "text": "its isActive should be true and since you have written must"
+    },
+    {
+      "start": 2079.22,
+      "end": 2082.22,
+      "text": "both should be true if you have written"
+    },
+    {
+      "start": 2082.22,
+      "end": 2085.22,
+      "text": "must not here then what will happen"
+    },
+    {
+      "start": 2085.22,
+      "end": 2088.22,
+      "text": "you have to include the category which is not reimbursement"
+    },
+    {
+      "start": 2088.22,
+      "end": 2092.22,
+      "text": "If you write should here and give two categories then what does it mean?"
+    },
+    {
+      "start": 2092.22,
+      "end": 2094.22,
+      "text": "One of the two is also true."
+    },
+    {
+      "start": 2094.22,
+      "end": 2097.22,
+      "text": "Either its category is reimbursement or its is active true."
+    },
+    {
+      "start": 2097.22,
+      "end": 2099.22,
+      "text": "Give one of the two to us."
+    },
+    {
+      "start": 2099.22,
+      "end": 2100.22,
+      "text": "So what is this?"
+    },
+    {
+      "start": 2100.22,
+      "end": 2102.22,
+      "text": "This is making a filter."
+    },
+    {
+      "start": 2102.22,
+      "end": 2107.22,
+      "text": "We will pass this same filter in this query filter."
+    },
+    {
+      "start": 2107.22,
+      "end": 2108.22,
+      "text": "After this, everything is simple."
+    },
+    {
+      "start": 2108.22,
+      "end": 2109.22,
+      "text": "Write your query."
+    },
+    {
+      "start": 2109.22,
+      "end": 2113.22,
+      "text": "In result, instead of search, use search with filter."
+    },
+    {
+      "start": 2113.22,
+      "end": 2114.22,
+      "text": "Query is given."
+    },
+    {
+      "start": 2114.22,
+      "end": 2116.22,
+      "text": "Reimbursement filter and in top k, team."
+    },
+    {
+      "start": 2116.22,
+      "end": 2122.22,
+      "text": "This will give you the top 3 vectors that pass your filter."
+    },
+    {
+      "start": 2122.22,
+      "end": 2126.22,
+      "text": "Once you get the result, you can connect to your Grok."
+    },
+    {
+      "start": 2126.22,
+      "end": 2130.22,
+      "text": "One more thing, in Ask LLM, the model has changed."
+    },
+    {
+      "start": 2130.22,
+      "end": 2133.22,
+      "text": "The model that we used to use, Lama Versatile,"
+    },
+    {
+      "start": 2133.22,
+      "end": 2135.22,
+      "text": "the mail must have come to the person who is doing it."
+    },
+    {
+      "start": 2135.22,
+      "end": 2138.22,
+      "text": "Lama Versatile has been decommissioned."
+    },
+    {
+      "start": 2138.22,
+      "end": 2140.22,
+      "text": "Now Grok does not support Lama Versatile."
+    },
+    {
+      "start": 2140.22,
+      "end": 2144.22,
+      "text": "Now Grok has told you that you can use this instead of Lama Versatile."
+    },
+    {
+      "start": 2144.22,
+      "end": 2148.22,
+      "text": "OpenAI GPT OSS 120 billion parameter"
+    },
+    {
+      "start": 2148.22,
+      "end": 2150.22,
+      "text": "So this is called GROP"
+    },
+    {
+      "start": 2150.22,
+      "end": 2152.22,
+      "text": "So you change the model"
+    },
+    {
+      "start": 2152.22,
+      "end": 2154.22,
+      "text": "In Ask LLM you send your context"
+    },
+    {
+      "start": 2154.22,
+      "end": 2156.22,
+      "text": "From where you send your context"
+    },
+    {
+      "start": 2156.22,
+      "end": 2158.22,
+      "text": "Whatever your context is"
+    },
+    {
+      "start": 2158.22,
+      "end": 2160.22,
+      "text": "So you send your context"
+    },
+    {
+      "start": 2160.22,
+      "end": 2162.22,
+      "text": "Get the answer from it and print it"
+    },
+    {
+      "start": 2162.22,
+      "end": 2164.22,
+      "text": "So when you will run it"
+    },
+    {
+      "start": 2164.22,
+      "end": 2166.22,
+      "text": "You will get the final answer"
+    },
+    {
+      "start": 2166.22,
+      "end": 2168.22,
+      "text": "That you get 24 vacation days per year"
+    },
+    {
+      "start": 2168.22,
+      "end": 2170.22,
+      "text": "So what is this?"
+    },
+    {
+      "start": 2170.22,
+      "end": 2172.22,
+      "text": "Filter, now someone will say"
+    },
+    {
+      "start": 2172.22,
+      "end": 2174.22,
+      "text": "There is no HNSW in this program."
+    },
+    {
+      "start": 2174.22,
+      "end": 2176.22,
+      "text": "There is no need to do HNSW."
+    },
+    {
+      "start": 2176.22,
+      "end": 2178.22,
+      "text": "It is automatically used in the quadrant."
+    },
+    {
+      "start": 2178.22,
+      "end": 2180.22,
+      "text": "HNSW is just needed to understand."
+    },
+    {
+      "start": 2180.22,
+      "end": 2182.22,
+      "text": "So this was the filter."
+    },
+    {
+      "start": 2182.22,
+      "end": 2184.22,
+      "text": "Now here we have used only one filter."
+    },
+    {
+      "start": 2184.22,
+      "end": 2186.22,
+      "text": "Filter can be complex."
+    },
+    {
+      "start": 2186.22,
+      "end": 2188.22,
+      "text": "There are many things in the filter."
+    },
+    {
+      "start": 2188.22,
+      "end": 2190.22,
+      "text": "Like in your knowledge there are 3 fields."
+    },
+    {
+      "start": 2190.22,
+      "end": 2192.22,
+      "text": "Text category is active."
+    },
+    {
+      "start": 2192.22,
+      "end": 2194.22,
+      "text": "There can be 10 fields in your knowledge."
+    },
+    {
+      "start": 2194.22,
+      "end": 2196.22,
+      "text": "With that you can make complex filters."
+    },
+    {
+      "start": 2196.22,
+      "end": 2198.22,
+      "text": "Now what can happen in that?"
+    },
+    {
+      "start": 2198.22,
+      "end": 2200.22,
+      "text": "One more thing can happen in this."
+    },
+    {
+      "start": 2200.22,
+      "end": 2204.22,
+      "text": "For example, this HR base is not of one company, it is of three companies."
+    },
+    {
+      "start": 2204.22,
+      "end": 2207.22,
+      "text": "There are three companies in it, Google, Akamai and Microsoft."
+    },
+    {
+      "start": 2207.22,
+      "end": 2210.22,
+      "text": "Now if someone is looking for Akamai's HR policy,"
+    },
+    {
+      "start": 2210.22,
+      "end": 2214.22,
+      "text": "then he will put in his filter that where the company is Akamai, show that only."
+    },
+    {
+      "start": 2214.22,
+      "end": 2218.22,
+      "text": "If someone is looking for Google, then he will say that where the company is Google, show that only."
+    },
+    {
+      "start": 2218.22,
+      "end": 2221.22,
+      "text": "But for this, he will have to make the company's index as well."
+    },
+    {
+      "start": 2221.22,
+      "end": 2226.22,
+      "text": "How? Just like the category index was made, in the same way, he will have to make the company's index in another key as well."
+    },
+    {
+      "start": 2226.22,
+      "end": 2230.98,
+      "text": "So this is end-to-end quadrants and quadrants can be used in this way."
+    },
+    {
+      "start": 2230.98,
+      "end": 2238.46,
+      "text": "Implement it, try it out, learn it and tomorrow we will tell you how to make a project using quadrants and rags."
+    },
+    {
+      "start": 2238.46,
+      "end": 2241.46,
+      "text": "Till then keep doing this and we will meet in the next lecture."
+    }
+  ],
+  "complete": true
+}

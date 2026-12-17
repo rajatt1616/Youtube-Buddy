@@ -1,0 +1,1875 @@
+{
+  "lecture": 11,
+  "video_id": "U9za_updCsw",
+  "title": "Ep 10: Streaming (Like ChatGPT) | Free AI Engineer Course | 8 Weeks",
+  "playlist_id": "PLW4OpyGE0RdY",
+  "model": "large-v3",
+  "source_language": "hi",
+  "language": "en",
+  "task": "translate",
+  "sample_only": false,
+  "duration": 1115.008,
+  "segments": [
+    {
+      "start": 0.59,
+      "end": 2.59,
+      "text": "Hello guys so today's lecture is about streaming"
+    },
+    {
+      "start": 2.59,
+      "end": 4.59,
+      "text": "which video episode is it?"
+    },
+    {
+      "start": 4.59,
+      "end": 6.59,
+      "text": "you can watch it short and sweet"
+    },
+    {
+      "start": 6.59,
+      "end": 8.59,
+      "text": "whatever we have studied till now"
+    },
+    {
+      "start": 8.59,
+      "end": 10.59,
+      "text": "it is the smallest and easiest topic"
+    },
+    {
+      "start": 10.59,
+      "end": 12.59,
+      "text": "before this the video was not coming"
+    },
+    {
+      "start": 12.59,
+      "end": 14.59,
+      "text": "people were saying that the video is not coming"
+    },
+    {
+      "start": 14.59,
+      "end": 16.59,
+      "text": "there is a reason for that"
+    },
+    {
+      "start": 16.59,
+      "end": 18.59,
+      "text": "let me tell you honestly"
+    },
+    {
+      "start": 18.59,
+      "end": 20.59,
+      "text": "that I have another job"
+    },
+    {
+      "start": 20.59,
+      "end": 22.59,
+      "text": "it is not that I have to do that job for 24 hours"
+    },
+    {
+      "start": 22.59,
+      "end": 24.59,
+      "text": "that's why I don't make videos"
+    },
+    {
+      "start": 24.59,
+      "end": 26.59,
+      "text": "but my job in earning is not like that"
+    },
+    {
+      "start": 26.59,
+      "end": 28.59,
+      "text": "it is not a job of data entry"
+    },
+    {
+      "start": 28.59,
+      "end": 31.59,
+      "text": "You have to enter the data, you have to leave at 5 pm, there is no such job."
+    },
+    {
+      "start": 31.59,
+      "end": 35.59,
+      "text": "Generally, what happens when you do a software engineering job in a product company,"
+    },
+    {
+      "start": 35.59,
+      "end": 37.59,
+      "text": "You also do it at some point, that's why I tell you."
+    },
+    {
+      "start": 37.59,
+      "end": 41.59,
+      "text": "So what happens is that you have to solve some problem that day."
+    },
+    {
+      "start": 41.59,
+      "end": 43.59,
+      "text": "What to do? Solve the problem."
+    },
+    {
+      "start": 43.59,
+      "end": 45.59,
+      "text": "No one has seen that problem before."
+    },
+    {
+      "start": 45.59,
+      "end": 47.59,
+      "text": "The same problem is solved in a product company."
+    },
+    {
+      "start": 47.59,
+      "end": 49.59,
+      "text": "What happens in a service company?"
+    },
+    {
+      "start": 49.59,
+      "end": 52.59,
+      "text": "You get normal work that this is already made, do this in this."
+    },
+    {
+      "start": 52.59,
+      "end": 55.59,
+      "text": "In a product company, whatever big bug or feature you have given,"
+    },
+    {
+      "start": 55.59,
+      "end": 60.59,
+      "text": "that problem has not been solved before the app, so you have to solve it by sitting"
+    },
+    {
+      "start": 60.59,
+      "end": 65.59,
+      "text": "it is not like you go and tell Claude to write this, it is done, no, it is not like that, it is complex"
+    },
+    {
+      "start": 65.59,
+      "end": 70.59,
+      "text": "so sometimes what happens is that the work that we get on Monday and Tuesday"
+    },
+    {
+      "start": 70.59,
+      "end": 75.59,
+      "text": "that work cannot be completed by 5 o'clock, after that if we make this video of AI"
+    },
+    {
+      "start": 75.59,
+      "end": 80.59,
+      "text": "then the problem is that now we have to study a little to make the video of AI, then we have to explain to you"
+    },
+    {
+      "start": 80.59,
+      "end": 85.91,
+      "text": "during this time, I keep thinking that the company's work would have been done in this way and that would have been done in that way"
+    },
+    {
+      "start": 85.91,
+      "end": 88.59,
+      "text": "so that doesn't work for me"
+    },
+    {
+      "start": 88.59,
+      "end": 91.79,
+      "text": "so we can't multitask that much"
+    },
+    {
+      "start": 91.79,
+      "end": 94.69,
+      "text": "or we don't know how to do contact switching"
+    },
+    {
+      "start": 94.69,
+      "end": 98.59,
+      "text": "we don't know that we have to do it till 5 o'clock"
+    },
+    {
+      "start": 98.59,
+      "end": 101.59,
+      "text": "so we have been doing the same work for the last 3-4 days"
+    },
+    {
+      "start": 101.59,
+      "end": 103.59,
+      "text": "now the company's work is over"
+    },
+    {
+      "start": 103.59,
+      "end": 105.59,
+      "text": "then we are making this video with a light mind"
+    },
+    {
+      "start": 105.59,
+      "end": 109.59,
+      "text": "now that tension has come out of my mind that that work has not been done and it is not going on in my mind"
+    },
+    {
+      "start": 109.59,
+      "end": 138.59,
+      "text": "That's why sometimes it doesn't come, we will finish it, keep a little faith, but there will be nothing to do in the comments, they will tell you that you keep doing that, but that will not be possible, okay, so that contact switching, we don't want to say that we will catch anything like this and teach anything, we will print it from chat GPT and teach it here, then there will be no benefit from it, so it is very important to teach that my mind is a little calm, okay, when the car runs a lot, then the engine will get hot slowly, you understand, then you have to give it some time to cool down, okay, anyway."
+    },
+    {
+      "start": 139.59,
+      "end": 143.59,
+      "text": "Streaming is a very small topic."
+    },
+    {
+      "start": 143.59,
+      "end": 151.59,
+      "text": "When you use ChatGPT, you use ChatGPT to explain something."
+    },
+    {
+      "start": 151.59,
+      "end": 157.59,
+      "text": "For example, you say explain the internet or answer ADSA."
+    },
+    {
+      "start": 157.59,
+      "end": 162.59,
+      "text": "You might have noticed that when you type explain the internet or explain ADSA problem,"
+    },
+    {
+      "start": 162.59,
+      "end": 167.59,
+      "text": "it doesn't happen that ChatGPT gives you the full answer in one go."
+    },
+    {
+      "start": 167.59,
+      "end": 170.59,
+      "text": "remember whenever you have used chatgpt"
+    },
+    {
+      "start": 170.59,
+      "end": 173.59,
+      "text": "what happens is that"
+    },
+    {
+      "start": 173.59,
+      "end": 176.59,
+      "text": "answers are printed one by one"
+    },
+    {
+      "start": 176.59,
+      "end": 179.59,
+      "text": "whenever you ask for a big answer"
+    },
+    {
+      "start": 179.59,
+      "end": 182.59,
+      "text": "small answer is fine"
+    },
+    {
+      "start": 182.59,
+      "end": 185.59,
+      "text": "but when it comes to big answers"
+    },
+    {
+      "start": 185.59,
+      "end": 188.59,
+      "text": "like 10 lines, 20 lines, DSA code"
+    },
+    {
+      "start": 188.59,
+      "end": 191.59,
+      "text": "lead code card DSA code"
+    },
+    {
+      "start": 191.59,
+      "end": 194.59,
+      "text": "it is printed one by one"
+    },
+    {
+      "start": 194.59,
+      "end": 197.15,
+      "text": "that the answer is being generated slowly"
+    },
+    {
+      "start": 197.15,
+      "end": 200.15,
+      "text": "it's not like you ask him to tell you the dp code"
+    },
+    {
+      "start": 200.15,
+      "end": 203.63,
+      "text": "so he thought for a minute and then he got the dp code"
+    },
+    {
+      "start": 203.63,
+      "end": 204.63,
+      "text": "it's not like that"
+    },
+    {
+      "start": 204.63,
+      "end": 206.35,
+      "text": "slowly slowly this happens"
+    },
+    {
+      "start": 206.35,
+      "end": 207.83,
+      "text": "when you ask chatji"
+    },
+    {
+      "start": 207.83,
+      "end": 209.49,
+      "text": "he says working"
+    },
+    {
+      "start": 209.49,
+      "end": 210.69,
+      "text": "what does he say? working"
+    },
+    {
+      "start": 210.69,
+      "end": 213.79,
+      "text": "he does this and then he does this"
+    },
+    {
+      "start": 213.79,
+      "end": 216.19,
+      "text": "slowly slowly the answer is generated"
+    },
+    {
+      "start": 216.19,
+      "end": 218.09,
+      "text": "this is called streaming"
+    },
+    {
+      "start": 218.09,
+      "end": 219.33,
+      "text": "what is this called?"
+    },
+    {
+      "start": 219.33,
+      "end": 220.73,
+      "text": "it's called streaming"
+    },
+    {
+      "start": 220.73,
+      "end": 222.19,
+      "text": "what does streaming mean?"
+    },
+    {
+      "start": 222.19,
+      "end": 226.69,
+      "text": "When you say let's stream Netflix, then what does Netflix mean to stream?"
+    },
+    {
+      "start": 226.69,
+      "end": 232.95,
+      "text": "When Netflix sends you a movie, let's say you watch a movie on Netflix and you say that we will stream Netflix today."
+    },
+    {
+      "start": 232.95,
+      "end": 237.95,
+      "text": "We will stream live, we will do anything, so Netflix is not like that, let's say there is a 3-hour movie,"
+    },
+    {
+      "start": 237.95,
+      "end": 244.95,
+      "text": "so that 3-hour movie is sent to your laptop on your mobile, no, Netflix shows you slowly."
+    },
+    {
+      "start": 244.95,
+      "end": 250.95,
+      "text": "First it sends you a 5-minute movie, till the time you watch it, the next one comes, you don't know because it happens so fast."
+    },
+    {
+      "start": 250.95,
+      "end": 255.21,
+      "text": "when you are watching this youtube video, do you know how the network is working?"
+    },
+    {
+      "start": 255.21,
+      "end": 259.65,
+      "text": "this whole video is of 1GB"
+    },
+    {
+      "start": 259.65,
+      "end": 264.33,
+      "text": "this 1GB is not in your phone right now, it is as much in your phone as you are watching it right now"
+    },
+    {
+      "start": 264.33,
+      "end": 269.17,
+      "text": "slowly the video is coming to you and you are feeling that it is very continuous"
+    },
+    {
+      "start": 269.17,
+      "end": 273.77,
+      "text": "because it is coming so fast that you are feeling that you are watching it live"
+    },
+    {
+      "start": 273.77,
+      "end": 281.15,
+      "text": "This 1GB video is being sent by byte by byte in your mobile and you are able to see it."
+    },
+    {
+      "start": 281.15,
+      "end": 283.15,
+      "text": "This is called streaming."
+    },
+    {
+      "start": 283.15,
+      "end": 285.15,
+      "text": "When you send a stream of objects."
+    },
+    {
+      "start": 285.15,
+      "end": 287.15,
+      "text": "What do you send? A stream of objects."
+    },
+    {
+      "start": 287.15,
+      "end": 289.15,
+      "text": "For example, you have 10 balls and you are playing catch-catch."
+    },
+    {
+      "start": 289.15,
+      "end": 291.15,
+      "text": "You send one ball and it gets caught."
+    },
+    {
+      "start": 291.15,
+      "end": 293.15,
+      "text": "Second ball, third ball, fourth ball, fifth ball."
+    },
+    {
+      "start": 293.15,
+      "end": 296.65,
+      "text": "If you don't throw 10 balls at once, how will it catch?"
+    },
+    {
+      "start": 296.65,
+      "end": 298.65,
+      "text": "This is called streaming."
+    },
+    {
+      "start": 298.65,
+      "end": 300.65,
+      "text": "What is this?"
+    },
+    {
+      "start": 300.65,
+      "end": 310.65,
+      "text": "There is a mode in LLM called stream. By default, stream is equal to false which means you don't have to stream."
+    },
+    {
+      "start": 310.65,
+      "end": 316.65,
+      "text": "When you don't have to stream, your answer will be when the entire answer is generated."
+    },
+    {
+      "start": 316.65,
+      "end": 327.65,
+      "text": "Let's say, explain internet in 50 lines. When LLM thinks of these 50 lines, it will send you instantly and you can print it."
+    },
+    {
+      "start": 327.65,
+      "end": 330.65,
+      "text": "when you make stream is equal to true"
+    },
+    {
+      "start": 330.65,
+      "end": 333.65,
+      "text": "what happens when you make stream is equal to true"
+    },
+    {
+      "start": 333.65,
+      "end": 336.65,
+      "text": "now if you ask chat GPT or your group"
+    },
+    {
+      "start": 336.65,
+      "end": 339.65,
+      "text": "to explain in 50 lines, it may generate one line"
+    },
+    {
+      "start": 339.65,
+      "end": 342.65,
+      "text": "as soon as it generates one line or two lines"
+    },
+    {
+      "start": 342.65,
+      "end": 345.65,
+      "text": "or three lines or four lines or any small chunk"
+    },
+    {
+      "start": 345.65,
+      "end": 348.65,
+      "text": "it will send it to you and you can read it"
+    },
+    {
+      "start": 348.65,
+      "end": 351.65,
+      "text": "this is what happens when you do it in chat GPT"
+    },
+    {
+      "start": 351.65,
+      "end": 354.65,
+      "text": "in chat GPT, streaming is true"
+    },
+    {
+      "start": 354.65,
+      "end": 356.65,
+      "text": "the person is generating the content in a way that"
+    },
+    {
+      "start": 356.65,
+      "end": 358.65,
+      "text": "this is what streaming is"
+    },
+    {
+      "start": 358.65,
+      "end": 360.65,
+      "text": "this is a small part"
+    },
+    {
+      "start": 360.65,
+      "end": 362.65,
+      "text": "this is called a chunk"
+    },
+    {
+      "start": 362.65,
+      "end": 364.65,
+      "text": "this is called a chunk"
+    },
+    {
+      "start": 364.65,
+      "end": 366.65,
+      "text": "this is called a chunk"
+    },
+    {
+      "start": 366.65,
+      "end": 368.65,
+      "text": "chunk means a piece"
+    },
+    {
+      "start": 368.65,
+      "end": 370.65,
+      "text": "this is the same"
+    },
+    {
+      "start": 370.65,
+      "end": 372.65,
+      "text": "if you go to a hotel"
+    },
+    {
+      "start": 372.65,
+      "end": 374.65,
+      "text": "and you order"
+    },
+    {
+      "start": 374.65,
+      "end": 376.65,
+      "text": "like what people do"
+    },
+    {
+      "start": 376.65,
+      "end": 378.65,
+      "text": "they order a starter, a cold drink"
+    },
+    {
+      "start": 378.65,
+      "end": 380.65,
+      "text": "then a main course"
+    },
+    {
+      "start": 380.65,
+      "end": 382.65,
+      "text": "then a dessert"
+    },
+    {
+      "start": 382.65,
+      "end": 388.65,
+      "text": "The hotel owner doesn't do like this that when a whole thing is made, when all four things are made, then he will bring it once and put it on your table, it doesn't happen like this."
+    },
+    {
+      "start": 388.65,
+      "end": 392.65,
+      "text": "First cold drink came, then starter came, then main course came, then dessert, it happens like this."
+    },
+    {
+      "start": 392.65,
+      "end": 396.65,
+      "text": "So what is the hotel owner doing? He is streaming your food and what is the chunk?"
+    },
+    {
+      "start": 396.65,
+      "end": 403.65,
+      "text": "This starter is a chunk, cold drink is a chunk, main course is a chunk, dessert is a chunk."
+    },
+    {
+      "start": 403.65,
+      "end": 406.65,
+      "text": "So this is streaming. But now the question arises that why is it done like this?"
+    },
+    {
+      "start": 406.65,
+      "end": 408.65,
+      "text": "I mean why does ChatGPT do this?"
+    },
+    {
+      "start": 408.65,
+      "end": 420.65,
+      "text": "It doesn't matter what the difference is, if we ask you for 50 lines, what are you doing in streaming 2 that you show us 3 lines and then another 3 lines and then another 3 lines and then 50 lines?"
+    },
+    {
+      "start": 420.65,
+      "end": 425.65,
+      "text": "Now if you send 50 lines at once, we will read it at once. Why is it necessary?"
+    },
+    {
+      "start": 425.65,
+      "end": 427.65,
+      "text": "this is important because"
+    },
+    {
+      "start": 427.65,
+      "end": 429.65,
+      "text": "whenever a user"
+    },
+    {
+      "start": 429.65,
+      "end": 431.65,
+      "text": "and especially"
+    },
+    {
+      "start": 431.65,
+      "end": 433.65,
+      "text": "a human user"
+    },
+    {
+      "start": 433.65,
+      "end": 435.65,
+      "text": "whenever he takes a service"
+    },
+    {
+      "start": 435.65,
+      "end": 437.65,
+      "text": "and"
+    },
+    {
+      "start": 437.65,
+      "end": 439.65,
+      "text": "he tries to rate it"
+    },
+    {
+      "start": 439.65,
+      "end": 441.65,
+      "text": "that how fast is this service"
+    },
+    {
+      "start": 441.65,
+      "end": 443.65,
+      "text": "or how slow is it"
+    },
+    {
+      "start": 443.65,
+      "end": 445.65,
+      "text": "whenever a human user uses a service"
+    },
+    {
+      "start": 445.65,
+      "end": 447.65,
+      "text": "and he has to find out"
+    },
+    {
+      "start": 447.65,
+      "end": 449.65,
+      "text": "whether this service is fast or slow"
+    },
+    {
+      "start": 449.65,
+      "end": 451.65,
+      "text": "so he doesn't decide"
+    },
+    {
+      "start": 451.65,
+      "end": 453.65,
+      "text": "when the last item came"
+    },
+    {
+      "start": 453.65,
+      "end": 462.65,
+      "text": "The last item is not decided by this. Usually, when the first item comes, the person decides whether the service is late or not."
+    },
+    {
+      "start": 462.65,
+      "end": 472.65,
+      "text": "Think about it yourself. You went to a hotel. You ordered three things. You ordered starter, main course, and dessert."
+    },
+    {
+      "start": 472.65,
+      "end": 477.65,
+      "text": "What did you order? Dessert. Let's assume it takes 10 minutes for starter to be made."
+    },
+    {
+      "start": 477.65,
+      "end": 479.65,
+      "text": "It takes 10 minutes to make Paneer Chilli in the starter"
+    },
+    {
+      "start": 479.65,
+      "end": 482.65,
+      "text": "It takes 30 minutes to make Paneer Butter Masala in the main course"
+    },
+    {
+      "start": 482.65,
+      "end": 483.65,
+      "text": "because it is a vegetable"
+    },
+    {
+      "start": 483.65,
+      "end": 486.65,
+      "text": "and it takes 5 minutes because it is a dessert"
+    },
+    {
+      "start": 486.65,
+      "end": 489.65,
+      "text": "Now if the hotel waiter waits for all three of you to make it"
+    },
+    {
+      "start": 489.65,
+      "end": 492.65,
+      "text": "and tries to bring all three of you at the same time"
+    },
+    {
+      "start": 492.65,
+      "end": 494.65,
+      "text": "without streaming, in streaming falls"
+    },
+    {
+      "start": 494.65,
+      "end": 496.65,
+      "text": "then how long will your food take?"
+    },
+    {
+      "start": 496.65,
+      "end": 498.65,
+      "text": "Your food will come after 30 minutes"
+    },
+    {
+      "start": 498.65,
+      "end": 500.65,
+      "text": "Why? Because he is trying to bring all three of you"
+    },
+    {
+      "start": 500.65,
+      "end": 502.65,
+      "text": "so it will take 30 minutes to make Paneer Butter Masala"
+    },
+    {
+      "start": 502.65,
+      "end": 505.65,
+      "text": "Without Paneer Butter Masala, he will not bring the other two"
+    },
+    {
+      "start": 505.65,
+      "end": 508.65,
+      "text": "So when will your food arrive? It will arrive in 30 minutes."
+    },
+    {
+      "start": 508.65,
+      "end": 513.65,
+      "text": "Now you will be sitting there for 30 minutes eating swaf and chewing on your teeth."
+    },
+    {
+      "start": 513.65,
+      "end": 517.65,
+      "text": "And will you say that the hotel is very bad and the service is very slow."
+    },
+    {
+      "start": 517.65,
+      "end": 519.65,
+      "text": "This is what they say because it took 30 minutes to arrive."
+    },
+    {
+      "start": 519.65,
+      "end": 525.65,
+      "text": "But what the hotel staff will do is that they will give you the starter in 10 minutes."
+    },
+    {
+      "start": 525.65,
+      "end": 527.65,
+      "text": "They will give you the starter in 10 minutes."
+    },
+    {
+      "start": 527.65,
+      "end": 529.65,
+      "text": "So you will be happy that the starter arrived immediately."
+    },
+    {
+      "start": 529.65,
+      "end": 530.65,
+      "text": "Now you will start eating the starter."
+    },
+    {
+      "start": 530.65,
+      "end": 536.43,
+      "text": "till the time you eat the starter, assume that your main course is ready, after 30 minutes you get the main course"
+    },
+    {
+      "start": 536.43,
+      "end": 540.77,
+      "text": "after that, as soon as you eat the main course, you get the dessert"
+    },
+    {
+      "start": 540.77,
+      "end": 542.47,
+      "text": "now what will be your experience?"
+    },
+    {
+      "start": 542.47,
+      "end": 545.75,
+      "text": "yes, it is a very good hotel, we ordered and the food came in 10 minutes"
+    },
+    {
+      "start": 545.75,
+      "end": 549.29,
+      "text": "no, the food did not come in 10 minutes, the main course came after 30 minutes"
+    },
+    {
+      "start": 549.29,
+      "end": 550.65,
+      "text": "what came in 10 minutes?"
+    },
+    {
+      "start": 550.65,
+      "end": 555.81,
+      "text": "you got a chunk, you got the starter in 10 minutes, it was a small chunk, it was not your complete order"
+    },
+    {
+      "start": 555.81,
+      "end": 558.75,
+      "text": "So the hotel took the same amount of time."
+    },
+    {
+      "start": 558.75,
+      "end": 560.75,
+      "text": "They gave you the starter in 10 minutes,"
+    },
+    {
+      "start": 560.75,
+      "end": 561.75,
+      "text": "you ate the starter,"
+    },
+    {
+      "start": 561.75,
+      "end": 563.25,
+      "text": "after 30 minutes they gave you the main course,"
+    },
+    {
+      "start": 563.25,
+      "end": 565.25,
+      "text": "and after 5 minutes they gave you the dessert."
+    },
+    {
+      "start": 565.25,
+      "end": 567.25,
+      "text": "So if you look at the effective time of the restaurant,"
+    },
+    {
+      "start": 567.25,
+      "end": 567.75,
+      "text": "it took the same amount of time."
+    },
+    {
+      "start": 567.75,
+      "end": 569.25,
+      "text": "They didn't make it fast."
+    },
+    {
+      "start": 569.25,
+      "end": 571.75,
+      "text": "What perception did you have that the hotel is very fast,"
+    },
+    {
+      "start": 571.75,
+      "end": 573.75,
+      "text": "it was very good, we will go again and again?"
+    },
+    {
+      "start": 573.75,
+      "end": 576.75,
+      "text": "But if the hotel person tries to give everything in one go,"
+    },
+    {
+      "start": 576.75,
+      "end": 579.75,
+      "text": "then you will think that this is a very bad hotel."
+    },
+    {
+      "start": 579.75,
+      "end": 580.75,
+      "text": "Why did it happen?"
+    },
+    {
+      "start": 580.75,
+      "end": 581.75,
+      "text": "Because humans,"
+    },
+    {
+      "start": 581.75,
+      "end": 585.75,
+      "text": "our psychology is that when the first item comes,"
+    },
+    {
+      "start": 585.75,
+      "end": 587.75,
+      "text": "we rate with that"
+    },
+    {
+      "start": 587.75,
+      "end": 589.75,
+      "text": "first item comes and we think that"
+    },
+    {
+      "start": 589.75,
+      "end": 591.75,
+      "text": "something is happening"
+    },
+    {
+      "start": 591.75,
+      "end": 593.75,
+      "text": "now we will wait"
+    },
+    {
+      "start": 593.75,
+      "end": 595.75,
+      "text": "but when the last item comes"
+    },
+    {
+      "start": 595.75,
+      "end": 597.75,
+      "text": "it doesn't make any difference"
+    },
+    {
+      "start": 597.75,
+      "end": 599.75,
+      "text": "if your first item comes very late"
+    },
+    {
+      "start": 599.75,
+      "end": 601.75,
+      "text": "then you will get the perception that"
+    },
+    {
+      "start": 601.75,
+      "end": 603.75,
+      "text": "it is a slow service"
+    },
+    {
+      "start": 603.75,
+      "end": 605.75,
+      "text": "no matter if the time is same"
+    },
+    {
+      "start": 605.75,
+      "end": 607.75,
+      "text": "that is why company uses streaming"
+    },
+    {
+      "start": 607.75,
+      "end": 609.75,
+      "text": "that is why chatgpt uses streaming"
+    },
+    {
+      "start": 609.75,
+      "end": 611.75,
+      "text": "because if you ask for 1000 line"
+    },
+    {
+      "start": 611.75,
+      "end": 613.75,
+      "text": "dsa code from chatgpt"
+    },
+    {
+      "start": 613.75,
+      "end": 617.95,
+      "text": "let's say it takes 5 minutes to generate 1000 lines"
+    },
+    {
+      "start": 617.95,
+      "end": 621.07,
+      "text": "now if it will try to give you all the lines at once"
+    },
+    {
+      "start": 621.07,
+      "end": 623.65,
+      "text": "then you will have to wait for 5 minutes"
+    },
+    {
+      "start": 623.65,
+      "end": 628.61,
+      "text": "now what will you do in those 5 minutes, you will complain that chat GPT is a very slow service"
+    },
+    {
+      "start": 628.61,
+      "end": 631.71,
+      "text": "they took the money from our pro plan and made us wait for 5 minutes"
+    },
+    {
+      "start": 631.71,
+      "end": 637.25,
+      "text": "but now let's say it takes 10 seconds to generate one line"
+    },
+    {
+      "start": 637.25,
+      "end": 640.75,
+      "text": "as soon as you get 10 seconds, you will get one line"
+    },
+    {
+      "start": 640.75,
+      "end": 643.25,
+      "text": "if the next line is generated, you will get that line"
+    },
+    {
+      "start": 643.25,
+      "end": 648.25,
+      "text": "now you are not waiting, now you are looking at the line while generating"
+    },
+    {
+      "start": 648.25,
+      "end": 653.25,
+      "text": "it may take 5 minutes to generate the whole line, because it will take that much time"
+    },
+    {
+      "start": 653.25,
+      "end": 658.25,
+      "text": "but now your waiting time is over, now you have something to do, something to see"
+    },
+    {
+      "start": 658.25,
+      "end": 661.25,
+      "text": "this first item, what is this first item?"
+    },
+    {
+      "start": 661.25,
+      "end": 666.25,
+      "text": "this came very fast, so you think that the charge equity is very fast, we ask from DSA, the answer comes immediately"
+    },
+    {
+      "start": 666.25,
+      "end": 670.25,
+      "text": "it doesn't come immediately, it comes only after 5 minutes, you have something to do"
+    },
+    {
+      "start": 670.25,
+      "end": 675.25,
+      "text": "that's why companies use streaming because when we rate any service"
+    },
+    {
+      "start": 675.25,
+      "end": 679.25,
+      "text": "if you try to send everything at once then we say leave it, it's a useless service"
+    },
+    {
+      "start": 679.25,
+      "end": 683.25,
+      "text": "but if it keeps coming and you keep reading it then your mind will be occupied"
+    },
+    {
+      "start": 683.25,
+      "end": 687.25,
+      "text": "this is the same hotel example, there is no other reason for it"
+    },
+    {
+      "start": 687.25,
+      "end": 691.25,
+      "text": "this is done only for human experience, to make human experience like this"
+    },
+    {
+      "start": 691.25,
+      "end": 696.25,
+      "text": "okay, now if it is like this then some people will think that if streaming is such a good thing"
+    },
+    {
+      "start": 696.25,
+      "end": 698.25,
+      "text": "then by default what should we say?"
+    },
+    {
+      "start": 698.25,
+      "end": 700.25,
+      "text": "that stream is false"
+    },
+    {
+      "start": 700.25,
+      "end": 702.25,
+      "text": "till now we were not doing anything"
+    },
+    {
+      "start": 702.25,
+      "end": 704.25,
+      "text": "by default it was false"
+    },
+    {
+      "start": 704.25,
+      "end": 706.25,
+      "text": "why? because there is a difference"
+    },
+    {
+      "start": 706.25,
+      "end": 708.25,
+      "text": "when you make any AI product"
+    },
+    {
+      "start": 708.25,
+      "end": 710.25,
+      "text": "you don't have to use streaming everywhere"
+    },
+    {
+      "start": 710.25,
+      "end": 712.25,
+      "text": "when do you have to use streaming?"
+    },
+    {
+      "start": 712.25,
+      "end": 714.25,
+      "text": "when your end user is a human"
+    },
+    {
+      "start": 714.25,
+      "end": 716.25,
+      "text": "for example"
+    },
+    {
+      "start": 716.25,
+      "end": 718.25,
+      "text": "if you are designing a chat bot"
+    },
+    {
+      "start": 718.25,
+      "end": 720.25,
+      "text": "then you should use streaming"
+    },
+    {
+      "start": 720.25,
+      "end": 722.25,
+      "text": "because a person is reading"
+    },
+    {
+      "start": 722.25,
+      "end": 724.25,
+      "text": "who reads the chat bot's response?"
+    },
+    {
+      "start": 724.25,
+      "end": 729.25,
+      "text": "but suppose you have a code user"
+    },
+    {
+      "start": 729.25,
+      "end": 733.25,
+      "text": "for example if your LLM is generating a JSON"
+    },
+    {
+      "start": 733.25,
+      "end": 736.25,
+      "text": "and it is going to another code file"
+    },
+    {
+      "start": 736.25,
+      "end": 739.25,
+      "text": "then don't use streaming in this"
+    },
+    {
+      "start": 739.25,
+      "end": 741.25,
+      "text": "why not use streaming in this"
+    },
+    {
+      "start": 741.25,
+      "end": 744.25,
+      "text": "because this will make your JSON useless"
+    },
+    {
+      "start": 744.25,
+      "end": 747.25,
+      "text": "when you read JSON you know what happens"
+    },
+    {
+      "start": 747.25,
+      "end": 748.25,
+      "text": "something happens like this"
+    },
+    {
+      "start": 748.25,
+      "end": 750.25,
+      "text": "and suppose it is written that"
+    },
+    {
+      "start": 750.25,
+      "end": 753.25,
+      "text": "its name is Pratyush"
+    },
+    {
+      "start": 753.25,
+      "end": 757.75,
+      "text": "And its email is abc at gmail dot com."
+    },
+    {
+      "start": 757.75,
+      "end": 759.25,
+      "text": "Now suppose this is your JSON."
+    },
+    {
+      "start": 759.25,
+      "end": 760.75,
+      "text": "So this is the complete JSON."
+    },
+    {
+      "start": 760.75,
+      "end": 763.75,
+      "text": "This whole JSON has to go into the code so that the code can read it."
+    },
+    {
+      "start": 763.75,
+      "end": 767.75,
+      "text": "Now if you use streaming here, your JSON may break from here."
+    },
+    {
+      "start": 767.75,
+      "end": 769.25,
+      "text": "Just send it a name."
+    },
+    {
+      "start": 769.25,
+      "end": 771.25,
+      "text": "Now this is an incomplete JSON."
+    },
+    {
+      "start": 771.25,
+      "end": 774.75,
+      "text": "Neither this curly brace is closed nor is there any detail in it."
+    },
+    {
+      "start": 774.75,
+      "end": 776.25,
+      "text": "What did you send in the next chunk?"
+    },
+    {
+      "start": 776.25,
+      "end": 778.75,
+      "text": "You just sent an email and sent this curly bracket."
+    },
+    {
+      "start": 778.75,
+      "end": 781.75,
+      "text": "Your JSON broke and it won't be able to read the code."
+    },
+    {
+      "start": 781.75,
+      "end": 790.65,
+      "text": "So whenever you are generating a code, JSON or any other thing which is reading another code file,"
+    },
+    {
+      "start": 790.65,
+      "end": 794.55,
+      "text": "then never use streaming."
+    },
+    {
+      "start": 794.55,
+      "end": 798.65,
+      "text": "When your end user is a human, when your response is being read by a human,"
+    },
+    {
+      "start": 798.65,
+      "end": 803.65,
+      "text": "like chatgpt.com is made for humans, chatgpt is not made for machines,"
+    },
+    {
+      "start": 803.65,
+      "end": 807.35,
+      "text": "it is designed so that the answer will be read on a human website,"
+    },
+    {
+      "start": 807.35,
+      "end": 811.99,
+      "text": "then you should use streaming because user experience becomes pleasant"
+    },
+    {
+      "start": 811.99,
+      "end": 817.55,
+      "text": "that's all, if someone asks you for an interview, that's all you have to tell and there is no technical reason for it"
+    },
+    {
+      "start": 817.55,
+      "end": 822.39,
+      "text": "let's go to the code, now we will explain to you that it is a very small code"
+    },
+    {
+      "start": 822.39,
+      "end": 825.09,
+      "text": "we have to add one line here and add 2-3 print statements"
+    },
+    {
+      "start": 825.09,
+      "end": 828.65,
+      "text": "you will see how it will come in one go when streaming is false"
+    },
+    {
+      "start": 828.65,
+      "end": 831.01,
+      "text": "and it will come slowly when streaming is true"
+    },
+    {
+      "start": 831.01,
+      "end": 832.39,
+      "text": "let's go to the code"
+    },
+    {
+      "start": 832.39,
+      "end": 836.39,
+      "text": "Today in this code, as we are saying it is a very small code."
+    },
+    {
+      "start": 836.39,
+      "end": 839.39,
+      "text": "So see, make this one, make the dayline of week 2."
+    },
+    {
+      "start": 839.39,
+      "end": 844.39,
+      "text": "Set up all that, UV and VNV and add grok and python.env."
+    },
+    {
+      "start": 844.39,
+      "end": 848.39,
+      "text": "Hello LLM, we have copied from week 1 to day 1 as it is."
+    },
+    {
+      "start": 848.39,
+      "end": 849.39,
+      "text": "Everything is the same till here."
+    },
+    {
+      "start": 849.39,
+      "end": 850.39,
+      "text": "We have written in the model."
+    },
+    {
+      "start": 850.39,
+      "end": 852.39,
+      "text": "We have written in the prompt, explain how internet works."
+    },
+    {
+      "start": 852.39,
+      "end": 854.39,
+      "text": "Because we want a big answer."
+    },
+    {
+      "start": 854.39,
+      "end": 856.39,
+      "text": "If you write a small prompt, you will get a small answer."
+    },
+    {
+      "start": 856.39,
+      "end": 858.39,
+      "text": "You will not know how the work is being done."
+    },
+    {
+      "start": 858.39,
+      "end": 859.39,
+      "text": "Make a message."
+    },
+    {
+      "start": 859.39,
+      "end": 863.39,
+      "text": "Now we will show you a traditional method without stream."
+    },
+    {
+      "start": 863.39,
+      "end": 865.39,
+      "text": "See, this is the answer without stream."
+    },
+    {
+      "start": 865.39,
+      "end": 867.39,
+      "text": "What is this? This is the answer without stream."
+    },
+    {
+      "start": 867.39,
+      "end": 869.39,
+      "text": "Like we were printing earlier, we took out the response"
+    },
+    {
+      "start": 869.39,
+      "end": 871.39,
+      "text": "and we don't print the response."
+    },
+    {
+      "start": 871.39,
+      "end": 873.39,
+      "text": "And we print our answer."
+    },
+    {
+      "start": 873.39,
+      "end": 875.39,
+      "text": "Now we will execute it."
+    },
+    {
+      "start": 875.39,
+      "end": 877.39,
+      "text": "You will see that the answer will come at once."
+    },
+    {
+      "start": 877.39,
+      "end": 879.39,
+      "text": "It will take some time but the whole answer will come."
+    },
+    {
+      "start": 879.39,
+      "end": 881.39,
+      "text": "So we will execute it."
+    },
+    {
+      "start": 881.39,
+      "end": 883.39,
+      "text": "See this."
+    },
+    {
+      "start": 883.39,
+      "end": 885.39,
+      "text": "It waited, waited, waited, waited,"
+    },
+    {
+      "start": 885.39,
+      "end": 887.39,
+      "text": "it is still waiting, it is waiting,"
+    },
+    {
+      "start": 887.39,
+      "end": 892.39,
+      "text": "so see the weight of 2-3 seconds humans don't like this"
+    },
+    {
+      "start": 892.39,
+      "end": 894.39,
+      "text": "now your attention span has gone wrong by looking at the reel"
+    },
+    {
+      "start": 894.39,
+      "end": 898.39,
+      "text": "so this weight of 1-2 seconds you will feel that it is very slow"
+    },
+    {
+      "start": 898.39,
+      "end": 900.39,
+      "text": "it seems very slow, let's show it again"
+    },
+    {
+      "start": 900.39,
+      "end": 902.39,
+      "text": "let's show it again, now see"
+    },
+    {
+      "start": 902.39,
+      "end": 904.39,
+      "text": "weight, weight, weight, weight"
+    },
+    {
+      "start": 904.39,
+      "end": 906.39,
+      "text": "now it has come, so a little weight"
+    },
+    {
+      "start": 906.39,
+      "end": 908.39,
+      "text": "now this is a very small prompt, this is explain how internet"
+    },
+    {
+      "start": 908.39,
+      "end": 910.39,
+      "text": "this is a very simple question"
+    },
+    {
+      "start": 910.39,
+      "end": 914.39,
+      "text": "assume it is a very complex question, you tell it to design a complex architecture"
+    },
+    {
+      "start": 914.39,
+      "end": 916.39,
+      "text": "so it can have a weight of 30 seconds"
+    },
+    {
+      "start": 916.39,
+      "end": 918.39,
+      "text": "so it looks bad to you."
+    },
+    {
+      "start": 918.39,
+      "end": 920.39,
+      "text": "It looks bad to you as a human."
+    },
+    {
+      "start": 920.39,
+      "end": 922.39,
+      "text": "Now in this we will make streaming true"
+    },
+    {
+      "start": 922.39,
+      "end": 924.39,
+      "text": "and we will see"
+    },
+    {
+      "start": 924.39,
+      "end": 926.39,
+      "text": "what is the response now."
+    },
+    {
+      "start": 926.39,
+      "end": 928.39,
+      "text": "So see, the code of streaming is nothing."
+    },
+    {
+      "start": 928.39,
+      "end": 930.39,
+      "text": "This response has a variable"
+    },
+    {
+      "start": 930.39,
+      "end": 932.39,
+      "text": "called stream. You can make it response2"
+    },
+    {
+      "start": 932.39,
+      "end": 934.39,
+      "text": "as you wish. Write the same code"
+    },
+    {
+      "start": 934.39,
+      "end": 936.39,
+      "text": "but you have to change one variable"
+    },
+    {
+      "start": 936.39,
+      "end": 938.39,
+      "text": "stream is equal to true. By default,"
+    },
+    {
+      "start": 938.39,
+      "end": 940.39,
+      "text": "we say that stream is false so you don't have to write it."
+    },
+    {
+      "start": 940.39,
+      "end": 942.39,
+      "text": "Once this stream is there"
+    },
+    {
+      "start": 942.39,
+      "end": 944.39,
+      "text": "then the way to print it is not like this."
+    },
+    {
+      "start": 944.39,
+      "end": 948.39,
+      "text": "Now when we come to streaming, we get chunk by chunk data."
+    },
+    {
+      "start": 948.39,
+      "end": 950.39,
+      "text": "Chunk means in small parts."
+    },
+    {
+      "start": 950.39,
+      "end": 952.39,
+      "text": "Now there will be a lot of chunks in this stream."
+    },
+    {
+      "start": 952.39,
+      "end": 954.39,
+      "text": "So what we will do is, four chunks in stream."
+    },
+    {
+      "start": 954.39,
+      "end": 956.39,
+      "text": "So assume there are five chunks in stream."
+    },
+    {
+      "start": 956.39,
+      "end": 960.39,
+      "text": "Chunk means starter is one chunk, main course is one chunk, dessert is one chunk."
+    },
+    {
+      "start": 960.39,
+      "end": 962.39,
+      "text": "So we will look at every chunk."
+    },
+    {
+      "start": 962.39,
+      "end": 966.39,
+      "text": "After that, we will extract content from this chunk."
+    },
+    {
+      "start": 966.39,
+      "end": 967.39,
+      "text": "What will we extract?"
+    },
+    {
+      "start": 967.39,
+      "end": 971.39,
+      "text": "Content is equal to chunk.choices 0.delta.content."
+    },
+    {
+      "start": 971.39,
+      "end": 973.39,
+      "text": "like we used to get the answer from the response"
+    },
+    {
+      "start": 973.39,
+      "end": 975.39,
+      "text": "that response.choices is 0"
+    },
+    {
+      "start": 975.39,
+      "end": 977.39,
+      "text": "after that message.content used to come out"
+    },
+    {
+      "start": 977.39,
+      "end": 979.39,
+      "text": "now we will add delta.content"
+    },
+    {
+      "start": 979.39,
+      "end": 981.39,
+      "text": "good thing"
+    },
+    {
+      "start": 981.39,
+      "end": 983.39,
+      "text": "and if there is something in this content"
+    },
+    {
+      "start": 983.39,
+      "end": 985.39,
+      "text": "then we will print the content"
+    },
+    {
+      "start": 985.39,
+      "end": 987.39,
+      "text": "end is equal to year and flush is equal to true"
+    },
+    {
+      "start": 987.39,
+      "end": 989.39,
+      "text": "what is flush is equal to true"
+    },
+    {
+      "start": 989.39,
+      "end": 991.39,
+      "text": "that print it immediately"
+    },
+    {
+      "start": 991.39,
+      "end": 993.39,
+      "text": "no need to wait"
+    },
+    {
+      "start": 993.39,
+      "end": 995.39,
+      "text": "as the chunk comes in"
+    },
+    {
+      "start": 995.39,
+      "end": 997.39,
+      "text": "we need printing"
+    },
+    {
+      "start": 997.39,
+      "end": 999.39,
+      "text": "this is the syntax"
+    },
+    {
+      "start": 999.39,
+      "end": 1006.39,
+      "text": "Now you don't have to wait for 3-4 seconds because we are streaming now."
+    },
+    {
+      "start": 1006.39,
+      "end": 1012.39,
+      "text": "See this is how chat GPT works."
+    },
+    {
+      "start": 1012.39,
+      "end": 1016.39,
+      "text": "See again, it is generating."
+    },
+    {
+      "start": 1016.39,
+      "end": 1019.39,
+      "text": "As soon as the answer is created, you are watching it on the screen."
+    },
+    {
+      "start": 1019.39,
+      "end": 1021.39,
+      "text": "As a human, you don't have to wait."
+    },
+    {
+      "start": 1021.39,
+      "end": 1023.39,
+      "text": "As it generates, you can read it."
+    },
+    {
+      "start": 1023.39,
+      "end": 1025.39,
+      "text": "The longer you read, the longer it will generate."
+    },
+    {
+      "start": 1025.39,
+      "end": 1029.39,
+      "text": "So as soon as the starter comes, the main course will come and you will eat it."
+    },
+    {
+      "start": 1029.39,
+      "end": 1035.39,
+      "text": "Now you will say that this model is very good, but the model of GROK has not changed, nor the prompt has changed."
+    },
+    {
+      "start": 1035.39,
+      "end": 1038.39,
+      "text": "The model is the same, right? What has changed? We have come to streaming."
+    },
+    {
+      "start": 1038.39,
+      "end": 1043.39,
+      "text": "So this is very important when you make a chatbot, it is very important to send a message in this way."
+    },
+    {
+      "start": 1043.39,
+      "end": 1045.39,
+      "text": "Why? Because we are consuming it as humans."
+    },
+    {
+      "start": 1045.39,
+      "end": 1051.39,
+      "text": "If there is something in it, like we read Pydantic, we read JSON, in which the resume parser was made,"
+    },
+    {
+      "start": 1051.39,
+      "end": 1058.39,
+      "text": "don't use streaming in that because there is no other function or code or output in that"
+    },
+    {
+      "start": 1058.39,
+      "end": 1062.39,
+      "text": "it is made for humans so you must have understood this"
+    },
+    {
+      "start": 1062.39,
+      "end": 1066.39,
+      "text": "now I think you are ready in week 2 to make your major project"
+    },
+    {
+      "start": 1066.39,
+      "end": 1069.39,
+      "text": "tomorrow or whenever there will be another lecture of week 2"
+    },
+    {
+      "start": 1069.39,
+      "end": 1073.39,
+      "text": "now we will make a mini project in which we will make a chatbot"
+    },
+    {
+      "start": 1073.39,
+      "end": 1077.39,
+      "text": "and we will see how to deploy it so streaming is done"
+    },
+    {
+      "start": 1077.39,
+      "end": 1079.39,
+      "text": "what is the project you are thinking about?"
+    },
+    {
+      "start": 1079.39,
+      "end": 1081.39,
+      "text": "in week 1, the project was resume"
+    },
+    {
+      "start": 1081.39,
+      "end": 1083.39,
+      "text": "in week 2, the project will be chatbot"
+    },
+    {
+      "start": 1083.39,
+      "end": 1085.39,
+      "text": "because in week 2, whatever we have studied"
+    },
+    {
+      "start": 1085.39,
+      "end": 1087.39,
+      "text": "in chatbot will be the best"
+    },
+    {
+      "start": 1087.39,
+      "end": 1089.39,
+      "text": "because in week 2, we have studied json,"
+    },
+    {
+      "start": 1089.39,
+      "end": 1091.39,
+      "text": "pydantic,"
+    },
+    {
+      "start": 1091.39,
+      "end": 1093.39,
+      "text": "streaming"
+    },
+    {
+      "start": 1093.39,
+      "end": 1095.39,
+      "text": "and what else did we study?"
+    },
+    {
+      "start": 1095.39,
+      "end": 1097.39,
+      "text": "in week 2"
+    },
+    {
+      "start": 1097.39,
+      "end": 1099.39,
+      "text": "what else did we study after json?"
+    },
+    {
+      "start": 1099.39,
+      "end": 1101.39,
+      "text": "I forgot, whatever we have studied"
+    },
+    {
+      "start": 1101.39,
+      "end": 1103.39,
+      "text": "is sufficient for chatbot"
+    },
+    {
+      "start": 1103.39,
+      "end": 1105.39,
+      "text": "till now, whatever we have studied"
+    },
+    {
+      "start": 1105.39,
+      "end": 1108.15,
+      "text": "you can easily make these things"
+    },
+    {
+      "start": 1108.15,
+      "end": 1110.27,
+      "text": "so we will explain you the project tomorrow"
+    },
+    {
+      "start": 1110.27,
+      "end": 1111.89,
+      "text": "we will make it and show you"
+    },
+    {
+      "start": 1111.89,
+      "end": 1113.19,
+      "text": "so let's meet in the next lecture"
+    },
+    {
+      "start": 1113.19,
+      "end": 1115.19,
+      "text": "and please go and code it"
+    }
+  ],
+  "complete": true
+}

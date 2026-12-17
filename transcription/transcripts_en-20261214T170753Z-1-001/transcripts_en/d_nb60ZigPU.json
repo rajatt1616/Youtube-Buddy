@@ -1,0 +1,2210 @@
+{
+  "lecture": 38,
+  "video_id": "d_nb60ZigPU",
+  "title": "Week5  Project : Coding Agent | AI Engineer Series",
+  "playlist_id": "PLW4OpyGE0RdY",
+  "model": "large-v3",
+  "source_language": "hi",
+  "language": "en",
+  "task": "translate",
+  "sample_only": false,
+  "duration": 1785.6853125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "Hello guys, how are you?"
+    },
+    {
+      "start": 1.0,
+      "end": 2.0,
+      "text": "So today we will make our coding agent"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "which we talked about in the last video"
+    },
+    {
+      "start": 4.0,
+      "end": 5.0,
+      "text": "You remember what happened, right?"
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "It is not happening that we are being taught further"
+    },
+    {
+      "start": 7.0,
+      "end": 9.0,
+      "text": "and you are forgetting the whole chat behind"
+    },
+    {
+      "start": 9.0,
+      "end": 10.0,
+      "text": "Don't do this"
+    },
+    {
+      "start": 10.0,
+      "end": 11.0,
+      "text": "Keep revising a little bit"
+    },
+    {
+      "start": 11.0,
+      "end": 13.0,
+      "text": "because we forget ourselves"
+    },
+    {
+      "start": 13.0,
+      "end": 15.0,
+      "text": "We don't remember what we were taught a month ago"
+    },
+    {
+      "start": 15.0,
+      "end": 17.0,
+      "text": "We have to go and see"
+    },
+    {
+      "start": 17.0,
+      "end": 18.0,
+      "text": "You will also have to see"
+    },
+    {
+      "start": 18.0,
+      "end": 19.0,
+      "text": "You are a little faster than us"
+    },
+    {
+      "start": 19.0,
+      "end": 20.0,
+      "text": "We are so stupid"
+    },
+    {
+      "start": 20.0,
+      "end": 21.0,
+      "text": "But still how fast we will be"
+    },
+    {
+      "start": 21.0,
+      "end": 22.0,
+      "text": "So we are forgetting"
+    },
+    {
+      "start": 22.0,
+      "end": 24.0,
+      "text": "Because the person who watched the film three months ago"
+    },
+    {
+      "start": 24.0,
+      "end": 25.0,
+      "text": "doesn't remember"
+    },
+    {
+      "start": 25.0,
+      "end": 27.0,
+      "text": "So this is less interesting than the film, right?"
+    },
+    {
+      "start": 27.0,
+      "end": 28.0,
+      "text": "So you have to remember this"
+    },
+    {
+      "start": 28.0,
+      "end": 31.0,
+      "text": "for that you will have to put effort to revise"
+    },
+    {
+      "start": 31.0,
+      "end": 33.0,
+      "text": "we will make a coding agent"
+    },
+    {
+      "start": 33.0,
+      "end": 35.0,
+      "text": "what we discussed in the last lecture"
+    },
+    {
+      "start": 35.0,
+      "end": 39.0,
+      "text": "coding agent does not mean that you give your code to LLM"
+    },
+    {
+      "start": 39.0,
+      "end": 41.0,
+      "text": "and ask them to debug it"
+    },
+    {
+      "start": 41.0,
+      "end": 42.0,
+      "text": "it does not work like that"
+    },
+    {
+      "start": 42.0,
+      "end": 44.0,
+      "text": "coding agent means an LLM"
+    },
+    {
+      "start": 44.0,
+      "end": 46.0,
+      "text": "GROK, GEMINI, CLOUD, OPENAI"
+    },
+    {
+      "start": 46.0,
+      "end": 48.0,
+      "text": "and it has some tools"
+    },
+    {
+      "start": 48.0,
+      "end": 52.0,
+      "text": "which helps in reading and writing code"
+    },
+    {
+      "start": 52.0,
+      "end": 54.0,
+      "text": "like an intern has some tools"
+    },
+    {
+      "start": 54.0,
+      "end": 56.0,
+      "text": "similarly a coding agent also works"
+    },
+    {
+      "start": 56.0,
+      "end": 61.44,
+      "text": "So, the goal of this is that we will write a code, suppose we will write a code file of C++"
+    },
+    {
+      "start": 61.44,
+      "end": 65.84,
+      "text": "and we will explain our bug in English that we wanted this to happen but this is happening."
+    },
+    {
+      "start": 65.84,
+      "end": 67.44,
+      "text": "Now LLM will solve this."
+    },
+    {
+      "start": 67.44,
+      "end": 70.48,
+      "text": "What will happen to do this? When your bug will go to LLM,"
+    },
+    {
+      "start": 70.48,
+      "end": 76.12,
+      "text": "then LLM will first find the files by doing read file in which it thinks that this word is there."
+    },
+    {
+      "start": 76.12,
+      "end": 81.52,
+      "text": "Like if we talk about discount, then it will search for the discount that this is written in three files."
+    },
+    {
+      "start": 81.52,
+      "end": 83.4,
+      "text": "After that it will go to one file."
+    },
+    {
+      "start": 83.4,
+      "end": 87.32,
+      "text": "Where is the discount written in that file, then there should be an option of search file."
+    },
+    {
+      "start": 87.32,
+      "end": 93.24,
+      "text": "After that, if LLM thinks that this is a bug, then LLM does not rewrite the entire file,"
+    },
+    {
+      "start": 93.24,
+      "end": 96.16,
+      "text": "but it rewrites a line. When we change in the code,"
+    },
+    {
+      "start": 96.16,
+      "end": 99.6,
+      "text": "then the line in which we are making a mistake, we press backspace and correct it."
+    },
+    {
+      "start": 99.6,
+      "end": 102.92,
+      "text": "They don't do that by pressing ctrl, they don't do that."
+    },
+    {
+      "start": 102.92,
+      "end": 105.52,
+      "text": "So, LLM should have an option of replace."
+    },
+    {
+      "start": 105.52,
+      "end": 109.84,
+      "text": "So, this type of tools should be available to your LLM, only then it will be able to solve that bug."
+    },
+    {
+      "start": 109.84,
+      "end": 114.16,
+      "text": "Apart from this, there should be a max retries, which means how many times will he do LLM."
+    },
+    {
+      "start": 114.16,
+      "end": 120.4,
+      "text": "If we tell him to find an impossible bug which is not coming in his mind, he is not knowing how to solve it,"
+    },
+    {
+      "start": 120.4,
+      "end": 125.9,
+      "text": "then something should happen, that we will stop after 3 times or after 5 times or after 15 times."
+    },
+    {
+      "start": 125.9,
+      "end": 132.4,
+      "text": "If you don't put this, in any AI agent, there is a failure threshold that if it is not happening after so many times,"
+    },
+    {
+      "start": 132.4,
+      "end": 137.16,
+      "text": "then stop and tell the user that it is not happening from us, give us some more information or try something else."
+    },
+    {
+      "start": 137.16,
+      "end": 144.16,
+      "text": "If you don't do this, then your bill will increase and your agent will get stuck in an infinite loop until the credit of your API is over."
+    },
+    {
+      "start": 144.16,
+      "end": 146.16,
+      "text": "So, do remember this."
+    },
+    {
+      "start": 146.16,
+      "end": 149.16,
+      "text": "So, first of all, let's make a folder."
+    },
+    {
+      "start": 149.16,
+      "end": 151.16,
+      "text": "We will name it as Coding Agent."
+    },
+    {
+      "start": 151.16,
+      "end": 153.16,
+      "text": "What will we name it? Coding Agent."
+    },
+    {
+      "start": 153.16,
+      "end": 155.16,
+      "text": "So, let's make a folder by doing this."
+    },
+    {
+      "start": 155.16,
+      "end": 156.16,
+      "text": "It's a very good thing."
+    },
+    {
+      "start": 156.16,
+      "end": 159.16,
+      "text": "After that, we will start VENV in this."
+    },
+    {
+      "start": 159.16,
+      "end": 161.16,
+      "text": "Let's do it like this."
+    },
+    {
+      "start": 161.16,
+      "end": 163.16,
+      "text": "Python 3.11"
+    },
+    {
+      "start": 163.16,
+      "end": 164.16,
+      "text": "Okay."
+    },
+    {
+      "start": 164.16,
+      "end": 166.16,
+      "text": "Now, let's activate this VENV."
+    },
+    {
+      "start": 166.16,
+      "end": 169.16,
+      "text": "after that we will write the prompt and we will get the code done with the clod"
+    },
+    {
+      "start": 169.16,
+      "end": 172.16,
+      "text": "we don't know how to code by ourselves"
+    },
+    {
+      "start": 172.16,
+      "end": 175.16,
+      "text": "so venv is started and after that we don't need to do anything"
+    },
+    {
+      "start": 175.16,
+      "end": 178.16,
+      "text": "now we can get everything done with the clod"
+    },
+    {
+      "start": 178.16,
+      "end": 181.16,
+      "text": "so let's start writing the prompt"
+    },
+    {
+      "start": 181.16,
+      "end": 184.16,
+      "text": "so first of all we will write the prompt.md file"
+    },
+    {
+      "start": 184.16,
+      "end": 187.16,
+      "text": "so by doing this we will make a prompt.md file"
+    },
+    {
+      "start": 187.16,
+      "end": 190.16,
+      "text": "code prompt.md"
+    },
+    {
+      "start": 190.16,
+      "end": 193.16,
+      "text": "ok by mistake this was made in the weak system"
+    },
+    {
+      "start": 193.16,
+      "end": 195.16,
+      "text": "We will tell it."
+    },
+    {
+      "start": 195.16,
+      "end": 199.16,
+      "text": "Where should we do this?"
+    },
+    {
+      "start": 199.16,
+      "end": 201.16,
+      "text": "We will take prom.md here."
+    },
+    {
+      "start": 201.16,
+      "end": 203.16,
+      "text": "We will take it inside its folder."
+    },
+    {
+      "start": 203.16,
+      "end": 204.16,
+      "text": "Where did it go?"
+    },
+    {
+      "start": 204.16,
+      "end": 206.16,
+      "text": "This is my MCP server."
+    },
+    {
+      "start": 206.16,
+      "end": 208.16,
+      "text": "Where did we write prom.md?"
+    },
+    {
+      "start": 208.16,
+      "end": 210.16,
+      "text": "Did we write it in this?"
+    },
+    {
+      "start": 210.16,
+      "end": 211.16,
+      "text": "Where is it written?"
+    },
+    {
+      "start": 211.16,
+      "end": 213.16,
+      "text": "Let's close this."
+    },
+    {
+      "start": 213.16,
+      "end": 215.16,
+      "text": "Let's close prom.md."
+    },
+    {
+      "start": 215.16,
+      "end": 216.16,
+      "text": "Okay."
+    },
+    {
+      "start": 216.16,
+      "end": 218.16,
+      "text": "Now we will go to our coding agent."
+    },
+    {
+      "start": 218.16,
+      "end": 219.16,
+      "text": "Okay."
+    },
+    {
+      "start": 219.16,
+      "end": 222.16,
+      "text": "Now we will make prom.md inside this coding agent."
+    },
+    {
+      "start": 222.16,
+      "end": 225.66,
+      "text": "Let's see if it works or not."
+    },
+    {
+      "start": 225.66,
+      "end": 227.66,
+      "text": "And we will make this coding agent without a line graph."
+    },
+    {
+      "start": 227.66,
+      "end": 230.66,
+      "text": "We will keep it simple so that we can understand what is happening."
+    },
+    {
+      "start": 230.66,
+      "end": 231.66,
+      "text": "Prompt.md is done."
+    },
+    {
+      "start": 231.66,
+      "end": 233.16,
+      "text": "Now let's start writing our prompt."
+    },
+    {
+      "start": 233.16,
+      "end": 235.16,
+      "text": "Let's start writing our prompt slowly."
+    },
+    {
+      "start": 235.16,
+      "end": 236.66,
+      "text": "What do we want to make?"
+    },
+    {
+      "start": 236.66,
+      "end": 247.66,
+      "text": "First of all, we want to make a coding agent which can solve simple bugs."
+    },
+    {
+      "start": 247.66,
+      "end": 256.26,
+      "text": "We will use the Grok LLM for this, see in the past files which model was used."
+    },
+    {
+      "start": 256.26,
+      "end": 260.9,
+      "text": "Means we have the model OpenGPT, so let's tell it to see which model was used in the past file."
+    },
+    {
+      "start": 260.9,
+      "end": 263.4,
+      "text": "And we will use the same."
+    },
+    {
+      "start": 263.4,
+      "end": 264.66,
+      "text": "Okay."
+    },
+    {
+      "start": 264.66,
+      "end": 273.16,
+      "text": "The LLM will have some tools which will help in solving the bugs."
+    },
+    {
+      "start": 273.16,
+      "end": 274.9,
+      "text": "Okay."
+    },
+    {
+      "start": 274.9,
+      "end": 287.4,
+      "text": "One tool can be search files which are part of files which are related to the bug."
+    },
+    {
+      "start": 287.4,
+      "end": 288.52,
+      "text": "Which are related to the bug?"
+    },
+    {
+      "start": 288.52,
+      "end": 289.78,
+      "text": "According to whom?"
+    },
+    {
+      "start": 289.78,
+      "end": 290.42,
+      "text": "According to you?"
+    },
+    {
+      "start": 290.42,
+      "end": 291.46,
+      "text": "No, according to LLM."
+    },
+    {
+      "start": 291.46,
+      "end": 294.66,
+      "text": "The bug you give to LLM, a person will search according to that."
+    },
+    {
+      "start": 294.66,
+      "end": 300.78,
+      "text": "If you get a very big codebase and you are told that there is an issue in Amazon's payment,"
+    },
+    {
+      "start": 300.78,
+      "end": 304.58,
+      "text": "then you don't handle every file of Amazon in such a big codebase."
+    },
+    {
+      "start": 304.58,
+      "end": 306.58,
+      "text": "every file handles different things"
+    },
+    {
+      "start": 306.58,
+      "end": 308.58,
+      "text": "so how will you find out which file it is"
+    },
+    {
+      "start": 308.58,
+      "end": 310.58,
+      "text": "file name, the one who"
+    },
+    {
+      "start": 310.58,
+      "end": 312.58,
+      "text": "handles the payment"
+    },
+    {
+      "start": 312.58,
+      "end": 314.58,
+      "text": "will be called something like payment"
+    },
+    {
+      "start": 314.58,
+      "end": 316.58,
+      "text": "pay, money, something like that"
+    },
+    {
+      "start": 316.58,
+      "end": 318.58,
+      "text": "it won't be like"
+    },
+    {
+      "start": 318.58,
+      "end": 320.58,
+      "text": "the one who handles the payment of amazon"
+    },
+    {
+      "start": 320.58,
+      "end": 322.58,
+      "text": "the file name will be"
+    },
+    {
+      "start": 322.58,
+      "end": 324.58,
+      "text": "ceo.py, it won't be like that"
+    },
+    {
+      "start": 324.58,
+      "end": 326.58,
+      "text": "it will be a reasonable name for that only"
+    },
+    {
+      "start": 326.58,
+      "end": 328.58,
+      "text": "which are related to the bug"
+    },
+    {
+      "start": 328.58,
+      "end": 330.58,
+      "text": "as per the"
+    },
+    {
+      "start": 330.58,
+      "end": 332.58,
+      "text": "lm, ok"
+    },
+    {
+      "start": 332.58,
+      "end": 343.58,
+      "text": "We need search in file tool which can give line numbers related to the bug."
+    },
+    {
+      "start": 343.58,
+      "end": 355.58,
+      "text": "We need replace which allows replacing a line with another line."
+    },
+    {
+      "start": 355.58,
+      "end": 376.58,
+      "text": "This much is enough. And we will say, to test this, I want to test this myself, prepare a simple .cpp file and write boilerplate code in it."
+    },
+    {
+      "start": 376.58,
+      "end": 382.58,
+      "text": "What is boilerplate code? What does boilerplate mean? Standard code. When you open C++ compiler, what do you see?"
+    },
+    {
+      "start": 382.58,
+      "end": 389.58,
+      "text": "boilerplate, like include iostream.h using namespace std int main return 0, this is called boilerplate,"
+    },
+    {
+      "start": 389.58,
+      "end": 392.58,
+      "text": "in every C++ code this will be there, like in java when people used to read,"
+    },
+    {
+      "start": 392.58,
+      "end": 395.58,
+      "text": "so what used to happen in java, in java class main, public static void main,"
+    },
+    {
+      "start": 395.58,
+      "end": 399.58,
+      "text": "something like this used to happen, so boilerplate, this is the starting code,"
+    },
+    {
+      "start": 399.58,
+      "end": 402.58,
+      "text": "now you can increase it, so this is called boilerplate code,"
+    },
+    {
+      "start": 402.58,
+      "end": 431.26,
+      "text": "Do not introduce any bugs now. I will introduce the bug and test it myself. I want to give the bug in simple English in CLI and the LLM and the tools should solve it."
+    },
+    {
+      "start": 431.26,
+      "end": 444.84,
+      "text": "make the system without lan graph and keep it simple also there will be a max retry of"
+    },
+    {
+      "start": 444.84,
+      "end": 458.2,
+      "text": "three times if the llm can't solve the bugs inside this limit it should print a message"
+    },
+    {
+      "start": 458.2,
+      "end": 462.2,
+      "text": "saying that it cannot solve the bug."
+    },
+    {
+      "start": 462.2,
+      "end": 466.2,
+      "text": "Okay, do we have to write anything else?"
+    },
+    {
+      "start": 466.2,
+      "end": 470.2,
+      "text": "Also, there should be"
+    },
+    {
+      "start": 470.2,
+      "end": 474.2,
+      "text": "clear print statement saying"
+    },
+    {
+      "start": 474.2,
+      "end": 478.2,
+      "text": "which tool was called at"
+    },
+    {
+      "start": 478.2,
+      "end": 482.2,
+      "text": "each step"
+    },
+    {
+      "start": 482.2,
+      "end": 486.2,
+      "text": "we want to"
+    },
+    {
+      "start": 486.2,
+      "end": 504.2,
+      "text": "completely as soon as i change the cpp file and and run the agent it should ask me my bug"
+    },
+    {
+      "start": 504.2,
+      "end": 515.99,
+      "text": "After I give my bug, sorry bug, it solving it."
+    },
+    {
+      "start": 515.99,
+      "end": 519.99,
+      "text": "Let's not write test case for now because it takes time."
+    },
+    {
+      "start": 519.99,
+      "end": 523.3,
+      "text": "We will write test case later."
+    },
+    {
+      "start": 523.3,
+      "end": 529.3,
+      "text": "For now, if anything is unclear, ask me."
+    },
+    {
+      "start": 529.3,
+      "end": 531.3,
+      "text": "Okay, very good."
+    },
+    {
+      "start": 531.3,
+      "end": 533.3,
+      "text": "Now let's give this prompt to Claude."
+    },
+    {
+      "start": 533.3,
+      "end": 535.3,
+      "text": "What should we tell Claude?"
+    },
+    {
+      "start": 535.3,
+      "end": 539.0,
+      "text": "read prompt.md and yes let's call coding agent in python"
+    },
+    {
+      "start": 539.0,
+      "end": 543.3,
+      "text": "it will remain in python but it doesn't mean that it can solve the bug of python"
+    },
+    {
+      "start": 543.3,
+      "end": 547.3,
+      "text": "no, coding agent is written in python, we are writing our entire program in python"
+    },
+    {
+      "start": 547.3,
+      "end": 553.3,
+      "text": "it can do anything, it can read c++, java, javascript, it can read anything"
+    },
+    {
+      "start": 553.3,
+      "end": 558.3,
+      "text": "keep one thing in mind, let's call it and begin"
+    },
+    {
+      "start": 558.3,
+      "end": 562.3,
+      "text": "now keep one thing in mind that this agent doesn't have any method to run the code"
+    },
+    {
+      "start": 562.3,
+      "end": 567.3,
+      "text": "means if you tell it that we are getting a bug then it will not run it because it is not practical"
+    },
+    {
+      "start": 567.3,
+      "end": 571.3,
+      "text": "here is one file so you will say that we will run it and see and output no no no"
+    },
+    {
+      "start": 571.3,
+      "end": 575.3,
+      "text": "in a big codebase like in amazon codebase how will you run in amazon codebase"
+    },
+    {
+      "start": 575.3,
+      "end": 577.3,
+      "text": "where will you run it should have something right"
+    },
+    {
+      "start": 577.3,
+      "end": 581.3,
+      "text": "this is the difference between the coding agent we are making today and like clod"
+    },
+    {
+      "start": 581.3,
+      "end": 587.3,
+      "text": "clod also has tools to run it has sandbox environment and various mcp tools"
+    },
+    {
+      "start": 587.3,
+      "end": 591.3,
+      "text": "so clod can run any file if you will give a big python file to clod"
+    },
+    {
+      "start": 591.3,
+      "end": 597.3,
+      "text": "and say that there is a bug in this, then cloud or chat GPT or any other frontier model"
+    },
+    {
+      "start": 597.3,
+      "end": 600.3,
+      "text": "will give you the input, run it and tell you the output."
+    },
+    {
+      "start": 600.3,
+      "end": 604.3,
+      "text": "What our agent has to do here is read the code and understand it."
+    },
+    {
+      "start": 604.3,
+      "end": 608.3,
+      "text": "Just like we read the code and see that there is a mistake here,"
+    },
+    {
+      "start": 608.3,
+      "end": 609.3,
+      "text": "he has to read it and understand it."
+    },
+    {
+      "start": 609.3,
+      "end": 611.3,
+      "text": "He doesn't have to run it and understand it."
+    },
+    {
+      "start": 611.3,
+      "end": 612.3,
+      "text": "So keep this in mind."
+    },
+    {
+      "start": 612.3,
+      "end": 613.3,
+      "text": "This is the difference."
+    },
+    {
+      "start": 613.3,
+      "end": 616.3,
+      "text": "It doesn't mean that we have made a cloud."
+    },
+    {
+      "start": 616.3,
+      "end": 620.3,
+      "text": "But the basic underlying principle is the same of the cloud and this agent."
+    },
+    {
+      "start": 620.3,
+      "end": 628.3,
+      "text": "Now let it be, let's see what it makes, then we will test it, till then we will find a bug of C++ program."
+    },
+    {
+      "start": 628.3,
+      "end": 638.3,
+      "text": "That what bug should be given in C++, ok we will write something and give it, let's see what it does."
+    },
+    {
+      "start": 638.3,
+      "end": 650.3,
+      "text": "Now let it be, till then you guys forward the video, we will have to sit till the time it is written."
+    },
+    {
+      "start": 650.3,
+      "end": 659.3,
+      "text": "And one more thing we are putting emphasis on that please keep on revising all this, don't forget, it is very easy to forget all this."
+    },
+    {
+      "start": 659.3,
+      "end": 663.3,
+      "text": "DSA person doesn't forget, it is very easy to forget all these things."
+    },
+    {
+      "start": 663.3,
+      "end": 673.8,
+      "text": "If you don't do it, then after 1 or 2 months, you will remember something like a blur that yes, there were tokens in a class,"
+    },
+    {
+      "start": 673.8,
+      "end": 680.8,
+      "text": "it was taught what context is, there was something about land graph, I don't know what it was,"
+    },
+    {
+      "start": 680.8,
+      "end": 685.8,
+      "text": "there was something good about RAG for half an hour, I don't know, I forgot all that."
+    },
+    {
+      "start": 685.8,
+      "end": 689.8,
+      "text": "Until you revise all that, it will not be possible."
+    },
+    {
+      "start": 689.8,
+      "end": 691.8,
+      "text": "That's why we say what is the value of notes."
+    },
+    {
+      "start": 691.8,
+      "end": 695.0,
+      "text": "If you want to revise and you haven't made the notes, then what option do you have?"
+    },
+    {
+      "start": 695.0,
+      "end": 697.8,
+      "text": "Is there any option? No. You have to watch the video of 30 minutes."
+    },
+    {
+      "start": 697.8,
+      "end": 701.8,
+      "text": "If you have made the notes, then the notes of the 30-minute video are made in 3-4 pages."
+    },
+    {
+      "start": 701.8,
+      "end": 705.3,
+      "text": "So it doesn't take that much time to read. This is how it is to make notes."
+    },
+    {
+      "start": 705.3,
+      "end": 707.8,
+      "text": "So if you don't make the notes, then it's fine."
+    },
+    {
+      "start": 707.8,
+      "end": 711.8,
+      "text": "Those who prepare for the competitive exam, they know the significance of the notes."
+    },
+    {
+      "start": 711.8,
+      "end": 715.3,
+      "text": "Like when we were preparing for GATE, then we knew that we had to make notes."
+    },
+    {
+      "start": 715.3,
+      "end": 719.3,
+      "text": "Because the entire lecture of GATE used to be of 300 hours, 600 hours."
+    },
+    {
+      "start": 719.3,
+      "end": 726.3,
+      "text": "how can we watch lecture for 300 hours, once we are in bad condition, then how can we watch lecture for 500-600 hours, we won't be able to watch,"
+    },
+    {
+      "start": 726.3,
+      "end": 734.3,
+      "text": "for that we have to keep notes, we used to make notes in such a big register, so understand this, the old methods which are tried and tested,"
+    },
+    {
+      "start": 734.3,
+      "end": 742.3,
+      "text": "you are thinking that what is this, who makes notes nowadays, we will learn from him, ok, learn it, it is good, but the old methods which are tried and tested,"
+    },
+    {
+      "start": 742.3,
+      "end": 751.3,
+      "text": "it helps you, it is not a method that we are saying something new, no, no, no, help will come in it, it will be good for you,"
+    },
+    {
+      "start": 751.3,
+      "end": 758.3,
+      "text": "the rest is on you, I have not made it, no problem, don't make it, we can't do that, we will not be able to give notes,"
+    },
+    {
+      "start": 758.3,
+      "end": 767.3,
+      "text": "you give notes, now do this, no, it will not be possible, okay, so that is absolutely useless, I am confirmed, okay, okay, okay,"
+    },
+    {
+      "start": 767.3,
+      "end": 770.42,
+      "text": "Okay, up to 3D try if and restoring the original file if all fail."
+    },
+    {
+      "start": 770.42,
+      "end": 772.42,
+      "text": "Yes, so see, we had forgotten this."
+    },
+    {
+      "start": 772.42,
+      "end": 777.8,
+      "text": "If suppose it fails, suppose LLM tried something and he didn't know whether there is a bug or not."
+    },
+    {
+      "start": 777.8,
+      "end": 780.48,
+      "text": "So what he will do is, he will restore your original file."
+    },
+    {
+      "start": 780.48,
+      "end": 783.36,
+      "text": "Restore means he will return the change that was made."
+    },
+    {
+      "start": 783.36,
+      "end": 785.06,
+      "text": "It's not like he will make your file dirty and leave it."
+    },
+    {
+      "start": 785.06,
+      "end": 786.96,
+      "text": "That he tried three times and it didn't work so he will make it dirty."
+    },
+    {
+      "start": 786.96,
+      "end": 791.3,
+      "text": "No, he will do it again in his original state and apologize to you that he won't be able to do it."
+    },
+    {
+      "start": 791.3,
+      "end": 793.3,
+      "text": "Okay."
+    },
+    {
+      "start": 793.3,
+      "end": 796.52,
+      "text": "I will create the initial bug free C++ file."
+    },
+    {
+      "start": 796.52,
+      "end": 799.58,
+      "text": "Okay, he has downloaded the compiler, so he will compile it and see it."
+    },
+    {
+      "start": 799.58,
+      "end": 800.42,
+      "text": "Okay, very good."
+    },
+    {
+      "start": 800.42,
+      "end": 802.86,
+      "text": "So when you will make it, you will also make it in some language,"
+    },
+    {
+      "start": 802.86,
+      "end": 805.22,
+      "text": "so he will see whether there is a compiler in your machine or not."
+    },
+    {
+      "start": 805.22,
+      "end": 807.38,
+      "text": "There is a compiler of G++ in my laptop."
+    },
+    {
+      "start": 807.38,
+      "end": 809.58,
+      "text": "So he will compile the C++ file and see it."
+    },
+    {
+      "start": 809.58,
+      "end": 812.68,
+      "text": "So if there is a compile error, then he will catch you immediately."
+    },
+    {
+      "start": 812.68,
+      "end": 815.66,
+      "text": "We don't have to solve the compile error, we have to solve the logical bug."
+    },
+    {
+      "start": 815.66,
+      "end": 816.62,
+      "text": "Compiling is happening."
+    },
+    {
+      "start": 816.62,
+      "end": 819.38,
+      "text": "What was to be done is not happening, something else is happening."
+    },
+    {
+      "start": 819.38,
+      "end": 820.42,
+      "text": "We don't understand that."
+    },
+    {
+      "start": 820.42,
+      "end": 822.92,
+      "text": "Our goal is to solve it with this."
+    },
+    {
+      "start": 822.92,
+      "end": 825.06,
+      "text": "Let's see that."
+    },
+    {
+      "start": 825.06,
+      "end": 831.64,
+      "text": "It works very slow."
+    },
+    {
+      "start": 831.64,
+      "end": 833.64,
+      "text": "Dependencies are installed."
+    },
+    {
+      "start": 833.64,
+      "end": 835.64,
+      "text": "I'll compile the C++ file to confirm."
+    },
+    {
+      "start": 835.64,
+      "end": 837.64,
+      "text": "Okay."
+    },
+    {
+      "start": 837.64,
+      "end": 845.78,
+      "text": "Hmm."
+    },
+    {
+      "start": 845.78,
+      "end": 847.78,
+      "text": "Okay."
+    },
+    {
+      "start": 847.78,
+      "end": 849.78,
+      "text": "Next I'll run an end-to-end test on a"
+    },
+    {
+      "start": 849.78,
+      "end": 851.78,
+      "text": "scratch copy."
+    },
+    {
+      "start": 851.78,
+      "end": 855.45,
+      "text": "It was not allowed to write the test."
+    },
+    {
+      "start": 855.45,
+      "end": 861.0,
+      "text": "What is it doing?"
+    },
+    {
+      "start": 861.0,
+      "end": 863.0,
+      "text": "Okay, let's let it write."
+    },
+    {
+      "start": 863.0,
+      "end": 865.0,
+      "text": "Success is okay."
+    },
+    {
+      "start": 865.0,
+      "end": 867.0,
+      "text": "Four LLM calls."
+    },
+    {
+      "start": 867.0,
+      "end": 869.0,
+      "text": "Fixed on the test of failure."
+    },
+    {
+      "start": 869.0,
+      "end": 874.0,
+      "text": "Semi-colon error and answering n each time expecting I cannot solve the result with the file store."
+    },
+    {
+      "start": 874.0,
+      "end": 878.0,
+      "text": "So it is testing that if it can't be solved in three times, then what will happen?"
+    },
+    {
+      "start": 878.0,
+      "end": 884.0,
+      "text": "Then LLM should not go after that and should restore your file and tell you that it can't be done by us."
+    },
+    {
+      "start": 884.0,
+      "end": 886.0,
+      "text": "You see yours and again explain to us what the bug is."
+    },
+    {
+      "start": 886.0,
+      "end": 887.0,
+      "text": "When will this happen?"
+    },
+    {
+      "start": 887.0,
+      "end": 892.0,
+      "text": "That's why in companies such code is written which is easy to read."
+    },
+    {
+      "start": 892.0,
+      "end": 896.0,
+      "text": "In any company, you will never see the code of lead code style."
+    },
+    {
+      "start": 896.0,
+      "end": 898.0,
+      "text": "What does lead code style mean?"
+    },
+    {
+      "start": 898.0,
+      "end": 907.0,
+      "text": "how students write int a, int t1, temp1, az, bg, gf, they write all these things,"
+    },
+    {
+      "start": 907.0,
+      "end": 912.0,
+      "text": "this will not work in the company, if you write int t1 is equal to t2 plus t3,"
+    },
+    {
+      "start": 912.0,
+      "end": 916.0,
+      "text": "no one will approve it, you have to give a meaningful name to the company,"
+    },
+    {
+      "start": 916.0,
+      "end": 918.0,
+      "text": "the name of the function should also be meaningful,"
+    },
+    {
+      "start": 918.0,
+      "end": 922.0,
+      "text": "if you are writing the code of amazon and you have to handle the payment of the function,"
+    },
+    {
+      "start": 922.0,
+      "end": 924.0,
+      "text": "then the name of the function will be handle payments,"
+    },
+    {
+      "start": 924.0,
+      "end": 936.0,
+      "text": "If payment has a lot of methods, for example, Razorpay, card, UPI, net banking, and you have different functions,"
+    },
+    {
+      "start": 936.0,
+      "end": 944.0,
+      "text": "then the name of your function should be like this, handlePaymentUPI, handlePaymentCard, handlePaymentNetBanking, handlePaymentEMI."
+    },
+    {
+      "start": 944.0,
+      "end": 948.0,
+      "text": "You can't write the name of a function as P1, P2, P3. No."
+    },
+    {
+      "start": 948.0,
+      "end": 956.0,
+      "text": "to make p2 and p3, if you want to write then you will write, the person who will solve the bug after 6 months will not understand what is p1 and p2"
+    },
+    {
+      "start": 956.0,
+      "end": 965.0,
+      "text": "that is why companies put so much emphasis on it that you write your code by structuring it, write a meaningful variable, this is not done in t1 and t2 in the company"
+    },
+    {
+      "start": 965.0,
+      "end": 975.0,
+      "text": "it is very strict, no one will approve your PR if you do this then they will scold you separately, think about it, if the same would have happened in the company that p1, p2, p3, p4"
+    },
+    {
+      "start": 975.0,
+      "end": 981.0,
+      "text": "then how will LLM know which is the payment UPI function, how will he know, he will search UPI, UPI is not there anywhere,"
+    },
+    {
+      "start": 981.0,
+      "end": 988.0,
+      "text": "the name of the UPI variable is written as U1, how will he know, so don't think that LLM is a person who is reading with his eyes,"
+    },
+    {
+      "start": 988.0,
+      "end": 994.0,
+      "text": "no, no, no, he will guess that UPI function is related to UPI, so we will search UPI and see what comes,"
+    },
+    {
+      "start": 994.0,
+      "end": 1000.0,
+      "text": "so if you will not use UPI, you will not know, you will not be able to solve, same is the problem with an intern,"
+    },
+    {
+      "start": 1000.0,
+      "end": 1004.5,
+      "text": "if an intern comes and finds out that UPI is failing and he can't find it anywhere"
+    },
+    {
+      "start": 1004.5,
+      "end": 1006.0,
+      "text": "then what will he do? he won't be able to do anything"
+    },
+    {
+      "start": 1006.0,
+      "end": 1008.0,
+      "text": "he will keep on reading his facts"
+    },
+    {
+      "start": 1008.0,
+      "end": 1014.0,
+      "text": "that's why the company puts so much emphasis on writing good code"
+    },
+    {
+      "start": 1014.0,
+      "end": 1017.0,
+      "text": "that's why you see that every LLM that writes code"
+    },
+    {
+      "start": 1017.0,
+      "end": 1020.0,
+      "text": "writes meaningful variables because it is a coding practice"
+    },
+    {
+      "start": 1020.0,
+      "end": 1022.0,
+      "text": "it comes under the best practices of coding"
+    },
+    {
+      "start": 1022.0,
+      "end": 1024.0,
+      "text": "that you have to write good code"
+    },
+    {
+      "start": 1024.0,
+      "end": 1026.0,
+      "text": "that's why it is written, the company doesn't have any interest in"
+    },
+    {
+      "start": 1026.0,
+      "end": 1030.0,
+      "text": "why we have to make the code beautiful"
+    },
+    {
+      "start": 1030.0,
+      "end": 1034.0,
+      "text": "because it is easy to maintain the code"
+    },
+    {
+      "start": 1034.0,
+      "end": 1038.0,
+      "text": "ok now let's see something is running"
+    },
+    {
+      "start": 1038.0,
+      "end": 1043.92,
+      "text": "now durga puja is also coming"
+    },
+    {
+      "start": 1043.92,
+      "end": 1045.92,
+      "text": "in durga puja you are busy"
+    },
+    {
+      "start": 1045.92,
+      "end": 1047.92,
+      "text": "in india people enjoy festival"
+    },
+    {
+      "start": 1047.92,
+      "end": 1049.92,
+      "text": "especially students are in enjoyment mode"
+    },
+    {
+      "start": 1049.92,
+      "end": 1051.92,
+      "text": "so it is good to do"
+    },
+    {
+      "start": 1051.92,
+      "end": 1053.92,
+      "text": "durga puja is coming"
+    },
+    {
+      "start": 1053.92,
+      "end": 1055.92,
+      "text": "especially students enjoy it"
+    },
+    {
+      "start": 1055.92,
+      "end": 1085.9,
+      "text": "We enjoy more than what we should do, so it's okay, it will be a little cold now, not many people are studying, it's okay, it should be a little bit, now most of the college mid-sem is over, now there is also a holiday, those who have a placement, they also stop the placement for a little while, most of the companies will not hire in Durga Pooja because there is no one in our company, there is no one in Durga Pooja, right, everyone has gone out, HR has gone out, engineers are on holiday, so that's why the hiring of companies is down now,"
+    },
+    {
+      "start": 1085.9,
+      "end": 1104.9,
+      "text": "Hiring starts again in November and from November to December, again hiring will be stopped because abroad most of the companies are of America, so Christmas is the biggest there, like we have Durga Puja, Diwali and this is Christmas there, so they take a stretch of 10-15 days in Christmas."
+    },
+    {
+      "start": 1104.9,
+      "end": 1108.9,
+      "text": "then hiring starts again in new year"
+    },
+    {
+      "start": 1108.9,
+      "end": 1112.9,
+      "text": "in IIT also placement starts from 1st December"
+    },
+    {
+      "start": 1112.9,
+      "end": 1116.9,
+      "text": "IIT tells you to come next year"
+    },
+    {
+      "start": 1116.9,
+      "end": 1120.9,
+      "text": "so now you will have a small window in which hiring will be done"
+    },
+    {
+      "start": 1120.9,
+      "end": 1124.9,
+      "text": "if it is not done then it will be done next year"
+    },
+    {
+      "start": 1124.9,
+      "end": 1128.9,
+      "text": "after 15th December to new year"
+    },
+    {
+      "start": 1128.9,
+      "end": 1132.9,
+      "text": "there is not much activity in corporate world"
+    },
+    {
+      "start": 1132.9,
+      "end": 1163.93,
+      "text": "I hope you are doing your studies properly, so don't leave your studies, there is a problem"
+    },
+    {
+      "start": 1163.93,
+      "end": 1165.93,
+      "text": "We know that we don't get a call."
+    },
+    {
+      "start": 1165.93,
+      "end": 1167.93,
+      "text": "But that is not in your hands."
+    },
+    {
+      "start": 1167.93,
+      "end": 1169.93,
+      "text": "Whatever is not in your hands, what does it have?"
+    },
+    {
+      "start": 1169.93,
+      "end": 1171.93,
+      "text": "So whatever is in your hands, at least you keep doing it."
+    },
+    {
+      "start": 1171.93,
+      "end": 1173.93,
+      "text": "Like YouTube. So what is my job?"
+    },
+    {
+      "start": 1173.93,
+      "end": 1175.93,
+      "text": "To make a video and upload it."
+    },
+    {
+      "start": 1175.93,
+      "end": 1177.93,
+      "text": "That is my job. Whether the view will come or not"
+    },
+    {
+      "start": 1177.93,
+      "end": 1179.93,
+      "text": "and whether the subscriber will come or not"
+    },
+    {
+      "start": 1179.93,
+      "end": 1181.93,
+      "text": "and how many people will like it, that is not in my hands."
+    },
+    {
+      "start": 1181.93,
+      "end": 1183.93,
+      "text": "That is out of my control."
+    },
+    {
+      "start": 1183.93,
+      "end": 1185.93,
+      "text": "We can't get a view even if we want to."
+    },
+    {
+      "start": 1185.93,
+      "end": 1187.93,
+      "text": "So we can only do one thing,"
+    },
+    {
+      "start": 1187.93,
+      "end": 1189.93,
+      "text": "to make a video and upload it. That is my job."
+    },
+    {
+      "start": 1189.93,
+      "end": 1191.93,
+      "text": "Watching is someone else's job."
+    },
+    {
+      "start": 1191.93,
+      "end": 1201.93,
+      "text": "In the same way, in job search also, studying is your job, applying is your job, cold email is your job, reaching out is your job,"
+    },
+    {
+      "start": 1201.93,
+      "end": 1205.93,
+      "text": "whether someone responds or not, whether an interview call comes or not, that is someone else's job."
+    },
+    {
+      "start": 1205.93,
+      "end": 1212.93,
+      "text": "If it comes, then performing in the interview is your job, whether the interviewer selects you or rejects you, that is his job."
+    },
+    {
+      "start": 1212.93,
+      "end": 1219.93,
+      "text": "So always focus on your work, people don't focus on their work, they don't study, they don't apply,"
+    },
+    {
+      "start": 1219.93,
+      "end": 1224.93,
+      "text": "But there is tension that call is not coming from anywhere, leave it, what will you do with that tension?"
+    },
+    {
+      "start": 1224.93,
+      "end": 1228.93,
+      "text": "Keep your work, take your tension that what we are doing and what we are not doing."
+    },
+    {
+      "start": 1228.93,
+      "end": 1231.93,
+      "text": "Worry about yourself, worry about your work."
+    },
+    {
+      "start": 1231.93,
+      "end": 1235.93,
+      "text": "What is the other doing and what is not doing and what is happening, leave all that."
+    },
+    {
+      "start": 1235.93,
+      "end": 1238.93,
+      "text": "There is nothing to take tension, we can't do anything."
+    },
+    {
+      "start": 1238.93,
+      "end": 1239.93,
+      "text": "Leave all that."
+    },
+    {
+      "start": 1239.93,
+      "end": 1243.37,
+      "text": "Okay, okay."
+    },
+    {
+      "start": 1243.37,
+      "end": 1246.94,
+      "text": "What should I do?"
+    },
+    {
+      "start": 1246.94,
+      "end": 1252.02,
+      "text": "I have written something, let's see what is written."
+    },
+    {
+      "start": 1252.02,
+      "end": 1257.02,
+      "text": "in coding agent cppproject main.cpp"
+    },
+    {
+      "start": 1257.02,
+      "end": 1261.02,
+      "text": "put bug in it then uv run main.py"
+    },
+    {
+      "start": 1261.02,
+      "end": 1266.02,
+      "text": "so that output main with every result expected answer"
+    },
+    {
+      "start": 1266.02,
+      "end": 1274.11,
+      "text": "ok we have done something we will put bug in it"
+    },
+    {
+      "start": 1274.11,
+      "end": 1282.87,
+      "text": "we told him not to do anything"
+    },
+    {
+      "start": 1282.87,
+      "end": 1284.87,
+      "text": "we don't need to do so much testing"
+    },
+    {
+      "start": 1284.87,
+      "end": 1286.87,
+      "text": "he doesn't believe what we will do"
+    },
+    {
+      "start": 1286.87,
+      "end": 1288.87,
+      "text": "he will believe only after doing whole test"
+    },
+    {
+      "start": 1288.87,
+      "end": 1292.87,
+      "text": "We told him in the prompt that we don't want to do testing anywhere."
+    },
+    {
+      "start": 1292.87,
+      "end": 1294.87,
+      "text": "We told him that we don't want to do anything."
+    },
+    {
+      "start": 1308.63,
+      "end": 1312.63,
+      "text": "It's been running over 7 minutes with output buffered through grep."
+    },
+    {
+      "start": 1312.63,
+      "end": 1315.63,
+      "text": "The give up test is still running."
+    },
+    {
+      "start": 1315.63,
+      "end": 1316.63,
+      "text": "We told him to stop it."
+    },
+    {
+      "start": 1316.63,
+      "end": 1317.63,
+      "text": "Forgive him."
+    },
+    {
+      "start": 1317.63,
+      "end": 1330.28,
+      "text": "Otherwise, we will use land instead of grok."
+    },
+    {
+      "start": 1330.28,
+      "end": 1331.28,
+      "text": "I have land too."
+    },
+    {
+      "start": 1331.28,
+      "end": 1332.28,
+      "text": "You won't have land."
+    },
+    {
+      "start": 1332.28,
+      "end": 1333.28,
+      "text": "No problem."
+    },
+    {
+      "start": 1333.28,
+      "end": 1335.56,
+      "text": "I have it."
+    },
+    {
+      "start": 1335.56,
+      "end": 1338.56,
+      "text": "We told him very carefully that we don't want to do testing."
+    },
+    {
+      "start": 1338.56,
+      "end": 1339.56,
+      "text": "He doesn't believe it."
+    },
+    {
+      "start": 1339.56,
+      "end": 1348.16,
+      "text": "This is the problem with it that if you say anything, it starts following due diligence."
+    },
+    {
+      "start": 1348.16,
+      "end": 1369.51,
+      "text": "Ok, I stopped the give up test, you have got the run command, go to the cd and ok, ok, uv run main.py, ok."
+    },
+    {
+      "start": 1369.51,
+      "end": 1374.51,
+      "text": "After uv run main.py, it will ask you what is the bug, so let's introduce the bug and see what is this file."
+    },
+    {
+      "start": 1374.51,
+      "end": 1390.51,
+      "text": "In this file there is add, factorial, is prime, find max, which finds vector max, average, reverse string, count vowels,"
+    },
+    {
+      "start": 1390.51,
+      "end": 1392.75,
+      "text": "Okay, let's call the sub-function and see."
+    },
+    {
+      "start": 1392.75,
+      "end": 1395.95,
+      "text": "In this prime,"
+    },
+    {
+      "start": 1395.95,
+      "end": 1398.95,
+      "text": "modulus int n,"
+    },
+    {
+      "start": 1398.95,
+      "end": 1404.85,
+      "text": "if we send minus 7 in this prime, what will happen?"
+    },
+    {
+      "start": 1404.85,
+      "end": 1408.91,
+      "text": "If we send minus 7, then"
+    },
+    {
+      "start": 1408.91,
+      "end": 1411.37,
+      "text": "is there a negative check in this prime?"
+    },
+    {
+      "start": 1411.37,
+      "end": 1416.87,
+      "text": "Yes, if n is greater than 2, then the return is false."
+    },
+    {
+      "start": 1416.87,
+      "end": 1419.67,
+      "text": "Okay, we want to write one more function in this."
+    },
+    {
+      "start": 1419.67,
+      "end": 1421.67,
+      "text": "Let me show you how to write it."
+    },
+    {
+      "start": 1421.67,
+      "end": 1429.67,
+      "text": "First of all, we will write something above that define ll long long."
+    },
+    {
+      "start": 1429.67,
+      "end": 1431.67,
+      "text": "Let me show you how to write a function."
+    },
+    {
+      "start": 1431.67,
+      "end": 1433.67,
+      "text": "There is a bug in C++."
+    },
+    {
+      "start": 1433.67,
+      "end": 1443.67,
+      "text": "So, we will pass the ll sum array as vector ll a."
+    },
+    {
+      "start": 1443.67,
+      "end": 1455.67,
+      "text": "Ok, after that we will work that LL total is equal to accumulate, let me tell you what accumulate is in a little while."
+    },
+    {
+      "start": 1455.67,
+      "end": 1484.46,
+      "text": "a.begin, a.end, and 0, ok, what happened, I am not getting vector, why, vector ll, define ll long long, is it done, I am not getting it, ok, sorry, I will have to write it under using namespace,"
+    },
+    {
+      "start": 1484.46,
+      "end": 1493.46,
+      "text": "Now see, we are not getting accumulate because its header is not included, so let's include it."
+    },
+    {
+      "start": 1493.46,
+      "end": 1503.46,
+      "text": "In C++, if you write std c++.h, then all this is useless."
+    },
+    {
+      "start": 1503.46,
+      "end": 1507.46,
+      "text": "Save it. Now let's tell you what is accumulate."
+    },
+    {
+      "start": 1507.46,
+      "end": 1511.46,
+      "text": "What does it do? It gets the sum of the array. What does accumulate mean?"
+    },
+    {
+      "start": 1511.46,
+      "end": 1514.46,
+      "text": "So, the sum of the array is taken out."
+    },
+    {
+      "start": 1514.46,
+      "end": 1517.46,
+      "text": "Now, what will A.begin and A.end do?"
+    },
+    {
+      "start": 1517.46,
+      "end": 1520.46,
+      "text": "Assume that there are 3 values in your array, 2, 5 and 5."
+    },
+    {
+      "start": 1520.46,
+      "end": 1523.46,
+      "text": "So, the sum of the array will be filled in the total."
+    },
+    {
+      "start": 1523.46,
+      "end": 1526.46,
+      "text": "So, 2 plus 5 is 7 and plus 5 is 12."
+    },
+    {
+      "start": 1526.46,
+      "end": 1529.46,
+      "text": "What is 0? It is the starting value."
+    },
+    {
+      "start": 1529.46,
+      "end": 1535.46,
+      "text": "Assume that your array is 2, 3, 3."
+    },
+    {
+      "start": 1535.46,
+      "end": 1537.46,
+      "text": "What should be the sum of this array?"
+    },
+    {
+      "start": 1537.46,
+      "end": 1539.46,
+      "text": "It should be 2 plus 3 and 8."
+    },
+    {
+      "start": 1539.46,
+      "end": 1551.46,
+      "text": "Now if you write 0 here, then in total 8 will be added because 8 will be added in 0, it will be accumulated, but if you write 10 here, then 8 will be added in 10, so 18 results will be added, did you understand this?"
+    },
+    {
+      "start": 1551.46,
+      "end": 1562.46,
+      "text": "Now notice one thing, what type of array is yours, what type of vector is yours, it is of long long type, what type of return value is yours, it is of long long type, what type is the total, it is of long long type,"
+    },
+    {
+      "start": 1562.46,
+      "end": 1570.46,
+      "text": "but the zero that you have written, by default zero is int, what is zero? It is int."
+    },
+    {
+      "start": 1570.46,
+      "end": 1575.46,
+      "text": "So what should happen with this? In C++, the integer value will come in the total."
+    },
+    {
+      "start": 1575.46,
+      "end": 1579.46,
+      "text": "So let me show you by doing this. Let's call the sum array once."
+    },
+    {
+      "start": 1579.46,
+      "end": 1583.46,
+      "text": "Let's make a vector and call the sum array below."
+    },
+    {
+      "start": 1583.46,
+      "end": 1600.9,
+      "text": "Okay, we will write vector LL A is equal to 1, 2, 3 and we will write sum array result is sum array A."
+    },
+    {
+      "start": 1603.62,
+      "end": 1608.78,
+      "text": "Okay, let's see if we can catch it or not, let me tell you, let's see if we can catch it or not."
+    },
+    {
+      "start": 1609.14,
+      "end": 1616.42,
+      "text": "So, you will run main.py, describe the bug in simple English."
+    },
+    {
+      "start": 1616.42,
+      "end": 1637.7,
+      "text": "I have noticed that when I call the sum array function, it gives negative total even though array values are positive."
+    },
+    {
+      "start": 1637.7,
+      "end": 1638.7,
+      "text": "Let's see."
+    },
+    {
+      "start": 1638.7,
+      "end": 1645.73,
+      "text": "Yes, I got it."
+    },
+    {
+      "start": 1645.73,
+      "end": 1647.73,
+      "text": "Let's see."
+    },
+    {
+      "start": 1647.73,
+      "end": 1649.73,
+      "text": "LLM summary."
+    },
+    {
+      "start": 1649.73,
+      "end": 1651.73,
+      "text": "I changed line 18."
+    },
+    {
+      "start": 1651.73,
+      "end": 1653.73,
+      "text": "So what is line 18?"
+    },
+    {
+      "start": 1653.73,
+      "end": 1660.73,
+      "text": "To use a 0LL as the initial value, this ensures the accumulation is performed with long-long arithmetic."
+    },
+    {
+      "start": 1660.73,
+      "end": 1662.73,
+      "text": "This is what we were saying."
+    },
+    {
+      "start": 1662.73,
+      "end": 1665.73,
+      "text": "When you got the accumulate, it is doing a good job."
+    },
+    {
+      "start": 1665.73,
+      "end": 1667.73,
+      "text": "So what was here before? 0."
+    },
+    {
+      "start": 1667.73,
+      "end": 1669.73,
+      "text": "By default, 0 is the integer value."
+    },
+    {
+      "start": 1669.73,
+      "end": 1673.73,
+      "text": "Now, suppose there is such a big value of long-long in your array,"
+    },
+    {
+      "start": 1673.73,
+      "end": 1676.73,
+      "text": "that its value cannot fit in the integer."
+    },
+    {
+      "start": 1676.73,
+      "end": 1679.73,
+      "text": "How far can the integer fit? Up to 32000."
+    },
+    {
+      "start": 1679.73,
+      "end": 1683.73,
+      "text": "when you get this sum, then your integer will overflow"
+    },
+    {
+      "start": 1683.73,
+      "end": 1686.73,
+      "text": "why? because you gave the starting value as an integer"
+    },
+    {
+      "start": 1686.73,
+      "end": 1689.73,
+      "text": "now what you did is, the starting value is also 0LL"
+    },
+    {
+      "start": 1689.73,
+      "end": 1691.73,
+      "text": "so this is the long form of 0"
+    },
+    {
+      "start": 1691.73,
+      "end": 1693.73,
+      "text": "now it will not overflow"
+    },
+    {
+      "start": 1693.73,
+      "end": 1695.73,
+      "text": "so how did LLM get to know this?"
+    },
+    {
+      "start": 1695.73,
+      "end": 1698.73,
+      "text": "by reading the line, and because this is a C++ library"
+    },
+    {
+      "start": 1698.73,
+      "end": 1701.73,
+      "text": "now see, this bug was not like this"
+    },
+    {
+      "start": 1701.73,
+      "end": 1704.73,
+      "text": "it was not like this that it did something"
+    },
+    {
+      "start": 1704.73,
+      "end": 1707.73,
+      "text": "no, it was by reading and this is a very subtle bug"
+    },
+    {
+      "start": 1707.73,
+      "end": 1712.53,
+      "text": "If we would have given this to you, then you wouldn't have known that everything is fine."
+    },
+    {
+      "start": 1712.53,
+      "end": 1716.57,
+      "text": "It was starting from zero, everything was long, so why will it overflow?"
+    },
+    {
+      "start": 1716.57,
+      "end": 1720.49,
+      "text": "That's why it is called a subtle bug. So, it is doing a very good job."
+    },
+    {
+      "start": 1720.49,
+      "end": 1726.37,
+      "text": "So, it's a good thing. So, it has become your coding agent. Let's see what it has done."
+    },
+    {
+      "start": 1726.37,
+      "end": 1732.13,
+      "text": "By doing this, asking the LLM what to do, attempt 1 of 3, tool called search file."
+    },
+    {
+      "start": 1732.13,
+      "end": 1734.39,
+      "text": "So, first of all, what is this search file called for?"
+    },
+    {
+      "start": 1734.39,
+      "end": 1737.59,
+      "text": "because we told in our bug that there is a problem in sum array"
+    },
+    {
+      "start": 1737.59,
+      "end": 1738.59,
+      "text": "so we got this"
+    },
+    {
+      "start": 1738.59,
+      "end": 1741.39,
+      "text": "now it got this main.cpp file"
+    },
+    {
+      "start": 1741.39,
+      "end": 1742.79,
+      "text": "in file search in file"
+    },
+    {
+      "start": 1742.79,
+      "end": 1744.79,
+      "text": "so we searched in the file where the search is written"
+    },
+    {
+      "start": 1744.79,
+      "end": 1745.79,
+      "text": "so we got this"
+    },
+    {
+      "start": 1745.79,
+      "end": 1747.59,
+      "text": "after that it read this"
+    },
+    {
+      "start": 1747.59,
+      "end": 1749.99,
+      "text": "now it is saying that in line number 18"
+    },
+    {
+      "start": 1749.99,
+      "end": 1751.99,
+      "text": "before it was this, in after it was this"
+    },
+    {
+      "start": 1751.99,
+      "end": 1753.39,
+      "text": "replace it once"
+    },
+    {
+      "start": 1753.39,
+      "end": 1757.59,
+      "text": "and after that it said that this ensures the quasi negative value for positive array elements"
+    },
+    {
+      "start": 1757.59,
+      "end": 1759.39,
+      "text": "so do you understand how it works?"
+    },
+    {
+      "start": 1759.39,
+      "end": 1761.19,
+      "text": "this is how cloud works"
+    },
+    {
+      "start": 1761.19,
+      "end": 1762.39,
+      "text": "so do it and see"
+    },
+    {
+      "start": 1762.39,
+      "end": 1763.99,
+      "text": "put a bug in it from your mind"
+    },
+    {
+      "start": 1763.99,
+      "end": 1766.99,
+      "text": "you can add it in your resume too"
+    },
+    {
+      "start": 1766.99,
+      "end": 1767.99,
+      "text": "this project is very good"
+    },
+    {
+      "start": 1767.99,
+      "end": 1768.99,
+      "text": "adding this project means"
+    },
+    {
+      "start": 1768.99,
+      "end": 1770.99,
+      "text": "you will host it"
+    },
+    {
+      "start": 1770.99,
+      "end": 1771.99,
+      "text": "no"
+    },
+    {
+      "start": 1771.99,
+      "end": 1772.99,
+      "text": "how the coding agent works"
+    },
+    {
+      "start": 1772.99,
+      "end": 1773.99,
+      "text": "you can understand it"
+    },
+    {
+      "start": 1773.99,
+      "end": 1775.99,
+      "text": "by doing this and that"
+    },
+    {
+      "start": 1775.99,
+      "end": 1776.99,
+      "text": "slowly slowly"
+    },
+    {
+      "start": 1776.99,
+      "end": 1777.99,
+      "text": "it works"
+    },
+    {
+      "start": 1777.99,
+      "end": 1778.99,
+      "text": "when the plot works"
+    },
+    {
+      "start": 1778.99,
+      "end": 1779.99,
+      "text": "it works like this"
+    },
+    {
+      "start": 1779.99,
+      "end": 1780.99,
+      "text": "understood?"
+    },
+    {
+      "start": 1780.99,
+      "end": 1781.99,
+      "text": "let's meet next time"
+    },
+    {
+      "start": 1781.99,
+      "end": 1782.99,
+      "text": "thanks a lot for watching"
+    },
+    {
+      "start": 1782.99,
+      "end": 1783.99,
+      "text": "and yes"
+    },
+    {
+      "start": 1783.99,
+      "end": 1784.99,
+      "text": "let's go"
+    }
+  ],
+  "complete": true
+}

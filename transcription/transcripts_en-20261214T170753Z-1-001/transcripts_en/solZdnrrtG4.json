@@ -1,0 +1,3755 @@
+{
+  "lecture": 9,
+  "video_id": "solZdnrrtG4",
+  "title": "Episode 08: ReAct Intro to AI Agents | Free AI Engineer Course | 8 Weeks",
+  "playlist_id": "PLW4OpyGE0RdY",
+  "model": "large-v3",
+  "source_language": "hi",
+  "language": "en",
+  "task": "translate",
+  "sample_only": false,
+  "duration": 2266.0693125,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 3.02,
+      "text": "Hi guys, welcome to episode 8 of AI series."
+    },
+    {
+      "start": 3.02,
+      "end": 5.02,
+      "text": "Today's topic is REACT."
+    },
+    {
+      "start": 5.02,
+      "end": 8.02,
+      "text": "REACT doesn't mean Javascript REACT."
+    },
+    {
+      "start": 8.02,
+      "end": 12.02,
+      "text": "REACT means Reasoning plus Action."
+    },
+    {
+      "start": 12.02,
+      "end": 17.02,
+      "text": "This is one of the most important topics for any interview or AI development."
+    },
+    {
+      "start": 17.02,
+      "end": 22.02,
+      "text": "You were reading LLM till now."
+    },
+    {
+      "start": 22.02,
+      "end": 28.02,
+      "text": "Now after reading REACT,"
+    },
+    {
+      "start": 28.02,
+      "end": 35.02,
+      "text": "slowly slowly we are crossing the line between LLM and AI agent"
+    },
+    {
+      "start": 35.02,
+      "end": 37.02,
+      "text": "you are not knowing but you are crossing it"
+    },
+    {
+      "start": 37.02,
+      "end": 39.02,
+      "text": "so what is simple LLM"
+    },
+    {
+      "start": 39.02,
+      "end": 41.02,
+      "text": "you ask a question and you get the answer"
+    },
+    {
+      "start": 41.02,
+      "end": 43.02,
+      "text": "what is AI agent?"
+    },
+    {
+      "start": 43.02,
+      "end": 45.02,
+      "text": "AI agent is a full fledged service"
+    },
+    {
+      "start": 45.02,
+      "end": 47.02,
+      "text": "you can say anything to it"
+    },
+    {
+      "start": 47.02,
+      "end": 49.02,
+      "text": "it can book a ticket, it can see a flight"
+    },
+    {
+      "start": 49.02,
+      "end": 51.02,
+      "text": "it can do everything"
+    },
+    {
+      "start": 51.02,
+      "end": 54.02,
+      "text": "so slowly slowly you are going towards AI agent from LLM"
+    },
+    {
+      "start": 54.02,
+      "end": 56.02,
+      "text": "and the most important step to go there is"
+    },
+    {
+      "start": 56.02,
+      "end": 61.02,
+      "text": "REACT means Reasoning plus Action and this keeps running in the loop"
+    },
+    {
+      "start": 61.02,
+      "end": 64.02,
+      "text": "So today we will cover REACT in a very simple way"
+    },
+    {
+      "start": 64.02,
+      "end": 72.02,
+      "text": "We will explain to you what is REACT, why is it REACT and how it is implemented in any AI related code"
+    },
+    {
+      "start": 72.02,
+      "end": 74.02,
+      "text": "So let's get started"
+    },
+    {
+      "start": 74.02,
+      "end": 78.02,
+      "text": "First of all, REACT is made for some reason"
+    },
+    {
+      "start": 78.02,
+      "end": 80.02,
+      "text": "We have been saying this from the beginning that nothing is made like this"
+    },
+    {
+      "start": 80.02,
+      "end": 84.02,
+      "text": "First of all, you will have to understand what REACT is and why it is made"
+    },
+    {
+      "start": 84.02,
+      "end": 90.02,
+      "text": "when chatgpt was made, you all know how chatgpt works in general"
+    },
+    {
+      "start": 90.02,
+      "end": 93.02,
+      "text": "chatgpt is trained on a very big training data"
+    },
+    {
+      "start": 93.02,
+      "end": 99.02,
+      "text": "we have already told you that chatgpt has been trained on a very big training data"
+    },
+    {
+      "start": 99.02,
+      "end": 101.02,
+      "text": "what is that training data? it is the data of the internet"
+    },
+    {
+      "start": 101.02,
+      "end": 103.02,
+      "text": "it is the data of the entire internet"
+    },
+    {
+      "start": 103.02,
+      "end": 108.02,
+      "text": "till date, if the model of chatgpt is going to be released on 5.0"
+    },
+    {
+      "start": 108.02,
+      "end": 111.02,
+      "text": "when is it going to be released? today is 21st July"
+    },
+    {
+      "start": 111.02,
+      "end": 122.52,
+      "text": "so chatgpt gave all the data on the internet to chatgpt till 20th july 2026"
+    },
+    {
+      "start": 122.52,
+      "end": 128.02,
+      "text": "so chatgpt got to know all the data about the internet"
+    },
+    {
+      "start": 128.02,
+      "end": 129.02,
+      "text": "very good model"
+    },
+    {
+      "start": 129.02,
+      "end": 132.02,
+      "text": "but this is a very good thing"
+    },
+    {
+      "start": 132.02,
+      "end": 135.02,
+      "text": "if you ask chatgpt how to make a website"
+    },
+    {
+      "start": 135.02,
+      "end": 137.02,
+      "text": "they will tell you how to make a website"
+    },
+    {
+      "start": 137.02,
+      "end": 141.02,
+      "text": "how to play cricket, how to play cricket because all this will already be available on the internet"
+    },
+    {
+      "start": 141.02,
+      "end": 147.02,
+      "text": "but the problem started coming when people started asking questions about the present from ChatGPT"
+    },
+    {
+      "start": 147.02,
+      "end": 154.02,
+      "text": "meaning they asked about the temperature in Bangalore today"
+    },
+    {
+      "start": 154.02,
+      "end": 159.02,
+      "text": "suppose someone asked this question on 25th July 2026"
+    },
+    {
+      "start": 159.02,
+      "end": 162.02,
+      "text": "that chatGPT what is the temperature in Bangalore today"
+    },
+    {
+      "start": 162.02,
+      "end": 165.02,
+      "text": "people ask what is the temperature in Bangalore today"
+    },
+    {
+      "start": 165.02,
+      "end": 174.02,
+      "text": "now there is a problem that in bangalore the temperature on 25th july is not available in your training data"
+    },
+    {
+      "start": 174.02,
+      "end": 178.02,
+      "text": "because do you understand the sense? what temperature is going to be on 25th july 2026?"
+    },
+    {
+      "start": 178.02,
+      "end": 181.02,
+      "text": "how can 20th july be known? this is the present data"
+    },
+    {
+      "start": 181.02,
+      "end": 186.02,
+      "text": "someone will have to go and see that today's temperature is 25 degrees so tell him that it is 25 degrees"
+    },
+    {
+      "start": 186.02,
+      "end": 198.02,
+      "text": "and suppose someone asks you to work in Dubai today, check the hotel prices in Dubai and tell us"
+    },
+    {
+      "start": 198.02,
+      "end": 204.02,
+      "text": "again same problem, what is the hotel price in Dubai today, suppose what is the hotel price on 25th July"
+    },
+    {
+      "start": 204.02,
+      "end": 210.02,
+      "text": "this chat GPT could have known from 20th July, so these two, not these two, this type of question"
+    },
+    {
+      "start": 210.02,
+      "end": 214.92,
+      "text": "this is a present question, you should have today's knowledge to decide this"
+    },
+    {
+      "start": 214.92,
+      "end": 218.52,
+      "text": "these things chat GPT can't know"
+    },
+    {
+      "start": 218.52,
+      "end": 222.12,
+      "text": "with respect to training data, you can't tell by doing training data"
+    },
+    {
+      "start": 222.12,
+      "end": 226.52,
+      "text": "you can tell by doing training data that there are 10 prime ministers in India"
+    },
+    {
+      "start": 226.52,
+      "end": 228.52,
+      "text": "that's good, once the training is done"
+    },
+    {
+      "start": 228.52,
+      "end": 230.72,
+      "text": "now suppose today the prime minister has changed"
+    },
+    {
+      "start": 230.72,
+      "end": 236.32,
+      "text": "now you ask who is the new PM, for this training data will not work, it is historical data"
+    },
+    {
+      "start": 236.32,
+      "end": 237.52,
+      "text": "it is old data"
+    },
+    {
+      "start": 237.52,
+      "end": 241.52,
+      "text": "so then the question came that how to solve this kind of question"
+    },
+    {
+      "start": 241.52,
+      "end": 243.52,
+      "text": "this also people ask"
+    },
+    {
+      "start": 243.52,
+      "end": 245.52,
+      "text": "very common question you must have asked that look at today's flight ticket"
+    },
+    {
+      "start": 245.52,
+      "end": 247.52,
+      "text": "chatgpt tells you"
+    },
+    {
+      "start": 247.52,
+      "end": 249.52,
+      "text": "what is the temperature today"
+    },
+    {
+      "start": 249.52,
+      "end": 251.52,
+      "text": "it tells you everything but how does it tell you"
+    },
+    {
+      "start": 251.52,
+      "end": 253.52,
+      "text": "its training is not done this is a present question"
+    },
+    {
+      "start": 253.52,
+      "end": 255.52,
+      "text": "so to use this what happened"
+    },
+    {
+      "start": 255.52,
+      "end": 257.52,
+      "text": "people said okay okay don't worry"
+    },
+    {
+      "start": 257.52,
+      "end": 259.52,
+      "text": "do one thing let's make some tools"
+    },
+    {
+      "start": 259.52,
+      "end": 261.52,
+      "text": "let's make some tools"
+    },
+    {
+      "start": 261.52,
+      "end": 263.52,
+      "text": "in which? let's make it in chatgpt"
+    },
+    {
+      "start": 263.52,
+      "end": 265.52,
+      "text": "the code of chatgpt"
+    },
+    {
+      "start": 265.52,
+      "end": 268.52,
+      "text": "chat GPT is not only used for historical data"
+    },
+    {
+      "start": 268.52,
+      "end": 271.52,
+      "text": "chat GPT can be used for some tools"
+    },
+    {
+      "start": 271.52,
+      "end": 274.52,
+      "text": "for example, to check the temperature"
+    },
+    {
+      "start": 274.52,
+      "end": 277.52,
+      "text": "to check the temperature, there must be an API of some company"
+    },
+    {
+      "start": 277.52,
+      "end": 279.52,
+      "text": "of some weather department"
+    },
+    {
+      "start": 279.52,
+      "end": 281.52,
+      "text": "so he said, let's do one thing"
+    },
+    {
+      "start": 281.52,
+      "end": 283.52,
+      "text": "let's give this tool to chat GPT"
+    },
+    {
+      "start": 283.52,
+      "end": 284.52,
+      "text": "very good"
+    },
+    {
+      "start": 284.52,
+      "end": 286.52,
+      "text": "to check the hotel prices in Dubai"
+    },
+    {
+      "start": 286.52,
+      "end": 288.52,
+      "text": "to check the hotel prices in Dubai"
+    },
+    {
+      "start": 288.52,
+      "end": 290.52,
+      "text": "so he said, let's do one thing"
+    },
+    {
+      "start": 290.52,
+      "end": 294.52,
+      "text": "there must be an API of some hotel or travel agency"
+    },
+    {
+      "start": 294.52,
+      "end": 300.52,
+      "text": "let's say make my trip says that you will ask me and I will tell you"
+    },
+    {
+      "start": 300.52,
+      "end": 302.52,
+      "text": "this is the work of API"
+    },
+    {
+      "start": 302.52,
+      "end": 304.52,
+      "text": "there is no need to go into that"
+    },
+    {
+      "start": 304.52,
+      "end": 309.52,
+      "text": "make my trip says that if you want hotel prices then ask me and I will tell you"
+    },
+    {
+      "start": 309.52,
+      "end": 311.52,
+      "text": "this is the work of API"
+    },
+    {
+      "start": 311.52,
+      "end": 315.52,
+      "text": "so someone said that make my trip's API is also given to chart GPT"
+    },
+    {
+      "start": 315.52,
+      "end": 317.52,
+      "text": "so it will tell hotel prices only"
+    },
+    {
+      "start": 317.52,
+      "end": 319.52,
+      "text": "while doing like this"
+    },
+    {
+      "start": 319.52,
+      "end": 323.52,
+      "text": "let's say someone said that they give 100 types of tools to chart GPT"
+    },
+    {
+      "start": 323.52,
+      "end": 324.76,
+      "text": "what is today's news?"
+    },
+    {
+      "start": 324.76,
+      "end": 328.5,
+      "text": "there will be an API of a newspaper company, we will give its access to ChatGPT"
+    },
+    {
+      "start": 328.5,
+      "end": 329.96,
+      "text": "so what happened with this?"
+    },
+    {
+      "start": 329.96,
+      "end": 333.84,
+      "text": "that ChatGPT gives you an answer using two information"
+    },
+    {
+      "start": 333.84,
+      "end": 338.54,
+      "text": "means one is its historical data, means the data on which it has been trained"
+    },
+    {
+      "start": 338.54,
+      "end": 342.18,
+      "text": "for which data, there is no need of awareness of the present situation"
+    },
+    {
+      "start": 342.18,
+      "end": 343.78,
+      "text": "means how many players play cricket?"
+    },
+    {
+      "start": 343.78,
+      "end": 346.58,
+      "text": "I know 11 players play, you don't have to do it with anyone"
+    },
+    {
+      "start": 346.58,
+      "end": 347.38,
+      "text": "very good"
+    },
+    {
+      "start": 347.38,
+      "end": 348.98,
+      "text": "after that, what happens?"
+    },
+    {
+      "start": 348.98,
+      "end": 354.48,
+      "text": "they don't have access to the historical data of the information"
+    },
+    {
+      "start": 354.48,
+      "end": 357.58,
+      "text": "you are asking who won today's India-England match"
+    },
+    {
+      "start": 357.58,
+      "end": 359.18,
+      "text": "this is not in the historical data"
+    },
+    {
+      "start": 359.18,
+      "end": 360.18,
+      "text": "so what will he do?"
+    },
+    {
+      "start": 360.18,
+      "end": 363.88,
+      "text": "he will search on google and give you the answer"
+    },
+    {
+      "start": 363.88,
+      "end": 366.18,
+      "text": "so historical plus these tools"
+    },
+    {
+      "start": 366.18,
+      "end": 367.78,
+      "text": "so these people say that it is a very good thing"
+    },
+    {
+      "start": 367.78,
+      "end": 369.78,
+      "text": "very good, now chat jpt can do everything"
+    },
+    {
+      "start": 369.78,
+      "end": 370.98,
+      "text": "yes, it can do everything"
+    },
+    {
+      "start": 370.98,
+      "end": 375.98,
+      "text": "but because of this, the next concept which is called react"
+    },
+    {
+      "start": 375.98,
+      "end": 381.98,
+      "text": "Now we will explain why a problem was created and how the problem was solved."
+    },
+    {
+      "start": 381.98,
+      "end": 385.98,
+      "text": "Now the problem in this is that there is no one tool."
+    },
+    {
+      "start": 385.98,
+      "end": 388.98,
+      "text": "4GPT does not have one tool, 4GPT has 20,000 tools."
+    },
+    {
+      "start": 388.98,
+      "end": 391.98,
+      "text": "When to use which tool, this is the biggest problem."
+    },
+    {
+      "start": 391.98,
+      "end": 393.98,
+      "text": "You must have heard that what is the problem in this?"
+    },
+    {
+      "start": 393.98,
+      "end": 394.98,
+      "text": "Which tool to use?"
+    },
+    {
+      "start": 394.98,
+      "end": 395.98,
+      "text": "That means they will use what is needed."
+    },
+    {
+      "start": 395.98,
+      "end": 396.98,
+      "text": "Yes, exactly."
+    },
+    {
+      "start": 396.98,
+      "end": 398.98,
+      "text": "How will they know what is needed?"
+    },
+    {
+      "start": 398.98,
+      "end": 401.98,
+      "text": "We explain this with a very small example."
+    },
+    {
+      "start": 401.98,
+      "end": 404.98,
+      "text": "4GPT is small, 4GPT is a very big LLM."
+    },
+    {
+      "start": 404.98,
+      "end": 410.98,
+      "text": "Companies also started adding tools to their LLM and saying that they have an AI agent."
+    },
+    {
+      "start": 410.98,
+      "end": 414.98,
+      "text": "So let's assume that for some time Amazon made their own AI agent."
+    },
+    {
+      "start": 414.98,
+      "end": 420.98,
+      "text": "They gave the customer support of Amazon to AI."
+    },
+    {
+      "start": 420.98,
+      "end": 425.98,
+      "text": "What did AI have? It had an LLM and various tools."
+    },
+    {
+      "start": 425.98,
+      "end": 429.98,
+      "text": "what were those tools? those were the tools that you can use on amazon"
+    },
+    {
+      "start": 429.98,
+      "end": 433.98,
+      "text": "like show my order details, cancel it, refund it"
+    },
+    {
+      "start": 433.98,
+      "end": 437.98,
+      "text": "all those tools are available on amazon so this can also work"
+    },
+    {
+      "start": 437.98,
+      "end": 441.98,
+      "text": "now it has 20 types of tools, suppose it has"
+    },
+    {
+      "start": 441.98,
+      "end": 445.98,
+      "text": "order status, order status can be seen by someone"
+    },
+    {
+      "start": 445.98,
+      "end": 449.98,
+      "text": "check delivery status means where it is"
+    },
+    {
+      "start": 449.98,
+      "end": 453.98,
+      "text": "whether it is shipped or not, whether it is dispatched or not, track delivery"
+    },
+    {
+      "start": 453.98,
+      "end": 463.98,
+      "text": "You can do whatever you can do on Amazon, one will be a return item, one will be a refund item, and what happens on Amazon?"
+    },
+    {
+      "start": 463.98,
+      "end": 470.98,
+      "text": "It will be a search product, someone will ask whether you have a cane or not, then he will say that yes, we will tell you by searching."
+    },
+    {
+      "start": 470.98,
+      "end": 480.98,
+      "text": "There can be a lot more, there can also be an update address, a customer will say that my address means that if you contact this AI agent on Amazon,"
+    },
+    {
+      "start": 480.98,
+      "end": 482.98,
+      "text": "then he has the ability to do all this."
+    },
+    {
+      "start": 482.98,
+      "end": 484.98,
+      "text": "So he has made all these tools available to him."
+    },
+    {
+      "start": 484.98,
+      "end": 486.98,
+      "text": "Now tell me one thing,"
+    },
+    {
+      "start": 486.98,
+      "end": 488.98,
+      "text": "now according to the user's question,"
+    },
+    {
+      "start": 488.98,
+      "end": 491.98,
+      "text": "how will it be decided which tool to use?"
+    },
+    {
+      "start": 491.98,
+      "end": 494.98,
+      "text": "Because every tool does not have a requirement every time."
+    },
+    {
+      "start": 494.98,
+      "end": 496.98,
+      "text": "Suppose a user asked,"
+    },
+    {
+      "start": 496.98,
+      "end": 498.98,
+      "text": "asked a simple question,"
+    },
+    {
+      "start": 498.98,
+      "end": 500.98,
+      "text": "where is my order?"
+    },
+    {
+      "start": 500.98,
+      "end": 502.98,
+      "text": "Where is my order?"
+    },
+    {
+      "start": 502.98,
+      "end": 504.98,
+      "text": "Think from the list and tell me,"
+    },
+    {
+      "start": 504.98,
+      "end": 506.98,
+      "text": "which tool is needed for where is my order?"
+    },
+    {
+      "start": 506.98,
+      "end": 509.98,
+      "text": "For this, one can see the order status,"
+    },
+    {
+      "start": 509.98,
+      "end": 512.98,
+      "text": "whether it has an order or not from its order id"
+    },
+    {
+      "start": 512.98,
+      "end": 515.98,
+      "text": "after that it can have a track delivery"
+    },
+    {
+      "start": 515.98,
+      "end": 518.98,
+      "text": "that if it is dispatched then do the track delivery"
+    },
+    {
+      "start": 518.98,
+      "end": 521.98,
+      "text": "and give the answer to whatever answer is given"
+    },
+    {
+      "start": 521.98,
+      "end": 524.98,
+      "text": "only two functions where is my order"
+    },
+    {
+      "start": 524.98,
+      "end": 527.98,
+      "text": "refund and return is not required for these tools"
+    },
+    {
+      "start": 527.98,
+      "end": 530.98,
+      "text": "but if someone says refund my order"
+    },
+    {
+      "start": 530.98,
+      "end": 533.98,
+      "text": "what does he say? refund my order"
+    },
+    {
+      "start": 533.98,
+      "end": 536.98,
+      "text": "for this again you need to see the order status once"
+    },
+    {
+      "start": 536.98,
+      "end": 540.68,
+      "text": "again it is possible that you need to do a track delivery"
+    },
+    {
+      "start": 540.68,
+      "end": 544.98,
+      "text": "suppose if the order has been delivered in his house and he is not eligible for refund"
+    },
+    {
+      "start": 544.98,
+      "end": 546.98,
+      "text": "then he should not be refunded, this is also a check"
+    },
+    {
+      "start": 546.98,
+      "end": 551.98,
+      "text": "if it is not delivered, then suppose he uses his refund tool and refunds it"
+    },
+    {
+      "start": 551.98,
+      "end": 554.98,
+      "text": "so you can see how many tools are written here"
+    },
+    {
+      "start": 554.98,
+      "end": 556.98,
+      "text": "1, 2, 3, 4, 5, 6, 7"
+    },
+    {
+      "start": 556.98,
+      "end": 560.98,
+      "text": "in these 7 tools, according to the requirement of the user"
+    },
+    {
+      "start": 560.98,
+      "end": 564.98,
+      "text": "thousands of permutation combinations are possible to use the tool"
+    },
+    {
+      "start": 564.98,
+      "end": 568.98,
+      "text": "which means you can't write any if else program"
+    },
+    {
+      "start": 568.98,
+      "end": 572.98,
+      "text": "like if the user says this then use these 3 tools"
+    },
+    {
+      "start": 572.98,
+      "end": 574.98,
+      "text": "because in which language is the user speaking?"
+    },
+    {
+      "start": 574.98,
+      "end": 576.98,
+      "text": "the user is speaking in general English"
+    },
+    {
+      "start": 576.98,
+      "end": 578.98,
+      "text": "is the user speaking in LLM?"
+    },
+    {
+      "start": 578.98,
+      "end": 581.98,
+      "text": "the user is not sending you a code that we need these 3"
+    },
+    {
+      "start": 581.98,
+      "end": 584.98,
+      "text": "the user is speaking in general English"
+    },
+    {
+      "start": 584.98,
+      "end": 585.98,
+      "text": "that where is my order"
+    },
+    {
+      "start": 585.98,
+      "end": 587.98,
+      "text": "it is the responsibility of your LLM"
+    },
+    {
+      "start": 587.98,
+      "end": 590.98,
+      "text": "that which tool to use for where is my order"
+    },
+    {
+      "start": 590.98,
+      "end": 592.98,
+      "text": "and how to use it"
+    },
+    {
+      "start": 592.98,
+      "end": 598.68,
+      "text": "So, as the number of tools increases, this process will become more complex."
+    },
+    {
+      "start": 598.68,
+      "end": 602.38,
+      "text": "If you think that this is very easy, we will write a simple IF-ELSE,"
+    },
+    {
+      "start": 602.38,
+      "end": 606.08,
+      "text": "that if there is an order, we will do this, if there is a refund, we will do this."
+    },
+    {
+      "start": 606.08,
+      "end": 611.18,
+      "text": "No, you see, think a little in your mind that in just 7-8 orders,"
+    },
+    {
+      "start": 611.18,
+      "end": 614.58,
+      "text": "you may have to use more than thousands of permutation combinations."
+    },
+    {
+      "start": 614.58,
+      "end": 620.58,
+      "text": "Someone may ask something else, someone may say that we had ordered a comb on our address,"
+    },
+    {
+      "start": 620.58,
+      "end": 622.58,
+      "text": "but it hasn't come to my address yet"
+    },
+    {
+      "start": 622.58,
+      "end": 624.58,
+      "text": "it may be that you have to see the order status"
+    },
+    {
+      "start": 624.58,
+      "end": 626.58,
+      "text": "you have to see the delivery"
+    },
+    {
+      "start": 626.58,
+      "end": 628.58,
+      "text": "you have to check the address"
+    },
+    {
+      "start": 628.58,
+      "end": 630.58,
+      "text": "after that you have to tell it that"
+    },
+    {
+      "start": 630.58,
+      "end": 632.58,
+      "text": "your address is wrong"
+    },
+    {
+      "start": 632.58,
+      "end": 634.58,
+      "text": "then you have to change the address"
+    },
+    {
+      "start": 634.58,
+      "end": 636.58,
+      "text": "then you have to change the address"
+    },
+    {
+      "start": 636.58,
+      "end": 638.58,
+      "text": "so depending on the user requirement"
+    },
+    {
+      "start": 638.58,
+      "end": 640.58,
+      "text": "and how complex the query is"
+    },
+    {
+      "start": 640.58,
+      "end": 642.58,
+      "text": "you have to decide the LLM"
+    },
+    {
+      "start": 642.58,
+      "end": 644.58,
+      "text": "what to use and how much"
+    },
+    {
+      "start": 644.58,
+      "end": 646.58,
+      "text": "and from where to use"
+    },
+    {
+      "start": 646.58,
+      "end": 648.58,
+      "text": "it may be that"
+    },
+    {
+      "start": 648.58,
+      "end": 656.28,
+      "text": "so that the output of one tool becomes the input of another tool"
+    },
+    {
+      "start": 656.28,
+      "end": 659.78,
+      "text": "for example, you take out someone's order id"
+    },
+    {
+      "start": 659.78,
+      "end": 661.48,
+      "text": "you got the output of order id"
+    },
+    {
+      "start": 661.48,
+      "end": 664.18,
+      "text": "you will paste that order id in where is my order"
+    },
+    {
+      "start": 664.18,
+      "end": 665.78,
+      "text": "that tell me about this order id"
+    },
+    {
+      "start": 665.78,
+      "end": 668.08,
+      "text": "suppose its order status will be something like this"
+    },
+    {
+      "start": 668.08,
+      "end": 670.08,
+      "text": "you will paste that somewhere else"
+    },
+    {
+      "start": 670.08,
+      "end": 672.08,
+      "text": "so this will become a chain"
+    },
+    {
+      "start": 672.08,
+      "end": 674.78,
+      "text": "so no one can predetermine this"
+    },
+    {
+      "start": 674.78,
+      "end": 676.78,
+      "text": "that if this happens then you have to do this"
+    },
+    {
+      "start": 676.78,
+      "end": 680.78,
+      "text": "it is almost impossible to pre-determine this"
+    },
+    {
+      "start": 680.78,
+      "end": 682.78,
+      "text": "and this is a very small agent, think about chat GPT"
+    },
+    {
+      "start": 682.78,
+      "end": 685.78,
+      "text": "chat GPT has all the tools available in the world"
+    },
+    {
+      "start": 685.78,
+      "end": 690.78,
+      "text": "email sending tool, document tool, flight check tool, hotel check tool, food check tool"
+    },
+    {
+      "start": 690.78,
+      "end": 691.78,
+      "text": "it has everything"
+    },
+    {
+      "start": 691.78,
+      "end": 694.78,
+      "text": "so think about how complex it would be for chat GPT"
+    },
+    {
+      "start": 694.78,
+      "end": 697.78,
+      "text": "when you would ask a question and he would have to take a decision"
+    },
+    {
+      "start": 697.78,
+      "end": 701.78,
+      "text": "that according to this question, which tool should we use"
+    },
+    {
+      "start": 701.78,
+      "end": 704.78,
+      "text": "means you can ask chat GPT any complex question"
+    },
+    {
+      "start": 704.78,
+      "end": 711.78,
+      "text": "you can ask chartgpt that we have such and such medical condition"
+    },
+    {
+      "start": 711.78,
+      "end": 714.78,
+      "text": "we should go to bangalore or not"
+    },
+    {
+      "start": 714.78,
+      "end": 716.78,
+      "text": "its a very vague question"
+    },
+    {
+      "start": 716.78,
+      "end": 718.78,
+      "text": "what chartgpt can do"
+    },
+    {
+      "start": 718.78,
+      "end": 720.78,
+      "text": "what chartgpt can do is"
+    },
+    {
+      "start": 720.78,
+      "end": 722.78,
+      "text": "see your medical condition"
+    },
+    {
+      "start": 722.78,
+      "end": 725.78,
+      "text": "then you have to see the air and water of bangalore"
+    },
+    {
+      "start": 725.78,
+      "end": 726.78,
+      "text": "what is the temperature there"
+    },
+    {
+      "start": 726.78,
+      "end": 727.78,
+      "text": "what is the crowd there"
+    },
+    {
+      "start": 727.78,
+      "end": 728.78,
+      "text": "what is this and that"
+    },
+    {
+      "start": 728.78,
+      "end": 729.78,
+      "text": "you have to see everything"
+    },
+    {
+      "start": 729.78,
+      "end": 733.78,
+      "text": "so according to that chartgpt has to take decision of its tool"
+    },
+    {
+      "start": 733.78,
+      "end": 737.78,
+      "text": "so this problem is very complex for a person to write in a code"
+    },
+    {
+      "start": 737.78,
+      "end": 741.78,
+      "text": "then you will keep writing if-else all your life, the code will never end"
+    },
+    {
+      "start": 741.78,
+      "end": 745.78,
+      "text": "so to solve this problem, what problem to solve?"
+    },
+    {
+      "start": 745.78,
+      "end": 749.78,
+      "text": "which tool will LLM use and when and how much"
+    },
+    {
+      "start": 749.78,
+      "end": 753.78,
+      "text": "for this we came to react, what did we tell you about react?"
+    },
+    {
+      "start": 753.78,
+      "end": 757.78,
+      "text": "reasoning and act, what happens in this"
+    },
+    {
+      "start": 757.78,
+      "end": 761.78,
+      "text": "understand it simply, LLM sees your prompt"
+    },
+    {
+      "start": 761.78,
+      "end": 775.28,
+      "text": "your LLM prompt. For example, this is your prompt, a general prompt. I want to buy an iPhone, iPhone 17."
+    },
+    {
+      "start": 775.28,
+      "end": 795.28,
+      "text": "I have 5000 rupees. If I buy it, how much money will I be left with?"
+    },
+    {
+      "start": 795.28,
+      "end": 798.28,
+      "text": "This is a prompt. What does this prompt say?"
+    },
+    {
+      "start": 798.28,
+      "end": 801.28,
+      "text": "We have to buy an iPhone 17. I have 5000 rupees."
+    },
+    {
+      "start": 801.28,
+      "end": 804.28,
+      "text": "If we buy it, how much money will I have left?"
+    },
+    {
+      "start": 804.28,
+      "end": 809.28,
+      "text": "It looks very simple but there are 2-3 types of layers in this."
+    },
+    {
+      "start": 809.28,
+      "end": 812.28,
+      "text": "First of all, what will chat GPT have to do?"
+    },
+    {
+      "start": 812.28,
+      "end": 817.28,
+      "text": "It will have to see the price of iPhone 17."
+    },
+    {
+      "start": 817.28,
+      "end": 819.28,
+      "text": "The price of iPhone 17 changes every day, right?"
+    },
+    {
+      "start": 819.28,
+      "end": 820.28,
+      "text": "It is not historical."
+    },
+    {
+      "start": 820.28,
+      "end": 823.28,
+      "text": "No one would have said in 2020 that the price of iPhone 17 is this much."
+    },
+    {
+      "start": 823.28,
+      "end": 824.28,
+      "text": "How much is it going on today?"
+    },
+    {
+      "start": 824.28,
+      "end": 825.28,
+      "text": "Maybe they have increased it."
+    },
+    {
+      "start": 825.28,
+      "end": 826.28,
+      "text": "Even Apple people have increased it."
+    },
+    {
+      "start": 826.28,
+      "end": 828.28,
+      "text": "How much is the price going on today?"
+    },
+    {
+      "start": 828.28,
+      "end": 833.78,
+      "text": "Let's assume that he got to know about the price of iPhone 17 using this tool"
+    },
+    {
+      "start": 833.78,
+      "end": 838.78,
+      "text": "Let's assume that it is of 2000 rupees"
+    },
+    {
+      "start": 838.78,
+      "end": 841.78,
+      "text": "Now he got the answer of this part"
+    },
+    {
+      "start": 841.78,
+      "end": 843.78,
+      "text": "He got the answer of the first part"
+    },
+    {
+      "start": 843.78,
+      "end": 845.78,
+      "text": "That iPhone 17 is of 2000 rupees"
+    },
+    {
+      "start": 845.78,
+      "end": 848.78,
+      "text": "After that he read that I have 5000 rupees"
+    },
+    {
+      "start": 848.78,
+      "end": 851.78,
+      "text": "He will store it somewhere that the user has 5000 rupees"
+    },
+    {
+      "start": 851.78,
+      "end": 853.78,
+      "text": "What is the next line?"
+    },
+    {
+      "start": 853.78,
+      "end": 856.78,
+      "text": "If I buy it, how much money will I be left with?"
+    },
+    {
+      "start": 856.78,
+      "end": 864.28,
+      "text": "So ChatGPT will think that it has 5000, it wants to buy iPhone 17, where did we get the price of iPhone 17 from? From a tool."
+    },
+    {
+      "start": 864.28,
+      "end": 872.08,
+      "text": "What is the price? 2000 rupees. Now how will ChatGPT find out that in 5000 and 2000, it will also have a calculator."
+    },
+    {
+      "start": 872.08,
+      "end": 881.58,
+      "text": "ChatGPT does not even have a calculation for store data. 2 plus 2, the answer for 2 plus 2 is 4, you will get this in historical data, this is an infinite thing."
+    },
+    {
+      "start": 881.58,
+      "end": 885.12,
+      "text": "So what will chat GPT do? It will also have a calculator tool."
+    },
+    {
+      "start": 885.12,
+      "end": 893.72,
+      "text": "By using a simple calculator tool, it will do 5000 minus 2000 and will tell you the final answer in one word that you will have 3000 rupees left."
+    },
+    {
+      "start": 893.72,
+      "end": 901.68,
+      "text": "This whole thing that chat GPT thinks which tool to use, when the answer of one tool comes, what was this?"
+    },
+    {
+      "start": 901.68,
+      "end": 906.68,
+      "text": "This was the answer of tool 1, this was the answer of the price tool of iPhone 17."
+    },
+    {
+      "start": 906.68,
+      "end": 910.92,
+      "text": "used it and called another calculation tool"
+    },
+    {
+      "start": 910.92,
+      "end": 913.3,
+      "text": "after that you were told the final answer"
+    },
+    {
+      "start": 913.3,
+      "end": 915.56,
+      "text": "so this whole process"
+    },
+    {
+      "start": 915.56,
+      "end": 917.04,
+      "text": "that what chat GPT will do"
+    },
+    {
+      "start": 917.04,
+      "end": 919.04,
+      "text": "read the prompt, did reasoning"
+    },
+    {
+      "start": 919.04,
+      "end": 921.82,
+      "text": "after that we saw that okay let's do reasoning"
+    },
+    {
+      "start": 921.82,
+      "end": 924.56,
+      "text": "the tool available to me"
+    },
+    {
+      "start": 924.56,
+      "end": 927.32,
+      "text": "what can we use from that first"
+    },
+    {
+      "start": 927.32,
+      "end": 931.64,
+      "text": "so he came to know, he thought in his mind that okay we have to use tool no.3 for this"
+    },
+    {
+      "start": 931.64,
+      "end": 933.1,
+      "text": "tool no.3 was used"
+    },
+    {
+      "start": 933.1,
+      "end": 934.9,
+      "text": "from tool no.3 came an answer"
+    },
+    {
+      "start": 934.9,
+      "end": 937.96,
+      "text": "he again thought that his answer has come"
+    },
+    {
+      "start": 937.96,
+      "end": 940.76,
+      "text": "now what do we have to do to solve the next part"
+    },
+    {
+      "start": 940.76,
+      "end": 944.0,
+      "text": "so to solve the next part we have to use tool no. 10"
+    },
+    {
+      "start": 944.0,
+      "end": 946.46,
+      "text": "and send the answer of tool no. 3"
+    },
+    {
+      "start": 946.46,
+      "end": 948.04,
+      "text": "so this whole process"
+    },
+    {
+      "start": 948.04,
+      "end": 949.84,
+      "text": "that he is doing the reason"
+    },
+    {
+      "start": 949.84,
+      "end": 952.2,
+      "text": "he is thinking about the reason"
+    },
+    {
+      "start": 952.2,
+      "end": 954.9,
+      "text": "and he is acting on it"
+    },
+    {
+      "start": 954.9,
+      "end": 956.3,
+      "text": "and by running its loop"
+    },
+    {
+      "start": 956.3,
+      "end": 959.84,
+      "text": "till he does not get the final answer of the whole prompt"
+    },
+    {
+      "start": 959.84,
+      "end": 961.66,
+      "text": "till then he should keep doing this"
+    },
+    {
+      "start": 961.66,
+      "end": 964.34,
+      "text": "this is called react loop"
+    },
+    {
+      "start": 964.34,
+      "end": 968.0,
+      "text": "it is called react loop in simple words"
+    },
+    {
+      "start": 968.0,
+      "end": 973.46,
+      "text": "that after reading the prompt, LLM is taking the decision that which tool to use"
+    },
+    {
+      "start": 973.46,
+      "end": 976.74,
+      "text": "you are not telling him, you are just giving him a list"
+    },
+    {
+      "start": 976.74,
+      "end": 981.58,
+      "text": "you are just giving him a list that here we have given you 50 types of tools"
+    },
+    {
+      "start": 981.58,
+      "end": 985.32,
+      "text": "we have given you the calculator, weather app, food, make my trip"
+    },
+    {
+      "start": 985.32,
+      "end": 987.32,
+      "text": "now you understand what to do"
+    },
+    {
+      "start": 987.32,
+      "end": 991.6,
+      "text": "suppose you say that we have given you the flight, access hotel, whatever you want"
+    },
+    {
+      "start": 991.6,
+      "end": 993.34,
+      "text": "solve it for the user"
+    },
+    {
+      "start": 993.34,
+      "end": 1010.34,
+      "text": "If a user messaged him that he wants to go to Dubai, then he will stay in a 3 star hotel and he is planning to go by flight to Delhi and he will go by non-stop flight, how much will be the cost?"
+    },
+    {
+      "start": 1010.34,
+      "end": 1022.34,
+      "text": "There are steps in this, what are the steps? First of all, he will say that he wants to go to Dubai, he wants to stay in a 3 star hotel, so first of all, take out the price of the 3 star hotel and store it somewhere."
+    },
+    {
+      "start": 1022.34,
+      "end": 1027.34,
+      "text": "Now if you want to go from flight, from Delhi, non-stop, then do one thing,"
+    },
+    {
+      "start": 1027.34,
+      "end": 1032.34,
+      "text": "see the flight from Delhi to Dubai, take out its price, and store it somewhere."
+    },
+    {
+      "start": 1032.34,
+      "end": 1034.34,
+      "text": "Now he is asking how much will be the total expense?"
+    },
+    {
+      "start": 1034.34,
+      "end": 1037.34,
+      "text": "Add price 1 plus price 2 and give it to him."
+    },
+    {
+      "start": 1037.34,
+      "end": 1038.34,
+      "text": "So what is happening here?"
+    },
+    {
+      "start": 1038.34,
+      "end": 1042.34,
+      "text": "You just gave him a tool that if you want to take out the price of the hotel, use this."
+    },
+    {
+      "start": 1042.34,
+      "end": 1044.34,
+      "text": "And if you want to take out the price of the flight, use this."
+    },
+    {
+      "start": 1044.34,
+      "end": 1047.34,
+      "text": "You didn't tell him anything that when such a prompt comes, do this."
+    },
+    {
+      "start": 1047.34,
+      "end": 1050.34,
+      "text": "Because prompt will do anything to a person."
+    },
+    {
+      "start": 1050.34,
+      "end": 1053.34,
+      "text": "the person will write whatever he wants"
+    },
+    {
+      "start": 1053.34,
+      "end": 1056.34,
+      "text": "so chat GPT is thinking that"
+    },
+    {
+      "start": 1056.34,
+      "end": 1059.34,
+      "text": "what to do with the prompt"
+    },
+    {
+      "start": 1059.34,
+      "end": 1062.34,
+      "text": "reasoning action"
+    },
+    {
+      "start": 1062.34,
+      "end": 1065.34,
+      "text": "so this continuous thinking"
+    },
+    {
+      "start": 1065.34,
+      "end": 1068.34,
+      "text": "is called a react loop"
+    },
+    {
+      "start": 1068.34,
+      "end": 1071.34,
+      "text": "and in today's date"
+    },
+    {
+      "start": 1071.34,
+      "end": 1074.34,
+      "text": "in any modern AI agent"
+    },
+    {
+      "start": 1074.34,
+      "end": 1077.34,
+      "text": "it is extensively used because"
+    },
+    {
+      "start": 1077.34,
+      "end": 1081.34,
+      "text": "you can't make any modern tool by just using LLM"
+    },
+    {
+      "start": 1081.34,
+      "end": 1084.34,
+      "text": "if you say that you have only LLM and no other tool"
+    },
+    {
+      "start": 1084.34,
+      "end": 1087.34,
+      "text": "then your answer will be wrong because people will ask what is the temperature today"
+    },
+    {
+      "start": 1087.34,
+      "end": 1089.34,
+      "text": "then your LLM will not know"
+    },
+    {
+      "start": 1089.34,
+      "end": 1092.34,
+      "text": "so in today's date the extra tools at its disposal"
+    },
+    {
+      "start": 1092.34,
+      "end": 1095.34,
+      "text": "or the APIs are a necessity"
+    },
+    {
+      "start": 1095.34,
+      "end": 1097.34,
+      "text": "and as your product will become complex"
+    },
+    {
+      "start": 1097.34,
+      "end": 1099.34,
+      "text": "as your tool will increase"
+    },
+    {
+      "start": 1099.34,
+      "end": 1103.34,
+      "text": "similarly you will have to do these React Loop interviews"
+    },
+    {
+      "start": 1103.34,
+      "end": 1105.34,
+      "text": "but what does it mean to introduce"
+    },
+    {
+      "start": 1105.34,
+      "end": 1109.34,
+      "text": "we will show you in code, it doesn't have any package to introduce"
+    },
+    {
+      "start": 1109.34,
+      "end": 1112.34,
+      "text": "in introduce you just have to tell it"
+    },
+    {
+      "start": 1112.34,
+      "end": 1114.34,
+      "text": "what you have to do in react look"
+    },
+    {
+      "start": 1114.34,
+      "end": 1117.34,
+      "text": "first of all you have to give it tools"
+    },
+    {
+      "start": 1117.34,
+      "end": 1119.34,
+      "text": "tools means we will write simple python function"
+    },
+    {
+      "start": 1119.34,
+      "end": 1120.34,
+      "text": "that will be my tool"
+    },
+    {
+      "start": 1120.34,
+      "end": 1122.34,
+      "text": "so first of all you have to give it tools"
+    },
+    {
+      "start": 1122.34,
+      "end": 1124.34,
+      "text": "that brother you have only 5 tools"
+    },
+    {
+      "start": 1124.34,
+      "end": 1126.34,
+      "text": "only 5, you don't have to use other than that"
+    },
+    {
+      "start": 1126.34,
+      "end": 1127.34,
+      "text": "good thing"
+    },
+    {
+      "start": 1127.34,
+      "end": 1130.34,
+      "text": "after that you have to write a system prompt"
+    },
+    {
+      "start": 1130.34,
+      "end": 1131.34,
+      "text": "what?"
+    },
+    {
+      "start": 1131.34,
+      "end": 1135.34,
+      "text": "you have to write a system prompt and tell that do one thing"
+    },
+    {
+      "start": 1135.34,
+      "end": 1139.34,
+      "text": "you will get a prompt so what you have to do in the system prompt"
+    },
+    {
+      "start": 1139.34,
+      "end": 1143.34,
+      "text": "that you have to decide"
+    },
+    {
+      "start": 1143.34,
+      "end": 1147.34,
+      "text": "what is my work"
+    },
+    {
+      "start": 1147.34,
+      "end": 1151.34,
+      "text": "what is the work and which tool"
+    },
+    {
+      "start": 1151.34,
+      "end": 1155.34,
+      "text": "will be right for this"
+    },
+    {
+      "start": 1155.34,
+      "end": 1159.34,
+      "text": "which available tool will be right"
+    },
+    {
+      "start": 1159.34,
+      "end": 1176.34,
+      "text": "After that you execute the tool and reuse the answer of that tool."
+    },
+    {
+      "start": 1176.34,
+      "end": 1178.34,
+      "text": "and how long do you have to do this?"
+    },
+    {
+      "start": 1178.34,
+      "end": 1181.34,
+      "text": "until you get the final answer"
+    },
+    {
+      "start": 1181.34,
+      "end": 1184.34,
+      "text": "until you get the final answer"
+    },
+    {
+      "start": 1184.34,
+      "end": 1187.34,
+      "text": "until you get the final answer"
+    },
+    {
+      "start": 1187.34,
+      "end": 1189.34,
+      "text": "what is in simple words?"
+    },
+    {
+      "start": 1189.34,
+      "end": 1191.34,
+      "text": "you will get a problem"
+    },
+    {
+      "start": 1191.34,
+      "end": 1192.34,
+      "text": "you have to solve it"
+    },
+    {
+      "start": 1192.34,
+      "end": 1193.34,
+      "text": "first of all"
+    },
+    {
+      "start": 1193.34,
+      "end": 1194.34,
+      "text": "we are telling all this to LLM"
+    },
+    {
+      "start": 1194.34,
+      "end": 1195.34,
+      "text": "we are not coding it"
+    },
+    {
+      "start": 1195.34,
+      "end": 1196.34,
+      "text": "we are telling LLM"
+    },
+    {
+      "start": 1196.34,
+      "end": 1197.34,
+      "text": "that you have to think like this"
+    },
+    {
+      "start": 1197.34,
+      "end": 1199.34,
+      "text": "first of all you have to decide"
+    },
+    {
+      "start": 1199.34,
+      "end": 1201.34,
+      "text": "what we have to solve first"
+    },
+    {
+      "start": 1201.34,
+      "end": 1202.34,
+      "text": "ok"
+    },
+    {
+      "start": 1202.34,
+      "end": 1203.34,
+      "text": "to solve that problem"
+    },
+    {
+      "start": 1203.34,
+      "end": 1205.34,
+      "text": "to solve that small problem"
+    },
+    {
+      "start": 1205.34,
+      "end": 1208.34,
+      "text": "which tool you have to use from the available tools"
+    },
+    {
+      "start": 1208.34,
+      "end": 1209.34,
+      "text": "very good"
+    },
+    {
+      "start": 1209.34,
+      "end": 1211.34,
+      "text": "any result will come from the tool"
+    },
+    {
+      "start": 1211.34,
+      "end": 1213.34,
+      "text": "you have to note it as an observation"
+    },
+    {
+      "start": 1213.34,
+      "end": 1215.34,
+      "text": "if that observation is the final answer"
+    },
+    {
+      "start": 1215.34,
+      "end": 1216.34,
+      "text": "then return it"
+    },
+    {
+      "start": 1216.34,
+      "end": 1217.34,
+      "text": "if it is not"
+    },
+    {
+      "start": 1217.34,
+      "end": 1219.34,
+      "text": "then run this cycle again"
+    },
+    {
+      "start": 1219.34,
+      "end": 1220.34,
+      "text": "again see if there is an observation"
+    },
+    {
+      "start": 1220.34,
+      "end": 1222.34,
+      "text": "now what is the next work to be done"
+    },
+    {
+      "start": 1222.34,
+      "end": 1224.34,
+      "text": "is this observation to be used in it"
+    },
+    {
+      "start": 1224.34,
+      "end": 1226.34,
+      "text": "while doing this"
+    },
+    {
+      "start": 1226.34,
+      "end": 1228.34,
+      "text": "while roaming around"
+    },
+    {
+      "start": 1228.34,
+      "end": 1230.34,
+      "text": "LLM gives you a final result"
+    },
+    {
+      "start": 1230.34,
+      "end": 1232.34,
+      "text": "if you see this code then you will understand more"
+    },
+    {
+      "start": 1232.34,
+      "end": 1234.34,
+      "text": "I am just telling you in Hindi what happens"
+    },
+    {
+      "start": 1234.34,
+      "end": 1241.34,
+      "text": "So this is the whole story of React, what is the need of React, what is React and why do we use React?"
+    },
+    {
+      "start": 1241.34,
+      "end": 1244.34,
+      "text": "Now let's go to the code and explain what is React."
+    },
+    {
+      "start": 1244.34,
+      "end": 1248.34,
+      "text": "Now let's go to the code and show you how to use React."
+    },
+    {
+      "start": 1248.34,
+      "end": 1255.34,
+      "text": "It is not a complex syntax like we used in the last video."
+    },
+    {
+      "start": 1255.34,
+      "end": 1257.34,
+      "text": "So till here everything is the same, we have copied till here."
+    },
+    {
+      "start": 1257.34,
+      "end": 1260.34,
+      "text": "You can make a folder of day 7, we will not teach you that."
+    },
+    {
+      "start": 1260.34,
+      "end": 1262.34,
+      "text": "till here it is same"
+    },
+    {
+      "start": 1262.34,
+      "end": 1264.34,
+      "text": "now here we make our tool"
+    },
+    {
+      "start": 1264.34,
+      "end": 1266.34,
+      "text": "what is the meaning of making tools"
+    },
+    {
+      "start": 1266.34,
+      "end": 1268.34,
+      "text": "in original world tool means"
+    },
+    {
+      "start": 1268.34,
+      "end": 1270.34,
+      "text": "making API"
+    },
+    {
+      "start": 1270.34,
+      "end": 1272.34,
+      "text": "we don't read API in API"
+    },
+    {
+      "start": 1272.34,
+      "end": 1274.34,
+      "text": "we write general function that you have two tools"
+    },
+    {
+      "start": 1274.34,
+      "end": 1276.34,
+      "text": "one tool is"
+    },
+    {
+      "start": 1276.34,
+      "end": 1278.34,
+      "text": "if you want a product price"
+    },
+    {
+      "start": 1278.34,
+      "end": 1280.34,
+      "text": "any product price"
+    },
+    {
+      "start": 1280.34,
+      "end": 1282.34,
+      "text": "you can use get product price"
+    },
+    {
+      "start": 1282.34,
+      "end": 1284.34,
+      "text": "here we have two products"
+    },
+    {
+      "start": 1284.34,
+      "end": 1286.34,
+      "text": "if you want iPhone 17 price"
+    },
+    {
+      "start": 1286.34,
+      "end": 1288.34,
+      "text": "then its price is 1000"
+    },
+    {
+      "start": 1288.34,
+      "end": 1291.34,
+      "text": "and the price of iphone 15 is 500"
+    },
+    {
+      "start": 1291.34,
+      "end": 1294.34,
+      "text": "if there is no price then it is 0"
+    },
+    {
+      "start": 1294.34,
+      "end": 1297.34,
+      "text": "so this is a very simple tool"
+    },
+    {
+      "start": 1297.34,
+      "end": 1300.34,
+      "text": "now we have made a calculator"
+    },
+    {
+      "start": 1300.34,
+      "end": 1303.34,
+      "text": "in python you can make a calculator"
+    },
+    {
+      "start": 1303.34,
+      "end": 1306.34,
+      "text": "it gets an expression"
+    },
+    {
+      "start": 1306.34,
+      "end": 1309.34,
+      "text": "2 plus 2 is an expression"
+    },
+    {
+      "start": 1309.34,
+      "end": 1312.34,
+      "text": "if you pass 2 plus 2 then you will get the answer"
+    },
+    {
+      "start": 1312.34,
+      "end": 1315.34,
+      "text": "so this is a simple calculator function"
+    },
+    {
+      "start": 1315.34,
+      "end": 1317.34,
+      "text": "there is no need to do any engineering"
+    },
+    {
+      "start": 1317.34,
+      "end": 1319.34,
+      "text": "so you can write any expression in this"
+    },
+    {
+      "start": 1319.34,
+      "end": 1321.34,
+      "text": "as long as you pass any expression"
+    },
+    {
+      "start": 1321.34,
+      "end": 1323.34,
+      "text": "any valid expression"
+    },
+    {
+      "start": 1323.34,
+      "end": 1325.34,
+      "text": "that what is 3x4 it will give you 12"
+    },
+    {
+      "start": 1325.34,
+      "end": 1327.34,
+      "text": "so we have given it two tools"
+    },
+    {
+      "start": 1327.34,
+      "end": 1329.34,
+      "text": "one get product price and one calculator"
+    },
+    {
+      "start": 1329.34,
+      "end": 1331.34,
+      "text": "we have stored it in the tools dictionary"
+    },
+    {
+      "start": 1331.34,
+      "end": 1333.34,
+      "text": "that see you have two tools"
+    },
+    {
+      "start": 1333.34,
+      "end": 1335.34,
+      "text": "for get product price you have this function"
+    },
+    {
+      "start": 1335.34,
+      "end": 1337.34,
+      "text": "and for calculator you have this function"
+    },
+    {
+      "start": 1337.34,
+      "end": 1339.34,
+      "text": "now comes the system prompt"
+    },
+    {
+      "start": 1339.34,
+      "end": 1341.34,
+      "text": "this is the most important part"
+    },
+    {
+      "start": 1341.34,
+      "end": 1343.34,
+      "text": "here you have to be very careful"
+    },
+    {
+      "start": 1343.34,
+      "end": 1346.34,
+      "text": "who are you? you are a shopping assistant"
+    },
+    {
+      "start": 1346.34,
+      "end": 1349.34,
+      "text": "ok he understood that we are a shopping assistant"
+    },
+    {
+      "start": 1349.34,
+      "end": 1352.34,
+      "text": "after that you have to tell him that"
+    },
+    {
+      "start": 1352.34,
+      "end": 1355.34,
+      "text": "you have these tools"
+    },
+    {
+      "start": 1355.34,
+      "end": 1358.34,
+      "text": "what tools do you have? first you have get product price"
+    },
+    {
+      "start": 1358.34,
+      "end": 1361.34,
+      "text": "in which you have to pass product name"
+    },
+    {
+      "start": 1361.34,
+      "end": 1364.34,
+      "text": "and second tool is calculator in which you have to pass expression"
+    },
+    {
+      "start": 1364.34,
+      "end": 1367.34,
+      "text": "after that we explained him 2-3 more things"
+    },
+    {
+      "start": 1367.34,
+      "end": 1370.34,
+      "text": "that see it is important that"
+    },
+    {
+      "start": 1370.34,
+      "end": 1373.34,
+      "text": "coil tools exactly like these examples"
+    },
+    {
+      "start": 1373.34,
+      "end": 1376.34,
+      "text": "now see what your python function expects in get product price"
+    },
+    {
+      "start": 1376.34,
+      "end": 1379.34,
+      "text": "one single product and now your get product price"
+    },
+    {
+      "start": 1379.34,
+      "end": 1382.34,
+      "text": "does not expect any number so it will be wrong"
+    },
+    {
+      "start": 1382.34,
+      "end": 1385.34,
+      "text": "we have taught it that how to use the function"
+    },
+    {
+      "start": 1385.34,
+      "end": 1388.34,
+      "text": "because this model is very stupid"
+    },
+    {
+      "start": 1388.34,
+      "end": 1390.34,
+      "text": "this model is free so it is a little stupid"
+    },
+    {
+      "start": 1390.34,
+      "end": 1392.34,
+      "text": "if you will use cloud then you will not need all this"
+    },
+    {
+      "start": 1392.34,
+      "end": 1394.34,
+      "text": "but because this model is stupid"
+    },
+    {
+      "start": 1394.34,
+      "end": 1395.34,
+      "text": "you have to explain it to it"
+    },
+    {
+      "start": 1395.34,
+      "end": 1397.34,
+      "text": "it is stupid you become a little smart for it"
+    },
+    {
+      "start": 1397.34,
+      "end": 1401.34,
+      "text": "you have to tell it that exactly like these examples"
+    },
+    {
+      "start": 1401.34,
+      "end": 1404.34,
+      "text": "if action, action means what action you are taking"
+    },
+    {
+      "start": 1404.34,
+      "end": 1406.34,
+      "text": "in react what happens, action happens right"
+    },
+    {
+      "start": 1406.34,
+      "end": 1409.34,
+      "text": "so get product price iphone 17"
+    },
+    {
+      "start": 1409.34,
+      "end": 1411.34,
+      "text": "if you want to use calculator"
+    },
+    {
+      "start": 1411.34,
+      "end": 1414.34,
+      "text": "then you have to give an expression that 5000-1000"
+    },
+    {
+      "start": 1414.34,
+      "end": 1418.34,
+      "text": "never write get product price product is equal to iphone 17"
+    },
+    {
+      "start": 1418.34,
+      "end": 1420.34,
+      "text": "no this syntax will be wrong"
+    },
+    {
+      "start": 1420.34,
+      "end": 1423.34,
+      "text": "we have told it that how to use both the functions"
+    },
+    {
+      "start": 1423.34,
+      "end": 1425.34,
+      "text": "exactly what you have to pass"
+    },
+    {
+      "start": 1425.34,
+      "end": 1429.34,
+      "text": "now he must have understood that there are two functions and we have to use both of them"
+    },
+    {
+      "start": 1429.34,
+      "end": 1432.34,
+      "text": "after that we tell him to follow this rule"
+    },
+    {
+      "start": 1432.34,
+      "end": 1435.34,
+      "text": "here we tell him that you have to use react"
+    },
+    {
+      "start": 1435.34,
+      "end": 1438.34,
+      "text": "react does not mean that you just write that use react"
+    },
+    {
+      "start": 1438.34,
+      "end": 1441.34,
+      "text": "no he does not understand what is react, react is a concept for us"
+    },
+    {
+      "start": 1441.34,
+      "end": 1444.34,
+      "text": "you have to tell him, see the step we told you"
+    },
+    {
+      "start": 1444.34,
+      "end": 1446.34,
+      "text": "what is the first step?"
+    },
+    {
+      "start": 1446.34,
+      "end": 1448.34,
+      "text": "decide what you do, do next"
+    },
+    {
+      "start": 1448.34,
+      "end": 1449.34,
+      "text": "it is a very big prompt"
+    },
+    {
+      "start": 1449.34,
+      "end": 1451.34,
+      "text": "what you have to do now"
+    },
+    {
+      "start": 1451.34,
+      "end": 1454.34,
+      "text": "it is a very big prompt that we have to go to Dubai, leave all that"
+    },
+    {
+      "start": 1454.34,
+      "end": 1456.34,
+      "text": "what do you want right now?"
+    },
+    {
+      "start": 1456.34,
+      "end": 1460.34,
+      "text": "suppose we have decided to price the hotel in Dubai for now"
+    },
+    {
+      "start": 1460.34,
+      "end": 1462.34,
+      "text": "this LLM will decide for itself"
+    },
+    {
+      "start": 1462.34,
+      "end": 1464.34,
+      "text": "call only one tool at a time"
+    },
+    {
+      "start": 1464.34,
+      "end": 1467.34,
+      "text": "which tool do you want to use for that work?"
+    },
+    {
+      "start": 1467.34,
+      "end": 1470.34,
+      "text": "if for one work you feel that you have to use three tools"
+    },
+    {
+      "start": 1470.34,
+      "end": 1472.34,
+      "text": "then one of them will have to be used first"
+    },
+    {
+      "start": 1472.34,
+      "end": 1473.34,
+      "text": "right?"
+    },
+    {
+      "start": 1473.34,
+      "end": 1476.34,
+      "text": "if someone asks you to tell you the air and water of Bangalore"
+    },
+    {
+      "start": 1476.34,
+      "end": 1479.34,
+      "text": "then okay, for the air and water of Bangalore you may need three tools"
+    },
+    {
+      "start": 1479.34,
+      "end": 1481.34,
+      "text": "but there will be some order in it"
+    },
+    {
+      "start": 1481.34,
+      "end": 1484.34,
+      "text": "you will decide something in it, first we will do this, then we will do this"
+    },
+    {
+      "start": 1484.34,
+      "end": 1487.34,
+      "text": "so decide about one tool"
+    },
+    {
+      "start": 1487.34,
+      "end": 1490.34,
+      "text": "after writing an action stop immediately"
+    },
+    {
+      "start": 1490.34,
+      "end": 1493.34,
+      "text": "means after writing an action"
+    },
+    {
+      "start": 1493.34,
+      "end": 1496.34,
+      "text": "action means call that tool"
+    },
+    {
+      "start": 1496.34,
+      "end": 1499.34,
+      "text": "after that stop, after that stop, suppose you called"
+    },
+    {
+      "start": 1499.34,
+      "end": 1502.34,
+      "text": "what is the price of iPhone 17, now stop a little"
+    },
+    {
+      "start": 1502.34,
+      "end": 1505.34,
+      "text": "let the answer come from there, from there the answer came 1000"
+    },
+    {
+      "start": 1505.34,
+      "end": 1508.34,
+      "text": "never guess or invent a tool result means"
+    },
+    {
+      "start": 1508.34,
+      "end": 1510.34,
+      "text": "You don't have to think from your own mind."
+    },
+    {
+      "start": 1510.34,
+      "end": 1512.34,
+      "text": "Suppose if you ask what is the price of iPhone 17"
+    },
+    {
+      "start": 1512.34,
+      "end": 1514.34,
+      "text": "then the person will think"
+    },
+    {
+      "start": 1514.34,
+      "end": 1516.34,
+      "text": "that why will you call the tool"
+    },
+    {
+      "start": 1516.34,
+      "end": 1518.34,
+      "text": "if the price of iPhone 17 is 2 lakhs."
+    },
+    {
+      "start": 1518.34,
+      "end": 1520.34,
+      "text": "No, you have to answer according to my tool,"
+    },
+    {
+      "start": 1520.34,
+      "end": 1522.34,
+      "text": "according to my code."
+    },
+    {
+      "start": 1522.34,
+      "end": 1524.34,
+      "text": "Okay."
+    },
+    {
+      "start": 1524.34,
+      "end": 1526.34,
+      "text": "Wait until you receive an observation."
+    },
+    {
+      "start": 1526.34,
+      "end": 1528.34,
+      "text": "What is an observation?"
+    },
+    {
+      "start": 1528.34,
+      "end": 1530.34,
+      "text": "The result of that tool, asking the price of iPhone 17"
+    },
+    {
+      "start": 1530.34,
+      "end": 1532.34,
+      "text": "is an action."
+    },
+    {
+      "start": 1532.34,
+      "end": 1534.34,
+      "text": "Getting the answer from there that it is 1000 rupees"
+    },
+    {
+      "start": 1534.34,
+      "end": 1536.34,
+      "text": "is an observation."
+    },
+    {
+      "start": 1536.34,
+      "end": 1539.34,
+      "text": "now once you have the price of iphone 17"
+    },
+    {
+      "start": 1539.34,
+      "end": 1542.34,
+      "text": "now what is your next step"
+    },
+    {
+      "start": 1542.34,
+      "end": 1545.34,
+      "text": "now let's say he will ask how much money he has left"
+    },
+    {
+      "start": 1545.34,
+      "end": 1548.34,
+      "text": "now decide your next action"
+    },
+    {
+      "start": 1548.34,
+      "end": 1551.34,
+      "text": "again repeat"
+    },
+    {
+      "start": 1551.34,
+      "end": 1554.34,
+      "text": "from 1 to 5"
+    },
+    {
+      "start": 1554.34,
+      "end": 1557.34,
+      "text": "and when the task is complete"
+    },
+    {
+      "start": 1557.34,
+      "end": 1560.34,
+      "text": "give the final answer"
+    },
+    {
+      "start": 1560.34,
+      "end": 1563.34,
+      "text": "when you solve everything"
+    },
+    {
+      "start": 1563.34,
+      "end": 1566.34,
+      "text": "so that we can know the correct answer"
+    },
+    {
+      "start": 1566.34,
+      "end": 1567.34,
+      "text": "you tell us"
+    },
+    {
+      "start": 1568.02,
+      "end": 1571.02,
+      "text": "format means"
+    },
+    {
+      "start": 1571.02,
+      "end": 1574.02,
+      "text": "what was in the last lecture? output format"
+    },
+    {
+      "start": 1574.02,
+      "end": 1577.02,
+      "text": "what is the answer? first of all we will ask him to"
+    },
+    {
+      "start": 1577.02,
+      "end": 1580.02,
+      "text": "tell us his thought because he might be thinking wrong"
+    },
+    {
+      "start": 1580.02,
+      "end": 1583.02,
+      "text": "so we will have to see what he is telling"
+    },
+    {
+      "start": 1583.02,
+      "end": 1586.02,
+      "text": "if his thought is wrong then we will change something in the prompt"
+    },
+    {
+      "start": 1586.02,
+      "end": 1589.02,
+      "text": "so he will say that we are thinking"
+    },
+    {
+      "start": 1589.02,
+      "end": 1592.02,
+      "text": "this is the first action, this is the first tool"
+    },
+    {
+      "start": 1592.02,
+      "end": 1594.02,
+      "text": "Very good. Print it."
+    },
+    {
+      "start": 1594.02,
+      "end": 1596.02,
+      "text": "Action. Action means"
+    },
+    {
+      "start": 1596.02,
+      "end": 1598.02,
+      "text": "which tool are you using for this."
+    },
+    {
+      "start": 1598.02,
+      "end": 1600.02,
+      "text": "May be you are thinking of some wrong tool."
+    },
+    {
+      "start": 1600.02,
+      "end": 1602.02,
+      "text": "May be you are asking for price and he calls calculator."
+    },
+    {
+      "start": 1602.02,
+      "end": 1604.02,
+      "text": "It is important to debug that too."
+    },
+    {
+      "start": 1604.02,
+      "end": 1606.02,
+      "text": "That is why we will ask him to give us two types of answers."
+    },
+    {
+      "start": 1606.02,
+      "end": 1608.02,
+      "text": "Thought. What are you thinking now?"
+    },
+    {
+      "start": 1608.02,
+      "end": 1610.02,
+      "text": "And action. What action are you using for this?"
+    },
+    {
+      "start": 1610.02,
+      "end": 1612.02,
+      "text": "In action you will tell us"
+    },
+    {
+      "start": 1612.02,
+      "end": 1614.02,
+      "text": "tool name and"
+    },
+    {
+      "start": 1614.02,
+      "end": 1616.02,
+      "text": "in that tool name which argument you are passing"
+    },
+    {
+      "start": 1616.02,
+      "end": 1618.02,
+      "text": "we will see that too. Okay."
+    },
+    {
+      "start": 1618.02,
+      "end": 1620.02,
+      "text": "Now did you understand this? And when finished"
+    },
+    {
+      "start": 1620.02,
+      "end": 1624.96,
+      "text": "which means when you feel that the whole work is done, then tell us your final answer"
+    },
+    {
+      "start": 1624.96,
+      "end": 1628.72,
+      "text": "do you understand? why do you have to write so much system prompt and so much detail?"
+    },
+    {
+      "start": 1628.72,
+      "end": 1633.8,
+      "text": "because if you write the system prompt a little more in detail, then it will not be able to understand what to do"
+    },
+    {
+      "start": 1633.8,
+      "end": 1638.34,
+      "text": "because you will have to explain it, just like we explained you react in this video very well"
+    },
+    {
+      "start": 1638.34,
+      "end": 1642.0,
+      "text": "similarly you will have to explain chat GPT also, how do we explain you?"
+    },
+    {
+      "start": 1642.0,
+      "end": 1647.38,
+      "text": "if we say that this is the whole form of react, then you will not be able to understand, because you don't know react"
+    },
+    {
+      "start": 1647.38,
+      "end": 1652.88,
+      "text": "so that's why when we explain you react in a simple way, you also have to explain it in a simple way"
+    },
+    {
+      "start": 1652.88,
+      "end": 1661.38,
+      "text": "always while writing a system prompt or any prompt, the more detailed you can keep your words and the more simple you can keep it in a simple format"
+    },
+    {
+      "start": 1661.38,
+      "end": 1667.88,
+      "text": "your LLM will work that much better, so you have to assume that he is a very stupid person and we have to explain it in a lower way"
+    },
+    {
+      "start": 1667.88,
+      "end": 1674.38,
+      "text": "okay, now we write an agent, run agent, we will see this later, first we will see our prompt, see what is my prompt"
+    },
+    {
+      "start": 1674.38,
+      "end": 1682.38,
+      "text": "What is my prompt? I have 5,000 rupees. What is the price of an iPhone 17 and how much money will I have left?"
+    },
+    {
+      "start": 1682.38,
+      "end": 1687.38,
+      "text": "What does this prompt mean? I have 5,000 rupees. What is the price of iPhone 17?"
+    },
+    {
+      "start": 1687.38,
+      "end": 1693.38,
+      "text": "And if we buy it, how much money will I have left? We will give this prompt to our run agent."
+    },
+    {
+      "start": 1693.38,
+      "end": 1697.38,
+      "text": "What does run agent do? Listen carefully. What does run agent do?"
+    },
+    {
+      "start": 1697.38,
+      "end": 1700.38,
+      "text": "in run agent you will get a question"
+    },
+    {
+      "start": 1700.38,
+      "end": 1703.38,
+      "text": "which means the prompt you have passed"
+    },
+    {
+      "start": 1703.38,
+      "end": 1706.38,
+      "text": "will go to run agent"
+    },
+    {
+      "start": 1706.38,
+      "end": 1709.38,
+      "text": "now we will make a messages array"
+    },
+    {
+      "start": 1709.38,
+      "end": 1712.38,
+      "text": "in messages array we will give system prompt"
+    },
+    {
+      "start": 1712.38,
+      "end": 1715.38,
+      "text": "which we had written in detail"
+    },
+    {
+      "start": 1715.38,
+      "end": 1718.38,
+      "text": "and in user prompt we will give your question"
+    },
+    {
+      "start": 1718.38,
+      "end": 1721.38,
+      "text": "now what is this line first step in range 5"
+    },
+    {
+      "start": 1721.38,
+      "end": 1724.38,
+      "text": "for this code we are assuming that"
+    },
+    {
+      "start": 1724.38,
+      "end": 1727.38,
+      "text": "it will be completed in 5 steps"
+    },
+    {
+      "start": 1727.38,
+      "end": 1730.38,
+      "text": "means it will have to use the tool 5 times"
+    },
+    {
+      "start": 1730.38,
+      "end": 1731.38,
+      "text": "in that it will be completed"
+    },
+    {
+      "start": 1731.38,
+      "end": 1732.38,
+      "text": "if this is on you"
+    },
+    {
+      "start": 1732.38,
+      "end": 1734.38,
+      "text": "suppose you are making a complex product"
+    },
+    {
+      "start": 1734.38,
+      "end": 1735.38,
+      "text": "you think that no"
+    },
+    {
+      "start": 1735.38,
+      "end": 1736.38,
+      "text": "what we are saying is that"
+    },
+    {
+      "start": 1736.38,
+      "end": 1738.38,
+      "text": "we have to use only one tool at a time"
+    },
+    {
+      "start": 1738.38,
+      "end": 1739.38,
+      "text": "so here we are saying that"
+    },
+    {
+      "start": 1739.38,
+      "end": 1740.38,
+      "text": "whatever you are using"
+    },
+    {
+      "start": 1740.38,
+      "end": 1741.38,
+      "text": "there are only two tools"
+    },
+    {
+      "start": 1741.38,
+      "end": 1742.38,
+      "text": "so it will be completed obviously"
+    },
+    {
+      "start": 1742.38,
+      "end": 1744.38,
+      "text": "but if you are making a complex product"
+    },
+    {
+      "start": 1744.38,
+      "end": 1745.38,
+      "text": "you think that no"
+    },
+    {
+      "start": 1745.38,
+      "end": 1747.38,
+      "text": "there can be such a complex prompt"
+    },
+    {
+      "start": 1747.38,
+      "end": 1749.38,
+      "text": "that we will need to use 20 tools"
+    },
+    {
+      "start": 1749.38,
+      "end": 1751.38,
+      "text": "so you will remove 5 here"
+    },
+    {
+      "start": 1751.38,
+      "end": 1752.38,
+      "text": "and write 20"
+    },
+    {
+      "start": 1752.38,
+      "end": 1754.38,
+      "text": "Do you understand this or not?"
+    },
+    {
+      "start": 1754.38,
+      "end": 1756.38,
+      "text": "So this is on you"
+    },
+    {
+      "start": 1756.38,
+      "end": 1758.38,
+      "text": "What do you think? How complex is your product?"
+    },
+    {
+      "start": 1758.38,
+      "end": 1760.38,
+      "text": "Will it work in 5 bars?"
+    },
+    {
+      "start": 1760.38,
+      "end": 1762.38,
+      "text": "Then write 5"
+    },
+    {
+      "start": 1762.38,
+      "end": 1764.38,
+      "text": "Do you think it will work in 2 bars?"
+    },
+    {
+      "start": 1764.38,
+      "end": 1766.38,
+      "text": "Then write 2"
+    },
+    {
+      "start": 1766.38,
+      "end": 1768.38,
+      "text": "Do you think you will have to do it 100 times?"
+    },
+    {
+      "start": 1768.38,
+      "end": 1770.38,
+      "text": "Then write 100"
+    },
+    {
+      "start": 1770.38,
+      "end": 1772.38,
+      "text": "So this is your design question"
+    },
+    {
+      "start": 1772.38,
+      "end": 1774.38,
+      "text": "How much complexity is involved in your product?"
+    },
+    {
+      "start": 1774.38,
+      "end": 1776.38,
+      "text": "How many tools are involved?"
+    },
+    {
+      "start": 1776.38,
+      "end": 1778.38,
+      "text": "So this is on you"
+    },
+    {
+      "start": 1778.38,
+      "end": 1780.38,
+      "text": "First of all it prints the step"
+    },
+    {
+      "start": 1780.38,
+      "end": 1784.38,
+      "text": "we will also show its output, after that what we do is we make a response"
+    },
+    {
+      "start": 1784.38,
+      "end": 1786.38,
+      "text": "we make a response, what do we pass in the response?"
+    },
+    {
+      "start": 1786.38,
+      "end": 1790.38,
+      "text": "model, messages and temperature, if we don't pass temperature 0 then it will work"
+    },
+    {
+      "start": 1790.38,
+      "end": 1795.38,
+      "text": "ok, after that we take out its answer and we print its answer"
+    },
+    {
+      "start": 1795.38,
+      "end": 1797.38,
+      "text": "the answer will be in which format?"
+    },
+    {
+      "start": 1797.38,
+      "end": 1802.38,
+      "text": "the format you have told here, your answer will have a thought and an action"
+    },
+    {
+      "start": 1802.38,
+      "end": 1804.38,
+      "text": "ok, we will print it"
+    },
+    {
+      "start": 1804.38,
+      "end": 1808.38,
+      "text": "now, if agent has finished, how will you know this?"
+    },
+    {
+      "start": 1808.38,
+      "end": 1812.38,
+      "text": "because you have made it in the system prompt that when it is finished"
+    },
+    {
+      "start": 1812.38,
+      "end": 1816.38,
+      "text": "then print the final answer and print your answer"
+    },
+    {
+      "start": 1816.38,
+      "end": 1820.38,
+      "text": "so whenever the model is finished, it will give you the final answer"
+    },
+    {
+      "start": 1820.38,
+      "end": 1822.38,
+      "text": "colon any answer of its final"
+    },
+    {
+      "start": 1822.38,
+      "end": 1824.38,
+      "text": "so let us check one thing that"
+    },
+    {
+      "start": 1824.38,
+      "end": 1827.38,
+      "text": "if this final answer is written in your answer"
+    },
+    {
+      "start": 1827.38,
+      "end": 1829.38,
+      "text": "it means that your model is finished"
+    },
+    {
+      "start": 1829.38,
+      "end": 1832.38,
+      "text": "break it and there is no need to go further"
+    },
+    {
+      "start": 1832.38,
+      "end": 1834.38,
+      "text": "but if it is not like this, it means that it is working"
+    },
+    {
+      "start": 1834.38,
+      "end": 1836.38,
+      "text": "and it will work and it wants to work"
+    },
+    {
+      "start": 1836.38,
+      "end": 1843.38,
+      "text": "No problem, let's let it go. Now what is this? Find the action, find the action. Now what is this?"
+    },
+    {
+      "start": 1843.38,
+      "end": 1849.38,
+      "text": "This is a regular expression. What is this? This is a regular expression. We match it and make an action out of it."
+    },
+    {
+      "start": 1849.38,
+      "end": 1854.38,
+      "text": "When you see the output, this is the general format of a regular expression. If you don't know the regular expression,"
+    },
+    {
+      "start": 1854.38,
+      "end": 1859.38,
+      "text": "no problem, we will explain it in a different video. What does regular expression mean?"
+    },
+    {
+      "start": 1859.38,
+      "end": 1864.38,
+      "text": "It doesn't match exactly. Regular expression means you can find general things from it."
+    },
+    {
+      "start": 1864.38,
+      "end": 1868.38,
+      "text": "let's say someone told you that he likes mangoes"
+    },
+    {
+      "start": 1868.38,
+      "end": 1870.38,
+      "text": "now you don't have to match the exact answer"
+    },
+    {
+      "start": 1870.38,
+      "end": 1874.38,
+      "text": "you can pick up the mango and understand that the person is talking about the mango"
+    },
+    {
+      "start": 1874.38,
+      "end": 1876.38,
+      "text": "let's say you don't know the language fully"
+    },
+    {
+      "start": 1876.38,
+      "end": 1878.38,
+      "text": "let's say you don't know English fully"
+    },
+    {
+      "start": 1878.38,
+      "end": 1880.38,
+      "text": "many people don't know"
+    },
+    {
+      "start": 1880.38,
+      "end": 1882.38,
+      "text": "then you can understand a little bit of English"
+    },
+    {
+      "start": 1882.38,
+      "end": 1884.38,
+      "text": "let's say how do you understand?"
+    },
+    {
+      "start": 1884.38,
+      "end": 1886.38,
+      "text": "you can understand by holding the general words"
+    },
+    {
+      "start": 1886.38,
+      "end": 1888.38,
+      "text": "that what is this?"
+    },
+    {
+      "start": 1888.38,
+      "end": 1890.38,
+      "text": "let's say you met someone in the crowd"
+    },
+    {
+      "start": 1890.38,
+      "end": 1892.38,
+      "text": "he asked you where is the toilet?"
+    },
+    {
+      "start": 1892.38,
+      "end": 1895.38,
+      "text": "that you don't know English completely but you know the meaning of toilet"
+    },
+    {
+      "start": 1895.38,
+      "end": 1898.38,
+      "text": "so when you hear the word toilet you guess that"
+    },
+    {
+      "start": 1898.38,
+      "end": 1901.38,
+      "text": "you are asking where is the toilet"
+    },
+    {
+      "start": 1901.38,
+      "end": 1904.38,
+      "text": "you won't think that he wants to do the toilet in my mouth"
+    },
+    {
+      "start": 1904.38,
+      "end": 1907.38,
+      "text": "so this is generally called regular expression"
+    },
+    {
+      "start": 1907.38,
+      "end": 1910.38,
+      "text": "now if a match comes"
+    },
+    {
+      "start": 1910.38,
+      "end": 1913.38,
+      "text": "after this it gives tool name and"
+    },
+    {
+      "start": 1913.38,
+      "end": 1916.38,
+      "text": "tool input"
+    },
+    {
+      "start": 1916.38,
+      "end": 1919.38,
+      "text": "because in your answer we have told that what should be your answer"
+    },
+    {
+      "start": 1919.38,
+      "end": 1922.38,
+      "text": "What should be there? Tool name and its argument."
+    },
+    {
+      "start": 1922.38,
+      "end": 1925.38,
+      "text": "What does it get from this? Which tool do you want to use?"
+    },
+    {
+      "start": 1925.38,
+      "end": 1928.38,
+      "text": "And what will be its input?"
+    },
+    {
+      "start": 1928.38,
+      "end": 1931.38,
+      "text": "Now, if tool name in tools, let's say it got the name of this tool"
+    },
+    {
+      "start": 1931.38,
+      "end": 1934.38,
+      "text": "to solve this particular problem,"
+    },
+    {
+      "start": 1934.38,
+      "end": 1937.38,
+      "text": "we need to get product price. If it is not in your tool"
+    },
+    {
+      "start": 1937.38,
+      "end": 1940.38,
+      "text": "and you haven't given it the get product price, it won't do anything."
+    },
+    {
+      "start": 1940.38,
+      "end": 1943.38,
+      "text": "It will tell you observation tool not found."
+    },
+    {
+      "start": 1943.38,
+      "end": 1946.38,
+      "text": "If it is like this, then it will get the observation. How?"
+    },
+    {
+      "start": 1946.38,
+      "end": 1951.88,
+      "text": "In this tool, in your function, this tool will pass the input and will get the answer of the tool"
+    },
+    {
+      "start": 1951.88,
+      "end": 1957.88,
+      "text": "After that, it will also print that the observation of this step was that this was the answer"
+    },
+    {
+      "start": 1957.88,
+      "end": 1959.88,
+      "text": "Now, a very important thing"
+    },
+    {
+      "start": 1959.88,
+      "end": 1962.38,
+      "text": "Add LLM response to memory"
+    },
+    {
+      "start": 1962.38,
+      "end": 1966.38,
+      "text": "When we talked about role, the first or second day, we told you that there are three types of roles"
+    },
+    {
+      "start": 1966.38,
+      "end": 1968.88,
+      "text": "User role, system role, we are coming to see that"
+    },
+    {
+      "start": 1968.88,
+      "end": 1970.88,
+      "text": "One is called assistant role"
+    },
+    {
+      "start": 1970.88,
+      "end": 1974.88,
+      "text": "The answer given by chat GPT is called the answer of assistant role"
+    },
+    {
+      "start": 1974.88,
+      "end": 1978.88,
+      "text": "we will append this to chatgpt"
+    },
+    {
+      "start": 1978.88,
+      "end": 1980.88,
+      "text": "what was the answer of the first step"
+    },
+    {
+      "start": 1980.88,
+      "end": 1982.88,
+      "text": "how will it be remembered till the second step"
+    },
+    {
+      "start": 1982.88,
+      "end": 1984.88,
+      "text": "you will tell it only then"
+    },
+    {
+      "start": 1984.88,
+      "end": 1986.88,
+      "text": "suppose the first problem was what is the price of iphone 17"
+    },
+    {
+      "start": 1986.88,
+      "end": 1988.88,
+      "text": "the answer was 1000 rupees"
+    },
+    {
+      "start": 1988.88,
+      "end": 1990.88,
+      "text": "in the next step it should be remembered"
+    },
+    {
+      "start": 1990.88,
+      "end": 1992.88,
+      "text": "that it was 1000 rupees"
+    },
+    {
+      "start": 1992.88,
+      "end": 1994.88,
+      "text": "so what we will do is"
+    },
+    {
+      "start": 1994.88,
+      "end": 1996.88,
+      "text": "give tool result back to llm"
+    },
+    {
+      "start": 1996.88,
+      "end": 1998.88,
+      "text": "in messages we will append this observation"
+    },
+    {
+      "start": 1998.88,
+      "end": 2000.88,
+      "text": "so that when it runs next time"
+    },
+    {
+      "start": 2000.88,
+      "end": 2002.88,
+      "text": "because how many times this work has to be done"
+    },
+    {
+      "start": 2002.88,
+      "end": 2004.88,
+      "text": "you have to do it 5 times maximum"
+    },
+    {
+      "start": 2004.88,
+      "end": 2006.88,
+      "text": "next step will be"
+    },
+    {
+      "start": 2006.88,
+      "end": 2008.88,
+      "text": "chat GPT will have a history"
+    },
+    {
+      "start": 2008.88,
+      "end": 2010.88,
+      "text": "that first user asked this prompt"
+    },
+    {
+      "start": 2010.88,
+      "end": 2012.88,
+      "text": "after that we did some work"
+    },
+    {
+      "start": 2012.88,
+      "end": 2014.88,
+      "text": "my assistant prompt answer was 1000"
+    },
+    {
+      "start": 2014.88,
+      "end": 2016.88,
+      "text": "this was my observation"
+    },
+    {
+      "start": 2016.88,
+      "end": 2018.88,
+      "text": "this will be used next time"
+    },
+    {
+      "start": 2018.88,
+      "end": 2020.88,
+      "text": "and between 2 LLM calls"
+    },
+    {
+      "start": 2020.88,
+      "end": 2022.88,
+      "text": "you need 5 seconds sleep"
+    },
+    {
+      "start": 2022.88,
+      "end": 2024.88,
+      "text": "why? because rate will be limited"
+    },
+    {
+      "start": 2024.88,
+      "end": 2026.88,
+      "text": "suppose if you run it 100 times"
+    },
+    {
+      "start": 2026.88,
+      "end": 2028.88,
+      "text": "then here LLM is calling"
+    },
+    {
+      "start": 2028.88,
+      "end": 2030.88,
+      "text": "rate will be limited"
+    },
+    {
+      "start": 2030.88,
+      "end": 2033.88,
+      "text": "you will get to see the final answer like this"
+    },
+    {
+      "start": 2033.88,
+      "end": 2036.88,
+      "text": "we will"
+    },
+    {
+      "start": 2036.88,
+      "end": 2039.88,
+      "text": "let's run it again"
+    },
+    {
+      "start": 2039.88,
+      "end": 2042.88,
+      "text": "see step 1 has started"
+    },
+    {
+      "start": 2042.88,
+      "end": 2045.88,
+      "text": "let me explain to you what is the meaning of this output"
+    },
+    {
+      "start": 2045.88,
+      "end": 2048.88,
+      "text": "step 2 has started"
+    },
+    {
+      "start": 2048.88,
+      "end": 2051.88,
+      "text": "then step 3 will come and it will tell you the final answer"
+    },
+    {
+      "start": 2051.88,
+      "end": 2054.88,
+      "text": "see first step 1"
+    },
+    {
+      "start": 2054.88,
+      "end": 2057.88,
+      "text": "in step 1 your original prompt was given, see its thought"
+    },
+    {
+      "start": 2057.88,
+      "end": 2062.38,
+      "text": "First, I need to find the price of an iPhone 17 to determine how much it will cost."
+    },
+    {
+      "start": 2062.38,
+      "end": 2064.38,
+      "text": "So this is his thought."
+    },
+    {
+      "start": 2064.38,
+      "end": 2065.68,
+      "text": "Is he thinking right?"
+    },
+    {
+      "start": 2065.68,
+      "end": 2066.68,
+      "text": "Yes, he is thinking right."
+    },
+    {
+      "start": 2066.68,
+      "end": 2067.88,
+      "text": "The first problem is right."
+    },
+    {
+      "start": 2067.88,
+      "end": 2070.18,
+      "text": "Action. What did we say in action?"
+    },
+    {
+      "start": 2070.18,
+      "end": 2072.88,
+      "text": "According to that, which tool do you want to use?"
+    },
+    {
+      "start": 2072.88,
+      "end": 2074.88,
+      "text": "So he said, get product price."
+    },
+    {
+      "start": 2074.88,
+      "end": 2076.38,
+      "text": "And what do you have to do in that?"
+    },
+    {
+      "start": 2076.38,
+      "end": 2077.88,
+      "text": "Product's name."
+    },
+    {
+      "start": 2077.88,
+      "end": 2079.88,
+      "text": "We didn't tell him anything."
+    },
+    {
+      "start": 2079.88,
+      "end": 2080.88,
+      "text": "How did he understand?"
+    },
+    {
+      "start": 2080.88,
+      "end": 2082.88,
+      "text": "According to him, he thought and understood."
+    },
+    {
+      "start": 2082.88,
+      "end": 2086.18,
+      "text": "That this is the name of the tool and what does this person want to buy?"
+    },
+    {
+      "start": 2086.18,
+      "end": 2088.18,
+      "text": "he wants to buy iPhone 17"
+    },
+    {
+      "start": 2088.18,
+      "end": 2089.18,
+      "text": "very good"
+    },
+    {
+      "start": 2089.18,
+      "end": 2091.18,
+      "text": "he passed this in the action"
+    },
+    {
+      "start": 2091.18,
+      "end": 2093.18,
+      "text": "his observation means the answer of that function"
+    },
+    {
+      "start": 2093.18,
+      "end": 2094.18,
+      "text": "how much will it be?"
+    },
+    {
+      "start": 2094.18,
+      "end": 2096.18,
+      "text": "1000 rupees because we have written it in our tool"
+    },
+    {
+      "start": 2096.18,
+      "end": 2098.18,
+      "text": "here step 1 is over"
+    },
+    {
+      "start": 2098.18,
+      "end": 2100.18,
+      "text": "this will go to the next prompt"
+    },
+    {
+      "start": 2100.18,
+      "end": 2102.18,
+      "text": "and in the next prompt this observation"
+    },
+    {
+      "start": 2102.18,
+      "end": 2104.18,
+      "text": "will go as an assistant"
+    },
+    {
+      "start": 2104.18,
+      "end": 2106.18,
+      "text": "in the message"
+    },
+    {
+      "start": 2106.18,
+      "end": 2107.18,
+      "text": "come to step 2"
+    },
+    {
+      "start": 2107.18,
+      "end": 2108.18,
+      "text": "step 1 is done"
+    },
+    {
+      "start": 2108.18,
+      "end": 2109.18,
+      "text": "see the thought of step 2"
+    },
+    {
+      "start": 2109.18,
+      "end": 2112.18,
+      "text": "now that I know the price of an iPhone 17 is 1000 rupees"
+    },
+    {
+      "start": 2112.18,
+      "end": 2113.18,
+      "text": "how did we get to know?"
+    },
+    {
+      "start": 2113.18,
+      "end": 2116.18,
+      "text": "he got to know from the assistant we gave him"
+    },
+    {
+      "start": 2116.18,
+      "end": 2119.18,
+      "text": "he got to know, he wrote it down somewhere"
+    },
+    {
+      "start": 2119.18,
+      "end": 2122.18,
+      "text": "I need to calculate how much money will be left after buying it"
+    },
+    {
+      "start": 2122.18,
+      "end": 2125.18,
+      "text": "now what he does, he solves the next problem"
+    },
+    {
+      "start": 2125.18,
+      "end": 2128.18,
+      "text": "how much money will be left for this man"
+    },
+    {
+      "start": 2128.18,
+      "end": 2131.18,
+      "text": "so he remembered that this man has 5000 rupees"
+    },
+    {
+      "start": 2131.18,
+      "end": 2134.18,
+      "text": "so he said how much money will be left, so it seems like a calculation"
+    },
+    {
+      "start": 2134.18,
+      "end": 2137.18,
+      "text": "so we will use the calculator, what will we pass in the calculator"
+    },
+    {
+      "start": 2137.18,
+      "end": 2140.18,
+      "text": "5000 minus 1000 which was last time's iphone price"
+    },
+    {
+      "start": 2140.18,
+      "end": 2146.18,
+      "text": "Now its observation is 4000. Ok. Step 2 is over. The final answer has not come yet."
+    },
+    {
+      "start": 2146.18,
+      "end": 2152.18,
+      "text": "Look at its thought in step 3. I have calculated that 4000 rupees will be left after buying an iPhone 17."
+    },
+    {
+      "start": 2152.18,
+      "end": 2157.18,
+      "text": "I already know the price is 1000 rupees. The task is now complete."
+    },
+    {
+      "start": 2157.18,
+      "end": 2161.18,
+      "text": "Now it thinks that my task is complete which is actually done. What does it tell you?"
+    },
+    {
+      "start": 2161.18,
+      "end": 2166.18,
+      "text": "It gives you the final answer. What does it give you? The price of an iPhone 17 is 1000 rupees."
+    },
+    {
+      "start": 2166.18,
+      "end": 2170.18,
+      "text": "and you will be left 4,000 rupees left."
+    },
+    {
+      "start": 2170.18,
+      "end": 2174.18,
+      "text": "Is this the perfect answer to your question?"
+    },
+    {
+      "start": 2174.18,
+      "end": 2176.18,
+      "text": "Is this the perfect answer to this question?"
+    },
+    {
+      "start": 2176.18,
+      "end": 2180.18,
+      "text": "Yes, this is the perfect answer to this question."
+    },
+    {
+      "start": 2180.18,
+      "end": 2182.18,
+      "text": "So when you ask something from ChatGPT"
+    },
+    {
+      "start": 2182.18,
+      "end": 2184.18,
+      "text": "which has real-time tools involved,"
+    },
+    {
+      "start": 2184.18,
+      "end": 2187.18,
+      "text": "then all this work is going on in the backend."
+    },
+    {
+      "start": 2187.18,
+      "end": 2190.18,
+      "text": "ChatGPT generally doesn't print all this."
+    },
+    {
+      "start": 2190.18,
+      "end": 2193.18,
+      "text": "If you call it show thinking, then it is printed."
+    },
+    {
+      "start": 2193.18,
+      "end": 2195.18,
+      "text": "Generally if you don't do show thinking,"
+    },
+    {
+      "start": 2195.18,
+      "end": 2225.16,
+      "text": "If you don't do this, then it doesn't work and here good models and bad models differ a little, good models will think a little better, will pay more attention to the tool, will do a little more reasoning, bad models will not be able to think much, so this is a very stark difference between good and bad models, so whenever you are asked something and such a react loop is introduced in it, then all this work has been done inside, now this is a very simple program, you can do it as much as you want,"
+    },
+    {
+      "start": 2225.16,
+      "end": 2232.16,
+      "text": "We will also make a project at the end of this week 2, in which we will make a portfolio for you."
+    },
+    {
+      "start": 2232.16,
+      "end": 2238.16,
+      "text": "We will make an AI assistant for you, you will tell him a lot of things, you will give him your resume as a tool."
+    },
+    {
+      "start": 2238.16,
+      "end": 2243.16,
+      "text": "You will give him your background, education, you will tell him everything and you will host him on your portfolio."
+    },
+    {
+      "start": 2243.16,
+      "end": 2248.16,
+      "text": "So that when someone asks you about your portfolio, that tell me about this, what are the skills about this,"
+    },
+    {
+      "start": 2248.16,
+      "end": 2252.16,
+      "text": "then he can give the answer accordingly. So we will make it for you, it will be very complex."
+    },
+    {
+      "start": 2252.16,
+      "end": 2258.16,
+      "text": "But anyways, this is a very simple example, we hope that you are able to understand the concept of what to do."
+    },
+    {
+      "start": 2258.16,
+      "end": 2264.16,
+      "text": "So watch this, if possible make it more complex, do as you wish, and we will meet in the next lecture."
+    },
+    {
+      "start": 2264.16,
+      "end": 2266.16,
+      "text": "Thank you very much for coming."
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,3670 @@
+{
+  "lecture": 5,
+  "video_id": "e7oU6ZCvRrw",
+  "title": "Episode 04 : Tokens Explained | Free AI Engineer Course | 8 Weeks",
+  "playlist_id": "PLW4OpyGE0RdY",
+  "model": "large-v3",
+  "source_language": "hi",
+  "language": "en",
+  "task": "translate",
+  "sample_only": false,
+  "duration": 2419.0084375,
+  "segments": [
+    {
+      "start": 0.88,
+      "end": 10.88,
+      "text": "Hello friends, so let's start today's lecture with the same sentence that is fully focused on tokens."
+    },
+    {
+      "start": 10.88,
+      "end": 15.88,
+      "text": "Before that, let me give you a small example so that things get clear in your mind."
+    },
+    {
+      "start": 15.88,
+      "end": 21.88,
+      "text": "Imagine that you are selling a general fast food in a food stall."
+    },
+    {
+      "start": 21.88,
+      "end": 23.88,
+      "text": "What is a common fast food?"
+    },
+    {
+      "start": 23.88,
+      "end": 26.88,
+      "text": "like a common person eats Maggi"
+    },
+    {
+      "start": 26.88,
+      "end": 29.88,
+      "text": "so you will keep Maggi"
+    },
+    {
+      "start": 29.88,
+      "end": 32.88,
+      "text": "eggs, everyone eats eggs"
+    },
+    {
+      "start": 32.88,
+      "end": 35.88,
+      "text": "then you can keep chocolate, everyone eats chocolate"
+    },
+    {
+      "start": 35.88,
+      "end": 38.88,
+      "text": "you can keep ice cream, everyone eats ice cream"
+    },
+    {
+      "start": 38.88,
+      "end": 41.88,
+      "text": "you can keep tea, everyone eats tea"
+    },
+    {
+      "start": 41.88,
+      "end": 44.88,
+      "text": "it means that you will keep the common things ready"
+    },
+    {
+      "start": 44.88,
+      "end": 47.88,
+      "text": "it is possible that you make 10 plates of Maggi in the morning"
+    },
+    {
+      "start": 47.88,
+      "end": 50.88,
+      "text": "because commonly people will come and ask for Maggi"
+    },
+    {
+      "start": 50.88,
+      "end": 53.88,
+      "text": "you boil 100 eggs as soon as you wake up"
+    },
+    {
+      "start": 53.88,
+      "end": 56.88,
+      "text": "because they will ask for eggs"
+    },
+    {
+      "start": 56.88,
+      "end": 59.88,
+      "text": "you can serve 3 cups of tea before someone comes"
+    },
+    {
+      "start": 59.88,
+      "end": 62.88,
+      "text": "because you know there is someone"
+    },
+    {
+      "start": 62.88,
+      "end": 65.88,
+      "text": "now someone comes and asks you"
+    },
+    {
+      "start": 65.88,
+      "end": 68.88,
+      "text": "to make chocolate egg maggi"
+    },
+    {
+      "start": 68.88,
+      "end": 71.88,
+      "text": "what?"
+    },
+    {
+      "start": 71.88,
+      "end": 74.88,
+      "text": "now tell me one thing"
+    },
+    {
+      "start": 74.88,
+      "end": 77.88,
+      "text": "chocolate egg maggi is not a common dish"
+    },
+    {
+      "start": 77.88,
+      "end": 82.88,
+      "text": "he will go crazy and eat the food that a food vlogger or an animal-type person will eat"
+    },
+    {
+      "start": 82.88,
+      "end": 85.88,
+      "text": "so tell me, when any shopkeeper wakes up at 5 in the morning"
+    },
+    {
+      "start": 85.88,
+      "end": 90.88,
+      "text": "will he ever think that we will order a chocolate egg-maggie"
+    },
+    {
+      "start": 90.88,
+      "end": 94.88,
+      "text": "no, he knows that no one will ask for it, someone will come and go crazy and ask for it"
+    },
+    {
+      "start": 94.88,
+      "end": 99.88,
+      "text": "so if you ask him for a chocolate egg-maggie, he will make it and give it to you"
+    },
+    {
+      "start": 99.88,
+      "end": 103.88,
+      "text": "what he will do is, he will put the egg on top of the maggie"
+    },
+    {
+      "start": 103.88,
+      "end": 106.88,
+      "text": "he will put the chocolate on top of it and he will say"
+    },
+    {
+      "start": 106.88,
+      "end": 109.88,
+      "text": "This is the whole concept of token."
+    },
+    {
+      "start": 109.88,
+      "end": 113.88,
+      "text": "Token means Common Reusable Words."
+    },
+    {
+      "start": 113.88,
+      "end": 117.88,
+      "text": "Token means Common Reusable Words."
+    },
+    {
+      "start": 117.88,
+      "end": 120.88,
+      "text": "The whole concept of token is based on this story."
+    },
+    {
+      "start": 120.88,
+      "end": 123.88,
+      "text": "Let's go ahead and explain it in detail."
+    },
+    {
+      "start": 123.88,
+      "end": 128.88,
+      "text": "Before we talk about what is a token and what are its scientific tools,"
+    },
+    {
+      "start": 128.88,
+      "end": 130.88,
+      "text": "let's talk about how the token came."
+    },
+    {
+      "start": 130.88,
+      "end": 131.88,
+      "text": "What was the need for it?"
+    },
+    {
+      "start": 131.88,
+      "end": 132.88,
+      "text": "What is a token?"
+    },
+    {
+      "start": 132.88,
+      "end": 133.88,
+      "text": "Why was it made?"
+    },
+    {
+      "start": 133.88,
+      "end": 135.88,
+      "text": "Nothing can be made without a token."
+    },
+    {
+      "start": 135.88,
+      "end": 142.76,
+      "text": "So see, any LLM is a computer program, right?"
+    },
+    {
+      "start": 142.96,
+      "end": 146.64,
+      "text": "As much as people say that it is real human, what is it in the end?"
+    },
+    {
+      "start": 146.84,
+      "end": 148.56,
+      "text": "It is a computer program, right?"
+    },
+    {
+      "start": 148.76,
+      "end": 150.4,
+      "text": "Now the computer program,"
+    },
+    {
+      "start": 150.6,
+      "end": 152.2,
+      "text": "language and the full form of LLM,"
+    },
+    {
+      "start": 152.4,
+      "end": 153.8,
+      "text": "those who don't know the full form of LLM,"
+    },
+    {
+      "start": 154.0,
+      "end": 156.04,
+      "text": "who are very good kids, who are not top of their class,"
+    },
+    {
+      "start": 156.24,
+      "end": 158.4,
+      "text": "their meaning is large language models."
+    },
+    {
+      "start": 158.6,
+      "end": 160.56,
+      "text": "What is it? Large language models."
+    },
+    {
+      "start": 160.76,
+      "end": 163.96,
+      "text": "This means that you can talk to them in the language of normal speaking."
+    },
+    {
+      "start": 163.96,
+      "end": 172.96,
+      "text": "Now, you can talk to chat GPT in English, Hindi or Bhojpuri"
+    },
+    {
+      "start": 172.96,
+      "end": 176.96,
+      "text": "But at the end, chat GPT is a computer program"
+    },
+    {
+      "start": 176.96,
+      "end": 181.96,
+      "text": "Now, a computer doesn't understand English, Hindi or Bhojpuri"
+    },
+    {
+      "start": 181.96,
+      "end": 184.96,
+      "text": "It only understands 0 or 1"
+    },
+    {
+      "start": 184.96,
+      "end": 187.96,
+      "text": "Or normally, it understands numbers"
+    },
+    {
+      "start": 187.96,
+      "end": 189.96,
+      "text": "Any computer understands only numbers"
+    },
+    {
+      "start": 189.96,
+      "end": 191.96,
+      "text": "It doesn't understand anything other than numbers"
+    },
+    {
+      "start": 191.96,
+      "end": 199.96,
+      "text": "It doesn't even know the number, at the end it makes the number as 0 and 1, but let's say for simplicity, it understands only the number."
+    },
+    {
+      "start": 199.96,
+      "end": 204.96,
+      "text": "What does this mean? If you say hello to chat GPT, what do you say? Hello."
+    },
+    {
+      "start": 204.96,
+      "end": 208.96,
+      "text": "Hello will have to be converted into a number by doing something."
+    },
+    {
+      "start": 208.96,
+      "end": 212.96,
+      "text": "Hello has to be converted into some number"
+    },
+    {
+      "start": 212.96,
+      "end": 216.96,
+      "text": "ChatGPT will take that number as an input"
+    },
+    {
+      "start": 216.96,
+      "end": 220.96,
+      "text": "With that input, it will generate an output number"
+    },
+    {
+      "start": 220.96,
+      "end": 224.96,
+      "text": "Generate can also be done in Hindi"
+    },
+    {
+      "start": 224.96,
+      "end": 228.96,
+      "text": "That output number is converted back into your language"
+    },
+    {
+      "start": 228.96,
+      "end": 232.96,
+      "text": "Meaning, you can say it in natural language"
+    },
+    {
+      "start": 232.96,
+      "end": 236.96,
+      "text": "Hello is converted into a number"
+    },
+    {
+      "start": 236.96,
+      "end": 238.96,
+      "text": "any number, any algorithm can happen"
+    },
+    {
+      "start": 238.96,
+      "end": 240.96,
+      "text": "chat GPT runs on that number"
+    },
+    {
+      "start": 240.96,
+      "end": 242.96,
+      "text": "chat GPT will also give you"
+    },
+    {
+      "start": 242.96,
+      "end": 244.96,
+      "text": "one number in one output"
+    },
+    {
+      "start": 244.96,
+      "end": 246.96,
+      "text": "again that number"
+    },
+    {
+      "start": 246.96,
+      "end": 248.96,
+      "text": "in whichever language you have asked that question"
+    },
+    {
+      "start": 248.96,
+      "end": 250.96,
+      "text": "it will be converted in that language"
+    },
+    {
+      "start": 250.96,
+      "end": 252.96,
+      "text": "it is possible that your hello becomes"
+    },
+    {
+      "start": 252.96,
+      "end": 254.96,
+      "text": "hey there"
+    },
+    {
+      "start": 254.96,
+      "end": 256.96,
+      "text": "your hello becomes hey there"
+    },
+    {
+      "start": 256.96,
+      "end": 258.96,
+      "text": "anything, means your language"
+    },
+    {
+      "start": 258.96,
+      "end": 260.96,
+      "text": "number, chat GPT will run on number"
+    },
+    {
+      "start": 260.96,
+      "end": 262.96,
+      "text": "chat GPT will produce number"
+    },
+    {
+      "start": 262.96,
+      "end": 264.96,
+      "text": "number will be converted in your language"
+    },
+    {
+      "start": 264.96,
+      "end": 267.96,
+      "text": "So it was important to do this process."
+    },
+    {
+      "start": 267.96,
+      "end": 270.96,
+      "text": "Now let's talk about natural language."
+    },
+    {
+      "start": 270.96,
+      "end": 273.96,
+      "text": "For a while, let's assume that how to convert English language into numbers."
+    },
+    {
+      "start": 273.96,
+      "end": 276.96,
+      "text": "So first people thought that if someone writes hello,"
+    },
+    {
+      "start": 276.96,
+      "end": 278.96,
+      "text": "then let's convert it letterwise."
+    },
+    {
+      "start": 278.96,
+      "end": 280.96,
+      "text": "What does letterwise mean?"
+    },
+    {
+      "start": 280.96,
+      "end": 284.96,
+      "text": "That you can write H in a number in a computer."
+    },
+    {
+      "start": 284.96,
+      "end": 285.96,
+      "text": "You know the ASCII code, right?"
+    },
+    {
+      "start": 285.96,
+      "end": 287.96,
+      "text": "Those who have studied B.S.M. will know the ASCII code."
+    },
+    {
+      "start": 287.96,
+      "end": 293.96,
+      "text": "The code of capital A is 65 and the code of capital Z is 90."
+    },
+    {
+      "start": 293.96,
+      "end": 304.36,
+      "text": "In the same way, the code of small a is 97 and the code of small z is 122."
+    },
+    {
+      "start": 304.36,
+      "end": 309.86,
+      "text": "Meaning, the code of b is 66 and the code of y is 89."
+    },
+    {
+      "start": 309.86,
+      "end": 314.76,
+      "text": "Similarly, the code of small b is 98 and the code of small y is 121."
+    },
+    {
+      "start": 314.76,
+      "end": 319.96,
+      "text": "So, someone said that you can convert each letter to its number."
+    },
+    {
+      "start": 319.96,
+      "end": 334.6,
+      "text": "you can count H as 75, E as 102, L as 119, XL as 119, LMNOP as 122"
+    },
+    {
+      "start": 334.6,
+      "end": 341.1,
+      "text": "For example, we are not counting like this, someone said that it is okay to convert the letter by letter to the number"
+    },
+    {
+      "start": 341.1,
+      "end": 350.6,
+      "text": "And to do the whole hello, make a combination of it or give it to this number, that is, add a number like 75102119119122"
+    },
+    {
+      "start": 350.6,
+      "end": 358.6,
+      "text": "Do something like this and give the number to the chart GPT, now people will say that it is very simple, there is no need for you to think about any algorithm, it is a very simple process"
+    },
+    {
+      "start": 358.6,
+      "end": 364.1,
+      "text": "but the problem here is that your input will be too big"
+    },
+    {
+      "start": 364.1,
+      "end": 369.3,
+      "text": "just think that you have to make such a big number to convert a single hello"
+    },
+    {
+      "start": 369.3,
+      "end": 373.9,
+      "text": "even if you don't make such a big number then you can use a hashing method"
+    },
+    {
+      "start": 373.9,
+      "end": 378.3,
+      "text": "hashing means that you make these 5 numbers and make a new number"
+    },
+    {
+      "start": 378.3,
+      "end": 384.1,
+      "text": "use anything for that, for example, the simplest thing is to make a new number"
+    },
+    {
+      "start": 384.1,
+      "end": 389.1,
+      "text": "so think about one thing, so many small and common words of English language"
+    },
+    {
+      "start": 389.1,
+      "end": 392.1,
+      "text": "no one says hello to chat GPT"
+    },
+    {
+      "start": 392.1,
+      "end": 396.1,
+      "text": "people say hello to chat GPT and say 100 lines like hello my name is so and so"
+    },
+    {
+      "start": 396.1,
+      "end": 399.1,
+      "text": "my girlfriend got angry with me and write so many paragraphs"
+    },
+    {
+      "start": 399.1,
+      "end": 402.1,
+      "text": "you just need such a big number for hello"
+    },
+    {
+      "start": 402.1,
+      "end": 406.1,
+      "text": "so imagine when you will send a paragraph of 100 words"
+    },
+    {
+      "start": 406.1,
+      "end": 409.1,
+      "text": "then how much big number it will have to take in input"
+    },
+    {
+      "start": 409.1,
+      "end": 412.1,
+      "text": "and how much big number it will have to generate to tell you"
+    },
+    {
+      "start": 412.1,
+      "end": 419.1,
+      "text": "there is one more problem, now suppose you write two words, you write hello and chatGPT,"
+    },
+    {
+      "start": 419.1,
+      "end": 426.1,
+      "text": "write hello chatGPT message, for hello a big number was generated, for chatGPT a big number was generated,"
+    },
+    {
+      "start": 426.1,
+      "end": 432.1,
+      "text": "now we have to distinguish that the number of this input, suppose there is a number like this in the input,"
+    },
+    {
+      "start": 432.1,
+      "end": 437.1,
+      "text": "suppose there is a number like this in the input, suppose it goes like this,"
+    },
+    {
+      "start": 437.1,
+      "end": 446.1,
+      "text": "they will have to distinguish between this part of hello, this part of chat GPT, and this part of chat GPT."
+    },
+    {
+      "start": 446.1,
+      "end": 451.1,
+      "text": "There are 100 different types of parts and they will have to differentiate between them."
+    },
+    {
+      "start": 451.1,
+      "end": 456.1,
+      "text": "In total, this is a very useless and overhead method."
+    },
+    {
+      "start": 456.1,
+      "end": 460.1,
+      "text": "Just imagine, this is about English."
+    },
+    {
+      "start": 460.1,
+      "end": 463.1,
+      "text": "People give the entire code file to chat GPT."
+    },
+    {
+      "start": 463.1,
+      "end": 473.1,
+      "text": "Imagine if you make a number from every letter, then how big the input would be, nothing would work."
+    },
+    {
+      "start": 473.1,
+      "end": 479.1,
+      "text": "If it was used in real, then chat GPT would not work, it would be very limited."
+    },
+    {
+      "start": 479.1,
+      "end": 484.1,
+      "text": "You are given a limit that you can only say 4 words at a time."
+    },
+    {
+      "start": 484.1,
+      "end": 486.1,
+      "text": "You can't write more than 4 words."
+    },
+    {
+      "start": 486.1,
+      "end": 487.1,
+      "text": "This limit is given."
+    },
+    {
+      "start": 487.1,
+      "end": 491.1,
+      "text": "In a day, you can only say 10 lines like this."
+    },
+    {
+      "start": 491.1,
+      "end": 495.1,
+      "text": "If you speak more than 10 lines, then you don't have the capacity to solve 4GBT."
+    },
+    {
+      "start": 495.1,
+      "end": 496.1,
+      "text": "This would have happened."
+    },
+    {
+      "start": 496.1,
+      "end": 501.1,
+      "text": "That's why this idea is round and round that every letter can't be made into a word."
+    },
+    {
+      "start": 501.1,
+      "end": 502.1,
+      "text": "This is absolutely useless."
+    },
+    {
+      "start": 502.1,
+      "end": 505.1,
+      "text": "Okay, what else can you do in the future?"
+    },
+    {
+      "start": 505.1,
+      "end": 507.1,
+      "text": "Now, what is the second method?"
+    },
+    {
+      "start": 507.1,
+      "end": 509.1,
+      "text": "Now people say that a letter can't be made into a word."
+    },
+    {
+      "start": 509.1,
+      "end": 510.1,
+      "text": "Let's make a word into a number."
+    },
+    {
+      "start": 510.1,
+      "end": 512.1,
+      "text": "So people say that yes, it's a good idea."
+    },
+    {
+      "start": 512.1,
+      "end": 515.1,
+      "text": "Now people say that let's talk about English language."
+    },
+    {
+      "start": 515.1,
+      "end": 520.1,
+      "text": "In the Oxford Dictionary, the main source of English language that you can understand,"
+    },
+    {
+      "start": 520.1,
+      "end": 524.1,
+      "text": "in oxford dictionary recorded there are 6 lakh words"
+    },
+    {
+      "start": 524.1,
+      "end": 526.1,
+      "text": "1,2,3 how many words are there?"
+    },
+    {
+      "start": 526.1,
+      "end": 528.1,
+      "text": "6 lakh English words all in total"
+    },
+    {
+      "start": 528.1,
+      "end": 530.1,
+      "text": "which is given meaning in oxford dictionary"
+    },
+    {
+      "start": 530.1,
+      "end": 532.1,
+      "text": "so people say that 6 lakh is not that much"
+    },
+    {
+      "start": 532.1,
+      "end": 534.1,
+      "text": "what do we do?"
+    },
+    {
+      "start": 534.1,
+      "end": 538.1,
+      "text": "we assign one number to every word"
+    },
+    {
+      "start": 538.1,
+      "end": 540.1,
+      "text": "we assign one number to every word"
+    },
+    {
+      "start": 540.1,
+      "end": 542.1,
+      "text": "so people say yes to hello"
+    },
+    {
+      "start": 542.1,
+      "end": 544.1,
+      "text": "say hello is 1"
+    },
+    {
+      "start": 544.1,
+      "end": 546.1,
+      "text": "say the is 2"
+    },
+    {
+      "start": 546.1,
+      "end": 548.1,
+      "text": "say apple is 3"
+    },
+    {
+      "start": 548.1,
+      "end": 550.74,
+      "text": "and so on. By doing this, how much is the total?"
+    },
+    {
+      "start": 550.74,
+      "end": 553.94,
+      "text": "Assign 600,000 numbers to 600,000 words."
+    },
+    {
+      "start": 553.94,
+      "end": 555.7,
+      "text": "As soon as a user writes,"
+    },
+    {
+      "start": 555.7,
+      "end": 557.9,
+      "text": "then what will we do? We will see word by word."
+    },
+    {
+      "start": 557.9,
+      "end": 559.9,
+      "text": "How will we know the word? In space."
+    },
+    {
+      "start": 559.9,
+      "end": 561.7,
+      "text": "People write words in space. English"
+    },
+    {
+      "start": 561.7,
+      "end": 563.2,
+      "text": "doesn't let you write continuous."
+    },
+    {
+      "start": 563.2,
+      "end": 564.9,
+      "text": "They write words in space."
+    },
+    {
+      "start": 564.9,
+      "end": 566.4,
+      "text": "So what will we do?"
+    },
+    {
+      "start": 566.4,
+      "end": 569.2,
+      "text": "We will remove every word. We will see every word's number."
+    },
+    {
+      "start": 569.2,
+      "end": 570.9,
+      "text": "We will give input to ChatGPT."
+    },
+    {
+      "start": 570.9,
+      "end": 572.9,
+      "text": "Whatever output ChatGPT will generate,"
+    },
+    {
+      "start": 572.9,
+      "end": 574.3,
+      "text": "we will make it back in the word."
+    },
+    {
+      "start": 574.3,
+      "end": 575.8,
+      "text": "So people will say, yes, it will clap."
+    },
+    {
+      "start": 575.8,
+      "end": 577.8,
+      "text": "Yes, it is a very good word. It is a brilliant idea."
+    },
+    {
+      "start": 577.8,
+      "end": 579.8,
+      "text": "So for some time it was a brilliant idea."
+    },
+    {
+      "start": 579.8,
+      "end": 582.8,
+      "text": "But there is a problem which you might not be able to understand."
+    },
+    {
+      "start": 582.8,
+      "end": 588.8,
+      "text": "The problem is that ordinary people like you"
+    },
+    {
+      "start": 588.8,
+      "end": 590.8,
+      "text": "don't talk according to the Oxford Dictionary."
+    },
+    {
+      "start": 590.8,
+      "end": 593.8,
+      "text": "We don't talk according to the Oxford Dictionary."
+    },
+    {
+      "start": 593.8,
+      "end": 599.8,
+      "text": "And sometimes we use a word which is not in the Oxford Dictionary."
+    },
+    {
+      "start": 599.8,
+      "end": 601.8,
+      "text": "For example, the best example of this is"
+    },
+    {
+      "start": 601.8,
+      "end": 606.8,
+      "text": "What is the meaning of Pratyush in Oxford Dictionary?"
+    },
+    {
+      "start": 606.8,
+      "end": 610.8,
+      "text": "Will you get Pratyush in Oxford Dictionary? No, we don't think so."
+    },
+    {
+      "start": 610.8,
+      "end": 618.8,
+      "text": "If we tell ChatGPT that my name is Pratyush,"
+    },
+    {
+      "start": 618.8,
+      "end": 622.8,
+      "text": "then ChatGPT will understand My because it will be available in Oxford Dictionary."
+    },
+    {
+      "start": 622.8,
+      "end": 624.8,
+      "text": "It will also understand Name and Is."
+    },
+    {
+      "start": 624.8,
+      "end": 627.8,
+      "text": "Pratyush doesn't mean Pratyush in Oxford Dictionary."
+    },
+    {
+      "start": 627.8,
+      "end": 630.8,
+      "text": "So how will chat GPT understand the meaning of Pratyusha?"
+    },
+    {
+      "start": 630.8,
+      "end": 631.8,
+      "text": "What is the meaning of Pratyusha?"
+    },
+    {
+      "start": 631.8,
+      "end": 637.8,
+      "text": "We all know that Pratyusha is the name of Pratyusha"
+    },
+    {
+      "start": 637.8,
+      "end": 640.8,
+      "text": "How will chat GPT understand that Pratyusha is the name of Pratyusha?"
+    },
+    {
+      "start": 640.8,
+      "end": 642.8,
+      "text": "So it will understand something else"
+    },
+    {
+      "start": 642.8,
+      "end": 645.8,
+      "text": "And now people invent different words"
+    },
+    {
+      "start": 645.8,
+      "end": 650.8,
+      "text": "We said that people don't speak according to the Oxford dictionary"
+    },
+    {
+      "start": 650.8,
+      "end": 653.8,
+      "text": "Now someone invented a curse"
+    },
+    {
+      "start": 653.8,
+      "end": 657.8,
+      "text": "someone said that this is Chutiyam Sulfate"
+    },
+    {
+      "start": 657.8,
+      "end": 659.8,
+      "text": "what is Chutiyam Sulfate?"
+    },
+    {
+      "start": 659.8,
+      "end": 664.8,
+      "text": "now tell me in which dictionary you will find Chutiyam Sulfate"
+    },
+    {
+      "start": 664.8,
+      "end": 670.8,
+      "text": "Chutiyam Sulfate means in which dictionary in the world you will find the meaning of Chutiyam Sulfate"
+    },
+    {
+      "start": 670.8,
+      "end": 671.8,
+      "text": "you will not find it"
+    },
+    {
+      "start": 671.8,
+      "end": 675.8,
+      "text": "but people will write that that boy is Chutiyam Sulfate"
+    },
+    {
+      "start": 675.8,
+      "end": 676.8,
+      "text": "now tell me"
+    },
+    {
+      "start": 676.8,
+      "end": 678.8,
+      "text": "and people can write in other ways"
+    },
+    {
+      "start": 678.8,
+      "end": 687.8,
+      "text": "for example if someone studied from my lecture and he enjoyed it so much that he told chat GPT that today I have become Pratyushification"
+    },
+    {
+      "start": 687.8,
+      "end": 694.8,
+      "text": "what happened Pratyushification means you might want to say that you have studied so well that something like this happened to me"
+    },
+    {
+      "start": 694.8,
+      "end": 700.8,
+      "text": "Pratyushification means you are understanding that we are in their color now Pratyushification also has no meaning"
+    },
+    {
+      "start": 700.8,
+      "end": 707.8,
+      "text": "so this problem again came that people do not talk according to Oxford dictionary people talk in general English language"
+    },
+    {
+      "start": 707.8,
+      "end": 710.8,
+      "text": "it is possible that they don't have any word in oxford dictionary"
+    },
+    {
+      "start": 710.8,
+      "end": 711.8,
+      "text": "so what will you do?"
+    },
+    {
+      "start": 711.8,
+      "end": 714.8,
+      "text": "every time when a person will say a new word"
+    },
+    {
+      "start": 714.8,
+      "end": 716.8,
+      "text": "will you add it every time?"
+    },
+    {
+      "start": 716.8,
+      "end": 718.8,
+      "text": "suppose a company name comes"
+    },
+    {
+      "start": 718.8,
+      "end": 719.8,
+      "text": "ZOMATO"
+    },
+    {
+      "start": 719.8,
+      "end": 721.8,
+      "text": "now ZOMATO is not in oxford dictionary"
+    },
+    {
+      "start": 721.8,
+      "end": 724.8,
+      "text": "so does it mean that whenever someone will use ZOMATO"
+    },
+    {
+      "start": 724.8,
+      "end": 727.8,
+      "text": "will you add it in your data set?"
+    },
+    {
+      "start": 727.8,
+      "end": 729.8,
+      "text": "so again the same problem of letter"
+    },
+    {
+      "start": 729.8,
+      "end": 731.8,
+      "text": "if you see it in one way"
+    },
+    {
+      "start": 731.8,
+      "end": 734.8,
+      "text": "then the number of words which you can make in English"
+    },
+    {
+      "start": 734.8,
+      "end": 736.8,
+      "text": "by adding things"
+    },
+    {
+      "start": 736.8,
+      "end": 740.8,
+      "text": "even a little sense is almost infinite"
+    },
+    {
+      "start": 740.8,
+      "end": 744.8,
+      "text": "you can make a word of English by combining small things"
+    },
+    {
+      "start": 744.8,
+      "end": 746.8,
+      "text": "just to understand this"
+    },
+    {
+      "start": 746.8,
+      "end": 751.8,
+      "text": "imagine how many English names you can think of"
+    },
+    {
+      "start": 751.8,
+      "end": 753.8,
+      "text": "almost infinite"
+    },
+    {
+      "start": 753.8,
+      "end": 754.8,
+      "text": "you can think of anything"
+    },
+    {
+      "start": 754.8,
+      "end": 757.8,
+      "text": "you can make a name by combining two words"
+    },
+    {
+      "start": 757.8,
+      "end": 759.8,
+      "text": "it is made by combining two words"
+    },
+    {
+      "start": 759.8,
+      "end": 761.8,
+      "text": "suppose one word is Alex"
+    },
+    {
+      "start": 761.8,
+      "end": 763.8,
+      "text": "one word is Finn"
+    },
+    {
+      "start": 763.8,
+      "end": 792.8,
+      "text": "So this person said that we will write it in one word, we will write Alex Finn, now this is not a dictionary, if I don't come to ChatGPT, then what will I do, ChatGPT will get stuck, this is right, this is a proper thing, so again the same problem happened with the letter, that we let the letter go because the letter becomes a lot, if you write a paragraph of 100 words, then it will become 1 lakh letters, the same problem happened in the word and number that you can't decide which person will use which word, people are unpredictable while writing,"
+    },
+    {
+      "start": 792.8,
+      "end": 799.8,
+      "text": "We will write some bad word in it, we will make spelling mistake, we will write A-P-L-E instead of A-P-L-E."
+    },
+    {
+      "start": 799.8,
+      "end": 803.8,
+      "text": "Now what will you do with that? You have Apple stored, what will you do with A-P-L-E?"
+    },
+    {
+      "start": 803.8,
+      "end": 805.8,
+      "text": "There can be a lot of things in A-P-L-E."
+    },
+    {
+      "start": 805.8,
+      "end": 811.8,
+      "text": "I can understand why it is not possible to convert a word into a number because people are like that."
+    },
+    {
+      "start": 811.8,
+      "end": 814.8,
+      "text": "It is a design challenge when people talk like that."
+    },
+    {
+      "start": 814.8,
+      "end": 817.8,
+      "text": "So I understood that a word cannot be converted into a number."
+    },
+    {
+      "start": 817.8,
+      "end": 822.8,
+      "text": "Chutium Sulphate doesn't mean anything, it's just a made up word that makes sense."
+    },
+    {
+      "start": 822.8,
+      "end": 825.8,
+      "text": "If we say Chutium Sulphate to a man, he will understand it."
+    },
+    {
+      "start": 825.8,
+      "end": 827.8,
+      "text": "If we say it to a machine, he won't understand it."
+    },
+    {
+      "start": 827.8,
+      "end": 829.8,
+      "text": "So the work of word is also done."
+    },
+    {
+      "start": 829.8,
+      "end": 831.8,
+      "text": "Now comes the topic of token."
+    },
+    {
+      "start": 831.8,
+      "end": 834.8,
+      "text": "Now let's go ahead and explain to you what a token is."
+    },
+    {
+      "start": 834.8,
+      "end": 836.8,
+      "text": "Now comes the concept of token."
+    },
+    {
+      "start": 836.8,
+      "end": 839.8,
+      "text": "So token means the same thing that we told you in the beginning."
+    },
+    {
+      "start": 839.8,
+      "end": 841.8,
+      "text": "Common reusable words."
+    },
+    {
+      "start": 841.8,
+      "end": 846.8,
+      "text": "So what did ChatGPT or the scientists who made ChatGPT or any other LLM, what do they do?"
+    },
+    {
+      "start": 846.8,
+      "end": 859.8,
+      "text": "Suppose you scan the entire internet, every word of English written on the internet is scanned and common words are caught."
+    },
+    {
+      "start": 859.8,
+      "end": 864.8,
+      "text": "Suppose, tell me one thing, the is one of the most common words of English, right?"
+    },
+    {
+      "start": 864.8,
+      "end": 867.8,
+      "text": "In every sentence, you can't write any sentence without the."
+    },
+    {
+      "start": 867.8,
+      "end": 871.8,
+      "text": "So, what did ChatGPT think? The will be a token."
+    },
+    {
+      "start": 871.8,
+      "end": 876.8,
+      "text": "The means that ChatGPT will be treated as a token."
+    },
+    {
+      "start": 876.8,
+      "end": 879.8,
+      "text": "In is also a common word."
+    },
+    {
+      "start": 879.8,
+      "end": 882.8,
+      "text": "In will also be treated as a token."
+    },
+    {
+      "start": 882.8,
+      "end": 885.8,
+      "text": "Walk is a common word."
+    },
+    {
+      "start": 885.8,
+      "end": 888.8,
+      "text": "Walk will also be treated as a token."
+    },
+    {
+      "start": 888.8,
+      "end": 891.8,
+      "text": "Token means that ChatGPT knows the meaning of it."
+    },
+    {
+      "start": 891.8,
+      "end": 893.8,
+      "text": "It knows the meaning of this word."
+    },
+    {
+      "start": 893.8,
+      "end": 898.44,
+      "text": "Pratyush, tell me one thing, how many times will Pratyush come on the whole internet, max to max?"
+    },
+    {
+      "start": 898.44,
+      "end": 904.36,
+      "text": "Maximum 500 times, if you search on the whole internet, you will find that where is Pratyush written"
+    },
+    {
+      "start": 904.36,
+      "end": 908.56,
+      "text": "Maximum you will get that 500 to 1000 times will come, apart from that it will not come"
+    },
+    {
+      "start": 908.56,
+      "end": 915.76,
+      "text": "So, what will chat GPT do? Pratyush is not a token, Pratyush is not a separate token"
+    },
+    {
+      "start": 915.76,
+      "end": 920.8,
+      "text": "Because Pratyush is not a common word, there is no need to find the meaning of Pratyush"
+    },
+    {
+      "start": 920.8,
+      "end": 927.8,
+      "text": "That's why, and this is just like how a kid learns English."
+    },
+    {
+      "start": 927.8,
+      "end": 930.8,
+      "text": "How does a kid learn English? How does a kid learn any language?"
+    },
+    {
+      "start": 930.8,
+      "end": 932.8,
+      "text": "First, he learns simple simple words."
+    },
+    {
+      "start": 932.8,
+      "end": 934.8,
+      "text": "The kid will learn play."
+    },
+    {
+      "start": 934.8,
+      "end": 937.8,
+      "text": "The kid will understand that play means to play."
+    },
+    {
+      "start": 937.8,
+      "end": 940.8,
+      "text": "Walk. Walk means to walk."
+    },
+    {
+      "start": 940.8,
+      "end": 943.8,
+      "text": "Eat. Eat means to walk."
+    },
+    {
+      "start": 943.8,
+      "end": 944.8,
+      "text": "The kid will learn these three words."
+    },
+    {
+      "start": 944.8,
+      "end": 947.8,
+      "text": "Now, what will the kid understand?"
+    },
+    {
+      "start": 947.8,
+      "end": 950.8,
+      "text": "if we put ING in front of it"
+    },
+    {
+      "start": 950.8,
+      "end": 953.8,
+      "text": "then it will mean playing"
+    },
+    {
+      "start": 953.8,
+      "end": 954.8,
+      "text": "means to play"
+    },
+    {
+      "start": 954.8,
+      "end": 957.8,
+      "text": "if we put ING in front of walk"
+    },
+    {
+      "start": 957.8,
+      "end": 959.8,
+      "text": "then it will mean to walk"
+    },
+    {
+      "start": 959.8,
+      "end": 961.8,
+      "text": "and walking means we are walking"
+    },
+    {
+      "start": 961.8,
+      "end": 963.8,
+      "text": "if we put ING in front of eat"
+    },
+    {
+      "start": 963.8,
+      "end": 964.8,
+      "text": "then eat means to eat"
+    },
+    {
+      "start": 964.8,
+      "end": 967.8,
+      "text": "and eating means we are eating"
+    },
+    {
+      "start": 967.8,
+      "end": 968.8,
+      "text": "so what does the kid do?"
+    },
+    {
+      "start": 968.8,
+      "end": 971.8,
+      "text": "the kid doesn't remember the whole"
+    },
+    {
+      "start": 971.8,
+      "end": 974.8,
+      "text": "the kid understands that play means to play"
+    },
+    {
+      "start": 974.8,
+      "end": 975.8,
+      "text": "and he understands that"
+    },
+    {
+      "start": 975.8,
+      "end": 979.8,
+      "text": "it means that if we put ING in front of it"
+    },
+    {
+      "start": 979.8,
+      "end": 982.8,
+      "text": "then it will mean that we are playing"
+    },
+    {
+      "start": 982.8,
+      "end": 984.8,
+      "text": "any child or you and I"
+    },
+    {
+      "start": 984.8,
+      "end": 986.8,
+      "text": "when we were learning any language"
+    },
+    {
+      "start": 986.8,
+      "end": 987.8,
+      "text": "we were learning in this way"
+    },
+    {
+      "start": 987.8,
+      "end": 988.8,
+      "text": "you might have forgotten"
+    },
+    {
+      "start": 988.8,
+      "end": 990.8,
+      "text": "but we would have learnt in this way"
+    },
+    {
+      "start": 990.8,
+      "end": 993.8,
+      "text": "you didn't remember the separate meaning of all three words"
+    },
+    {
+      "start": 993.8,
+      "end": 996.8,
+      "text": "you remembered the common word"
+    },
+    {
+      "start": 996.8,
+      "end": 998.8,
+      "text": "you learnt it slowly"
+    },
+    {
+      "start": 998.8,
+      "end": 1001.8,
+      "text": "that if we put ING in front of it"
+    },
+    {
+      "start": 1001.8,
+      "end": 1003.8,
+      "text": "then it means that it changes a little"
+    },
+    {
+      "start": 1003.8,
+      "end": 1006.8,
+      "text": "this is generally applicable in everything"
+    },
+    {
+      "start": 1006.8,
+      "end": 1008.8,
+      "text": "if you say watch"
+    },
+    {
+      "start": 1008.8,
+      "end": 1009.8,
+      "text": "what is watch?"
+    },
+    {
+      "start": 1009.8,
+      "end": 1011.8,
+      "text": "watch means to see"
+    },
+    {
+      "start": 1011.8,
+      "end": 1013.8,
+      "text": "if you put ing in front of it"
+    },
+    {
+      "start": 1013.8,
+      "end": 1014.8,
+      "text": "then you are seeing"
+    },
+    {
+      "start": 1014.8,
+      "end": 1016.8,
+      "text": "so chat GPT will also do the same"
+    },
+    {
+      "start": 1016.8,
+      "end": 1019.8,
+      "text": "when chat GPT will see a word on the internet"
+    },
+    {
+      "start": 1019.8,
+      "end": 1021.8,
+      "text": "programming"
+    },
+    {
+      "start": 1021.8,
+      "end": 1022.8,
+      "text": "what will it see?"
+    },
+    {
+      "start": 1022.8,
+      "end": 1023.8,
+      "text": "programming"
+    },
+    {
+      "start": 1023.8,
+      "end": 1025.8,
+      "text": "so it will store it like this"
+    },
+    {
+      "start": 1025.8,
+      "end": 1028.8,
+      "text": "it will learn what is the meaning of program"
+    },
+    {
+      "start": 1028.8,
+      "end": 1030.8,
+      "text": "it will understand the meaning of program"
+    },
+    {
+      "start": 1030.8,
+      "end": 1032.8,
+      "text": "that program means computer program"
+    },
+    {
+      "start": 1032.8,
+      "end": 1039.4,
+      "text": "and then add MING, then it will treat MING as a separate token"
+    },
+    {
+      "start": 1039.4,
+      "end": 1041.2,
+      "text": "so what does token mean?"
+    },
+    {
+      "start": 1041.2,
+      "end": 1045.2,
+      "text": "on the internet, the chart GPT will think which are the most common words"
+    },
+    {
+      "start": 1045.2,
+      "end": 1048.8,
+      "text": "the building blocks of words"
+    },
+    {
+      "start": 1048.8,
+      "end": 1050.8,
+      "text": "it will remember that"
+    },
+    {
+      "start": 1050.8,
+      "end": 1055.4,
+      "text": "for example, if we talk about Pratyush"
+    },
+    {
+      "start": 1055.4,
+      "end": 1059.1,
+      "text": "it may not know the overall meaning of Pratyush"
+    },
+    {
+      "start": 1059.1,
+      "end": 1061.6,
+      "text": "but it will break Pratyush"
+    },
+    {
+      "start": 1061.6,
+      "end": 1064.4,
+      "text": "It may know the meaning of pra."
+    },
+    {
+      "start": 1064.4,
+      "end": 1066.2,
+      "text": "How will it know the meaning of pra?"
+    },
+    {
+      "start": 1066.2,
+      "end": 1068.2,
+      "text": "It may have seen a lot of names."
+    },
+    {
+      "start": 1068.2,
+      "end": 1074.0,
+      "text": "It may have seen pranay, pranjal, pragya,"
+    },
+    {
+      "start": 1074.0,
+      "end": 1076.0,
+      "text": "and what else?"
+    },
+    {
+      "start": 1076.0,
+      "end": 1077.5,
+      "text": "It may have seen pratsar."
+    },
+    {
+      "start": 1077.5,
+      "end": 1079.5,
+      "text": "It may have seen a lot of names."
+    },
+    {
+      "start": 1079.5,
+      "end": 1084.7,
+      "text": "From that, it got pra and stored pra."
+    },
+    {
+      "start": 1084.7,
+      "end": 1086.2,
+      "text": "What is its internal algorithm?"
+    },
+    {
+      "start": 1086.2,
+      "end": 1088.5,
+      "text": "We will know that when we learn tokenizing."
+    },
+    {
+      "start": 1088.5,
+      "end": 1096.5,
+      "text": "TY may be seen somewhere, TY can be seen anywhere, TY can be seen in any N number of words."
+    },
+    {
+      "start": 1096.5,
+      "end": 1101.5,
+      "text": "So when TY will see this, then he will say that TY is a different token."
+    },
+    {
+      "start": 1101.5,
+      "end": 1106.5,
+      "text": "USH may have seen this somewhere, he will say that USH is a different token."
+    },
+    {
+      "start": 1106.5,
+      "end": 1113.5,
+      "text": "So if you write one word in your prompt, then ChatGPT will break it into three tokens to understand it."
+    },
+    {
+      "start": 1113.5,
+      "end": 1118.5,
+      "text": "But if you write a common word, for example, you might have written Bangalore."
+    },
+    {
+      "start": 1118.5,
+      "end": 1123.5,
+      "text": "What did you write? Bangalore. It is possible that Bangalore is much more common than Pratyush."
+    },
+    {
+      "start": 1123.5,
+      "end": 1127.5,
+      "text": "Bangalore will be much more common than Pratyush on the internet."
+    },
+    {
+      "start": 1127.5,
+      "end": 1131.5,
+      "text": "It is possible that they will understand Bangalore as it is."
+    },
+    {
+      "start": 1131.5,
+      "end": 1133.5,
+      "text": "They will understand it without breaking it."
+    },
+    {
+      "start": 1133.5,
+      "end": 1137.5,
+      "text": "So, sometimes people teach other teachers that what is a token?"
+    },
+    {
+      "start": 1137.5,
+      "end": 1140.5,
+      "text": "A token is a 4-letter token. No, a token is not a 4-letter token."
+    },
+    {
+      "start": 1140.5,
+      "end": 1146.5,
+      "text": "if it is a big word but it is a very common word then chatgpt will understand it as one token"
+    },
+    {
+      "start": 1146.5,
+      "end": 1148.5,
+      "text": "another one is aeroplane"
+    },
+    {
+      "start": 1148.5,
+      "end": 1150.5,
+      "text": "what? aeroplane"
+    },
+    {
+      "start": 1150.5,
+      "end": 1155.5,
+      "text": "aeroplane is a common word so it is possible that chatgpt will understand it as it is"
+    },
+    {
+      "start": 1155.5,
+      "end": 1158.5,
+      "text": "but now suppose you wrote chutiyam sulfate"
+    },
+    {
+      "start": 1158.5,
+      "end": 1161.5,
+      "text": "now chutiyam sulfate is a bad word"
+    },
+    {
+      "start": 1161.5,
+      "end": 1164.5,
+      "text": "now you wrote pratyushification"
+    },
+    {
+      "start": 1164.5,
+      "end": 1166.5,
+      "text": "what did you write? pratyushification"
+    },
+    {
+      "start": 1166.5,
+      "end": 1169.5,
+      "text": "now he doesn't know the whole meaning of this word"
+    },
+    {
+      "start": 1169.5,
+      "end": 1172.5,
+      "text": "so he will break it little by little"
+    },
+    {
+      "start": 1172.5,
+      "end": 1175.5,
+      "text": "just like a kid"
+    },
+    {
+      "start": 1175.5,
+      "end": 1178.5,
+      "text": "when you ask a kid"
+    },
+    {
+      "start": 1178.5,
+      "end": 1181.5,
+      "text": "what is the meaning of walking"
+    },
+    {
+      "start": 1181.5,
+      "end": 1184.5,
+      "text": "the kid will not know the meaning of walking"
+    },
+    {
+      "start": 1184.5,
+      "end": 1187.5,
+      "text": "but he will know the meaning of walk"
+    },
+    {
+      "start": 1187.5,
+      "end": 1190.5,
+      "text": "walk means walking and ing means walking"
+    },
+    {
+      "start": 1190.5,
+      "end": 1193.5,
+      "text": "so the kid will tell you that it means walking"
+    },
+    {
+      "start": 1193.5,
+      "end": 1199.5,
+      "text": "The way a child understands a language, the way a child understands a complex word,"
+    },
+    {
+      "start": 1199.5,
+      "end": 1202.5,
+      "text": "in the same way, ChatGPT also understands a complex word."
+    },
+    {
+      "start": 1202.5,
+      "end": 1203.5,
+      "text": "What does it understand?"
+    },
+    {
+      "start": 1203.5,
+      "end": 1209.5,
+      "text": "Every word of your prompt is broken into tokens."
+    },
+    {
+      "start": 1209.5,
+      "end": 1210.5,
+      "text": "In which?"
+    },
+    {
+      "start": 1210.5,
+      "end": 1212.5,
+      "text": "It is broken into tokens."
+    },
+    {
+      "start": 1212.5,
+      "end": 1214.5,
+      "text": "What does tokens mean?"
+    },
+    {
+      "start": 1214.5,
+      "end": 1219.5,
+      "text": "The part of the word, a reusable part, which means that ChatGPT knows."
+    },
+    {
+      "start": 1219.5,
+      "end": 1221.5,
+      "text": "That is what a token means."
+    },
+    {
+      "start": 1221.5,
+      "end": 1227.9,
+      "text": "And when you need money, you must have heard that the price of my token has increased a lot."
+    },
+    {
+      "start": 1227.9,
+      "end": 1236.7,
+      "text": "Any LLM or any tool like ChatGPT does not charge you with words, it charges you with the number of tokens."
+    },
+    {
+      "start": 1236.7,
+      "end": 1248.7,
+      "text": "Meaning, if someone writes Pratyush and it breaks in 3 tokens, then you may have to pay Rs. 3 to ChatGPT."
+    },
+    {
+      "start": 1248.7,
+      "end": 1257.2,
+      "text": "But if someone writes Bangalore and this is the only token left, then it is possible that that person will get the price of 1 rupee."
+    },
+    {
+      "start": 1257.2,
+      "end": 1264.2,
+      "text": "Whereas Bangalore is a bigger word than Pratyush. Pratyush has 8 letters and Bangalore has 9 letters."
+    },
+    {
+      "start": 1264.2,
+      "end": 1269.2,
+      "text": "Even then how much money did the Bangalore person get? 1 rupee and the Pratyush writer got 3 rupees."
+    },
+    {
+      "start": 1269.2,
+      "end": 1272.2,
+      "text": "This concept is called tokenizing."
+    },
+    {
+      "start": 1272.2,
+      "end": 1280.2,
+      "text": "A word has a small reusable part that the chat GPT knows, understands and breaks in it."
+    },
+    {
+      "start": 1280.2,
+      "end": 1285.2,
+      "text": "And then this token is converted into a number."
+    },
+    {
+      "start": 1285.2,
+      "end": 1289.2,
+      "text": "So this whole game is called tokens."
+    },
+    {
+      "start": 1289.2,
+      "end": 1292.2,
+      "text": "You keep hearing that it is a token, it is a token, it is a token."
+    },
+    {
+      "start": 1292.2,
+      "end": 1293.2,
+      "text": "What does it mean?"
+    },
+    {
+      "start": 1293.2,
+      "end": 1295.2,
+      "text": "This is exactly what a token means."
+    },
+    {
+      "start": 1295.2,
+      "end": 1296.2,
+      "text": "A token is a word."
+    },
+    {
+      "start": 1296.2,
+      "end": 1302.2,
+      "text": "But subpart of words means chat GPT should be aware of it."
+    },
+    {
+      "start": 1302.2,
+      "end": 1304.2,
+      "text": "So this is token."
+    },
+    {
+      "start": 1304.2,
+      "end": 1306.2,
+      "text": "Now let's talk about the concept of token."
+    },
+    {
+      "start": 1306.2,
+      "end": 1308.2,
+      "text": "Why is it important to read a token?"
+    },
+    {
+      "start": 1308.2,
+      "end": 1310.2,
+      "text": "Do you understand what a token is?"
+    },
+    {
+      "start": 1310.2,
+      "end": 1312.2,
+      "text": "What is the meaning of a token?"
+    },
+    {
+      "start": 1312.2,
+      "end": 1315.2,
+      "text": "Chat GPT needs a token because words and letters can be unlimited."
+    },
+    {
+      "start": 1315.2,
+      "end": 1321.2,
+      "text": "A token will decide that maybe a chat GPT will decide that we will get 1 crore tokens from the internet."
+    },
+    {
+      "start": 1321.2,
+      "end": 1323.2,
+      "text": "We will operate on the same 1 crore tokens."
+    },
+    {
+      "start": 1323.2,
+      "end": 1327.2,
+      "text": "someone may decide that we will take out only 1 lakh tokens from the internet"
+    },
+    {
+      "start": 1327.2,
+      "end": 1330.2,
+      "text": "and we will operate on that 1 lakh token"
+    },
+    {
+      "start": 1330.2,
+      "end": 1333.2,
+      "text": "why is the use of token happening?"
+    },
+    {
+      "start": 1333.2,
+      "end": 1336.2,
+      "text": "because when you write a prompt"
+    },
+    {
+      "start": 1336.2,
+      "end": 1339.2,
+      "text": "when you write a prompt"
+    },
+    {
+      "start": 1339.2,
+      "end": 1342.2,
+      "text": "then the prompt will break in the token"
+    },
+    {
+      "start": 1342.2,
+      "end": 1345.2,
+      "text": "if you write a prompt in English then the prompt will break in the token"
+    },
+    {
+      "start": 1345.2,
+      "end": 1347.2,
+      "text": "suppose whatever your prompt was"
+    },
+    {
+      "start": 1347.2,
+      "end": 1349.2,
+      "text": "no matter how many letters or words are there in your prompt"
+    },
+    {
+      "start": 1349.2,
+      "end": 1354.2,
+      "text": "It may be that it broke in 100 different tokens."
+    },
+    {
+      "start": 1354.2,
+      "end": 1358.2,
+      "text": "Now this token is converted into a number and goes to ChatGPT."
+    },
+    {
+      "start": 1358.2,
+      "end": 1360.2,
+      "text": "Who did it go to? To ChatGPT."
+    },
+    {
+      "start": 1360.2,
+      "end": 1365.2,
+      "text": "ChatGPT will generate an answer."
+    },
+    {
+      "start": 1365.2,
+      "end": 1370.2,
+      "text": "This answer will again break in tokens."
+    },
+    {
+      "start": 1370.2,
+      "end": 1374.2,
+      "text": "It may be that ChatGPT's response is of 200 tokens."
+    },
+    {
+      "start": 1374.2,
+      "end": 1379.8,
+      "text": "your overall cost will be 100 plus 200, 300 tokens."
+    },
+    {
+      "start": 1379.8,
+      "end": 1382.8,
+      "text": "This means the one interaction you did with ChartGPT"
+    },
+    {
+      "start": 1382.8,
+      "end": 1385.8,
+      "text": "through which you sent a message and you got a response."
+    },
+    {
+      "start": 1385.8,
+      "end": 1389.8,
+      "text": "In total, what was its cost? 300 tokens."
+    },
+    {
+      "start": 1389.8,
+      "end": 1391.3,
+      "text": "That's why token is important."
+    },
+    {
+      "start": 1391.3,
+      "end": 1395.3,
+      "text": "For example, if you are in a company"
+    },
+    {
+      "start": 1395.3,
+      "end": 1400.8,
+      "text": "and if your manager is telling you that we need such an AI agent,"
+    },
+    {
+      "start": 1400.8,
+      "end": 1406.8,
+      "text": "What does it mean to keep the token limited?"
+    },
+    {
+      "start": 1406.8,
+      "end": 1410.8,
+      "text": "The chat GPT response is of 200 tokens."
+    },
+    {
+      "start": 1410.8,
+      "end": 1423.8,
+      "text": "Your manager can tell you that we need an agent whose response should be under 100 tokens."
+    },
+    {
+      "start": 1423.8,
+      "end": 1425.8,
+      "text": "How is this decided?"
+    },
+    {
+      "start": 1425.8,
+      "end": 1429.8,
+      "text": "You can calculate this with a variable."
+    },
+    {
+      "start": 1429.8,
+      "end": 1433.8,
+      "text": "You tell chat GPT that whatever answer you are giving,"
+    },
+    {
+      "start": 1433.8,
+      "end": 1435.8,
+      "text": "give under 100 tokens."
+    },
+    {
+      "start": 1435.8,
+      "end": 1438.8,
+      "text": "Maybe you want to give an answer of 500 tokens."
+    },
+    {
+      "start": 1438.8,
+      "end": 1442.8,
+      "text": "You don't want 500 tokens because it will take more money from my pocket."
+    },
+    {
+      "start": 1442.8,
+      "end": 1445.8,
+      "text": "Give an answer of under 100 tokens."
+    },
+    {
+      "start": 1445.8,
+      "end": 1447.8,
+      "text": "If you want to give a code of 100 lines,"
+    },
+    {
+      "start": 1447.8,
+      "end": 1450.8,
+      "text": "and if there are 600 tokens in 100 lines,"
+    },
+    {
+      "start": 1450.8,
+      "end": 1452.8,
+      "text": "then you don't want it."
+    },
+    {
+      "start": 1452.8,
+      "end": 1454.8,
+      "text": "Just give us a code of 100 tokens."
+    },
+    {
+      "start": 1454.8,
+      "end": 1462.3,
+      "text": "So what will happen is that your chat GPT will start giving you the answer and that answer will be cut in the middle."
+    },
+    {
+      "start": 1462.3,
+      "end": 1468.3,
+      "text": "As soon as the chat GPT will count that its 100 tokens are complete, then it will say to cut it."
+    },
+    {
+      "start": 1468.3,
+      "end": 1476.3,
+      "text": "Your manager can also tell you that the input that we are giving should also be under 100 tokens."
+    },
+    {
+      "start": 1476.3,
+      "end": 1478.3,
+      "text": "Now how will you understand this?"
+    },
+    {
+      "start": 1478.3,
+      "end": 1482.3,
+      "text": "When you will understand tokenizing, then only you will be able to understand all these things."
+    },
+    {
+      "start": 1482.3,
+      "end": 1484.3,
+      "text": "or else how will you understand it?"
+    },
+    {
+      "start": 1484.3,
+      "end": 1486.3,
+      "text": "so this is the concept of tokens"
+    },
+    {
+      "start": 1486.3,
+      "end": 1488.3,
+      "text": "we will also show you in the laptop"
+    },
+    {
+      "start": 1488.3,
+      "end": 1490.3,
+      "text": "that when you write a prompt"
+    },
+    {
+      "start": 1490.3,
+      "end": 1492.3,
+      "text": "and you get a response"
+    },
+    {
+      "start": 1492.3,
+      "end": 1494.3,
+      "text": "then how do you see it?"
+    },
+    {
+      "start": 1494.3,
+      "end": 1496.3,
+      "text": "there are two types of tokens"
+    },
+    {
+      "start": 1496.3,
+      "end": 1498.3,
+      "text": "one is input tokens"
+    },
+    {
+      "start": 1498.3,
+      "end": 1500.3,
+      "text": "means how much of your prompt"
+    },
+    {
+      "start": 1500.3,
+      "end": 1502.3,
+      "text": "is broken in the input"
+    },
+    {
+      "start": 1502.3,
+      "end": 1504.3,
+      "text": "the other is output or"
+    },
+    {
+      "start": 1504.3,
+      "end": 1506.3,
+      "text": "completion tokens"
+    },
+    {
+      "start": 1506.3,
+      "end": 1508.3,
+      "text": "the response that came from there"
+    },
+    {
+      "start": 1508.3,
+      "end": 1510.3,
+      "text": "the response that came from there"
+    },
+    {
+      "start": 1510.3,
+      "end": 1512.3,
+      "text": "How many tokens are there in total?"
+    },
+    {
+      "start": 1512.3,
+      "end": 1516.3,
+      "text": "And by combining these two, total tokens are made."
+    },
+    {
+      "start": 1516.3,
+      "end": 1520.3,
+      "text": "Then we will also show you how to limit it by changing one variable."
+    },
+    {
+      "start": 1520.3,
+      "end": 1524.3,
+      "text": "So let's move towards the laptop and hope you have understood the whole thing."
+    },
+    {
+      "start": 1524.3,
+      "end": 1525.3,
+      "text": "Come to the code."
+    },
+    {
+      "start": 1525.3,
+      "end": 1526.3,
+      "text": "See, we give a warning first."
+    },
+    {
+      "start": 1526.3,
+      "end": 1528.3,
+      "text": "Now we will make a folder of day 3."
+    },
+    {
+      "start": 1528.3,
+      "end": 1530.3,
+      "text": "We will make a new file in it."
+    },
+    {
+      "start": 1530.3,
+      "end": 1531.3,
+      "text": "After doing UV etc."
+    },
+    {
+      "start": 1531.3,
+      "end": 1532.3,
+      "text": "Token.py"
+    },
+    {
+      "start": 1532.3,
+      "end": 1535.3,
+      "text": "Now there will be an error in 8 minutes of the video."
+    },
+    {
+      "start": 1535.3,
+      "end": 1536.3,
+      "text": "We were debugging it."
+    },
+    {
+      "start": 1536.3,
+      "end": 1538.3,
+      "text": "8 minutes is the first."
+    },
+    {
+      "start": 1538.3,
+      "end": 1542.3,
+      "text": "you can skip it but the python file that you will make"
+    },
+    {
+      "start": 1542.3,
+      "end": 1544.3,
+      "text": "that can't be token.py"
+    },
+    {
+      "start": 1544.3,
+      "end": 1546.3,
+      "text": "token.py is a reserved name in python"
+    },
+    {
+      "start": 1546.3,
+      "end": 1548.3,
+      "text": "what will happen in that is"
+    },
+    {
+      "start": 1548.3,
+      "end": 1550.3,
+      "text": "you will get the .env error"
+    },
+    {
+      "start": 1550.3,
+      "end": 1552.3,
+      "text": "it will not be known because internally"
+    },
+    {
+      "start": 1552.3,
+      "end": 1554.3,
+      "text": ".env also uses a token.py"
+    },
+    {
+      "start": 1554.3,
+      "end": 1556.3,
+      "text": "you can't make the same name file"
+    },
+    {
+      "start": 1556.3,
+      "end": 1558.3,
+      "text": "so"
+    },
+    {
+      "start": 1558.3,
+      "end": 1560.3,
+      "text": "those kids who have less time"
+    },
+    {
+      "start": 1560.3,
+      "end": 1562.3,
+      "text": "skip 8 or 7 minutes"
+    },
+    {
+      "start": 1562.3,
+      "end": 1564.3,
+      "text": "in that we rename the file"
+    },
+    {
+      "start": 1564.3,
+      "end": 1566.3,
+      "text": "rest of the process is same"
+    },
+    {
+      "start": 1566.3,
+      "end": 1570.3,
+      "text": "V and V is activated, everything is the same, but the file"
+    },
+    {
+      "start": 1570.3,
+      "end": 1574.3,
+      "text": "instead of token.py, use tokens.py"
+    },
+    {
+      "start": 1574.3,
+      "end": 1578.3,
+      "text": "we could have added this in the video, but we didn't"
+    },
+    {
+      "start": 1578.3,
+      "end": 1582.3,
+      "text": "to make the video long, we added this to show you"
+    },
+    {
+      "start": 1582.3,
+      "end": 1586.3,
+      "text": "we also get errors, your tutorials are generally a perfect version"
+    },
+    {
+      "start": 1586.3,
+      "end": 1590.3,
+      "text": "the teacher is not getting any error, the teacher is running smoothly, you get an error"
+    },
+    {
+      "start": 1590.3,
+      "end": 1594.3,
+      "text": "you think something is wrong, then you leave it, we also get an error"
+    },
+    {
+      "start": 1594.3,
+      "end": 1597.86,
+      "text": "it took 7-8 minutes, but we put this part to show that"
+    },
+    {
+      "start": 1597.86,
+      "end": 1600.2,
+      "text": "ok, there is an error, there is an error for everything"
+    },
+    {
+      "start": 1600.2,
+      "end": 1604.7,
+      "text": "solve it, copy paste it and give it to chatgpt, if you don't understand then what will happen"
+    },
+    {
+      "start": 1604.7,
+      "end": 1606.9,
+      "text": "do you understand or not"
+    },
+    {
+      "start": 1606.9,
+      "end": 1608.8,
+      "text": "so now see, we will do all this"
+    },
+    {
+      "start": 1608.8,
+      "end": 1611.2,
+      "text": "ue add grok python.env"
+    },
+    {
+      "start": 1611.2,
+      "end": 1615.4,
+      "text": "the file of the code is made by mistake, token.py because we didn't know"
+    },
+    {
+      "start": 1615.4,
+      "end": 1618.3,
+      "text": "now token.py will not work, token.py will say"
+    },
+    {
+      "start": 1618.3,
+      "end": 1623.1,
+      "text": "no, we are not getting .env, we don't understand why we are not getting .env"
+    },
+    {
+      "start": 1623.1,
+      "end": 1625.1,
+      "text": "Do you understand or not?"
+    },
+    {
+      "start": 1625.1,
+      "end": 1629.1,
+      "text": "So now see 8 minutes is not much to do"
+    },
+    {
+      "start": 1629.1,
+      "end": 1632.1,
+      "text": "Now we don't understand what to do"
+    },
+    {
+      "start": 1632.1,
+      "end": 1635.1,
+      "text": "See what we do, I mean we did a lot"
+    },
+    {
+      "start": 1635.1,
+      "end": 1638.1,
+      "text": "We deleted the folder of day 3 and then made it"
+    },
+    {
+      "start": 1638.1,
+      "end": 1641.1,
+      "text": "We deactivated venv and then went inside but it was not solved"
+    },
+    {
+      "start": 1641.1,
+      "end": 1645.1,
+      "text": "Until we changed the name of the file and made it token.py"
+    },
+    {
+      "start": 1645.1,
+      "end": 1647.1,
+      "text": "So you guys take care of this"
+    },
+    {
+      "start": 1647.1,
+      "end": 1650.1,
+      "text": "And if there is an error like this, then don't worry"
+    },
+    {
+      "start": 1650.1,
+      "end": 1655.1,
+      "text": "so you know that there is no error and everything is working"
+    },
+    {
+      "start": 1655.1,
+      "end": 1658.1,
+      "text": "so see what happened in day 3 we did everything"
+    },
+    {
+      "start": 1658.1,
+      "end": 1662.1,
+      "text": "in day 3 we copied venv and everything but .env will not work"
+    },
+    {
+      "start": 1662.1,
+      "end": 1664.1,
+      "text": "so see what we can say now"
+    },
+    {
+      "start": 1664.1,
+      "end": 1668.1,
+      "text": "so let's see what happens"
+    },
+    {
+      "start": 1668.1,
+      "end": 1670.1,
+      "text": "so let's see what is happening in day 3"
+    },
+    {
+      "start": 1670.1,
+      "end": 1672.1,
+      "text": "after that what we did"
+    },
+    {
+      "start": 1672.1,
+      "end": 1674.1,
+      "text": "we tried to import again"
+    },
+    {
+      "start": 1674.1,
+      "end": 1675.1,
+      "text": "see did token.py work"
+    },
+    {
+      "start": 1675.1,
+      "end": 1676.1,
+      "text": "it didn't work"
+    },
+    {
+      "start": 1676.1,
+      "end": 1677.1,
+      "text": "it is saying circular import"
+    },
+    {
+      "start": 1677.1,
+      "end": 1678.1,
+      "text": "when circular import came"
+    },
+    {
+      "start": 1678.1,
+      "end": 1685.1,
+      "text": "you should understand that the thing you are using has the same file and you also made the same file of the same name"
+    },
+    {
+      "start": 1685.1,
+      "end": 1687.1,
+      "text": "so python gets confused that what is this?"
+    },
+    {
+      "start": 1687.1,
+      "end": 1692.1,
+      "text": "so in python generally there is a problem that you can't use reserved names"
+    },
+    {
+      "start": 1692.1,
+      "end": 1696.1,
+      "text": "means there are many things, it is possible that if you make delete.py"
+    },
+    {
+      "start": 1696.1,
+      "end": 1699.1,
+      "text": "then delete.py will also be an internal file and if you make the same file of the same name"
+    },
+    {
+      "start": 1699.1,
+      "end": 1702.1,
+      "text": "then it will not work, somewhere it will get stuck in the error"
+    },
+    {
+      "start": 1702.1,
+      "end": 1705.1,
+      "text": "so take care of the file name also"
+    },
+    {
+      "start": 1705.1,
+      "end": 1712.1,
+      "text": "you can keep anything else like tokens, tok.py, your own name, token underscore is the safest"
+    },
+    {
+      "start": 1712.1,
+      "end": 1716.1,
+      "text": "because there won't be any file of your name internally, so keep all that"
+    },
+    {
+      "start": 1716.1,
+      "end": 1721.1,
+      "text": "so now see what I have done, I have deactivated and deleted, I have done a lot of work"
+    },
+    {
+      "start": 1721.1,
+      "end": 1727.1,
+      "text": "I have done all this for 5 more minutes, at last I had to ask chat GPT what to do"
+    },
+    {
+      "start": 1727.1,
+      "end": 1731.1,
+      "text": "if you don't want to ask chat GPT then you can keep an extension in the VS code"
+    },
+    {
+      "start": 1731.1,
+      "end": 1736.1,
+      "text": "if you look at the left side of the code, then you can see the symbol of Claude, the symbol of Gemini, the symbol of Codex"
+    },
+    {
+      "start": 1736.1,
+      "end": 1740.1,
+      "text": "so what is all that, it is an extension, it is integrated into your VSCode"
+    },
+    {
+      "start": 1740.1,
+      "end": 1743.1,
+      "text": "so you don't have to copy and paste it again and again on Chrome"
+    },
+    {
+      "start": 1743.1,
+      "end": 1747.1,
+      "text": "you can jump here and tell me by looking at my terminal, then it will be much easier"
+    },
+    {
+      "start": 1747.1,
+      "end": 1750.1,
+      "text": "we are not showing you that right now because we don't want you to get used to it"
+    },
+    {
+      "start": 1750.1,
+      "end": 1754.1,
+      "text": "you don't understand anything from yourself, then again and again you have to write the code from it"
+    },
+    {
+      "start": 1754.1,
+      "end": 1757.1,
+      "text": "you have to do everything from it, then you will not learn that much, right"
+    },
+    {
+      "start": 1757.1,
+      "end": 1763.1,
+      "text": "I am not showing you this because of that but as you go ahead, when you want to maintain efficiency, then you have to do it."
+    },
+    {
+      "start": 1763.1,
+      "end": 1768.1,
+      "text": "When it works in any company, then it is integrated in your VSCode. You don't need to go to Chrome."
+    },
+    {
+      "start": 1768.1,
+      "end": 1774.1,
+      "text": "Do you understand? Now see what we did. We deleted token.py."
+    },
+    {
+      "start": 1774.1,
+      "end": 1778.1,
+      "text": "Then what did we do? We deleted token.py. After that, we checked every file."
+    },
+    {
+      "start": 1778.1,
+      "end": 1781.1,
+      "text": "Is the Python 2mlp file also correct? Is the Python file also correct?"
+    },
+    {
+      "start": 1781.1,
+      "end": 1784.1,
+      "text": "We didn't understand what to do. Right?"
+    },
+    {
+      "start": 1784.1,
+      "end": 1786.1,
+      "text": "after that it ran again and again"
+    },
+    {
+      "start": 1786.1,
+      "end": 1788.1,
+      "text": "nothing happened"
+    },
+    {
+      "start": 1788.1,
+      "end": 1790.1,
+      "text": "so after that"
+    },
+    {
+      "start": 1790.1,
+      "end": 1792.1,
+      "text": "after that"
+    },
+    {
+      "start": 1792.1,
+      "end": 1794.1,
+      "text": "if you will do DIR"
+    },
+    {
+      "start": 1794.1,
+      "end": 1796.1,
+      "text": "you will see things"
+    },
+    {
+      "start": 1796.1,
+      "end": 1798.1,
+      "text": "in this also"
+    },
+    {
+      "start": 1798.1,
+      "end": 1800.1,
+      "text": "you will see"
+    },
+    {
+      "start": 1800.1,
+      "end": 1802.1,
+      "text": "means"
+    },
+    {
+      "start": 1802.1,
+      "end": 1804.1,
+      "text": "everything is there"
+    },
+    {
+      "start": 1804.1,
+      "end": 1806.1,
+      "text": "if you will do uv pip list"
+    },
+    {
+      "start": 1806.1,
+      "end": 1808.1,
+      "text": "you will see what all import is there"
+    },
+    {
+      "start": 1808.1,
+      "end": 1810.1,
+      "text": "in list there is grok and python.env"
+    },
+    {
+      "start": 1810.1,
+      "end": 1812.1,
+      "text": "everything is there"
+    },
+    {
+      "start": 1812.1,
+      "end": 1819.1,
+      "text": "so what it means is that token.py is a non illegal filename in python"
+    },
+    {
+      "start": 1819.1,
+      "end": 1822.1,
+      "text": "specially when you are using load.env"
+    },
+    {
+      "start": 1822.1,
+      "end": 1825.1,
+      "text": "it must have token.py in it's code"
+    },
+    {
+      "start": 1825.1,
+      "end": 1828.1,
+      "text": "now what we will do is"
+    },
+    {
+      "start": 1828.1,
+      "end": 1832.1,
+      "text": "we will read it again and think what happened"
+    },
+    {
+      "start": 1832.1,
+      "end": 1834.1,
+      "text": "then see filename filename"
+    },
+    {
+      "start": 1834.1,
+      "end": 1836.1,
+      "text": "so what can we do"
+    },
+    {
+      "start": 1836.1,
+      "end": 1838.1,
+      "text": "we wanted to put it"
+    },
+    {
+      "start": 1838.1,
+      "end": 1840.1,
+      "text": "we thought we will trim it and put it"
+    },
+    {
+      "start": 1840.1,
+      "end": 1844.1,
+      "text": "but you can skip it, now you understand it, you don't have to see so much, skip it"
+    },
+    {
+      "start": 1844.1,
+      "end": 1848.1,
+      "text": "but it is important to put all this because you will get stuck"
+    },
+    {
+      "start": 1848.1,
+      "end": 1851.1,
+      "text": "this is the biggest problem especially in online tutorial"
+    },
+    {
+      "start": 1851.1,
+      "end": 1855.1,
+      "text": "because the video that is put is the perfect version of the video"
+    },
+    {
+      "start": 1855.1,
+      "end": 1859.1,
+      "text": "means if we get an error then what we do is we solve it, we understand it"
+    },
+    {
+      "start": 1859.1,
+      "end": 1863.1,
+      "text": "after that we make you and show you, we make you a token.file"
+    },
+    {
+      "start": 1863.1,
+      "end": 1867.1,
+      "text": "you don't understand it, so you can make a token.file"
+    },
+    {
+      "start": 1867.1,
+      "end": 1872.1,
+      "text": "then it doesn't work for you, then you think it worked for him, it didn't work for me, followed the same exact step, why didn't it work?"
+    },
+    {
+      "start": 1872.1,
+      "end": 1879.1,
+      "text": "So it is very important to show all this, the video gets a little long, a little boring, but it's okay, it's not my aim, I don't know how to dance here."
+    },
+    {
+      "start": 1879.1,
+      "end": 1885.1,
+      "text": "Okay, so look at this, we have removed the whole folder, run VNV again, then also it will not work because it will not work."
+    },
+    {
+      "start": 1885.1,
+      "end": 1889.1,
+      "text": "Until we change the file name, it will not work, do anything, it will not work."
+    },
+    {
+      "start": 1889.1,
+      "end": 1896.1,
+      "text": "So let's see, let's see, let's see, then add, do anything, it will not work, it will not work, the file name is wrong."
+    },
+    {
+      "start": 1896.1,
+      "end": 1900.46,
+      "text": "then it will make something, code is python.token.py"
+    },
+    {
+      "start": 1900.46,
+      "end": 1905.64,
+      "text": "then token.py, then the wrong file is made"
+    },
+    {
+      "start": 1905.64,
+      "end": 1908.76,
+      "text": "then copy the code of hello.lm.py and paste it"
+    },
+    {
+      "start": 1908.76,
+      "end": 1912.06,
+      "text": "paste anything, until .env is left, nothing will work"
+    },
+    {
+      "start": 1912.06,
+      "end": 1914.98,
+      "text": "nothing will work, after that"
+    },
+    {
+      "start": 1914.98,
+      "end": 1918.52,
+      "text": "I understood that the file name is wrong, the file name should be renamed"
+    },
+    {
+      "start": 1918.52,
+      "end": 1922.14,
+      "text": "so you can rename anything, you can do it with command"
+    },
+    {
+      "start": 1922.14,
+      "end": 1924.6,
+      "text": "you can rename by right clicking on the file"
+    },
+    {
+      "start": 1924.6,
+      "end": 1931.6,
+      "text": "usually people do it from terminal but when we work in office we are used to linux terminal"
+    },
+    {
+      "start": 1931.6,
+      "end": 1936.6,
+      "text": "now a lot of linux command doesn't work in windows, in powershell different type of command works"
+    },
+    {
+      "start": 1936.6,
+      "end": 1940.6,
+      "text": "like linux has a very good command rmrf, rmrf means recursive remove"
+    },
+    {
+      "start": 1940.6,
+      "end": 1942.6,
+      "text": "now in this you have to write the whole thing recursive remove"
+    },
+    {
+      "start": 1942.6,
+      "end": 1946.6,
+      "text": "so that's why we mostly work with the same vs code, with mouse buttons"
+    },
+    {
+      "start": 1946.6,
+      "end": 1948.6,
+      "text": "there is nothing to worry about"
+    },
+    {
+      "start": 1948.6,
+      "end": 1959.6,
+      "text": "So now what will happen, one minute of debugging is left, 7 minutes have passed, day 3 is done, after that see everything is fine, everything is fine, there is no problem anywhere in the structure."
+    },
+    {
+      "start": 1959.6,
+      "end": 1969.6,
+      "text": "Because we have followed the same method, followed the same step, did uvenit, did uvvnv, everything is the same, there is no difference, so there is no difference in our method in the step."
+    },
+    {
+      "start": 1969.6,
+      "end": 1973.6,
+      "text": "those who were not asking this, we will address it in some time"
+    },
+    {
+      "start": 1973.6,
+      "end": 1979.6,
+      "text": "those who were asking to give the command of mac, some were asking to do it in java and javascript"
+    },
+    {
+      "start": 1979.6,
+      "end": 1985.6,
+      "text": "that is not possible, we cannot run the command of mac in our mac because our macbook is of office"
+    },
+    {
+      "start": 1985.6,
+      "end": 1989.6,
+      "text": "so we will also give you the command by asking chatgpt"
+    },
+    {
+      "start": 1989.6,
+      "end": 1994.6,
+      "text": "we will give the command of windows to chatgpt and we will ask what is the command of mac and we will give it to you"
+    },
+    {
+      "start": 1994.6,
+      "end": 1997.8,
+      "text": "so don't keep us in the middle, I just want to ask one thing"
+    },
+    {
+      "start": 1997.8,
+      "end": 2001.8,
+      "text": "all these doubts could have been in 2020, we used to have these doubts"
+    },
+    {
+      "start": 2001.8,
+      "end": 2005.8,
+      "text": "that teacher is teaching in Linux, I have a Windows laptop, how will mine work"
+    },
+    {
+      "start": 2005.8,
+      "end": 2010.8,
+      "text": "in today's date there is no genuine doubt that if you have a Mac, how will you run it"
+    },
+    {
+      "start": 2010.8,
+      "end": 2016.2,
+      "text": "focus on understanding the concept, don't focus on the command, we said that the command is different in different OS"
+    },
+    {
+      "start": 2016.2,
+      "end": 2020.2,
+      "text": "in some the command name is CMD, in some it is CD, in some it is something"
+    },
+    {
+      "start": 2020.2,
+      "end": 2024.5,
+      "text": "The command is not something to remember, it is gradually remembered by people with the help of practice."
+    },
+    {
+      "start": 2024.5,
+      "end": 2026.5,
+      "text": "Do you understand?"
+    },
+    {
+      "start": 2026.5,
+      "end": 2029.9,
+      "text": "Now one more thing is to make it in java and javascript as well."
+    },
+    {
+      "start": 2029.9,
+      "end": 2032.9,
+      "text": "Then we will not be able to make videos."
+    },
+    {
+      "start": 2032.9,
+      "end": 2037.4,
+      "text": "Then one video is of 30-40 minutes, then one video will be of 3 hours."
+    },
+    {
+      "start": 2037.4,
+      "end": 2044.3,
+      "text": "Then making a 3-hour video, then making it in java, then making it in javascript is not possible right now."
+    },
+    {
+      "start": 2044.3,
+      "end": 2047.9,
+      "text": "So we apologize to you, that is not possible right now."
+    },
+    {
+      "start": 2047.9,
+      "end": 2055.9,
+      "text": "Now we will show you three types of prompts."
+    },
+    {
+      "start": 2055.9,
+      "end": 2058.9,
+      "text": "Now we will pass three prompts together."
+    },
+    {
+      "start": 2058.9,
+      "end": 2059.9,
+      "text": "How will we do it?"
+    },
+    {
+      "start": 2059.9,
+      "end": 2060.9,
+      "text": "Write three prompts."
+    },
+    {
+      "start": 2060.9,
+      "end": 2062.9,
+      "text": "Prompt 1, prompt 2, prompt 3."
+    },
+    {
+      "start": 2062.9,
+      "end": 2064.9,
+      "text": "We had written that do you know Parovit Pratyuj?"
+    },
+    {
+      "start": 2064.9,
+      "end": 2066.9,
+      "text": "Make three variables of the same type."
+    },
+    {
+      "start": 2066.9,
+      "end": 2068.9,
+      "text": "Prompt 1, prompt 2 and prompt 3."
+    },
+    {
+      "start": 2068.9,
+      "end": 2070.9,
+      "text": "In prompt 1, we will write hi."
+    },
+    {
+      "start": 2070.9,
+      "end": 2074.9,
+      "text": "In prompt 2, we will write explain time travel in detail."
+    },
+    {
+      "start": 2074.9,
+      "end": 2077.9,
+      "text": "time travel in detail means explain time travel in detail"
+    },
+    {
+      "start": 2077.9,
+      "end": 2080.9,
+      "text": "in prompt 3 we will write an essay"
+    },
+    {
+      "start": 2080.9,
+      "end": 2083.9,
+      "text": "in machine learning write an essay which is"
+    },
+    {
+      "start": 2083.9,
+      "end": 2086.9,
+      "text": "300 characters or 500 characters whatever we want"
+    },
+    {
+      "start": 2086.9,
+      "end": 2089.9,
+      "text": "1000 words essay on machine learning so there are 3 different prompts"
+    },
+    {
+      "start": 2089.9,
+      "end": 2092.9,
+      "text": "first prompt what is your first message? high"
+    },
+    {
+      "start": 2092.9,
+      "end": 2095.9,
+      "text": "it is a simple prompt its message should also be simple"
+    },
+    {
+      "start": 2095.9,
+      "end": 2098.9,
+      "text": "what is the response of high? it is high"
+    },
+    {
+      "start": 2098.9,
+      "end": 2101.9,
+      "text": "time travel in detail how much detail will it explain? we don't know"
+    },
+    {
+      "start": 2101.9,
+      "end": 2106.9,
+      "text": "and machine learning, so it will give you a response of 1000 words, now how you have to pass it,"
+    },
+    {
+      "start": 2106.9,
+      "end": 2113.9,
+      "text": "for prompt in, make a list of it, put all the 3 prompts in a list, prompt is equal to prompt1, prompt2, prompt3,"
+    },
+    {
+      "start": 2113.9,
+      "end": 2119.9,
+      "text": "so prompt is a list, an array of prompts, so there are total 3 prompts in the prompts,"
+    },
+    {
+      "start": 2119.9,
+      "end": 2125.9,
+      "text": "after looping it, we will do the work done below in the loop, see how we will do it, so first make the prompts,"
+    },
+    {
+      "start": 2125.9,
+      "end": 2129.9,
+      "text": "after that loop it on this list for prompt in prompts"
+    },
+    {
+      "start": 2129.9,
+      "end": 2131.9,
+      "text": "so now each prompt will come in the prompt variable"
+    },
+    {
+      "start": 2131.9,
+      "end": 2133.9,
+      "text": "now what you did below"
+    },
+    {
+      "start": 2133.9,
+      "end": 2136.9,
+      "text": "made a message, gave a prompt in the message"
+    },
+    {
+      "start": 2136.9,
+      "end": 2138.9,
+      "text": "then made a list of messages"
+    },
+    {
+      "start": 2138.9,
+      "end": 2140.9,
+      "text": "do all that work in this loop"
+    },
+    {
+      "start": 2140.9,
+      "end": 2143.9,
+      "text": "so what will happen to you is that when you were sending one message in hello llm"
+    },
+    {
+      "start": 2143.9,
+      "end": 2145.9,
+      "text": "now you will send 3 messages back to back"
+    },
+    {
+      "start": 2145.9,
+      "end": 2147.9,
+      "text": "so whenever you want to run multiple prompts"
+    },
+    {
+      "start": 2147.9,
+      "end": 2149.9,
+      "text": "then you can run it like this"
+    },
+    {
+      "start": 2149.9,
+      "end": 2150.9,
+      "text": "there is no rocket science in this"
+    },
+    {
+      "start": 2150.9,
+      "end": 2152.9,
+      "text": "it is general python syntax"
+    },
+    {
+      "start": 2152.9,
+      "end": 2156.9,
+      "text": "We are hoping that you have seen the playlist of DSA Basics."
+    },
+    {
+      "start": 2156.9,
+      "end": 2158.9,
+      "text": "Now comment the one below."
+    },
+    {
+      "start": 2158.9,
+      "end": 2159.9,
+      "text": "Did you understand?"
+    },
+    {
+      "start": 2159.9,
+      "end": 2162.9,
+      "text": "Let's run it once and see if it is working properly or not."
+    },
+    {
+      "start": 2162.9,
+      "end": 2163.9,
+      "text": "Nothing has been printed yet."
+    },
+    {
+      "start": 2163.9,
+      "end": 2165.9,
+      "text": "There is no talk of any token."
+    },
+    {
+      "start": 2165.9,
+      "end": 2167.9,
+      "text": "We are simply sending three prompts to Grog."
+    },
+    {
+      "start": 2167.9,
+      "end": 2169.9,
+      "text": "And we are seeing that there is no error."
+    },
+    {
+      "start": 2169.9,
+      "end": 2171.9,
+      "text": "There will be no error in this."
+    },
+    {
+      "start": 2171.9,
+      "end": 2174.9,
+      "text": "Now we will show you how the token is printed."
+    },
+    {
+      "start": 2174.9,
+      "end": 2177.9,
+      "text": "And as we told you that there are two types of tokens."
+    },
+    {
+      "start": 2177.9,
+      "end": 2181.9,
+      "text": "One token which will be converted into your prompt token and its response will be converted into the token."
+    },
+    {
+      "start": 2181.9,
+      "end": 2190.9,
+      "text": "so your prompt token will be called as prompt token and its response will be called as completion token"
+    },
+    {
+      "start": 2190.9,
+      "end": 2193.9,
+      "text": "both are combined to make total tokens"
+    },
+    {
+      "start": 2193.9,
+      "end": 2197.9,
+      "text": "so to print this your response has usage as shown in the first day"
+    },
+    {
+      "start": 2197.9,
+      "end": 2200.9,
+      "text": "so usage is equal to response.usage"
+    },
+    {
+      "start": 2200.9,
+      "end": 2202.9,
+      "text": "now what will we print?"
+    },
+    {
+      "start": 2202.9,
+      "end": 2207.9,
+      "text": "we will print the prompt and its prompt tokens"
+    },
+    {
+      "start": 2207.9,
+      "end": 2210.9,
+      "text": "which means how many tokens your prompt is converted into"
+    },
+    {
+      "start": 2210.9,
+      "end": 2212.9,
+      "text": "then we will print completion tokens"
+    },
+    {
+      "start": 2212.9,
+      "end": 2215.9,
+      "text": "which means the response of the grok was of how many tokens"
+    },
+    {
+      "start": 2215.9,
+      "end": 2217.9,
+      "text": "and we will print total tokens"
+    },
+    {
+      "start": 2217.9,
+      "end": 2222.9,
+      "text": "which means how much money it will take you to run a prompt"
+    },
+    {
+      "start": 2222.9,
+      "end": 2224.9,
+      "text": "so how will we print this?"
+    },
+    {
+      "start": 2224.9,
+      "end": 2226.9,
+      "text": "we have printed the prompt"
+    },
+    {
+      "start": 2226.9,
+      "end": 2229.9,
+      "text": "then we have printed the usage.completion tokens"
+    },
+    {
+      "start": 2229.9,
+      "end": 2232.9,
+      "text": "then we will print the prompt tokens"
+    },
+    {
+      "start": 2232.9,
+      "end": 2235.9,
+      "text": "so when we will print usage.prompt tokens"
+    },
+    {
+      "start": 2235.9,
+      "end": 2237.9,
+      "text": "then you will also get the prompt tokens printed"
+    },
+    {
+      "start": 2237.9,
+      "end": 2239.9,
+      "text": "so we have printed your tokens"
+    },
+    {
+      "start": 2239.9,
+      "end": 2241.9,
+      "text": "what will we do in your tokens?"
+    },
+    {
+      "start": 2241.9,
+      "end": 2243.9,
+      "text": "usage.prompttokens"
+    },
+    {
+      "start": 2243.9,
+      "end": 2245.9,
+      "text": "how many tokens will your prompt be converted into?"
+    },
+    {
+      "start": 2245.9,
+      "end": 2247.9,
+      "text": "ok that's a good thing"
+    },
+    {
+      "start": 2247.9,
+      "end": 2249.9,
+      "text": "what will we print in the last?"
+    },
+    {
+      "start": 2249.9,
+      "end": 2251.9,
+      "text": "total tokens"
+    },
+    {
+      "start": 2251.9,
+      "end": 2253.9,
+      "text": "no need to print the total"
+    },
+    {
+      "start": 2253.9,
+      "end": 2255.9,
+      "text": "but what will be the total tokens?"
+    },
+    {
+      "start": 2255.9,
+      "end": 2257.9,
+      "text": "prompt tokens plus completion tokens"
+    },
+    {
+      "start": 2257.9,
+      "end": 2259.9,
+      "text": "how much will your total cost?"
+    },
+    {
+      "start": 2259.9,
+      "end": 2261.9,
+      "text": "to run that prompt"
+    },
+    {
+      "start": 2261.9,
+      "end": 2263.9,
+      "text": "how much money will it take from your pocket?"
+    },
+    {
+      "start": 2263.9,
+      "end": 2270.9,
+      "text": "Now we will run this and show you what will happen, it will be a very interesting thing."
+    },
+    {
+      "start": 2270.9,
+      "end": 2272.9,
+      "text": "See, the first one is high."
+    },
+    {
+      "start": 2272.9,
+      "end": 2274.9,
+      "text": "High has become 37 tokens."
+    },
+    {
+      "start": 2274.9,
+      "end": 2276.9,
+      "text": "Now you will say, how can it be 37 tokens?"
+    },
+    {
+      "start": 2276.9,
+      "end": 2279.9,
+      "text": "Did you say that the common word is converted into a token?"
+    },
+    {
+      "start": 2279.9,
+      "end": 2280.9,
+      "text": "No."
+    },
+    {
+      "start": 2280.9,
+      "end": 2282.9,
+      "text": "Each group has a different algorithm."
+    },
+    {
+      "start": 2282.9,
+      "end": 2284.9,
+      "text": "You know that it is a general concept."
+    },
+    {
+      "start": 2284.9,
+      "end": 2286.9,
+      "text": "You will understand it in the interview."
+    },
+    {
+      "start": 2286.9,
+      "end": 2290.9,
+      "text": "But now it will put some space in front of the high and some space behind it."
+    },
+    {
+      "start": 2290.9,
+      "end": 2292.9,
+      "text": "That is its internal algorithm."
+    },
+    {
+      "start": 2292.9,
+      "end": 2303.9,
+      "text": "So your high became 37 tokens, your explained time travel in detail became 41 tokens and your third prompt became 45, but now look at the completion tokens of all three."
+    },
+    {
+      "start": 2303.9,
+      "end": 2307.9,
+      "text": "The completion token of high is 23 because the response of high will be less."
+    },
+    {
+      "start": 2307.9,
+      "end": 2313.9,
+      "text": "The token of time travel in detail is 1009 because you said to explain it in detail, so 1009."
+    },
+    {
+      "start": 2313.9,
+      "end": 2316.9,
+      "text": "Now what we did is that we made it under 100 words."
+    },
+    {
+      "start": 2316.9,
+      "end": 2318.9,
+      "text": "Now look at the completion tokens of all three."
+    },
+    {
+      "start": 2318.9,
+      "end": 2320.9,
+      "text": "The completion token of the second one is 77"
+    },
+    {
+      "start": 2320.9,
+      "end": 2324.9,
+      "text": "and the completion token of 1000 word essay is 1320."
+    },
+    {
+      "start": 2324.9,
+      "end": 2327.9,
+      "text": "So you understand how the token is calculated?"
+    },
+    {
+      "start": 2327.9,
+      "end": 2329.9,
+      "text": "This is how the token is calculated."
+    },
+    {
+      "start": 2329.9,
+      "end": 2330.9,
+      "text": "As long as it is."
+    },
+    {
+      "start": 2330.9,
+      "end": 2333.9,
+      "text": "Now your manager said to limit it."
+    },
+    {
+      "start": 2333.9,
+      "end": 2335.9,
+      "text": "Now what have we passed in response?"
+    },
+    {
+      "start": 2335.9,
+      "end": 2337.9,
+      "text": "Max tokens is equal to 50."
+    },
+    {
+      "start": 2337.9,
+      "end": 2339.9,
+      "text": "Max token is equal to 50."
+    },
+    {
+      "start": 2339.9,
+      "end": 2342.9,
+      "text": "Means its response, max token should be 50."
+    },
+    {
+      "start": 2342.9,
+      "end": 2345.9,
+      "text": "We will print one more thing, finish reason."
+    },
+    {
+      "start": 2345.9,
+      "end": 2349.4,
+      "text": "now let's understand what finish reason means"
+    },
+    {
+      "start": 2349.4,
+      "end": 2353.9,
+      "text": "is the response stopped naturally or you have cut it"
+    },
+    {
+      "start": 2353.9,
+      "end": 2357.4,
+      "text": "if it has stopped naturally then the finish reason would be stop"
+    },
+    {
+      "start": 2357.4,
+      "end": 2359.4,
+      "text": "what will be the finish reason? stop"
+    },
+    {
+      "start": 2359.4,
+      "end": 2363.4,
+      "text": "if it has not stopped naturally and you have cut it"
+    },
+    {
+      "start": 2363.4,
+      "end": 2365.4,
+      "text": "then the finish reason would be something else"
+    },
+    {
+      "start": 2365.4,
+      "end": 2367.4,
+      "text": "I don't remember the exact word, let me show you"
+    },
+    {
+      "start": 2367.4,
+      "end": 2369.4,
+      "text": "see what will happen"
+    },
+    {
+      "start": 2369.4,
+      "end": 2371.4,
+      "text": "finish reason length"
+    },
+    {
+      "start": 2371.4,
+      "end": 2373.4,
+      "text": "high's finish reason is stop"
+    },
+    {
+      "start": 2373.4,
+      "end": 2375.4,
+      "text": "high's response was naturally under 50 tokens"
+    },
+    {
+      "start": 2375.4,
+      "end": 2379.4,
+      "text": "But if you cut both of them in 50 tokens and limit them,"
+    },
+    {
+      "start": 2379.4,
+      "end": 2381.4,
+      "text": "then see what is their finish length."
+    },
+    {
+      "start": 2381.4,
+      "end": 2382.4,
+      "text": "It is length."
+    },
+    {
+      "start": 2382.4,
+      "end": 2385.4,
+      "text": "It means that because of you, it had another response."
+    },
+    {
+      "start": 2385.4,
+      "end": 2387.4,
+      "text": "If we make max token 500,"
+    },
+    {
+      "start": 2387.4,
+      "end": 2389.4,
+      "text": "now see the second prompt,"
+    },
+    {
+      "start": 2389.4,
+      "end": 2390.4,
+      "text": "the second prompt is over."
+    },
+    {
+      "start": 2390.4,
+      "end": 2392.4,
+      "text": "It was called time travel in detail,"
+    },
+    {
+      "start": 2392.4,
+      "end": 2393.4,
+      "text": "but it was called under 100."
+    },
+    {
+      "start": 2393.4,
+      "end": 2394.4,
+      "text": "It is done."
+    },
+    {
+      "start": 2394.4,
+      "end": 2396.4,
+      "text": "The third one is still saying that what is the finish reason?"
+    },
+    {
+      "start": 2396.4,
+      "end": 2397.4,
+      "text": "It is length."
+    },
+    {
+      "start": 2397.4,
+      "end": 2399.4,
+      "text": "Now make max token 5000."
+    },
+    {
+      "start": 2399.4,
+      "end": 2401.4,
+      "text": "All three will stop naturally."
+    },
+    {
+      "start": 2401.4,
+      "end": 2403.4,
+      "text": "What does it mean to stop naturally?"
+    },
+    {
+      "start": 2403.4,
+      "end": 2405.4,
+      "text": "that the finish reason of all three was STOP"
+    },
+    {
+      "start": 2405.4,
+      "end": 2407.4,
+      "text": "which means that LLM didn't have to give anything else"
+    },
+    {
+      "start": 2407.4,
+      "end": 2409.4,
+      "text": "he gave whatever he had to give"
+    },
+    {
+      "start": 2409.4,
+      "end": 2411.4,
+      "text": "nothing happened because of you"
+    },
+    {
+      "start": 2411.4,
+      "end": 2413.4,
+      "text": "so today we have learnt a lot of things"
+    },
+    {
+      "start": 2413.4,
+      "end": 2415.4,
+      "text": "like printing token, max token"
+    },
+    {
+      "start": 2415.4,
+      "end": 2417.4,
+      "text": "and finish reason"
+    },
+    {
+      "start": 2417.4,
+      "end": 2419.4,
+      "text": "see you in the next video"
+    }
+  ],
+  "complete": true
+}

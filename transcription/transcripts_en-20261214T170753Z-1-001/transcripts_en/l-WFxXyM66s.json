@@ -1,0 +1,3130 @@
+{
+  "lecture": 13,
+  "video_id": "l-WFxXyM66s",
+  "title": "Ep 11: Personal Portfolio AI (Mini Project) | Free AI Engineer Course | 8 Weeks",
+  "playlist_id": "PLW4OpyGE0RdY",
+  "model": "large-v3",
+  "source_language": "hi",
+  "language": "en",
+  "task": "translate",
+  "sample_only": false,
+  "duration": 1872.9386875,
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.4,
+      "text": "Hello guys, welcome to this video."
+    },
+    {
+      "start": 2.4,
+      "end": 9.4,
+      "text": "We had given you some homework last time so today we will make our project 80%"
+    },
+    {
+      "start": 9.4,
+      "end": 14.4,
+      "text": "Because this project has two parts, back-end and front-end."
+    },
+    {
+      "start": 14.4,
+      "end": 19.4,
+      "text": "So if you have come for the first time from Instagram, then please watch the whole series."
+    },
+    {
+      "start": 19.4,
+      "end": 24.4,
+      "text": "Now what was our goal when we started?"
+    },
+    {
+      "start": 24.4,
+      "end": 28.4,
+      "text": "Make an AI website of your portfolio like ChatGPT"
+    },
+    {
+      "start": 28.4,
+      "end": 31.4,
+      "text": "In which HR can go and ask questions about you"
+    },
+    {
+      "start": 31.4,
+      "end": 33.4,
+      "text": "And according to your resume and data"
+    },
+    {
+      "start": 33.4,
+      "end": 35.4,
+      "text": "They can give you honest and correct answers"
+    },
+    {
+      "start": 35.4,
+      "end": 39.4,
+      "text": "After this, HR can also paste job description"
+    },
+    {
+      "start": 39.4,
+      "end": 41.4,
+      "text": "They can also tell you a score"
+    },
+    {
+      "start": 41.4,
+      "end": 42.4,
+      "text": "Whether the candidate is good or not"
+    },
+    {
+      "start": 42.4,
+      "end": 43.4,
+      "text": "This was our goal"
+    },
+    {
+      "start": 43.4,
+      "end": 46.4,
+      "text": "Now see, there will be two parts in this"
+    },
+    {
+      "start": 46.4,
+      "end": 48.4,
+      "text": "And we will teach you to make it from scratch"
+    },
+    {
+      "start": 48.4,
+      "end": 51.4,
+      "text": "And we will also explain to you what is happening every time"
+    },
+    {
+      "start": 51.4,
+      "end": 53.4,
+      "text": "Because it is very important that you understand"
+    },
+    {
+      "start": 53.4,
+      "end": 62.4,
+      "text": "If we wanted, we would have given a code and you would have copied the code, but it is very important to understand that when a project is made, then how is it made, how does it work in the real company?"
+    },
+    {
+      "start": 62.4,
+      "end": 67.4,
+      "text": "So you guys make the project in a very different way, but in the real company, the project is made in a different way."
+    },
+    {
+      "start": 67.4,
+      "end": 71.4,
+      "text": "That's why today we will show you by making a back-end."
+    },
+    {
+      "start": 71.4,
+      "end": 75.4,
+      "text": "In any project, there are two parts, back-end and front-end. Front-end means what you see."
+    },
+    {
+      "start": 75.4,
+      "end": 81.4,
+      "text": "ChatGPT's website has a front-end. You don't know what its back-end is. So that is the back-end."
+    },
+    {
+      "start": 81.4,
+      "end": 86.0,
+      "text": "So today we will show you how to make a backend because in one lecture it will be too much."
+    },
+    {
+      "start": 86.0,
+      "end": 92.5,
+      "text": "So what is the goal? There should be a website, ask HR questions, etc."
+    },
+    {
+      "start": 92.5,
+      "end": 96.4,
+      "text": "Now to make a backend, you need to understand some things."
+    },
+    {
+      "start": 96.4,
+      "end": 100.9,
+      "text": "Whenever you go to any AI website like chat GPT or cloud,"
+    },
+    {
+      "start": 100.9,
+      "end": 103.9,
+      "text": "you think that we are typing on it, we are getting the answer, it is very good."
+    },
+    {
+      "start": 103.9,
+      "end": 105.9,
+      "text": "But what is happening? What is happening inside it?"
+    },
+    {
+      "start": 105.9,
+      "end": 109.4,
+      "text": "Until you understand that, you will not be able to make your own one."
+    },
+    {
+      "start": 109.4,
+      "end": 116.4,
+      "text": "See, where does your chat GPT run? It runs on Chrome, on a browser, on a website, it is a general website."
+    },
+    {
+      "start": 116.4,
+      "end": 121.4,
+      "text": "Okay, the chat GPT also has a different, let's say, Python script, like what we were doing till now,"
+    },
+    {
+      "start": 121.4,
+      "end": 127.4,
+      "text": "till now we have Python script, we make a Python script every day where our LLM runs and you get a response."
+    },
+    {
+      "start": 127.4,
+      "end": 134.4,
+      "text": "So the chat GPT also has a different Python script where the chat GPT runs with some logic."
+    },
+    {
+      "start": 134.4,
+      "end": 137.4,
+      "text": "I don't know what the code is, but it must be like this."
+    },
+    {
+      "start": 137.4,
+      "end": 153.4,
+      "text": "Now when you write something in the browser, you can say that chat GPT is written in Python and the main code of chat GPT is the one that asks questions to the model and passes the streaming pass, whatever it does is the code of Python."
+    },
+    {
+      "start": 153.4,
+      "end": 157.4,
+      "text": "Your browser doesn't understand Python. What is your browser?"
+    },
+    {
+      "start": 157.4,
+      "end": 163.4,
+      "text": "Whenever you go to Chrome, you write https chrome.com."
+    },
+    {
+      "start": 163.4,
+      "end": 168.74,
+      "text": "Chrome.com, you will see that it is done on top. When you read the whole URL, then HTTPS is there."
+    },
+    {
+      "start": 168.74,
+      "end": 177.54,
+      "text": "This is a protocol. Browser neither understands Python, nor C++, nor Java. Browser only understands HTTP format."
+    },
+    {
+      "start": 177.54,
+      "end": 185.58,
+      "text": "What is HTTP generally? It is a request response type thing. Means your browser can only send you a request on your machine."
+    },
+    {
+      "start": 185.58,
+      "end": 188.58,
+      "text": "who is Pratyush Narayan"
+    },
+    {
+      "start": 188.58,
+      "end": 189.58,
+      "text": "so this is a request"
+    },
+    {
+      "start": 189.58,
+      "end": 190.58,
+      "text": "who is Pratyush Narayan"
+    },
+    {
+      "start": 190.58,
+      "end": 192.58,
+      "text": "so this string can be sent to the browser"
+    },
+    {
+      "start": 192.58,
+      "end": 194.58,
+      "text": "this is called http"
+    },
+    {
+      "start": 194.58,
+      "end": 195.58,
+      "text": "a request and response"
+    },
+    {
+      "start": 195.58,
+      "end": 197.58,
+      "text": "means the browser can send a request"
+    },
+    {
+      "start": 197.58,
+      "end": 199.58,
+      "text": "if there is a response then it can show you"
+    },
+    {
+      "start": 199.58,
+      "end": 201.58,
+      "text": "but where chatgpt is written"
+    },
+    {
+      "start": 201.58,
+      "end": 203.58,
+      "text": "it is written in python"
+    },
+    {
+      "start": 203.58,
+      "end": 206.58,
+      "text": "your python does not understand http"
+    },
+    {
+      "start": 206.58,
+      "end": 207.58,
+      "text": "python understands python"
+    },
+    {
+      "start": 207.58,
+      "end": 209.58,
+      "text": "means when will the python code run"
+    },
+    {
+      "start": 209.58,
+      "end": 210.58,
+      "text": "in python code"
+    },
+    {
+      "start": 210.58,
+      "end": 211.58,
+      "text": "if you run it with the syntax of python"
+    },
+    {
+      "start": 211.58,
+      "end": 212.58,
+      "text": "then it will run"
+    },
+    {
+      "start": 212.58,
+      "end": 216.58,
+      "text": "It doesn't understand HTTP, DTP etc."
+    },
+    {
+      "start": 216.58,
+      "end": 218.58,
+      "text": "So here a problem arises."
+    },
+    {
+      "start": 218.58,
+      "end": 220.58,
+      "text": "Chat GPT is running on the browser"
+    },
+    {
+      "start": 220.58,
+      "end": 221.58,
+      "text": "What does it understand?"
+    },
+    {
+      "start": 221.58,
+      "end": 222.58,
+      "text": "HTTP"
+    },
+    {
+      "start": 222.58,
+      "end": 224.58,
+      "text": "HTTP means Request Response Format"
+    },
+    {
+      "start": 224.58,
+      "end": 225.58,
+      "text": "Okay"
+    },
+    {
+      "start": 225.58,
+      "end": 227.58,
+      "text": "Where is the Python code running?"
+    },
+    {
+      "start": 227.58,
+      "end": 228.58,
+      "text": "Python doesn't understand this"
+    },
+    {
+      "start": 228.58,
+      "end": 230.58,
+      "text": "Python understands Python"
+    },
+    {
+      "start": 230.58,
+      "end": 231.58,
+      "text": "So now tell me"
+    },
+    {
+      "start": 231.58,
+      "end": 233.58,
+      "text": "When you write something on Chat GPT"
+    },
+    {
+      "start": 233.58,
+      "end": 235.58,
+      "text": "How does it reach that script?"
+    },
+    {
+      "start": 235.58,
+      "end": 237.58,
+      "text": "And how do you get the answer of that script?"
+    },
+    {
+      "start": 237.58,
+      "end": 238.58,
+      "text": "Something should happen, right?"
+    },
+    {
+      "start": 238.58,
+      "end": 241.58,
+      "text": "Because both don't understand each other's language"
+    },
+    {
+      "start": 241.58,
+      "end": 250.58,
+      "text": "Think of it as you have gone to a hotel and there is a chef, you must have seen in a show or movie that people order a steak."
+    },
+    {
+      "start": 250.58,
+      "end": 254.58,
+      "text": "Steak means chicken steak or whatever it is. Now there are some things in it."
+    },
+    {
+      "start": 254.58,
+      "end": 263.58,
+      "text": "Steak is well done, medium rare, rare, fully done. What happens is that how much it is cooked, these are the technical terms of cooking."
+    },
+    {
+      "start": 263.58,
+      "end": 268.58,
+      "text": "That well done, medium rare steak is what we need. These are the technical terms of cooking."
+    },
+    {
+      "start": 268.58,
+      "end": 274.22,
+      "text": "the chef understands, but suppose we go to a restaurant for the first time and someone asks us how do you want the steak"
+    },
+    {
+      "start": 274.22,
+      "end": 279.14,
+      "text": "do you want it well done or medium rare, we don't know all these things, how will we say that we want medium rare"
+    },
+    {
+      "start": 279.14,
+      "end": 281.64,
+      "text": "if someone will explain the meaning of medium rare, then we will be able to say it"
+    },
+    {
+      "start": 281.64,
+      "end": 287.72,
+      "text": "so this is the same problem, that we don't have the technical term of cooking, we can tell in general language"
+    },
+    {
+      "start": 287.72,
+      "end": 293.84,
+      "text": "that cook well or burn a little, but the chef doesn't understand this general language"
+    },
+    {
+      "start": 293.84,
+      "end": 296.64,
+      "text": "He is asking us to tell him exactly what he wants."
+    },
+    {
+      "start": 296.64,
+      "end": 298.44,
+      "text": "How will we communicate with him?"
+    },
+    {
+      "start": 298.44,
+      "end": 299.44,
+      "text": "Same problem."
+    },
+    {
+      "start": 299.44,
+      "end": 301.04,
+      "text": "What does a hotel do for this?"
+    },
+    {
+      "start": 301.04,
+      "end": 302.74,
+      "text": "They set up a waiter."
+    },
+    {
+      "start": 302.74,
+      "end": 304.44,
+      "text": "The waiter knows both languages."
+    },
+    {
+      "start": 304.44,
+      "end": 305.44,
+      "text": "The waiter is a translator."
+    },
+    {
+      "start": 305.44,
+      "end": 308.64,
+      "text": "The waiter understands the language of my common language."
+    },
+    {
+      "start": 308.64,
+      "end": 311.24,
+      "text": "And the waiter also has knowledge of technical cooking terms."
+    },
+    {
+      "start": 311.24,
+      "end": 312.04,
+      "text": "So what will happen?"
+    },
+    {
+      "start": 312.04,
+      "end": 313.94,
+      "text": "When we go, the waiter will come and ask us"
+    },
+    {
+      "start": 313.94,
+      "end": 315.24,
+      "text": "how do you want it?"
+    },
+    {
+      "start": 315.24,
+      "end": 316.94,
+      "text": "We will say how do you want it?"
+    },
+    {
+      "start": 316.94,
+      "end": 318.64,
+      "text": "Cook it well."
+    },
+    {
+      "start": 318.64,
+      "end": 320.04,
+      "text": "It should be a little burnt."
+    },
+    {
+      "start": 320.04,
+      "end": 321.44,
+      "text": "The waiter will say okay, understood."
+    },
+    {
+      "start": 321.44,
+      "end": 323.64,
+      "text": "What will the waiter explain to the cook inside?"
+    },
+    {
+      "start": 323.64,
+      "end": 328.64,
+      "text": "He will explain the translation of the cooking technical terms to him."
+    },
+    {
+      "start": 328.64,
+      "end": 335.64,
+      "text": "This waiter who understands my language and is delivering it to the cook and taking care of it."
+    },
+    {
+      "start": 335.64,
+      "end": 339.64,
+      "text": "This is called API, Application Programming Interface."
+    },
+    {
+      "start": 339.64,
+      "end": 343.64,
+      "text": "Every modern AI website runs on the same API."
+    },
+    {
+      "start": 343.64,
+      "end": 347.64,
+      "text": "When you write something on cloud, you write it in English."
+    },
+    {
+      "start": 347.64,
+      "end": 354.64,
+      "text": "Now the browser Claude will make an HTTP request that we need its answer."
+    },
+    {
+      "start": 354.64,
+      "end": 361.64,
+      "text": "There will be an API in between which will convert the request in Python."
+    },
+    {
+      "start": 361.64,
+      "end": 365.64,
+      "text": "It will take it to the Python script and execute it there."
+    },
+    {
+      "start": 365.64,
+      "end": 370.64,
+      "text": "It will bring back the answer generated by Python to the browser."
+    },
+    {
+      "start": 370.64,
+      "end": 373.64,
+      "text": "And the browser will generate it and show that it is a test."
+    },
+    {
+      "start": 373.64,
+      "end": 380.64,
+      "text": "so the middle man, the middle man who is doing the message here and there, this is called API"
+    },
+    {
+      "start": 380.64,
+      "end": 384.64,
+      "text": "so when people do a big web development course, they don't understand what we are doing"
+    },
+    {
+      "start": 384.64,
+      "end": 392.64,
+      "text": "all the frameworks that you read like fast API, Django, Flask, all these are APIs"
+    },
+    {
+      "start": 392.64,
+      "end": 397.64,
+      "text": "it is a way to make the browser and Python code talk, so that's why API is important"
+    },
+    {
+      "start": 397.64,
+      "end": 401.64,
+      "text": "Otherwise how will there be communication between both of them?"
+    },
+    {
+      "start": 401.64,
+      "end": 405.64,
+      "text": "Suppose a code is written in Java, now there are different APIs for different languages."
+    },
+    {
+      "start": 405.64,
+      "end": 412.64,
+      "text": "For Java there will be a Java API, for Python there is a fast API, for Django there is a variety of APIs."
+    },
+    {
+      "start": 412.64,
+      "end": 414.64,
+      "text": "So this is the importance of API."
+    },
+    {
+      "start": 414.64,
+      "end": 416.64,
+      "text": "And in this project what will we do?"
+    },
+    {
+      "start": 416.64,
+      "end": 418.64,
+      "text": "First of all we will make our backend."
+    },
+    {
+      "start": 418.64,
+      "end": 419.64,
+      "text": "What does it mean to make a backend?"
+    },
+    {
+      "start": 419.64,
+      "end": 421.64,
+      "text": "We will prepare our Python script."
+    },
+    {
+      "start": 421.64,
+      "end": 428.14,
+      "text": "It is a fast API. It is the most widely used API. It is very easy to use."
+    },
+    {
+      "start": 428.14,
+      "end": 435.14,
+      "text": "By using fast API, we will check whether it can talk to the browser or not without frontend design."
+    },
+    {
+      "start": 435.14,
+      "end": 437.14,
+      "text": "We are going to move forward in this direction."
+    },
+    {
+      "start": 437.14,
+      "end": 439.64,
+      "text": "So this disclaimer was very important to explain to you."
+    },
+    {
+      "start": 439.64,
+      "end": 442.64,
+      "text": "If someone asks in an interview what is API, then the students go blank."
+    },
+    {
+      "start": 442.64,
+      "end": 445.14,
+      "text": "They don't understand what API is. Let's remember the full form."
+    },
+    {
+      "start": 445.14,
+      "end": 448.64,
+      "text": "Don't remember the full form. API is a middle man who sends the message here and there."
+    },
+    {
+      "start": 448.64,
+      "end": 452.64,
+      "text": "Do you understand? Now let's go ahead and explain it to you."
+    },
+    {
+      "start": 452.64,
+      "end": 455.64,
+      "text": "Let's start. Now let's go to the laptop."
+    },
+    {
+      "start": 455.64,
+      "end": 459.64,
+      "text": "Now you understand what API is. Let's show you how it is made and started."
+    },
+    {
+      "start": 459.64,
+      "end": 462.64,
+      "text": "First of all, make a new folder. We are in week 2."
+    },
+    {
+      "start": 462.64,
+      "end": 464.64,
+      "text": "First of all, go to week 2."
+    },
+    {
+      "start": 464.64,
+      "end": 466.64,
+      "text": "And as soon as we make a new folder,"
+    },
+    {
+      "start": 466.64,
+      "end": 471.64,
+      "text": "let's make a folder by doing hire me ai."
+    },
+    {
+      "start": 471.64,
+      "end": 473.64,
+      "text": "So when we make a folder by doing hire me ai,"
+    },
+    {
+      "start": 473.64,
+      "end": 476.64,
+      "text": "this is done. Now let's go to this folder."
+    },
+    {
+      "start": 476.64,
+      "end": 483.64,
+      "text": "First of all, let's add uv, venv, python, and 3.11."
+    },
+    {
+      "start": 483.64,
+      "end": 487.64,
+      "text": "Activate this as well."
+    },
+    {
+      "start": 487.64,
+      "end": 493.64,
+      "text": "After that, let's add the necessary things."
+    },
+    {
+      "start": 493.64,
+      "end": 496.64,
+      "text": "Let's add uv."
+    },
+    {
+      "start": 496.64,
+      "end": 498.64,
+      "text": "Let's see what's being added."
+    },
+    {
+      "start": 498.64,
+      "end": 500.64,
+      "text": "Firstly, we are adding fast api."
+    },
+    {
+      "start": 500.64,
+      "end": 502.64,
+      "text": "We are using fast api."
+    },
+    {
+      "start": 502.64,
+      "end": 504.64,
+      "text": "Let's see what's uvcon."
+    },
+    {
+      "start": 504.64,
+      "end": 507.64,
+      "text": "Now let's see where your website runs."
+    },
+    {
+      "start": 507.64,
+      "end": 509.64,
+      "text": "Let's assume that your website is running on Chrome."
+    },
+    {
+      "start": 509.64,
+      "end": 514.64,
+      "text": "So your fast API basically makes your Python file an application."
+    },
+    {
+      "start": 514.64,
+      "end": 518.64,
+      "text": "Application means when you see a website, it makes it an entire application."
+    },
+    {
+      "start": 518.64,
+      "end": 521.64,
+      "text": "The server on which it runs is called UVCon."
+    },
+    {
+      "start": 521.64,
+      "end": 525.64,
+      "text": "UVCon runs your fast API application on your machine."
+    },
+    {
+      "start": 525.64,
+      "end": 527.64,
+      "text": "What does application mean?"
+    },
+    {
+      "start": 527.64,
+      "end": 530.64,
+      "text": "Suppose you write a simple Python file, .py,"
+    },
+    {
+      "start": 530.64,
+      "end": 531.64,
+      "text": "in that you write sum of two numbers."
+    },
+    {
+      "start": 531.64,
+      "end": 533.64,
+      "text": "So how do you run it?"
+    },
+    {
+      "start": 533.64,
+      "end": 535.64,
+      "text": "Python main.py is run like this"
+    },
+    {
+      "start": 535.64,
+      "end": 537.64,
+      "text": "When an application is made"
+    },
+    {
+      "start": 537.64,
+      "end": 539.64,
+      "text": "Suppose you make this 2 plus 2 as an application"
+    },
+    {
+      "start": 539.64,
+      "end": 541.64,
+      "text": "That it goes to a website"
+    },
+    {
+      "start": 541.64,
+      "end": 543.64,
+      "text": "And something comes there"
+    },
+    {
+      "start": 543.64,
+      "end": 545.64,
+      "text": "2 plus 2 and this code is executed"
+    },
+    {
+      "start": 545.64,
+      "end": 547.64,
+      "text": "Then it is called an application"
+    },
+    {
+      "start": 547.64,
+      "end": 549.64,
+      "text": "Where will it run?"
+    },
+    {
+      "start": 549.64,
+      "end": 551.64,
+      "text": "You can't run it by calling it python main.py"
+    },
+    {
+      "start": 551.64,
+      "end": 553.64,
+      "text": "To show it, like localhost"
+    },
+    {
+      "start": 553.64,
+      "end": 555.64,
+      "text": "How is localhost?"
+    },
+    {
+      "start": 555.64,
+      "end": 557.64,
+      "text": "It is run by uvcon"
+    },
+    {
+      "start": 557.64,
+      "end": 559.64,
+      "text": "Rest, grok, python"
+    },
+    {
+      "start": 559.64,
+      "end": 564.64,
+      "text": "What is all this? Think about it, this resume parsing work, we have already done it in week 1."
+    },
+    {
+      "start": 564.64,
+      "end": 569.64,
+      "text": "Remember in week 1, we did it in mini project that parse resume, parse JD, match score."
+    },
+    {
+      "start": 569.64,
+      "end": 573.64,
+      "text": "So all this logic was already there. But it was in a normal python file."
+    },
+    {
+      "start": 573.64,
+      "end": 575.64,
+      "text": "For that also some things were used."
+    },
+    {
+      "start": 575.64,
+      "end": 579.64,
+      "text": "PyDantic, PyPDF, Docs, .env, all these are there."
+    },
+    {
+      "start": 579.64,
+      "end": 581.64,
+      "text": "So quickly add all these."
+    },
+    {
+      "start": 581.64,
+      "end": 584.64,
+      "text": "After adding all these, now see."
+    },
+    {
+      "start": 584.64,
+      "end": 586.64,
+      "text": "Now we will tell you how to do the real work."
+    },
+    {
+      "start": 586.64,
+      "end": 588.64,
+      "text": "Now you are in HireMe AI."
+    },
+    {
+      "start": 588.64,
+      "end": 596.14,
+      "text": "A general rule is that whenever you do any application-based work, web development type work or AI development type work,"
+    },
+    {
+      "start": 596.14,
+      "end": 599.14,
+      "text": "keep a different folder for backend and frontend."
+    },
+    {
+      "start": 599.14,
+      "end": 604.14,
+      "text": "By law, you should keep different files for backend as well but we don't want to confuse you that much."
+    },
+    {
+      "start": 604.14,
+      "end": 609.64,
+      "text": "But as a general rule, as a good practice, you should always keep a different folder for backend and frontend."
+    },
+    {
+      "start": 609.64,
+      "end": 611.14,
+      "text": "Because the work of frontend is different."
+    },
+    {
+      "start": 611.14,
+      "end": 613.14,
+      "text": "Frontend is the website that you see."
+    },
+    {
+      "start": 613.14,
+      "end": 615.64,
+      "text": "Backend is your main code that runs."
+    },
+    {
+      "start": 615.64,
+      "end": 617.64,
+      "text": "Keep these two separate."
+    },
+    {
+      "start": 617.64,
+      "end": 623.64,
+      "text": "So first of all, make two directories, one is backend and the other is frontend."
+    },
+    {
+      "start": 623.64,
+      "end": 625.64,
+      "text": "What is the name of the first one? Frontend."
+    },
+    {
+      "start": 625.64,
+      "end": 627.64,
+      "text": "Now let's go to our backend."
+    },
+    {
+      "start": 627.64,
+      "end": 630.64,
+      "text": "Oh man, what is this?"
+    },
+    {
+      "start": 630.64,
+      "end": 636.14,
+      "text": "Let's go to the backend."
+    },
+    {
+      "start": 636.14,
+      "end": 642.14,
+      "text": "Now we will show you what is the meaning of this FastAPI and how it is different from a normal Python program."
+    },
+    {
+      "start": 642.14,
+      "end": 644.14,
+      "text": "First of all, make a main.py."
+    },
+    {
+      "start": 644.14,
+      "end": 646.14,
+      "text": "Make a main.py."
+    },
+    {
+      "start": 646.14,
+      "end": 651.14,
+      "text": "first thing we will do is from fast api import fast api"
+    },
+    {
+      "start": 651.14,
+      "end": 657.14,
+      "text": "now we will write a line which means app"
+    },
+    {
+      "start": 657.14,
+      "end": 663.14,
+      "text": "now see what we told you that the main work of fast api is to make your python code into an application"
+    },
+    {
+      "start": 663.14,
+      "end": 669.14,
+      "text": "app is equal to fast api"
+    },
+    {
+      "start": 669.14,
+      "end": 674.14,
+      "text": "now your application is made which will be run on uvconn"
+    },
+    {
+      "start": 674.14,
+      "end": 679.14,
+      "text": "but imagine a normal website like youtube"
+    },
+    {
+      "start": 679.14,
+      "end": 681.14,
+      "text": "when you write youtube where do you go?"
+    },
+    {
+      "start": 681.14,
+      "end": 683.14,
+      "text": "you will see the url above"
+    },
+    {
+      "start": 683.14,
+      "end": 685.14,
+      "text": "youtube.com"
+    },
+    {
+      "start": 685.14,
+      "end": 687.14,
+      "text": "this is the home page of youtube"
+    },
+    {
+      "start": 687.14,
+      "end": 689.14,
+      "text": "this is the home page of youtube"
+    },
+    {
+      "start": 689.14,
+      "end": 691.14,
+      "text": "where you reach for the first time"
+    },
+    {
+      "start": 691.14,
+      "end": 693.14,
+      "text": "here you get some different content"
+    },
+    {
+      "start": 693.14,
+      "end": 695.14,
+      "text": "here you can get all the channel's video"
+    },
+    {
+      "start": 695.14,
+      "end": 697.14,
+      "text": "your recommendation, trending, whatever you get"
+    },
+    {
+      "start": 697.14,
+      "end": 699.14,
+      "text": "but suppose you go to youtube.com"
+    },
+    {
+      "start": 699.14,
+      "end": 701.14,
+      "text": "click on my channel"
+    },
+    {
+      "start": 701.14,
+      "end": 703.14,
+      "text": "and reach my channel's home page"
+    },
+    {
+      "start": 703.14,
+      "end": 705.14,
+      "text": "then this url changes"
+    },
+    {
+      "start": 705.14,
+      "end": 707.14,
+      "text": "then this url changes"
+    },
+    {
+      "start": 707.14,
+      "end": 709.14,
+      "text": "this is not youtube.com"
+    },
+    {
+      "start": 709.14,
+      "end": 711.14,
+      "text": "this youtube.com becomes"
+    },
+    {
+      "start": 711.14,
+      "end": 713.14,
+      "text": "padhho with pratyuj"
+    },
+    {
+      "start": 713.14,
+      "end": 715.14,
+      "text": "and you reach the home page of my channel"
+    },
+    {
+      "start": 715.14,
+      "end": 717.14,
+      "text": "here comes some other content"
+    },
+    {
+      "start": 717.14,
+      "end": 719.14,
+      "text": "ok"
+    },
+    {
+      "start": 719.14,
+      "end": 721.14,
+      "text": "now after reaching my home channel"
+    },
+    {
+      "start": 721.14,
+      "end": 723.14,
+      "text": "suppose someone clicks on my videos"
+    },
+    {
+      "start": 723.14,
+      "end": 725.14,
+      "text": "again you will see that your url changes"
+    },
+    {
+      "start": 725.14,
+      "end": 727.14,
+      "text": "someone goes to my channel"
+    },
+    {
+      "start": 727.14,
+      "end": 729.14,
+      "text": "and clicks on my playlists"
+    },
+    {
+      "start": 729.14,
+      "end": 731.14,
+      "text": "again you will see that"
+    },
+    {
+      "start": 731.14,
+      "end": 735.14,
+      "text": "The videos are made into playlists."
+    },
+    {
+      "start": 735.14,
+      "end": 738.14,
+      "text": "Any website works in this way."
+    },
+    {
+      "start": 738.14,
+      "end": 740.14,
+      "text": "This is your home page."
+    },
+    {
+      "start": 740.14,
+      "end": 742.14,
+      "text": "Here you get some different content."
+    },
+    {
+      "start": 742.14,
+      "end": 744.14,
+      "text": "If you go to a Padhavit Pratyush,"
+    },
+    {
+      "start": 744.14,
+      "end": 747.14,
+      "text": "then there is a Padhavit Pratyush with a slash in front of your home page."
+    },
+    {
+      "start": 747.14,
+      "end": 749.14,
+      "text": "Here you get some different type of content."
+    },
+    {
+      "start": 749.14,
+      "end": 751.14,
+      "text": "If you go to videos,"
+    },
+    {
+      "start": 751.14,
+      "end": 754.14,
+      "text": "then there is a Padhavit Pratyush with a slash in front of it."
+    },
+    {
+      "start": 754.14,
+      "end": 756.14,
+      "text": "Here you get some different type of content."
+    },
+    {
+      "start": 756.14,
+      "end": 760.14,
+      "text": "But who is deciding which page will get which content?"
+    },
+    {
+      "start": 760.14,
+      "end": 768.14,
+      "text": "different content will come, it will have to be decided, different content will come, it means that some person will be sitting and deciding, how does this happen?"
+    },
+    {
+      "start": 768.14,
+      "end": 776.14,
+      "text": "Exactly this thing's name is called decorator, so what do we do, we are also making this app, like a person on YouTube is making this application,"
+    },
+    {
+      "start": 776.14,
+      "end": 783.14,
+      "text": "let's assume that we are making an application like YouTube, I will also have a home page, that means when my website opens, then a home page will open,"
+    },
+    {
+      "start": 783.14,
+      "end": 790.14,
+      "text": "After opening the home page, what should be there, what should be seen, what should be the action, how will we decide that?"
+    },
+    {
+      "start": 790.14,
+      "end": 799.14,
+      "text": "We will decide that by app.get and this home which is the home page of your website is called slash."
+    },
+    {
+      "start": 799.14,
+      "end": 806.14,
+      "text": "Those who have read Linux will know that the root directory or home directory is called slash."
+    },
+    {
+      "start": 806.14,
+      "end": 815.14,
+      "text": "So this tells your application that when you open an application for the first time, what should happen there?"
+    },
+    {
+      "start": 815.14,
+      "end": 819.14,
+      "text": "For that you can write your function to tell what should happen."
+    },
+    {
+      "start": 819.14,
+      "end": 821.14,
+      "text": "So here we have written definition home."
+    },
+    {
+      "start": 821.14,
+      "end": 825.14,
+      "text": "Now home generally returns JSON."
+    },
+    {
+      "start": 825.14,
+      "end": 826.14,
+      "text": "So you can write anything here."
+    },
+    {
+      "start": 826.14,
+      "end": 828.14,
+      "text": "Here you write return."
+    },
+    {
+      "start": 828.14,
+      "end": 829.14,
+      "text": "Return any JSON."
+    },
+    {
+      "start": 829.14,
+      "end": 832.14,
+      "text": "Here you write in message."
+    },
+    {
+      "start": 832.14,
+      "end": 837.34,
+      "text": "and here we write that hire me AI is running"
+    },
+    {
+      "start": 837.34,
+      "end": 838.94,
+      "text": "that's it, write this"
+    },
+    {
+      "start": 838.94,
+      "end": 840.54,
+      "text": "what is this, what happened"
+    },
+    {
+      "start": 840.54,
+      "end": 844.34,
+      "text": "this is your fast API or whoever you want to tell"
+    },
+    {
+      "start": 844.34,
+      "end": 847.74,
+      "text": "that when my website's home page opens, what should happen there"
+    },
+    {
+      "start": 847.74,
+      "end": 849.14,
+      "text": "as of now nothing should happen"
+    },
+    {
+      "start": 849.14,
+      "end": 852.64,
+      "text": "as of now only a message should be printed that hire me AI is running"
+    },
+    {
+      "start": 852.64,
+      "end": 857.04,
+      "text": "you have completed your application"
+    },
+    {
+      "start": 857.04,
+      "end": 858.54,
+      "text": "now how will we run this"
+    },
+    {
+      "start": 858.54,
+      "end": 861.54,
+      "text": "I have told you that because it is a fast API application"
+    },
+    {
+      "start": 861.54,
+      "end": 864.54,
+      "text": "You cannot run this by typing python main.py"
+    },
+    {
+      "start": 864.54,
+      "end": 867.54,
+      "text": "You cannot run this by typing python main.py"
+    },
+    {
+      "start": 867.54,
+      "end": 870.54,
+      "text": "To run this, you will need uvcorn"
+    },
+    {
+      "start": 870.54,
+      "end": 871.54,
+      "text": "What will you need?"
+    },
+    {
+      "start": 871.54,
+      "end": 872.54,
+      "text": "uvcorn"
+    },
+    {
+      "start": 872.54,
+      "end": 873.54,
+      "text": "How to run it?"
+    },
+    {
+      "start": 873.54,
+      "end": 874.54,
+      "text": "And what happens after running it?"
+    },
+    {
+      "start": 874.54,
+      "end": 876.54,
+      "text": "We will see how its output is"
+    },
+    {
+      "start": 876.54,
+      "end": 877.54,
+      "text": "So that is"
+    },
+    {
+      "start": 877.54,
+      "end": 879.54,
+      "text": "uv"
+    },
+    {
+      "start": 879.54,
+      "end": 881.54,
+      "text": "run"
+    },
+    {
+      "start": 881.54,
+      "end": 882.54,
+      "text": "uvcorn"
+    },
+    {
+      "start": 882.54,
+      "end": 884.54,
+      "text": "And what is your name?"
+    },
+    {
+      "start": 884.54,
+      "end": 886.54,
+      "text": "Main's app and slash slash reload"
+    },
+    {
+      "start": 886.54,
+      "end": 888.54,
+      "text": "What does slash slash reload mean?"
+    },
+    {
+      "start": 888.54,
+      "end": 890.54,
+      "text": "We will tell you that too"
+    },
+    {
+      "start": 890.54,
+      "end": 897.21,
+      "text": "Now you have got the link of a local host."
+    },
+    {
+      "start": 897.21,
+      "end": 900.21,
+      "text": "As soon as you click on it, the tab will open."
+    },
+    {
+      "start": 900.21,
+      "end": 902.21,
+      "text": "You can see here how it is running."
+    },
+    {
+      "start": 902.21,
+      "end": 904.21,
+      "text": "This is the home page of your website."
+    },
+    {
+      "start": 904.21,
+      "end": 907.21,
+      "text": "This local host is like youtube.com."
+    },
+    {
+      "start": 907.21,
+      "end": 909.21,
+      "text": "Because we have not hosted it yet."
+    },
+    {
+      "start": 909.21,
+      "end": 910.21,
+      "text": "So this is the local host."
+    },
+    {
+      "start": 910.21,
+      "end": 912.21,
+      "text": "Means this is running on your local machine."
+    },
+    {
+      "start": 912.21,
+      "end": 913.21,
+      "text": "So what is this?"
+    },
+    {
+      "start": 913.21,
+      "end": 916.21,
+      "text": "This is your home page."
+    },
+    {
+      "start": 916.21,
+      "end": 919.21,
+      "text": "The slash we have given here is your home page."
+    },
+    {
+      "start": 919.21,
+      "end": 920.21,
+      "text": "What is this?"
+    },
+    {
+      "start": 920.21,
+      "end": 921.21,
+      "text": "This is your home page."
+    },
+    {
+      "start": 921.21,
+      "end": 926.21,
+      "text": "If we want, we can write one more thing, we will try to show you one more thing."
+    },
+    {
+      "start": 926.21,
+      "end": 930.21,
+      "text": "Let's say we want to make one more thing in this."
+    },
+    {
+      "start": 930.21,
+      "end": 936.21,
+      "text": "We want to make app.get, ok we will show that later."
+    },
+    {
+      "start": 936.21,
+      "end": 938.21,
+      "text": "Leave that now, it will be too complex."
+    },
+    {
+      "start": 938.21,
+      "end": 941.21,
+      "text": "But what does it mean to say that this is your home page."
+    },
+    {
+      "start": 941.21,
+      "end": 943.21,
+      "text": "Now what does this reload mean?"
+    },
+    {
+      "start": 943.21,
+      "end": 947.21,
+      "text": "This reload means that as soon as you change your code,"
+    },
+    {
+      "start": 947.21,
+      "end": 949.21,
+      "text": "this website will be updated automatically."
+    },
+    {
+      "start": 949.21,
+      "end": 954.21,
+      "text": "What does it mean? Let's see what we say. Here we have written Pratyush Hirami AI is running."
+    },
+    {
+      "start": 954.21,
+      "end": 961.21,
+      "text": "Now see what is here? Pratyush hasn't come. As soon as you press Ctrl S, it reloads again."
+    },
+    {
+      "start": 961.21,
+      "end": 969.21,
+      "text": "Now reload it. Pratyush Hirami is running. So as soon as you change, you don't have to run again and again."
+    },
+    {
+      "start": 969.21,
+      "end": 975.21,
+      "text": "Leave it running. This is the work of fast API. In which your Python code is developed?"
+    },
+    {
+      "start": 975.21,
+      "end": 979.21,
+      "text": "an application, a website, whatever is developed."
+    },
+    {
+      "start": 979.21,
+      "end": 981.21,
+      "text": "This is happening right now because we are not doing anything."
+    },
+    {
+      "start": 981.21,
+      "end": 984.21,
+      "text": "But now the work that we have to do in actual,"
+    },
+    {
+      "start": 984.21,
+      "end": 986.21,
+      "text": "we will do that work in this home function"
+    },
+    {
+      "start": 986.21,
+      "end": 989.21,
+      "text": "and our backend will start working in real."
+    },
+    {
+      "start": 989.21,
+      "end": 990.21,
+      "text": "So we will show you that right now."
+    },
+    {
+      "start": 990.21,
+      "end": 991.21,
+      "text": "Let's go to the next part."
+    },
+    {
+      "start": 993.21,
+      "end": 995.21,
+      "text": "Now let's read our resume."
+    },
+    {
+      "start": 995.21,
+      "end": 997.21,
+      "text": "Let's write the PDF parser function here"
+    },
+    {
+      "start": 997.21,
+      "end": 999.21,
+      "text": "and see if it works or not."
+    },
+    {
+      "start": 999.21,
+      "end": 1001.21,
+      "text": "What happens, what changes."
+    },
+    {
+      "start": 1001.21,
+      "end": 1003.21,
+      "text": "So first of all, what do you do?"
+    },
+    {
+      "start": 1003.21,
+      "end": 1005.21,
+      "text": "now you have to import some more things"
+    },
+    {
+      "start": 1005.21,
+      "end": 1007.21,
+      "text": "which you had written in your resume"
+    },
+    {
+      "start": 1007.21,
+      "end": 1009.21,
+      "text": "it will not work with fast api"
+    },
+    {
+      "start": 1009.21,
+      "end": 1011.21,
+      "text": "import path and import pypdf"
+    },
+    {
+      "start": 1011.21,
+      "end": 1013.21,
+      "text": "why? because my resume is here"
+    },
+    {
+      "start": 1013.21,
+      "end": 1015.21,
+      "text": "now put your resume in this back end folder"
+    },
+    {
+      "start": 1015.21,
+      "end": 1017.21,
+      "text": "ok"
+    },
+    {
+      "start": 1017.21,
+      "end": 1019.21,
+      "text": "now let's put"
+    },
+    {
+      "start": 1019.21,
+      "end": 1021.21,
+      "text": "the reading function"
+    },
+    {
+      "start": 1021.21,
+      "end": 1023.21,
+      "text": "reading function means"
+    },
+    {
+      "start": 1023.21,
+      "end": 1025.21,
+      "text": "who reads pdf?"
+    },
+    {
+      "start": 1025.21,
+      "end": 1027.21,
+      "text": "reading pdf and extracting text from it"
+    },
+    {
+      "start": 1027.21,
+      "end": 1029.21,
+      "text": "which we did in our project"
+    },
+    {
+      "start": 1029.21,
+      "end": 1031.21,
+      "text": "that we read resume and extracted text from it"
+    },
+    {
+      "start": 1031.21,
+      "end": 1036.21,
+      "text": "because LLM will not read the PDF directly, it will read the text, so we will extract it."
+    },
+    {
+      "start": 1036.21,
+      "end": 1040.21,
+      "text": "So PDF extraction and copy the same function that you had written."
+    },
+    {
+      "start": 1040.21,
+      "end": 1044.21,
+      "text": "Same function means, the function of read PDF that we had told you,"
+    },
+    {
+      "start": 1044.21,
+      "end": 1046.21,
+      "text": "do the same copy paste here."
+    },
+    {
+      "start": 1046.21,
+      "end": 1048.21,
+      "text": "The same copy paste is done, what does it take?"
+    },
+    {
+      "start": 1048.21,
+      "end": 1050.21,
+      "text": "It takes a path, what does path mean?"
+    },
+    {
+      "start": 1050.21,
+      "end": 1053.21,
+      "text": "It will take the name of my resume."
+    },
+    {
+      "start": 1053.21,
+      "end": 1056.21,
+      "text": "Now, this is a function, this is a general function."
+    },
+    {
+      "start": 1056.21,
+      "end": 1059.21,
+      "text": "Will this function get executed as soon as it goes to your homepage?"
+    },
+    {
+      "start": 1059.21,
+      "end": 1062.71,
+      "text": "No. What will be executed on your home page?"
+    },
+    {
+      "start": 1062.71,
+      "end": 1064.71,
+      "text": "Only this home function."
+    },
+    {
+      "start": 1064.71,
+      "end": 1068.71,
+      "text": "When you go to your slash page or home page,"
+    },
+    {
+      "start": 1068.71,
+      "end": 1071.71,
+      "text": "what will work? Only your home function will work."
+    },
+    {
+      "start": 1071.71,
+      "end": 1073.21,
+      "text": "What you have written above doesn't mean anything."
+    },
+    {
+      "start": 1073.21,
+      "end": 1075.21,
+      "text": "This is a function written for you, read PDF."
+    },
+    {
+      "start": 1075.21,
+      "end": 1077.21,
+      "text": "Where is the function being called?"
+    },
+    {
+      "start": 1077.21,
+      "end": 1079.21,
+      "text": "Call this on your home page."
+    },
+    {
+      "start": 1079.21,
+      "end": 1081.21,
+      "text": "Call this on your home page."
+    },
+    {
+      "start": 1081.21,
+      "end": 1083.21,
+      "text": "What will we say in this?"
+    },
+    {
+      "start": 1083.21,
+      "end": 1085.21,
+      "text": "Now see, what will we say in our home page?"
+    },
+    {
+      "start": 1085.21,
+      "end": 1115.21,
+      "text": "resume text resume text is equal to what is this read pdf oh man read pdf and what will we pass in read pdf path and sorry a big path and my what is the name of this my resume my resume dot pdf this is passed now see now it will be called now it will be used on your home page because here we are calling it from the home function"
+    },
+    {
+      "start": 1115.21,
+      "end": 1122.21,
+      "text": "Now what you have to do is to print it."
+    },
+    {
+      "start": 1122.21,
+      "end": 1133.21,
+      "text": "And what we do in this is resume parsed."
+    },
+    {
+      "start": 1133.21,
+      "end": 1135.21,
+      "text": "See this."
+    },
+    {
+      "start": 1135.21,
+      "end": 1136.21,
+      "text": "Reload this."
+    },
+    {
+      "start": 1136.21,
+      "end": 1138.21,
+      "text": "Resume parsed."
+    },
+    {
+      "start": 1138.21,
+      "end": 1141.21,
+      "text": "Now see here you go to the terminal."
+    },
+    {
+      "start": 1141.21,
+      "end": 1144.21,
+      "text": "one thing to note is that where did the print happen?"
+    },
+    {
+      "start": 1144.21,
+      "end": 1146.21,
+      "text": "on the terminal, that is python's print statement"
+    },
+    {
+      "start": 1146.21,
+      "end": 1148.21,
+      "text": "it didn't print on your website"
+    },
+    {
+      "start": 1148.21,
+      "end": 1150.21,
+      "text": "whatever is going to happen on the website will happen in this return"
+    },
+    {
+      "start": 1150.21,
+      "end": 1153.21,
+      "text": "this is processing, we have printed this for ourselves"
+    },
+    {
+      "start": 1153.21,
+      "end": 1154.21,
+      "text": "so the print happened here"
+    },
+    {
+      "start": 1154.21,
+      "end": 1156.21,
+      "text": "Pratyush Narayan is software engineer 2"
+    },
+    {
+      "start": 1156.21,
+      "end": 1157.21,
+      "text": "he does this and that"
+    },
+    {
+      "start": 1157.21,
+      "end": 1158.21,
+      "text": "the whole thing got printed"
+    },
+    {
+      "start": 1158.21,
+      "end": 1159.21,
+      "text": "what is here?"
+    },
+    {
+      "start": 1159.21,
+      "end": 1160.21,
+      "text": "resume parsed"
+    },
+    {
+      "start": 1160.21,
+      "end": 1162.21,
+      "text": "whatever you will return here will be parsed"
+    },
+    {
+      "start": 1162.21,
+      "end": 1165.21,
+      "text": "now you have learnt how to write your function"
+    },
+    {
+      "start": 1165.21,
+      "end": 1167.21,
+      "text": "so this is done, read the resume"
+    },
+    {
+      "start": 1167.21,
+      "end": 1169.21,
+      "text": "what is happening in the function till now?"
+    },
+    {
+      "start": 1169.21,
+      "end": 1171.91,
+      "text": "After reading the resume, you got the resume text."
+    },
+    {
+      "start": 1171.91,
+      "end": 1176.71,
+      "text": "Now come and repeat the LLM work, integrate the LLM work."
+    },
+    {
+      "start": 1176.71,
+      "end": 1180.21,
+      "text": "Now let's parse our resume text using grok."
+    },
+    {
+      "start": 1180.21,
+      "end": 1184.01,
+      "text": "So remember there was one in day 5, where was it, mean.py, let's open it."
+    },
+    {
+      "start": 1184.01,
+      "end": 1192.1,
+      "text": "See this, no, it wasn't mean.py, resume parser.py, okay?"
+    },
+    {
+      "start": 1192.1,
+      "end": 1195.9,
+      "text": "So first of all, add grok to the import as well."
+    },
+    {
+      "start": 1195.9,
+      "end": 1201.52,
+      "text": "So replace the entire import with this, look at the entire import, it's done."
+    },
+    {
+      "start": 1201.52,
+      "end": 1205.9,
+      "text": "All the imports you need are done, grok, etc, etc, everything is done, okay?"
+    },
+    {
+      "start": 1205.9,
+      "end": 1207.9,
+      "text": "After that, what do you do?"
+    },
+    {
+      "start": 1207.9,
+      "end": 1209.9,
+      "text": "Do this to the load and model."
+    },
+    {
+      "start": 1209.9,
+      "end": 1215.9,
+      "text": "Look at this, this is done, the same, the model has become grok, your client has become grok, everything is done."
+    },
+    {
+      "start": 1215.9,
+      "end": 1216.9,
+      "text": "Now what do you do?"
+    },
+    {
+      "start": 1216.9,
+      "end": 1224.9,
+      "text": "Copy paste your parse resume as it is, so where is the parse resume?"
+    },
+    {
+      "start": 1224.9,
+      "end": 1227.9,
+      "text": "parseResume function"
+    },
+    {
+      "start": 1227.9,
+      "end": 1229.9,
+      "text": "we will copy paste it as it is"
+    },
+    {
+      "start": 1229.9,
+      "end": 1231.9,
+      "text": "don't make any mistake in this"
+    },
+    {
+      "start": 1231.9,
+      "end": 1233.9,
+      "text": "because we had already written this"
+    },
+    {
+      "start": 1233.9,
+      "end": 1234.9,
+      "text": "it used to do the same thing"
+    },
+    {
+      "start": 1234.9,
+      "end": 1236.9,
+      "text": "it used to return a JSON object with resume text"
+    },
+    {
+      "start": 1236.9,
+      "end": 1238.9,
+      "text": "copy paste it as it is"
+    },
+    {
+      "start": 1238.9,
+      "end": 1242.9,
+      "text": "as it is we will copy paste it"
+    },
+    {
+      "start": 1242.9,
+      "end": 1243.9,
+      "text": "where?"
+    },
+    {
+      "start": 1243.9,
+      "end": 1245.9,
+      "text": "below the app"
+    },
+    {
+      "start": 1245.9,
+      "end": 1246.9,
+      "text": "we will show this"
+    },
+    {
+      "start": 1246.9,
+      "end": 1249.9,
+      "text": "parsingResume"
+    },
+    {
+      "start": 1249.9,
+      "end": 1251.9,
+      "text": "as it is copy paste it"
+    },
+    {
+      "start": 1251.9,
+      "end": 1253.9,
+      "text": "now the class of our pydantic"
+    },
+    {
+      "start": 1253.9,
+      "end": 1255.9,
+      "text": "Where did you make a class?"
+    },
+    {
+      "start": 1255.9,
+      "end": 1257.9,
+      "text": "You must have made a class somewhere."
+    },
+    {
+      "start": 1257.9,
+      "end": 1259.9,
+      "text": "Copy paste it as it is."
+    },
+    {
+      "start": 1259.9,
+      "end": 1261.9,
+      "text": "Where is the class?"
+    },
+    {
+      "start": 1261.9,
+      "end": 1263.9,
+      "text": "These two classes."
+    },
+    {
+      "start": 1263.9,
+      "end": 1265.9,
+      "text": "Copy paste it as it is."
+    },
+    {
+      "start": 1265.9,
+      "end": 1267.9,
+      "text": "From class experience to"
+    },
+    {
+      "start": 1267.9,
+      "end": 1269.9,
+      "text": "class resume."
+    },
+    {
+      "start": 1269.9,
+      "end": 1271.9,
+      "text": "Copy paste it as it is."
+    },
+    {
+      "start": 1271.9,
+      "end": 1273.9,
+      "text": "Copy paste it as it is."
+    },
+    {
+      "start": 1273.9,
+      "end": 1275.9,
+      "text": "Copy paste it as it is."
+    },
+    {
+      "start": 1275.9,
+      "end": 1277.9,
+      "text": "Copy paste it as it is."
+    },
+    {
+      "start": 1277.9,
+      "end": 1279.9,
+      "text": "Copy paste it as it is."
+    },
+    {
+      "start": 1279.9,
+      "end": 1281.9,
+      "text": "Is it correct?"
+    },
+    {
+      "start": 1281.9,
+      "end": 1284.9,
+      "text": "that whatever was written there, write it here, in the function above."
+    },
+    {
+      "start": 1284.9,
+      "end": 1287.9,
+      "text": "All these functions are not being called because the home function has not been changed."
+    },
+    {
+      "start": 1287.9,
+      "end": 1289.9,
+      "text": "So your website will remain the same as it was."
+    },
+    {
+      "start": 1289.9,
+      "end": 1293.9,
+      "text": "Now we have made our parse resume."
+    },
+    {
+      "start": 1293.9,
+      "end": 1297.9,
+      "text": "And now there is no need to do anything."
+    },
+    {
+      "start": 1297.9,
+      "end": 1300.9,
+      "text": "Let's paste this too, resume schema."
+    },
+    {
+      "start": 1300.9,
+      "end": 1303.9,
+      "text": "Copy paste resume schema after this."
+    },
+    {
+      "start": 1303.9,
+      "end": 1305.9,
+      "text": "And save it."
+    },
+    {
+      "start": 1305.9,
+      "end": 1307.9,
+      "text": "See what happens."
+    },
+    {
+      "start": 1307.9,
+      "end": 1312.79,
+      "text": "Go and reload this."
+    },
+    {
+      "start": 1312.79,
+      "end": 1318.79,
+      "text": "Okay, till now everything is fine, now let's use it, where will we use it, we will use it in our home function,"
+    },
+    {
+      "start": 1318.79,
+      "end": 1324.79,
+      "text": "Now what is our home function doing, it is taking resume text, now print resume text is not required,"
+    },
+    {
+      "start": 1324.79,
+      "end": 1335.79,
+      "text": "Now what will we do, now we will do resume is equal to parse resume, resume text and print this,"
+    },
+    {
+      "start": 1335.79,
+      "end": 1337.29,
+      "text": "It is finished."
+    },
+    {
+      "start": 1337.29,
+      "end": 1339.79,
+      "text": "Go and reload it."
+    },
+    {
+      "start": 1339.79,
+      "end": 1341.29,
+      "text": "Model is not defined."
+    },
+    {
+      "start": 1341.29,
+      "end": 1344.29,
+      "text": "Where is the model?"
+    },
+    {
+      "start": 1344.29,
+      "end": 1345.79,
+      "text": "Model is not defined."
+    },
+    {
+      "start": 1345.79,
+      "end": 1349.29,
+      "text": "Where?"
+    },
+    {
+      "start": 1349.29,
+      "end": 1350.09,
+      "text": "Okay."
+    },
+    {
+      "start": 1350.09,
+      "end": 1351.79,
+      "text": "The model has become capital."
+    },
+    {
+      "start": 1351.79,
+      "end": 1353.79,
+      "text": "Let's make it small."
+    },
+    {
+      "start": 1353.79,
+      "end": 1354.79,
+      "text": "Okay."
+    },
+    {
+      "start": 1354.79,
+      "end": 1355.79,
+      "text": "Done."
+    },
+    {
+      "start": 1355.79,
+      "end": 1360.46,
+      "text": "Reload it."
+    },
+    {
+      "start": 1360.46,
+      "end": 1361.96,
+      "text": "See, it has converted to JSON."
+    },
+    {
+      "start": 1361.96,
+      "end": 1364.96,
+      "text": "My whole resume has converted to JSON and has been printed."
+    },
+    {
+      "start": 1364.96,
+      "end": 1365.96,
+      "text": "Home function is still the same."
+    },
+    {
+      "start": 1365.96,
+      "end": 1367.96,
+      "text": "Nothing has changed in the home function."
+    },
+    {
+      "start": 1367.96,
+      "end": 1370.96,
+      "text": "In home function, what are we printing on the website?"
+    },
+    {
+      "start": 1370.96,
+      "end": 1373.96,
+      "text": "We are printing this on the website, we are printing this on our terminal."
+    },
+    {
+      "start": 1373.96,
+      "end": 1375.96,
+      "text": "Now how is your program?"
+    },
+    {
+      "start": 1375.96,
+      "end": 1380.96,
+      "text": "Whatever was there, taking the resume, parsing it, converting it to JSON,"
+    },
+    {
+      "start": 1380.96,
+      "end": 1383.96,
+      "text": "Pydantic JSON, everything has been done."
+    },
+    {
+      "start": 1383.96,
+      "end": 1385.96,
+      "text": "Now what is this? It is complete."
+    },
+    {
+      "start": 1385.96,
+      "end": 1388.96,
+      "text": "Whatever work we did there, now it is done here."
+    },
+    {
+      "start": 1388.96,
+      "end": 1391.96,
+      "text": "Now let's move on to the next part where we will do this in answer."
+    },
+    {
+      "start": 1391.96,
+      "end": 1396.96,
+      "text": "Where we will make a chat bot and see if we can get the answer by using it or not."
+    },
+    {
+      "start": 1396.96,
+      "end": 1398.96,
+      "text": "let me show you"
+    },
+    {
+      "start": 1398.96,
+      "end": 1400.96,
+      "text": "so till now you have made a lot of things"
+    },
+    {
+      "start": 1400.96,
+      "end": 1402.96,
+      "text": "but you are not enjoying it"
+    },
+    {
+      "start": 1402.96,
+      "end": 1404.96,
+      "text": "i mean you are not enjoying the website"
+    },
+    {
+      "start": 1404.96,
+      "end": 1406.96,
+      "text": "till now you can see a home page"
+    },
+    {
+      "start": 1406.96,
+      "end": 1408.96,
+      "text": "now see"
+    },
+    {
+      "start": 1408.96,
+      "end": 1410.96,
+      "text": "what was the real goal"
+    },
+    {
+      "start": 1410.96,
+      "end": 1412.96,
+      "text": "that a person can chat"
+    },
+    {
+      "start": 1412.96,
+      "end": 1414.96,
+      "text": "ask questions and get the answer"
+    },
+    {
+      "start": 1414.96,
+      "end": 1416.96,
+      "text": "so you have to make a different page"
+    },
+    {
+      "start": 1416.96,
+      "end": 1418.96,
+      "text": "like when you open chatgpt.com"
+    },
+    {
+      "start": 1418.96,
+      "end": 1420.96,
+      "text": "then you land here"
+    },
+    {
+      "start": 1420.96,
+      "end": 1422.96,
+      "text": "chatgpt.com is his home page"
+    },
+    {
+      "start": 1422.96,
+      "end": 1424.96,
+      "text": "but when you click on new chat"
+    },
+    {
+      "start": 1424.96,
+      "end": 1427.96,
+      "text": "so you can do chatgpt.com"
+    },
+    {
+      "start": 1427.96,
+      "end": 1429.96,
+      "text": "a c e d b b b b five five"
+    },
+    {
+      "start": 1429.96,
+      "end": 1430.96,
+      "text": "land here"
+    },
+    {
+      "start": 1430.96,
+      "end": 1432.96,
+      "text": "this is his new chat"
+    },
+    {
+      "start": 1432.96,
+      "end": 1434.96,
+      "text": "this is his new chat page"
+    },
+    {
+      "start": 1434.96,
+      "end": 1435.96,
+      "text": "so we have to make this too"
+    },
+    {
+      "start": 1435.96,
+      "end": 1436.96,
+      "text": "that's why it will work"
+    },
+    {
+      "start": 1436.96,
+      "end": 1437.96,
+      "text": "end to end"
+    },
+    {
+      "start": 1437.96,
+      "end": 1438.96,
+      "text": "so let's make this"
+    },
+    {
+      "start": 1438.96,
+      "end": 1439.96,
+      "text": "now see"
+    },
+    {
+      "start": 1439.96,
+      "end": 1441.96,
+      "text": "first of all make the function"
+    },
+    {
+      "start": 1441.96,
+      "end": 1442.96,
+      "text": "what is the function"
+    },
+    {
+      "start": 1442.96,
+      "end": 1443.96,
+      "text": "see"
+    },
+    {
+      "start": 1445.96,
+      "end": 1446.96,
+      "text": "what is your work"
+    },
+    {
+      "start": 1446.96,
+      "end": 1447.96,
+      "text": "question will come"
+    },
+    {
+      "start": 1447.96,
+      "end": 1448.96,
+      "text": "in which format"
+    },
+    {
+      "start": 1448.96,
+      "end": 1450.96,
+      "text": "in string format"
+    },
+    {
+      "start": 1450.96,
+      "end": 1452.96,
+      "text": "someone will have to read that question"
+    },
+    {
+      "start": 1452.96,
+      "end": 1453.96,
+      "text": "and this resume"
+    },
+    {
+      "start": 1453.96,
+      "end": 1459.96,
+      "text": "We have already commented on the resume, but we have to read the json resume and give the answer to it."
+    },
+    {
+      "start": 1459.96,
+      "end": 1463.96,
+      "text": "So first of all, let's make a technology for this."
+    },
+    {
+      "start": 1463.96,
+      "end": 1469.96,
+      "text": "So first of all, whenever you get a question or a request from there, what will the request contain?"
+    },
+    {
+      "start": 1469.96,
+      "end": 1472.96,
+      "text": "One question which will be in string format."
+    },
+    {
+      "start": 1472.96,
+      "end": 1474.96,
+      "text": "So for this, let's make a class."
+    },
+    {
+      "start": 1474.96,
+      "end": 1476.96,
+      "text": "See, we have made a class."
+    },
+    {
+      "start": 1476.96,
+      "end": 1478.96,
+      "text": "What is this? This is a chat request."
+    },
+    {
+      "start": 1478.96,
+      "end": 1480.96,
+      "text": "When a person will type there, who is Pratyush Narayan?"
+    },
+    {
+      "start": 1480.96,
+      "end": 1486.96,
+      "text": "So he will ask a question and that question will be of string type."
+    },
+    {
+      "start": 1486.96,
+      "end": 1492.96,
+      "text": "Now let's write another function whose name will be askCandidate or askAI"
+    },
+    {
+      "start": 1492.96,
+      "end": 1497.96,
+      "text": "What will be its work? That person will take this string question"
+    },
+    {
+      "start": 1497.96,
+      "end": 1502.96,
+      "text": "and will take the json object of your resume and will answer both using an llm"
+    },
+    {
+      "start": 1502.96,
+      "end": 1508.96,
+      "text": "Means that function will look like this. Now see what this function is doing"
+    },
+    {
+      "start": 1508.96,
+      "end": 1510.96,
+      "text": "What is this function taking?"
+    },
+    {
+      "start": 1510.96,
+      "end": 1512.96,
+      "text": "It is taking questions in spring format"
+    },
+    {
+      "start": 1512.96,
+      "end": 1514.96,
+      "text": "and it is taking your resume"
+    },
+    {
+      "start": 1514.96,
+      "end": 1516.96,
+      "text": "in JSON format."
+    },
+    {
+      "start": 1516.96,
+      "end": 1518.96,
+      "text": "This system prompt is written which tells it"
+    },
+    {
+      "start": 1518.96,
+      "end": 1520.96,
+      "text": "that you are an AI assistant"
+    },
+    {
+      "start": 1520.96,
+      "end": 1522.96,
+      "text": "and you have this information"
+    },
+    {
+      "start": 1522.96,
+      "end": 1524.96,
+      "text": "available and you have to"
+    },
+    {
+      "start": 1524.96,
+      "end": 1526.96,
+      "text": "answer it like this."
+    },
+    {
+      "start": 1526.96,
+      "end": 1528.96,
+      "text": "And in its user prompt"
+    },
+    {
+      "start": 1528.96,
+      "end": 1530.96,
+      "text": "what is there?"
+    },
+    {
+      "start": 1530.96,
+      "end": 1532.96,
+      "text": "The person who will ask the question"
+    },
+    {
+      "start": 1532.96,
+      "end": 1534.96,
+      "text": "in the user prompt,"
+    },
+    {
+      "start": 1534.96,
+      "end": 1536.96,
+      "text": "you have to return your answer"
+    },
+    {
+      "start": 1536.96,
+      "end": 1538.96,
+      "text": "and return your answer."
+    },
+    {
+      "start": 1538.96,
+      "end": 1540.96,
+      "text": "So these two things are ready for you"
+    },
+    {
+      "start": 1540.96,
+      "end": 1542.96,
+      "text": "which you have to use."
+    },
+    {
+      "start": 1542.96,
+      "end": 1544.96,
+      "text": "But now you have to make a new page"
+    },
+    {
+      "start": 1544.96,
+      "end": 1546.96,
+      "text": "in your website and application"
+    },
+    {
+      "start": 1546.96,
+      "end": 1548.96,
+      "text": "which will do this."
+    },
+    {
+      "start": 1548.96,
+      "end": 1550.96,
+      "text": "So let's make a page."
+    },
+    {
+      "start": 1550.96,
+      "end": 1552.96,
+      "text": "Just like we made a home page,"
+    },
+    {
+      "start": 1552.96,
+      "end": 1554.96,
+      "text": "this will also be made."
+    },
+    {
+      "start": 1554.96,
+      "end": 1556.96,
+      "text": "But one important distinction."
+    },
+    {
+      "start": 1556.96,
+      "end": 1558.96,
+      "text": "We will call this chat."
+    },
+    {
+      "start": 1558.96,
+      "end": 1560.96,
+      "text": "We will call this chat."
+    },
+    {
+      "start": 1560.96,
+      "end": 1562.96,
+      "text": "Now what is the difference between"
+    },
+    {
+      "start": 1562.96,
+      "end": 1564.96,
+      "text": "this line and this line?"
+    },
+    {
+      "start": 1564.96,
+      "end": 1568.96,
+      "text": "but here it is written GET and here it is written POST"
+    },
+    {
+      "start": 1568.96,
+      "end": 1570.96,
+      "text": "what does this mean?"
+    },
+    {
+      "start": 1570.96,
+      "end": 1573.96,
+      "text": "GET is used for both the request and response"
+    },
+    {
+      "start": 1573.96,
+      "end": 1576.96,
+      "text": "but in GET, there is nothing in the request"
+    },
+    {
+      "start": 1576.96,
+      "end": 1578.96,
+      "text": "you just give some response from your mind"
+    },
+    {
+      "start": 1578.96,
+      "end": 1581.96,
+      "text": "in POST, there is a request from there"
+    },
+    {
+      "start": 1581.96,
+      "end": 1583.96,
+      "text": "it is given by reading the response"
+    },
+    {
+      "start": 1583.96,
+      "end": 1584.96,
+      "text": "what does this mean?"
+    },
+    {
+      "start": 1584.96,
+      "end": 1587.96,
+      "text": "when you type chatgpt.com"
+    },
+    {
+      "start": 1587.96,
+      "end": 1589.96,
+      "text": "then chatgpt.com opens a home page for you"
+    },
+    {
+      "start": 1589.96,
+      "end": 1591.96,
+      "text": "you didn't write anything there"
+    },
+    {
+      "start": 1591.96,
+      "end": 1593.96,
+      "text": "but you go to a chat of chatgpt"
+    },
+    {
+      "start": 1593.96,
+      "end": 1597.96,
+      "text": "When you write something there, you are sending a request."
+    },
+    {
+      "start": 1597.96,
+      "end": 1600.96,
+      "text": "You are sending the question string there."
+    },
+    {
+      "start": 1600.96,
+      "end": 1602.96,
+      "text": "You get the response of that."
+    },
+    {
+      "start": 1602.96,
+      "end": 1605.96,
+      "text": "If you write GET here, it will not work."
+    },
+    {
+      "start": 1605.96,
+      "end": 1608.96,
+      "text": "Because you have to give the answer of its request."
+    },
+    {
+      "start": 1608.96,
+      "end": 1610.96,
+      "text": "If its request changes, your answer will change."
+    },
+    {
+      "start": 1610.96,
+      "end": 1612.96,
+      "text": "But this is not the case with home page."
+    },
+    {
+      "start": 1612.96,
+      "end": 1613.96,
+      "text": "Home page does not change."
+    },
+    {
+      "start": 1613.96,
+      "end": 1615.96,
+      "text": "YouTube's home page will not change according to you."
+    },
+    {
+      "start": 1615.96,
+      "end": 1618.96,
+      "text": "You will not be given a chance to ask anything."
+    },
+    {
+      "start": 1618.96,
+      "end": 1621.96,
+      "text": "That's why you need to write a post here."
+    },
+    {
+      "start": 1621.96,
+      "end": 1622.96,
+      "text": "What do you need to write?"
+    },
+    {
+      "start": 1622.96,
+      "end": 1624.96,
+      "text": "You need to write a post."
+    },
+    {
+      "start": 1624.96,
+      "end": 1627.96,
+      "text": "Now, when this chat page opens, what will happen?"
+    },
+    {
+      "start": 1627.96,
+      "end": 1629.96,
+      "text": "It will be what you want."
+    },
+    {
+      "start": 1629.96,
+      "end": 1631.96,
+      "text": "Make a chat function."
+    },
+    {
+      "start": 1631.96,
+      "end": 1633.96,
+      "text": "What will the chat function take?"
+    },
+    {
+      "start": 1633.96,
+      "end": 1635.96,
+      "text": "Look at this, request chat request."
+    },
+    {
+      "start": 1635.96,
+      "end": 1638.96,
+      "text": "From there, whatever chat request will come,"
+    },
+    {
+      "start": 1638.96,
+      "end": 1641.96,
+      "text": "sorry, from there, whatever chat request will come, it will take it."
+    },
+    {
+      "start": 1641.96,
+      "end": 1643.96,
+      "text": "Now, what is the work of this person?"
+    },
+    {
+      "start": 1643.96,
+      "end": 1646.96,
+      "text": "First of all, what we had written in the home function,"
+    },
+    {
+      "start": 1646.96,
+      "end": 1647.96,
+      "text": "let's copy it here."
+    },
+    {
+      "start": 1647.96,
+      "end": 1649.96,
+      "text": "After that, what was written in this,"
+    },
+    {
+      "start": 1649.96,
+      "end": 1651.96,
+      "text": "let's copy it here too."
+    },
+    {
+      "start": 1651.96,
+      "end": 1653.96,
+      "text": "copy it here"
+    },
+    {
+      "start": 1653.96,
+      "end": 1655.96,
+      "text": "both are copied"
+    },
+    {
+      "start": 1655.96,
+      "end": 1657.96,
+      "text": "now what it will do"
+    },
+    {
+      "start": 1657.96,
+      "end": 1659.96,
+      "text": "answer is equal to ask a candidate"
+    },
+    {
+      "start": 1659.96,
+      "end": 1661.96,
+      "text": "using the request"
+    },
+    {
+      "start": 1661.96,
+      "end": 1663.96,
+      "text": "the question"
+    },
+    {
+      "start": 1663.96,
+      "end": 1665.96,
+      "text": "there will be some string"
+    },
+    {
+      "start": 1665.96,
+      "end": 1667.96,
+      "text": "or using this resume"
+    },
+    {
+      "start": 1667.96,
+      "end": 1669.96,
+      "text": "now you have got the answer"
+    },
+    {
+      "start": 1669.96,
+      "end": 1671.96,
+      "text": "now you have got the answer"
+    },
+    {
+      "start": 1671.96,
+      "end": 1673.96,
+      "text": "what will happen on this website"
+    },
+    {
+      "start": 1673.96,
+      "end": 1675.96,
+      "text": "answer answer"
+    },
+    {
+      "start": 1675.96,
+      "end": 1677.96,
+      "text": "your chat is ready"
+    },
+    {
+      "start": 1677.96,
+      "end": 1679.96,
+      "text": "how will we open it"
+    },
+    {
+      "start": 1679.96,
+      "end": 1688.96,
+      "text": "This is the home page, this is the home page, this is the home page, but if you go to the chat, let's go to the chat and see what will happen."
+    },
+    {
+      "start": 1688.96,
+      "end": 1694.96,
+      "text": "Let's go to the chat, the method is not allowed. Why is this happening? Let's tell you."
+    },
+    {
+      "start": 1694.96,
+      "end": 1704.3,
+      "text": "Go to the docs, oh sorry, there is no docs. Go to the docs, see there is a chat."
+    },
+    {
+      "start": 1704.3,
+      "end": 1710.3,
+      "text": "Now how will this work on the docs? This is auto generated, that's why fast API is used because the docs page is auto generated."
+    },
+    {
+      "start": 1710.3,
+      "end": 1717.3,
+      "text": "Now the post method that you have written here, you will get it in docs. But how to try it?"
+    },
+    {
+      "start": 1717.3,
+      "end": 1725.3,
+      "text": "Open the post method and see here, say try it out. Write your question here."
+    },
+    {
+      "start": 1725.3,
+      "end": 1735.3,
+      "text": "Means does Pratyush know networking? Execute it and see what happens."
+    },
+    {
+      "start": 1735.3,
+      "end": 1745.3,
+      "text": "Loading. Now everything is running inside. Look at the response. Yes, Pratyush has experience with networking listed among its..."
+    },
+    {
+      "start": 1745.3,
+      "end": 1751.3,
+      "text": "Where did this answer come from? This answer came when you went to the chat and requested a post."
+    },
+    {
+      "start": 1751.3,
+      "end": 1756.3,
+      "text": "As soon as you requested a post, where did that request come from? In the chat function. What did you do?"
+    },
+    {
+      "start": 1756.3,
+      "end": 1763.3,
+      "text": "You sent this to your ask candidate. The answer that came from there is being printed here."
+    },
+    {
+      "start": 1763.3,
+      "end": 1765.3,
+      "text": "Let's do it one more time."
+    },
+    {
+      "start": 1765.3,
+      "end": 1769.3,
+      "text": "Assume that we will do something that we don't know."
+    },
+    {
+      "start": 1769.3,
+      "end": 1771.3,
+      "text": "Try to execute this."
+    },
+    {
+      "start": 1771.3,
+      "end": 1772.3,
+      "text": "Try to execute this."
+    },
+    {
+      "start": 1772.3,
+      "end": 1774.3,
+      "text": "Let's see what happens."
+    },
+    {
+      "start": 1774.3,
+      "end": 1776.3,
+      "text": "Let it happen."
+    },
+    {
+      "start": 1776.3,
+      "end": 1778.3,
+      "text": "I don't have enough information to answer that."
+    },
+    {
+      "start": 1778.3,
+      "end": 1779.3,
+      "text": "Why?"
+    },
+    {
+      "start": 1779.3,
+      "end": 1780.3,
+      "text": "Because I haven't written AI in my resume."
+    },
+    {
+      "start": 1780.3,
+      "end": 1783.3,
+      "text": "So it is saying that I don't have enough information to answer that."
+    },
+    {
+      "start": 1783.3,
+      "end": 1785.3,
+      "text": "This is how things work."
+    },
+    {
+      "start": 1785.3,
+      "end": 1787.3,
+      "text": "So this whole thing,"
+    },
+    {
+      "start": 1787.3,
+      "end": 1790.3,
+      "text": "you have made a mini backend application"
+    },
+    {
+      "start": 1790.3,
+      "end": 1792.3,
+      "text": "and you have seen that it works end to end."
+    },
+    {
+      "start": 1792.3,
+      "end": 1799.3,
+      "text": "In the same thing, when someone writes a frontend, then the work you are doing here, you do the same work in the website."
+    },
+    {
+      "start": 1799.3,
+      "end": 1803.3,
+      "text": "And the same work happens except that you get a website in the frontend."
+    },
+    {
+      "start": 1803.3,
+      "end": 1806.3,
+      "text": "And you don't need to try it out in the frontend."
+    },
+    {
+      "start": 1806.3,
+      "end": 1809.3,
+      "text": "There you write in your box, the same request comes."
+    },
+    {
+      "start": 1809.3,
+      "end": 1811.3,
+      "text": "Where? In your chat API."
+    },
+    {
+      "start": 1811.3,
+      "end": 1814.3,
+      "text": "This chat end point gets connected."
+    },
+    {
+      "start": 1814.3,
+      "end": 1817.3,
+      "text": "Suppose you are making it with React, then it gets connected with it."
+    },
+    {
+      "start": 1817.3,
+      "end": 1821.3,
+      "text": "and the work after that is the same as it is."
+    },
+    {
+      "start": 1821.3,
+      "end": 1823.3,
+      "text": "Do you understand or not?"
+    },
+    {
+      "start": 1823.3,
+      "end": 1825.3,
+      "text": "How will the home page of the website be?"
+    },
+    {
+      "start": 1825.3,
+      "end": 1828.3,
+      "text": "This home page is connected to your frontend."
+    },
+    {
+      "start": 1828.3,
+      "end": 1830.3,
+      "text": "So whenever your website opens,"
+    },
+    {
+      "start": 1830.3,
+      "end": 1832.3,
+      "text": "what is written in the home is the same."
+    },
+    {
+      "start": 1832.3,
+      "end": 1835.3,
+      "text": "What is written in the home is exactly the same."
+    },
+    {
+      "start": 1835.3,
+      "end": 1839.3,
+      "text": "So in a way, you have made the first part,"
+    },
+    {
+      "start": 1839.3,
+      "end": 1840.3,
+      "text": "you have made the backend,"
+    },
+    {
+      "start": 1840.3,
+      "end": 1842.3,
+      "text": "that means you have seen how it works."
+    },
+    {
+      "start": 1842.3,
+      "end": 1846.3,
+      "text": "We know that fast API is a bit complex,"
+    },
+    {
+      "start": 1846.3,
+      "end": 1851.3,
+      "text": "We also don't know that much but normally this is the concept of it."
+    },
+    {
+      "start": 1851.3,
+      "end": 1854.3,
+      "text": "Please see this and experiment in your own way."
+    },
+    {
+      "start": 1854.3,
+      "end": 1856.3,
+      "text": "Do trial and error, do whatever you want to do."
+    },
+    {
+      "start": 1856.3,
+      "end": 1858.3,
+      "text": "Make different pages and see."
+    },
+    {
+      "start": 1858.3,
+      "end": 1861.3,
+      "text": "Do a lot of post requests."
+    },
+    {
+      "start": 1861.3,
+      "end": 1865.3,
+      "text": "Do whatever you want to modify it."
+    },
+    {
+      "start": 1865.3,
+      "end": 1869.3,
+      "text": "In the next lecture we will see how to make frontend and how to deploy it by connecting it."
+    },
+    {
+      "start": 1869.3,
+      "end": 1872.3,
+      "text": "Till then meet you and if you have any doubt then please ask."
+    }
+  ],
+  "complete": true
+}

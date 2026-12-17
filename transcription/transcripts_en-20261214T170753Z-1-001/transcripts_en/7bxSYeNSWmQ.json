@@ -1,0 +1,3390 @@
+{
+  "lecture": 19,
+  "video_id": "7bxSYeNSWmQ",
+  "title": "15 | Quadrant Vector Database | Free AI Engineer Course | 8 Weeks",
+  "playlist_id": "PLW4OpyGE0RdY",
+  "model": "large-v3",
+  "source_language": "hi",
+  "language": "en",
+  "task": "translate",
+  "sample_only": false,
+  "duration": 1859.1786875,
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 7.5,
+      "text": "In the last lecture, we had made a fully ragged system with embeddings."
+    },
+    {
+      "start": 7.5,
+      "end": 12.5,
+      "text": "First, we made a ragged system without embeddings with a useless retrieval function and then embeddings."
+    },
+    {
+      "start": 12.5,
+      "end": 20.5,
+      "text": "But after that, we had told you in the last part where our knowledge is in the Python dictionary."
+    },
+    {
+      "start": 20.5,
+      "end": 26.5,
+      "text": "In this lecture, we will integrate the quadrant in our ragged system."
+    },
+    {
+      "start": 26.5,
+      "end": 28.5,
+      "text": "Now, what is a quadrant?"
+    },
+    {
+      "start": 28.5,
+      "end": 32.5,
+      "text": "A quadrant can be understood as a vector DB or vector database."
+    },
+    {
+      "start": 32.5,
+      "end": 36.5,
+      "text": "Before we get into the quadrant and see what happens in it,"
+    },
+    {
+      "start": 36.5,
+      "end": 39.5,
+      "text": "in any interview or any RAG related interview,"
+    },
+    {
+      "start": 39.5,
+      "end": 41.5,
+      "text": "some questions will be asked."
+    },
+    {
+      "start": 41.5,
+      "end": 44.5,
+      "text": "First of all, you will be asked why vector DB?"
+    },
+    {
+      "start": 44.5,
+      "end": 46.5,
+      "text": "Why vector DB?"
+    },
+    {
+      "start": 46.5,
+      "end": 47.5,
+      "text": "Why embeddings?"
+    },
+    {
+      "start": 47.5,
+      "end": 49.5,
+      "text": "We have got its answer in the last one."
+    },
+    {
+      "start": 49.5,
+      "end": 50.5,
+      "text": "Why to use embeddings?"
+    },
+    {
+      "start": 50.5,
+      "end": 53.5,
+      "text": "We are using embeddings because we want to make retrieval function smart."
+    },
+    {
+      "start": 53.5,
+      "end": 54.5,
+      "text": "What does embedding do?"
+    },
+    {
+      "start": 54.5,
+      "end": 58.5,
+      "text": "It converts the string into an array and it is easy to match the array."
+    },
+    {
+      "start": 58.5,
+      "end": 60.5,
+      "text": "That is why it is called embedding."
+    },
+    {
+      "start": 60.5,
+      "end": 63.5,
+      "text": "But why vector DB? Why not write in the same code?"
+    },
+    {
+      "start": 63.5,
+      "end": 67.5,
+      "text": "Why learn quadrants? Why learn different vector DB software?"
+    },
+    {
+      "start": 67.5,
+      "end": 68.5,
+      "text": "What was the answer to this?"
+    },
+    {
+      "start": 68.5,
+      "end": 73.5,
+      "text": "The answer to this was that in your Python code, it is fine for small things."
+    },
+    {
+      "start": 73.5,
+      "end": 76.5,
+      "text": "If you want to do 7 lines and have a knowledge base of 10 lines, then it is fine."
+    },
+    {
+      "start": 76.5,
+      "end": 79.5,
+      "text": "But as soon as your knowledge base increases,"
+    },
+    {
+      "start": 79.5,
+      "end": 83.5,
+      "text": "as soon as your knowledge base increases in size,"
+    },
+    {
+      "start": 83.5,
+      "end": 90.5,
+      "text": "First your knowledge base is of 7 lines, this can be of 700 lines, in some company it can be of 7 million lines."
+    },
+    {
+      "start": 90.5,
+      "end": 96.5,
+      "text": "So as the size of the knowledge base increases, you will have some problems."
+    },
+    {
+      "start": 96.5,
+      "end": 101.5,
+      "text": "First of all, time. What time? What did the embedding retrieval function do?"
+    },
+    {
+      "start": 101.5,
+      "end": 106.5,
+      "text": "Suppose 7 lines are written, so what did it do in each line?"
+    },
+    {
+      "start": 106.5,
+      "end": 115.5,
+      "text": "it used to get cosine similarity and top k which means top 2 cosine similarity line used to return to you"
+    },
+    {
+      "start": 115.5,
+      "end": 119.5,
+      "text": "if it is going on every line then what is this? this is a linear search"
+    },
+    {
+      "start": 119.5,
+      "end": 123.5,
+      "text": "this is a linear search that you are going on every line and getting the score"
+    },
+    {
+      "start": 123.5,
+      "end": 127.5,
+      "text": "what will happen with this? when you are running on the knowledge base of 7 lines"
+    },
+    {
+      "start": 127.5,
+      "end": 132.5,
+      "text": "then it becomes instant, you don't even know that it becomes within ms or nanosecond"
+    },
+    {
+      "start": 132.5,
+      "end": 141.1,
+      "text": "But for example, if you want to run on 10,000 lines and you have 10,000 vectors, then how much time will it take?"
+    },
+    {
+      "start": 141.1,
+      "end": 143.6,
+      "text": "It may take you 1 second."
+    },
+    {
+      "start": 143.6,
+      "end": 151.0,
+      "text": "If you have a database of 1 million lines and you have stored 10 lakh vectors, then how much time will it take?"
+    },
+    {
+      "start": 151.0,
+      "end": 153.5,
+      "text": "It may take you 30 seconds."
+    },
+    {
+      "start": 153.5,
+      "end": 157.74,
+      "text": "this is just to search for every query"
+    },
+    {
+      "start": 157.74,
+      "end": 162.88,
+      "text": "it will take the same time to make its embedding"
+    },
+    {
+      "start": 162.88,
+      "end": 165.38,
+      "text": "but that's a different thing, embedding is to be made in this but"
+    },
+    {
+      "start": 165.38,
+      "end": 166.88,
+      "text": "to search"
+    },
+    {
+      "start": 166.88,
+      "end": 169.78,
+      "text": "the one who used to do linear search that go to every vector"
+    },
+    {
+      "start": 169.78,
+      "end": 174.06,
+      "text": "query and get the cosine similarity of this vector and in the end return top k"
+    },
+    {
+      "start": 174.06,
+      "end": 175.62,
+      "text": "this will take time"
+    },
+    {
+      "start": 175.62,
+      "end": 178.7,
+      "text": "so 30 seconds is not acceptable, imagine 30 seconds"
+    },
+    {
+      "start": 178.7,
+      "end": 180.82,
+      "text": "you are asking everything from chat GPT"
+    },
+    {
+      "start": 180.82,
+      "end": 182.82,
+      "text": "it is taking time of at least 30 seconds"
+    },
+    {
+      "start": 182.82,
+      "end": 185.6,
+      "text": "So the user will get frustrated, but it doesn't work in reality."
+    },
+    {
+      "start": 185.6,
+      "end": 187.6,
+      "text": "So the first reason is time."
+    },
+    {
+      "start": 187.6,
+      "end": 189.6,
+      "text": "Our Python code can't do this."
+    },
+    {
+      "start": 189.6,
+      "end": 191.6,
+      "text": "The second reason is not just time."
+    },
+    {
+      "start": 191.6,
+      "end": 193.6,
+      "text": "The second reason is persistence."
+    },
+    {
+      "start": 193.6,
+      "end": 195.6,
+      "text": "Yes, persistence."
+    },
+    {
+      "start": 195.6,
+      "end": 197.6,
+      "text": "What is persistence?"
+    },
+    {
+      "start": 197.6,
+      "end": 199.6,
+      "text": "What is persistence?"
+    },
+    {
+      "start": 199.6,
+      "end": 201.6,
+      "text": "Suppose we are running our code on our laptop."
+    },
+    {
+      "start": 201.6,
+      "end": 203.6,
+      "text": "The electricity in my house has been cut."
+    },
+    {
+      "start": 203.6,
+      "end": 205.6,
+      "text": "The electricity in my house has been cut."
+    },
+    {
+      "start": 205.6,
+      "end": 207.6,
+      "text": "Now what will happen is that when the electricity comes back,"
+    },
+    {
+      "start": 207.6,
+      "end": 209.6,
+      "text": "we will have to run this program again."
+    },
+    {
+      "start": 209.6,
+      "end": 211.6,
+      "text": "Now what will happen is that"
+    },
+    {
+      "start": 211.6,
+      "end": 216.6,
+      "text": "10 million line embedding will be made, this embedding will be stored somewhere again."
+    },
+    {
+      "start": 216.6,
+      "end": 221.6,
+      "text": "What does this mean? As soon as the electricity goes, the whole vector is lost."
+    },
+    {
+      "start": 221.6,
+      "end": 226.6,
+      "text": "Suppose it took you an hour to make this 1 million vector."
+    },
+    {
+      "start": 226.6,
+      "end": 229.6,
+      "text": "As soon as the electricity goes, it will be completely destroyed."
+    },
+    {
+      "start": 229.6,
+      "end": 232.6,
+      "text": "Next time when you start, it will take an hour again."
+    },
+    {
+      "start": 232.6,
+      "end": 236.6,
+      "text": "That's why it takes time in embedding to make that vector."
+    },
+    {
+      "start": 236.6,
+      "end": 238.6,
+      "text": "In embedding, it says to wait for some time."
+    },
+    {
+      "start": 238.6,
+      "end": 240.6,
+      "text": "It took 10 seconds in 7 lines."
+    },
+    {
+      "start": 240.6,
+      "end": 242.6,
+      "text": "Calculate in 1 million lines how long it will take."
+    },
+    {
+      "start": 242.6,
+      "end": 244.6,
+      "text": "Every time it will take an hour."
+    },
+    {
+      "start": 244.6,
+      "end": 246.6,
+      "text": "Persistence."
+    },
+    {
+      "start": 246.6,
+      "end": 248.6,
+      "text": "What is quadrant? Quadrant persistence."
+    },
+    {
+      "start": 248.6,
+      "end": 250.6,
+      "text": "Once you make embedding and send it in quadrant"
+    },
+    {
+      "start": 250.6,
+      "end": 252.6,
+      "text": "then it will remain there."
+    },
+    {
+      "start": 252.6,
+      "end": 254.6,
+      "text": "Whether your laptop has electricity or not."
+    },
+    {
+      "start": 254.6,
+      "end": 256.6,
+      "text": "You just have to use it."
+    },
+    {
+      "start": 256.6,
+      "end": 258.6,
+      "text": "3rd challenge. Memory. Yes. Memory."
+    },
+    {
+      "start": 258.6,
+      "end": 260.6,
+      "text": "Why will we store vector on our machine?"
+    },
+    {
+      "start": 260.6,
+      "end": 262.6,
+      "text": "We had told you."
+    },
+    {
+      "start": 262.6,
+      "end": 264.6,
+      "text": "To store vector of 7 lines"
+    },
+    {
+      "start": 264.6,
+      "end": 266.6,
+      "text": "7 KB space or 7 MB space"
+    },
+    {
+      "start": 266.6,
+      "end": 272.1,
+      "text": "In order to store a line of 1 million, it will take 7GB of RAM."
+    },
+    {
+      "start": 272.1,
+      "end": 274.1,
+      "text": "How will 7GB of RAM be stored in your laptop?"
+    },
+    {
+      "start": 274.1,
+      "end": 278.6,
+      "text": "If your laptop has 8GB of RAM, then how will it be stored in the production case of a laptop or a server?"
+    },
+    {
+      "start": 278.6,
+      "end": 279.6,
+      "text": "So what is the second thing?"
+    },
+    {
+      "start": 279.6,
+      "end": 280.6,
+      "text": "What is the third thing?"
+    },
+    {
+      "start": 280.6,
+      "end": 281.6,
+      "text": "Memory."
+    },
+    {
+      "start": 281.6,
+      "end": 284.6,
+      "text": "So the first thing is time, persistence and memory."
+    },
+    {
+      "start": 284.6,
+      "end": 285.6,
+      "text": "Time, persistence or memory."
+    },
+    {
+      "start": 285.6,
+      "end": 288.6,
+      "text": "There are two or three more things like concurrent access."
+    },
+    {
+      "start": 288.6,
+      "end": 289.6,
+      "text": "What is it?"
+    },
+    {
+      "start": 289.6,
+      "end": 290.6,
+      "text": "Concurrent."
+    },
+    {
+      "start": 290.6,
+      "end": 291.6,
+      "text": "But all this is not that important."
+    },
+    {
+      "start": 291.6,
+      "end": 292.6,
+      "text": "It depends on the software."
+    },
+    {
+      "start": 292.6,
+      "end": 294.6,
+      "text": "But what is the main reason?"
+    },
+    {
+      "start": 294.6,
+      "end": 297.6,
+      "text": "For these three reasons, we need vector DB."
+    },
+    {
+      "start": 297.6,
+      "end": 300.6,
+      "text": "Now, it is not that only Quadrant is a vector DB."
+    },
+    {
+      "start": 300.6,
+      "end": 301.6,
+      "text": "There are a lot of them."
+    },
+    {
+      "start": 301.6,
+      "end": 303.6,
+      "text": "For example, there is a software called Vevelet."
+    },
+    {
+      "start": 303.6,
+      "end": 305.6,
+      "text": "This is also like Quadrant."
+    },
+    {
+      "start": 305.6,
+      "end": 307.6,
+      "text": "Chroma DB is also a vector DB."
+    },
+    {
+      "start": 307.6,
+      "end": 309.6,
+      "text": "There is one called PHYS."
+    },
+    {
+      "start": 309.6,
+      "end": 310.6,
+      "text": "This is also a vector DB."
+    },
+    {
+      "start": 310.6,
+      "end": 311.6,
+      "text": "And Quadrant."
+    },
+    {
+      "start": 311.6,
+      "end": 312.6,
+      "text": "So, what is Quadrant?"
+    },
+    {
+      "start": 312.6,
+      "end": 314.6,
+      "text": "Quadrant is just a vector DB."
+    },
+    {
+      "start": 314.6,
+      "end": 316.6,
+      "text": "For example, LLM is of many types."
+    },
+    {
+      "start": 316.6,
+      "end": 317.6,
+      "text": "There is LLM of Grog."
+    },
+    {
+      "start": 317.6,
+      "end": 318.6,
+      "text": "There is LLM of ChartGPT."
+    },
+    {
+      "start": 318.6,
+      "end": 319.6,
+      "text": "There is LLM of Claude."
+    },
+    {
+      "start": 319.6,
+      "end": 320.6,
+      "text": "There is LLM of Gemini."
+    },
+    {
+      "start": 320.6,
+      "end": 322.6,
+      "text": "Similarly, vector DB is also of many companies."
+    },
+    {
+      "start": 322.6,
+      "end": 328.6,
+      "text": "Why are we using quadrant from here? Because there are 2-3 practical things that we are telling for our course."
+    },
+    {
+      "start": 328.6,
+      "end": 331.6,
+      "text": "Firstly, there is a free option in this. Okay?"
+    },
+    {
+      "start": 331.6,
+      "end": 335.6,
+      "text": "And there is also pinecone. Pinecone is a very famous thing."
+    },
+    {
+      "start": 335.6,
+      "end": 338.6,
+      "text": "Firstly, there is a free option available in this."
+    },
+    {
+      "start": 338.6,
+      "end": 342.6,
+      "text": "Like if you use pinecone, then you will have to pay. You will not get any free access in it."
+    },
+    {
+      "start": 342.6,
+      "end": 345.6,
+      "text": "Quadrant gives you up to 1 GB and all your work will be done in it."
+    },
+    {
+      "start": 345.6,
+      "end": 350.6,
+      "text": "So firstly, you don't want to pay to learn. So there is a free option available in this."
+    },
+    {
+      "start": 350.6,
+      "end": 355.6,
+      "text": "And it is very easy to use. Easy to write and easy to use."
+    },
+    {
+      "start": 355.6,
+      "end": 358.6,
+      "text": "Easy to write and easy to use."
+    },
+    {
+      "start": 358.6,
+      "end": 362.6,
+      "text": "For example, if we start teaching Vevelet, then Vevelet has steep learning."
+    },
+    {
+      "start": 362.6,
+      "end": 364.6,
+      "text": "What is there in Vevelet? Steep learning."
+    },
+    {
+      "start": 364.6,
+      "end": 367.6,
+      "text": "To understand and use Vevelet is very steep."
+    },
+    {
+      "start": 367.6,
+      "end": 369.6,
+      "text": "It will take you a lot of time to learn it."
+    },
+    {
+      "start": 369.6,
+      "end": 371.6,
+      "text": "You will learn Quadrant immediately. You will start using it immediately."
+    },
+    {
+      "start": 371.6,
+      "end": 374.6,
+      "text": "You will learn Quadrant if you like the work."
+    },
+    {
+      "start": 374.6,
+      "end": 376.6,
+      "text": "So because of these two, you can learn Quadrant."
+    },
+    {
+      "start": 376.6,
+      "end": 378.6,
+      "text": "It is not that only Quadrant is used. You can use anything."
+    },
+    {
+      "start": 378.6,
+      "end": 385.6,
+      "text": "Chroma DB, PG Vector, yes PG Vector is also there but there are some trade-offs in both of them."
+    },
+    {
+      "start": 385.6,
+      "end": 390.6,
+      "text": "We are using Quadrant for practical reasons. It is not that we are promoting Quadrant because Quadrant has given us money."
+    },
+    {
+      "start": 390.6,
+      "end": 396.6,
+      "text": "It is not like that. We don't want to spend money on your work. So this was the reason why we should use Vector DB."
+    },
+    {
+      "start": 396.6,
+      "end": 400.6,
+      "text": "Now let's talk about what is Quadrant. Quadrant is a Vector DB but what is it?"
+    },
+    {
+      "start": 400.6,
+      "end": 406.6,
+      "text": "So see what is Quadrant? It is a vector database."
+    },
+    {
+      "start": 406.6,
+      "end": 408.6,
+      "text": "Now you must have heard about database."
+    },
+    {
+      "start": 408.6,
+      "end": 410.6,
+      "text": "You must have studied SQL in college."
+    },
+    {
+      "start": 410.6,
+      "end": 411.6,
+      "text": "So what is SQL?"
+    },
+    {
+      "start": 411.6,
+      "end": 412.6,
+      "text": "SQL has database."
+    },
+    {
+      "start": 412.6,
+      "end": 413.6,
+      "text": "What is there in database?"
+    },
+    {
+      "start": 413.6,
+      "end": 415.6,
+      "text": "We are talking about SQL database."
+    },
+    {
+      "start": 415.6,
+      "end": 417.6,
+      "text": "It has tables."
+    },
+    {
+      "start": 417.6,
+      "end": 418.6,
+      "text": "What is there?"
+    },
+    {
+      "start": 418.6,
+      "end": 419.6,
+      "text": "It has tables."
+    },
+    {
+      "start": 419.6,
+      "end": 420.6,
+      "text": "What does table mean?"
+    },
+    {
+      "start": 420.6,
+      "end": 422.6,
+      "text": "It is a table."
+    },
+    {
+      "start": 422.6,
+      "end": 424.6,
+      "text": "Now it has columns."
+    },
+    {
+      "start": 424.6,
+      "end": 426.6,
+      "text": "For example, there is a column of ID."
+    },
+    {
+      "start": 426.6,
+      "end": 427.6,
+      "text": "There is a column of name."
+    },
+    {
+      "start": 427.6,
+      "end": 429.6,
+      "text": "And there is a column of address."
+    },
+    {
+      "start": 429.6,
+      "end": 431.6,
+      "text": "So how things are stored in SQL?"
+    },
+    {
+      "start": 431.6,
+      "end": 432.6,
+      "text": "They are stored in table."
+    },
+    {
+      "start": 432.6,
+      "end": 434.6,
+      "text": "How things are stored in SQL?"
+    },
+    {
+      "start": 434.6,
+      "end": 435.6,
+      "text": "They are stored in table."
+    },
+    {
+      "start": 435.6,
+      "end": 437.6,
+      "text": "It is stored in a table."
+    },
+    {
+      "start": 437.6,
+      "end": 439.6,
+      "text": "Now there are rows in this."
+    },
+    {
+      "start": 439.6,
+      "end": 441.6,
+      "text": "For example, ID number 101"
+    },
+    {
+      "start": 441.6,
+      "end": 443.6,
+      "text": "and this person's name is Pratyush"
+    },
+    {
+      "start": 443.6,
+      "end": 445.6,
+      "text": "and his address is Bangalore."
+    },
+    {
+      "start": 445.6,
+      "end": 447.6,
+      "text": "102, this person's name is Soham"
+    },
+    {
+      "start": 447.6,
+      "end": 449.6,
+      "text": "and his address is Delhi."
+    },
+    {
+      "start": 449.6,
+      "end": 451.6,
+      "text": "So tables are stored in SQL like this."
+    },
+    {
+      "start": 451.6,
+      "end": 453.6,
+      "text": "Vector database is also a database"
+    },
+    {
+      "start": 453.6,
+      "end": 455.6,
+      "text": "but there is no table here."
+    },
+    {
+      "start": 455.6,
+      "end": 457.6,
+      "text": "What happens here?"
+    },
+    {
+      "start": 457.6,
+      "end": 459.6,
+      "text": "There are collections."
+    },
+    {
+      "start": 459.6,
+      "end": 461.6,
+      "text": "We are explaining this to you"
+    },
+    {
+      "start": 461.6,
+      "end": 463.6,
+      "text": "because you can show a project of a quadrant"
+    },
+    {
+      "start": 463.6,
+      "end": 466.6,
+      "text": "but you may be asked that what is a quadrant?"
+    },
+    {
+      "start": 466.6,
+      "end": 468.6,
+      "text": "Tell me what is a quadrant?"
+    },
+    {
+      "start": 468.6,
+      "end": 470.6,
+      "text": "It comes from top to bottom or you just copy the code?"
+    },
+    {
+      "start": 470.6,
+      "end": 472.6,
+      "text": "That is why I am telling you, so listen carefully."
+    },
+    {
+      "start": 472.6,
+      "end": 476.6,
+      "text": "Like in SQL databases, there are tables."
+    },
+    {
+      "start": 476.6,
+      "end": 479.6,
+      "text": "In traditional databases, there are tables."
+    },
+    {
+      "start": 479.6,
+      "end": 484.6,
+      "text": "In vector databases, tables are called collections."
+    },
+    {
+      "start": 484.6,
+      "end": 485.6,
+      "text": "It is a good thing."
+    },
+    {
+      "start": 485.6,
+      "end": 487.6,
+      "text": "Now what does this table store?"
+    },
+    {
+      "start": 487.6,
+      "end": 489.6,
+      "text": "It stores rows."
+    },
+    {
+      "start": 489.6,
+      "end": 490.6,
+      "text": "It stores rows of text."
+    },
+    {
+      "start": 490.6,
+      "end": 492.6,
+      "text": "In table, rows and columns are stored."
+    },
+    {
+      "start": 492.6,
+      "end": 497.6,
+      "text": "Collection stores your vector."
+    },
+    {
+      "start": 497.6,
+      "end": 499.6,
+      "text": "Vector means it stores array."
+    },
+    {
+      "start": 499.6,
+      "end": 502.6,
+      "text": "The array of 384 size that we make of embeddings."
+    },
+    {
+      "start": 502.6,
+      "end": 504.6,
+      "text": "This array stores here."
+    },
+    {
+      "start": 504.6,
+      "end": 507.6,
+      "text": "This array stores this vector database."
+    },
+    {
+      "start": 507.6,
+      "end": 511.6,
+      "text": "But it does not store only vector."
+    },
+    {
+      "start": 511.6,
+      "end": 514.6,
+      "text": "Now in table, vector is its data."
+    },
+    {
+      "start": 514.6,
+      "end": 516.6,
+      "text": "Vector is data which is being stored."
+    },
+    {
+      "start": 516.6,
+      "end": 519.6,
+      "text": "Now in table, every data is called row."
+    },
+    {
+      "start": 519.6,
+      "end": 520.6,
+      "text": "Every data is called row."
+    },
+    {
+      "start": 520.6,
+      "end": 523.6,
+      "text": "This is row number 1, this is row number 2 and so on and so forth."
+    },
+    {
+      "start": 523.6,
+      "end": 528.6,
+      "text": "In collection, every row is called a point."
+    },
+    {
+      "start": 528.6,
+      "end": 530.6,
+      "text": "What is called? Point is called."
+    },
+    {
+      "start": 530.6,
+      "end": 533.6,
+      "text": "Now there are three things in this point primarily."
+    },
+    {
+      "start": 533.6,
+      "end": 535.6,
+      "text": "What are they? There are three things."
+    },
+    {
+      "start": 535.6,
+      "end": 537.6,
+      "text": "First of all, the ID of this point."
+    },
+    {
+      "start": 537.6,
+      "end": 539.6,
+      "text": "The ID here is the same ID."
+    },
+    {
+      "start": 539.6,
+      "end": 542.6,
+      "text": "Let's say its ID is 101."
+    },
+    {
+      "start": 542.6,
+      "end": 546.6,
+      "text": "Second, its actual vector."
+    },
+    {
+      "start": 546.6,
+      "end": 552.6,
+      "text": "This 384 or any size embedding is the actual vector of this vector."
+    },
+    {
+      "start": 552.6,
+      "end": 556.6,
+      "text": "And the third one is called payload."
+    },
+    {
+      "start": 556.6,
+      "end": 558.6,
+      "text": "What is payload?"
+    },
+    {
+      "start": 558.6,
+      "end": 562.6,
+      "text": "Payload is the actual data of the vector."
+    },
+    {
+      "start": 562.6,
+      "end": 565.6,
+      "text": "The data from which the vector is made is the actual data."
+    },
+    {
+      "start": 565.6,
+      "end": 568.6,
+      "text": "So suppose this vector is made in this way,"
+    },
+    {
+      "start": 568.6,
+      "end": 571.6,
+      "text": "1, 0, 1, minus 2, minus 3, minus 1,"
+    },
+    {
+      "start": 571.6,
+      "end": 573.6,
+      "text": "just to tell you that this is its vector."
+    },
+    {
+      "start": 573.6,
+      "end": 578.2,
+      "text": "But this vector will be made from some data, some string or some line."
+    },
+    {
+      "start": 578.2,
+      "end": 579.7,
+      "text": "What was that line?"
+    },
+    {
+      "start": 579.7,
+      "end": 586.6,
+      "text": "Let's assume that line was that Pratyush is a good teacher."
+    },
+    {
+      "start": 586.6,
+      "end": 590.3,
+      "text": "This was actually the line from which this vector was made."
+    },
+    {
+      "start": 590.3,
+      "end": 592.7,
+      "text": "So, what do we call a row in a collection?"
+    },
+    {
+      "start": 592.7,
+      "end": 593.6,
+      "text": "A point."
+    },
+    {
+      "start": 593.6,
+      "end": 595.5,
+      "text": "There are three things in a point."
+    },
+    {
+      "start": 595.5,
+      "end": 597.4,
+      "text": "First of all, the ID of that point."
+    },
+    {
+      "start": 597.4,
+      "end": 599.4,
+      "text": "After that, the vector of that point."
+    },
+    {
+      "start": 599.4,
+      "end": 604.4,
+      "text": "Do you want to store a vector on which there is a cosine similarity and on which there are all sorts of things to be solved?"
+    },
+    {
+      "start": 604.4,
+      "end": 607.4,
+      "text": "And what is the actual payload of that vector?"
+    },
+    {
+      "start": 607.4,
+      "end": 609.4,
+      "text": "From which data is that vector made?"
+    },
+    {
+      "start": 609.4,
+      "end": 611.4,
+      "text": "What was the data of that vector?"
+    },
+    {
+      "start": 611.4,
+      "end": 614.4,
+      "text": "On which data did you put the embedding that you got that vector?"
+    },
+    {
+      "start": 614.4,
+      "end": 617.4,
+      "text": "So these three things are stored in the quadrant."
+    },
+    {
+      "start": 617.4,
+      "end": 619.4,
+      "text": "These three things but why are they stored?"
+    },
+    {
+      "start": 619.4,
+      "end": 621.4,
+      "text": "You will think that it is not of an empty vector."
+    },
+    {
+      "start": 621.4,
+      "end": 623.4,
+      "text": "What is the need to store this payload?"
+    },
+    {
+      "start": 623.4,
+      "end": 626.4,
+      "text": "The need to store that payload is that"
+    },
+    {
+      "start": 626.4,
+      "end": 630.4,
+      "text": "Suppose you are making your own RAG system."
+    },
+    {
+      "start": 630.4,
+      "end": 631.4,
+      "text": "What is RAG?"
+    },
+    {
+      "start": 631.4,
+      "end": 638.4,
+      "text": "Retrieval, Augmented and Generation."
+    },
+    {
+      "start": 638.4,
+      "end": 640.4,
+      "text": "There are three steps in RAG."
+    },
+    {
+      "start": 640.4,
+      "end": 641.4,
+      "text": "What are they?"
+    },
+    {
+      "start": 641.4,
+      "end": 643.4,
+      "text": "Retrieval, Augmented and Generation."
+    },
+    {
+      "start": 643.4,
+      "end": 649.4,
+      "text": "Retrieval means retrieving data from your query based on knowledge."
+    },
+    {
+      "start": 649.4,
+      "end": 650.4,
+      "text": "Who does this?"
+    },
+    {
+      "start": 650.4,
+      "end": 652.4,
+      "text": "It is the retrieve function."
+    },
+    {
+      "start": 652.4,
+      "end": 655.4,
+      "text": "Now we are saying that we will not make the function."
+    },
+    {
+      "start": 655.4,
+      "end": 660.4,
+      "text": "it will send the whole vector to the quadrant that you store and you only retrieve and give us the data."
+    },
+    {
+      "start": 660.4,
+      "end": 667.4,
+      "text": "So, for example, what did you do? You prepared a knowledge base in your laptop."
+    },
+    {
+      "start": 667.4,
+      "end": 672.4,
+      "text": "What happened to the knowledge base? Assume this is the data of 7 lines. 1, 2, 3, 4, 5."
+    },
+    {
+      "start": 672.4,
+      "end": 677.4,
+      "text": "Assume this is the data of 5 lines. This is a simple .txt file. This is your knowledge base."
+    },
+    {
+      "start": 677.4,
+      "end": 683.4,
+      "text": "After that, what did you do? After that, you put it in the embedding, sentence transformer."
+    },
+    {
+      "start": 683.4,
+      "end": 689.4,
+      "text": "So now what happened? Every line has become a vector, every line has become a vector."
+    },
+    {
+      "start": 689.4,
+      "end": 696.4,
+      "text": "What is the size of the vector? 384. Why? Because we are using that mini LLM model, so this vector has become a vector."
+    },
+    {
+      "start": 696.4,
+      "end": 700.4,
+      "text": "Now you are saying that this is my vector. Now we will send it to the quadrant."
+    },
+    {
+      "start": 700.4,
+      "end": 705.4,
+      "text": "We will send it to the quadrant that store it. What will the quadrant do?"
+    },
+    {
+      "start": 705.4,
+      "end": 711.4,
+      "text": "This vector will take the ID of 101 and the name of this vector is V1."
+    },
+    {
+      "start": 711.4,
+      "end": 714.4,
+      "text": "And it will store the actual line 1."
+    },
+    {
+      "start": 714.4,
+      "end": 716.4,
+      "text": "How will this vector do this?"
+    },
+    {
+      "start": 716.4,
+      "end": 719.4,
+      "text": "102, V2 and its actual line."
+    },
+    {
+      "start": 719.4,
+      "end": 721.4,
+      "text": "And suppose it comes till here."
+    },
+    {
+      "start": 721.4,
+      "end": 724.4,
+      "text": "105, V5 and line 5."
+    },
+    {
+      "start": 724.4,
+      "end": 726.4,
+      "text": "This quadrant is stored."
+    },
+    {
+      "start": 726.4,
+      "end": 728.4,
+      "text": "What is every thing?"
+    },
+    {
+      "start": 728.4,
+      "end": 730.4,
+      "text": "It has a point."
+    },
+    {
+      "start": 730.4,
+      "end": 731.4,
+      "text": "This is point 1."
+    },
+    {
+      "start": 731.4,
+      "end": 732.4,
+      "text": "This is point 2."
+    },
+    {
+      "start": 732.4,
+      "end": 733.4,
+      "text": "And so on and so forth."
+    },
+    {
+      "start": 733.4,
+      "end": 735.4,
+      "text": "So, this is stored in the quadrant."
+    },
+    {
+      "start": 735.4,
+      "end": 738.4,
+      "text": "Now, you write your retrieval function."
+    },
+    {
+      "start": 738.4,
+      "end": 739.4,
+      "text": "And you say that we are not our own,"
+    },
+    {
+      "start": 739.4,
+      "end": 741.4,
+      "text": "we are retrieval,"
+    },
+    {
+      "start": 741.4,
+      "end": 742.4,
+      "text": "from which we get the context."
+    },
+    {
+      "start": 742.4,
+      "end": 744.4,
+      "text": "Retrieval function means"
+    },
+    {
+      "start": 744.4,
+      "end": 745.4,
+      "text": "context function."
+    },
+    {
+      "start": 745.4,
+      "end": 747.4,
+      "text": "Which top two lines are matching"
+    },
+    {
+      "start": 747.4,
+      "end": 749.4,
+      "text": "with your query."
+    },
+    {
+      "start": 749.4,
+      "end": 751.4,
+      "text": "This is what retrieval means."
+    },
+    {
+      "start": 751.4,
+      "end": 752.4,
+      "text": "Which two knowledge lines are matching"
+    },
+    {
+      "start": 752.4,
+      "end": 753.4,
+      "text": "with your query."
+    },
+    {
+      "start": 753.4,
+      "end": 755.4,
+      "text": "This is retrieval."
+    },
+    {
+      "start": 755.4,
+      "end": 757.4,
+      "text": "Now, you send your retrieval to this quadrant."
+    },
+    {
+      "start": 757.4,
+      "end": 758.4,
+      "text": "What will quadrant do?"
+    },
+    {
+      "start": 758.4,
+      "end": 760.4,
+      "text": "Quadrant will take two things."
+    },
+    {
+      "start": 760.4,
+      "end": 762.4,
+      "text": "Quadrant will take the vector of your query."
+    },
+    {
+      "start": 762.4,
+      "end": 766.4,
+      "text": "take the vector of your query, after that what will the quadrant do?"
+    },
+    {
+      "start": 766.4,
+      "end": 772.4,
+      "text": "it will do cosine similarity with these 5 vectors of your query"
+    },
+    {
+      "start": 772.4,
+      "end": 774.4,
+      "text": "not one by one, I will tell you later how it will not do it by one by one"
+    },
+    {
+      "start": 774.4,
+      "end": 778.4,
+      "text": "it does it with a good method but in the core, what is it doing in the core?"
+    },
+    {
+      "start": 778.4,
+      "end": 782.4,
+      "text": "quadrant is doing this only, it will do cosine similarity with these 5 vectors of your query"
+    },
+    {
+      "start": 782.4,
+      "end": 786.4,
+      "text": "and select the top 2, suppose you select the quadrant"
+    },
+    {
+      "start": 786.4,
+      "end": 789.4,
+      "text": "according to your query, which are the top 2 vectors?"
+    },
+    {
+      "start": 789.4,
+      "end": 792.4,
+      "text": "one is v1 and one is v5"
+    },
+    {
+      "start": 792.4,
+      "end": 794.4,
+      "text": "now you have to return the quadrant"
+    },
+    {
+      "start": 794.4,
+      "end": 799.4,
+      "text": "but if quadrant returns only vector"
+    },
+    {
+      "start": 799.4,
+      "end": 802.4,
+      "text": "v1 or v5"
+    },
+    {
+      "start": 802.4,
+      "end": 804.4,
+      "text": "then what will you send in your llm"
+    },
+    {
+      "start": 804.4,
+      "end": 807.4,
+      "text": "you have to send actual context line in your llm"
+    },
+    {
+      "start": 807.4,
+      "end": 810.4,
+      "text": "you have to send actual knowledge line in your llm"
+    },
+    {
+      "start": 810.4,
+      "end": 813.4,
+      "text": "then only llm will read it and give you the answer"
+    },
+    {
+      "start": 813.4,
+      "end": 816.4,
+      "text": "if you send vector or array in your llm"
+    },
+    {
+      "start": 816.4,
+      "end": 819.4,
+      "text": "then LLM will not understand what to do with this vector."
+    },
+    {
+      "start": 819.4,
+      "end": 822.4,
+      "text": "LLM will read an array and will give a small answer"
+    },
+    {
+      "start": 822.4,
+      "end": 824.4,
+      "text": "that how many vacations we will get."
+    },
+    {
+      "start": 824.4,
+      "end": 826.4,
+      "text": "You give it two lines, then only it will read."
+    },
+    {
+      "start": 826.4,
+      "end": 828.4,
+      "text": "LLM is text based."
+    },
+    {
+      "start": 828.4,
+      "end": 830.4,
+      "text": "Then you will have to do the same in LLM"
+    },
+    {
+      "start": 830.4,
+      "end": 833.4,
+      "text": "that you convert this vector like this and do something."
+    },
+    {
+      "start": 833.4,
+      "end": 836.4,
+      "text": "That is why quadrant stores this payload."
+    },
+    {
+      "start": 836.4,
+      "end": 838.4,
+      "text": "For this purpose only."
+    },
+    {
+      "start": 838.4,
+      "end": 840.4,
+      "text": "When quadrant is sending you its top two results,"
+    },
+    {
+      "start": 840.4,
+      "end": 842.4,
+      "text": "then it will send you both those things."
+    },
+    {
+      "start": 842.4,
+      "end": 844.4,
+      "text": "It will also send you your vector"
+    },
+    {
+      "start": 844.4,
+      "end": 848.4,
+      "text": "and it will also send you the actual line of that vector"
+    },
+    {
+      "start": 848.4,
+      "end": 850.4,
+      "text": "that this is the actual line of that vector"
+    },
+    {
+      "start": 850.4,
+      "end": 851.4,
+      "text": "what will we pass in LLM?"
+    },
+    {
+      "start": 851.4,
+      "end": 853.4,
+      "text": "not vector, but line"
+    },
+    {
+      "start": 853.4,
+      "end": 856.4,
+      "text": "we will pass both the lines"
+    },
+    {
+      "start": 856.4,
+      "end": 858.4,
+      "text": "what will happen by sending vector or array in LLM?"
+    },
+    {
+      "start": 858.4,
+      "end": 860.4,
+      "text": "LLM is a text based machine"
+    },
+    {
+      "start": 860.4,
+      "end": 861.4,
+      "text": "send a line in it"
+    },
+    {
+      "start": 861.4,
+      "end": 863.4,
+      "text": "that is why quadrant works like this"
+    },
+    {
+      "start": 863.4,
+      "end": 864.4,
+      "text": "did you understand the whole thing?"
+    },
+    {
+      "start": 864.4,
+      "end": 865.4,
+      "text": "how does it work?"
+    },
+    {
+      "start": 865.4,
+      "end": 866.4,
+      "text": "listen again"
+    },
+    {
+      "start": 866.4,
+      "end": 872.4,
+      "text": "first of all, make a txt file of your knowledge"
+    },
+    {
+      "start": 872.4,
+      "end": 873.4,
+      "text": "after that what will you do?"
+    },
+    {
+      "start": 873.4,
+      "end": 877.4,
+      "text": "After that, we put an embedding model and converted everything into an array."
+    },
+    {
+      "start": 877.4,
+      "end": 881.4,
+      "text": "After that, we uploaded everything to the quadrant."
+    },
+    {
+      "start": 881.4,
+      "end": 883.4,
+      "text": "How is the quadrant storing them? Point-wise."
+    },
+    {
+      "start": 883.4,
+      "end": 887.4,
+      "text": "What happens in point? There is ID, vector and payload."
+    },
+    {
+      "start": 887.4,
+      "end": 889.4,
+      "text": "We wrote a simple retrieve function."
+    },
+    {
+      "start": 889.4,
+      "end": 891.4,
+      "text": "What happened in that?"
+    },
+    {
+      "start": 891.4,
+      "end": 893.4,
+      "text": "We sent our query vector to the quadrant."
+    },
+    {
+      "start": 893.4,
+      "end": 895.4,
+      "text": "What did we tell the quadrant?"
+    },
+    {
+      "start": 895.4,
+      "end": 897.4,
+      "text": "Give us top two results."
+    },
+    {
+      "start": 897.4,
+      "end": 899.4,
+      "text": "What did the quadrant do internally?"
+    },
+    {
+      "start": 899.4,
+      "end": 901.4,
+      "text": "It took your query vector,"
+    },
+    {
+      "start": 901.4,
+      "end": 905.4,
+      "text": "the points in his collection,"
+    },
+    {
+      "start": 905.4,
+      "end": 907.4,
+      "text": "took out the top two vectors"
+    },
+    {
+      "start": 907.4,
+      "end": 909.4,
+      "text": "and what did you get?"
+    },
+    {
+      "start": 909.4,
+      "end": 911.4,
+      "text": "Top two vectors and their payload"
+    },
+    {
+      "start": 911.4,
+      "end": 913.4,
+      "text": "and their line."
+    },
+    {
+      "start": 913.4,
+      "end": 915.4,
+      "text": "Who did you send these lines to?"
+    },
+    {
+      "start": 915.4,
+      "end": 917.4,
+      "text": "You sent it to your LLM."
+    },
+    {
+      "start": 917.4,
+      "end": 919.4,
+      "text": "What did LLM do?"
+    },
+    {
+      "start": 919.4,
+      "end": 921.4,
+      "text": "It read the line and you got the answer"
+    },
+    {
+      "start": 921.4,
+      "end": 923.4,
+      "text": "to your query."
+    },
+    {
+      "start": 923.4,
+      "end": 925.4,
+      "text": "This is Pura RAG using a vector database."
+    },
+    {
+      "start": 925.4,
+      "end": 927.4,
+      "text": "Now,"
+    },
+    {
+      "start": 927.4,
+      "end": 929.4,
+      "text": "we will show you the code of this"
+    },
+    {
+      "start": 929.4,
+      "end": 934.16,
+      "text": "But there are a lot of things left in it, like we have learnt a lot of tuning in LLM,"
+    },
+    {
+      "start": 934.16,
+      "end": 939.16,
+      "text": "we have learnt temperature in LLM, we have learnt a lot of things like what is its response format,"
+    },
+    {
+      "start": 939.16,
+      "end": 941.16,
+      "text": "we have learnt a lot of parameters basically."
+    },
+    {
+      "start": 941.16,
+      "end": 945.16,
+      "text": "There are a lot of things in Quadrant too that what are its parameters,"
+    },
+    {
+      "start": 945.16,
+      "end": 948.16,
+      "text": "you can do a lot of things in Quadrant, you can do category,"
+    },
+    {
+      "start": 948.16,
+      "end": 954.16,
+      "text": "you can select algorithm in Quadrant, like we told you that it doesn't check line by line,"
+    },
+    {
+      "start": 954.16,
+      "end": 956.16,
+      "text": "you were also checking that, so what will be the work of Quadrant?"
+    },
+    {
+      "start": 956.16,
+      "end": 964.16,
+      "text": "HNSW is an algorithm, we can use that or there are many other things that can be done in a quadrant, we will do that slowly."
+    },
+    {
+      "start": 964.16,
+      "end": 968.16,
+      "text": "We don't want to scare you at once by adding such a big school."
+    },
+    {
+      "start": 968.16,
+      "end": 973.16,
+      "text": "In the simple terms, quadrant is this, quadrant is integrated in your code."
+    },
+    {
+      "start": 973.16,
+      "end": 978.16,
+      "text": "But how will we write all this in code? It is very simple, everything is syntax, you just have to remember the syntax."
+    },
+    {
+      "start": 978.16,
+      "end": 980.16,
+      "text": "You will see that it will happen automatically."
+    },
+    {
+      "start": 980.16,
+      "end": 983.16,
+      "text": "Come, we will tell you the rest of the things in code."
+    },
+    {
+      "start": 983.16,
+      "end": 990.66,
+      "text": "But this is the introduction or let's say how the RAG system works along with a vector database."
+    },
+    {
+      "start": 990.66,
+      "end": 996.66,
+      "text": "Okay, let's go to the code, see the code is written part by part, as I said that everything is in syntax."
+    },
+    {
+      "start": 996.66,
+      "end": 1004.16,
+      "text": "No concept is used in this, no algorithm is being used anywhere, but before starting, remember one thing that you need two things in your quadrant."
+    },
+    {
+      "start": 1004.16,
+      "end": 1010.16,
+      "text": "Remember the first day when you set up, two things were made for you, the URL of the quadrant and the API key of the quadrant."
+    },
+    {
+      "start": 1010.16,
+      "end": 1016.16,
+      "text": "Your Quadrant would have expired at that time, it would have been deleted if you didn't use it."
+    },
+    {
+      "start": 1016.16,
+      "end": 1019.16,
+      "text": "What you have to do is the same thing you did that day."
+    },
+    {
+      "start": 1019.16,
+      "end": 1022.16,
+      "text": "Go to the Cloud Cluster of Quadrant."
+    },
+    {
+      "start": 1022.16,
+      "end": 1028.16,
+      "text": "Go to the Cloud Cluster of Quadrant and show your cluster ID and API key."
+    },
+    {
+      "start": 1028.16,
+      "end": 1030.16,
+      "text": "Let me show you."
+    },
+    {
+      "start": 1030.16,
+      "end": 1035.16,
+      "text": "Go to the same website and click on another cluster."
+    },
+    {
+      "start": 1035.16,
+      "end": 1039.16,
+      "text": "After that you will get the end point of your cluster."
+    },
+    {
+      "start": 1039.16,
+      "end": 1044.86,
+      "text": "and the API of your cluster will be shown to you at the same time as the cluster was shown at that time"
+    },
+    {
+      "start": 1044.86,
+      "end": 1046.66,
+      "text": "where to paste those two?"
+    },
+    {
+      "start": 1046.66,
+      "end": 1047.86,
+      "text": "in your env file"
+    },
+    {
+      "start": 1047.86,
+      "end": 1049.06,
+      "text": "how in env file?"
+    },
+    {
+      "start": 1049.06,
+      "end": 1052.36,
+      "text": "Quadrant's URL and Quadrant's API key"
+    },
+    {
+      "start": 1052.36,
+      "end": 1055.16,
+      "text": "Quadrant's URL and Quadrant's API key"
+    },
+    {
+      "start": 1055.16,
+      "end": 1057.16,
+      "text": "see this URL"
+    },
+    {
+      "start": 1057.16,
+      "end": 1060.86,
+      "text": "URL will be your end point like this"
+    },
+    {
+      "start": 1060.86,
+      "end": 1063.16,
+      "text": "and it will be your API key"
+    },
+    {
+      "start": 1063.16,
+      "end": 1066.16,
+      "text": "so do that work or else it will not work"
+    },
+    {
+      "start": 1066.16,
+      "end": 1072.56,
+      "text": "After that, to import, you need all these things in UVADD."
+    },
+    {
+      "start": 1072.56,
+      "end": 1075.66,
+      "text": "The rest is the same, GROK is the same, Python.env is the same,"
+    },
+    {
+      "start": 1075.66,
+      "end": 1078.36,
+      "text": "Sentence transformer is the same, which is needed for embedding."
+    },
+    {
+      "start": 1078.36,
+      "end": 1083.76,
+      "text": "And you have to add quadrant client, qdrant-client."
+    },
+    {
+      "start": 1083.76,
+      "end": 1087.76,
+      "text": "We have already added it, so it will ask us to add it."
+    },
+    {
+      "start": 1087.76,
+      "end": 1092.16,
+      "text": "Now see, first of all you have to import all these things."
+    },
+    {
+      "start": 1092.16,
+      "end": 1094.56,
+      "text": "Look at the new things that have been imported."
+    },
+    {
+      "start": 1094.56,
+      "end": 1106.56,
+      "text": "First of all, this library is imported from Quadrant client and you have to import Distance, Vector Parameters and Point Structure for Cosine Similarity."
+    },
+    {
+      "start": 1106.56,
+      "end": 1110.56,
+      "text": "Point Structure is for making a point and the point will be made from this."
+    },
+    {
+      "start": 1110.56,
+      "end": 1112.56,
+      "text": "Do you understand? Rest is the same."
+    },
+    {
+      "start": 1112.56,
+      "end": 1114.56,
+      "text": "Sentence Transformer from Sentence Transformer and Grok from Grok."
+    },
+    {
+      "start": 1114.56,
+      "end": 1118.56,
+      "text": "First of all, make your own variables."
+    },
+    {
+      "start": 1118.56,
+      "end": 1120.56,
+      "text": "like you used to make grok api key"
+    },
+    {
+      "start": 1120.56,
+      "end": 1124.56,
+      "text": "and also make quadrant url and quadrant api key"
+    },
+    {
+      "start": 1124.56,
+      "end": 1128.56,
+      "text": "after that just like we used to make client for grok connection"
+    },
+    {
+      "start": 1128.56,
+      "end": 1130.56,
+      "text": "similarly you will make client for quadrant connection"
+    },
+    {
+      "start": 1130.56,
+      "end": 1131.56,
+      "text": "how?"
+    },
+    {
+      "start": 1131.56,
+      "end": 1132.56,
+      "text": "client is equal to this"
+    },
+    {
+      "start": 1132.56,
+      "end": 1135.56,
+      "text": "give your qdrient url in url"
+    },
+    {
+      "start": 1135.56,
+      "end": 1137.56,
+      "text": "and give your api key in api key"
+    },
+    {
+      "start": 1137.56,
+      "end": 1140.56,
+      "text": "and print that I am connected to quadrant cloud"
+    },
+    {
+      "start": 1140.56,
+      "end": 1142.56,
+      "text": "so just like grok had connection"
+    },
+    {
+      "start": 1142.56,
+      "end": 1143.56,
+      "text": "similarly here also there is connection"
+    },
+    {
+      "start": 1143.56,
+      "end": 1144.56,
+      "text": "this used to happen in grok too"
+    },
+    {
+      "start": 1144.56,
+      "end": 1146.56,
+      "text": "see in grok also they used to connect like this"
+    },
+    {
+      "start": 1146.56,
+      "end": 1150.56,
+      "text": "client is equal to grog, api is equal to mykey"
+    },
+    {
+      "start": 1150.56,
+      "end": 1153.56,
+      "text": "here also you have made a client in the same way"
+    },
+    {
+      "start": 1153.56,
+      "end": 1155.56,
+      "text": "whose client? quadrant's client"
+    },
+    {
+      "start": 1155.56,
+      "end": 1158.56,
+      "text": "LLM's client is different, quadrant's is different"
+    },
+    {
+      "start": 1158.56,
+      "end": 1161.56,
+      "text": "now we will make a collection in quadrant"
+    },
+    {
+      "start": 1161.56,
+      "end": 1163.56,
+      "text": "we said table is called collection in quadrant"
+    },
+    {
+      "start": 1163.56,
+      "end": 1164.56,
+      "text": "we can give any name"
+    },
+    {
+      "start": 1164.56,
+      "end": 1167.56,
+      "text": "so we have given knowledge in our collection name"
+    },
+    {
+      "start": 1167.56,
+      "end": 1169.56,
+      "text": "embedding size 384"
+    },
+    {
+      "start": 1169.56,
+      "end": 1171.56,
+      "text": "why? because which embedding model will you use?"
+    },
+    {
+      "start": 1171.56,
+      "end": 1174.56,
+      "text": "mini LLM, how many size array will it make?"
+    },
+    {
+      "start": 1174.56,
+      "end": 1175.56,
+      "text": "384 size"
+    },
+    {
+      "start": 1175.56,
+      "end": 1177.56,
+      "text": "So, here we have given our embedding size."
+    },
+    {
+      "start": 1177.56,
+      "end": 1181.56,
+      "text": "After that, delete collection if it already exists."
+    },
+    {
+      "start": 1181.56,
+      "end": 1185.56,
+      "text": "Suppose, you had run it before and that knowledge collection was made."
+    },
+    {
+      "start": 1185.56,
+      "end": 1188.56,
+      "text": "Something will happen there, remove it and make it again."
+    },
+    {
+      "start": 1188.56,
+      "end": 1190.56,
+      "text": "Means, if we run this program again and again,"
+    },
+    {
+      "start": 1190.56,
+      "end": 1192.56,
+      "text": "then it is possible that once knowledge is made,"
+    },
+    {
+      "start": 1192.56,
+      "end": 1194.56,
+      "text": "then if you are running it again, then again knowledge."
+    },
+    {
+      "start": 1194.56,
+      "end": 1197.56,
+      "text": "It means that if that collection,"
+    },
+    {
+      "start": 1197.56,
+      "end": 1200.56,
+      "text": "means if that table, if that data is already near the quadrant,"
+    },
+    {
+      "start": 1200.56,
+      "end": 1202.56,
+      "text": "delete it and make it again."
+    },
+    {
+      "start": 1202.56,
+      "end": 1206.56,
+      "text": "After deleting, create a collection. How will we do it?"
+    },
+    {
+      "start": 1206.56,
+      "end": 1210.56,
+      "text": "Client. Which client? Your quadrant client which was made here."
+    },
+    {
+      "start": 1210.56,
+      "end": 1214.56,
+      "text": "After that create collection. What all you have to pass in create collection?"
+    },
+    {
+      "start": 1214.56,
+      "end": 1218.56,
+      "text": "You have to pass collection name. Which collection name?"
+    },
+    {
+      "start": 1218.56,
+      "end": 1222.56,
+      "text": "Knowledge. After that you have to pass vector configuration."
+    },
+    {
+      "start": 1222.56,
+      "end": 1226.56,
+      "text": "What do you have to pass in vector parameters?"
+    },
+    {
+      "start": 1226.56,
+      "end": 1230.56,
+      "text": "Two things. Size is equal to embedding size."
+    },
+    {
+      "start": 1230.56,
+      "end": 1238.56,
+      "text": "384, how many size vector do you want to upload? 384 size. Write it here. Distance is equal to distance.cosine."
+    },
+    {
+      "start": 1238.56,
+      "end": 1245.56,
+      "text": "What do you want to find out in the similarity? Cosine similarity. We said to find out the similarity of the vector."
+    },
+    {
+      "start": 1245.56,
+      "end": 1250.56,
+      "text": "There can be a lot of algorithms. One simple method can be that whether two vectors are similar or not."
+    },
+    {
+      "start": 1250.56,
+      "end": 1258.56,
+      "text": "It can be that do subtraction in both and take that. That is also an algorithm. Cosine is an algorithm."
+    },
+    {
+      "start": 1258.56,
+      "end": 1262.56,
+      "text": "In the graph paper, one vector is like this and the other one is like this."
+    },
+    {
+      "start": 1262.56,
+      "end": 1264.56,
+      "text": "So, the angle between these two is taken."
+    },
+    {
+      "start": 1264.56,
+      "end": 1266.56,
+      "text": "It is not much."
+    },
+    {
+      "start": 1266.56,
+      "end": 1268.56,
+      "text": "Suppose, one vector is like this and the other one is like this."
+    },
+    {
+      "start": 1268.56,
+      "end": 1270.56,
+      "text": "So, it is 90 degrees."
+    },
+    {
+      "start": 1270.56,
+      "end": 1272.56,
+      "text": "So, the angle between these two is 0."
+    },
+    {
+      "start": 1272.56,
+      "end": 1274.56,
+      "text": "So, what is cosine?"
+    },
+    {
+      "start": 1274.56,
+      "end": 1276.56,
+      "text": "Algorithm."
+    },
+    {
+      "start": 1276.56,
+      "end": 1280.56,
+      "text": "Which algorithm do you want to use when you want to find the similarity?"
+    },
+    {
+      "start": 1280.56,
+      "end": 1282.56,
+      "text": "Cosine algorithm."
+    },
+    {
+      "start": 1282.56,
+      "end": 1284.56,
+      "text": "After this step, your collection is ready."
+    },
+    {
+      "start": 1284.56,
+      "end": 1286.56,
+      "text": "There is no data in it."
+    },
+    {
+      "start": 1286.56,
+      "end": 1288.56,
+      "text": "There is no point in it."
+    },
+    {
+      "start": 1288.56,
+      "end": 1291.56,
+      "text": "like in sql create table xyz"
+    },
+    {
+      "start": 1291.56,
+      "end": 1292.56,
+      "text": "so table is created"
+    },
+    {
+      "start": 1292.56,
+      "end": 1293.56,
+      "text": "data is not there"
+    },
+    {
+      "start": 1293.56,
+      "end": 1294.56,
+      "text": "for data we have to insert"
+    },
+    {
+      "start": 1294.56,
+      "end": 1295.56,
+      "text": "table is created"
+    },
+    {
+      "start": 1295.56,
+      "end": 1297.56,
+      "text": "so after this"
+    },
+    {
+      "start": 1297.56,
+      "end": 1298.56,
+      "text": "this is created"
+    },
+    {
+      "start": 1298.56,
+      "end": 1299.56,
+      "text": "what is called collection"
+    },
+    {
+      "start": 1299.56,
+      "end": 1300.56,
+      "text": "of what name?"
+    },
+    {
+      "start": 1300.56,
+      "end": 1301.56,
+      "text": "of knowledge name"
+    },
+    {
+      "start": 1301.56,
+      "end": 1302.56,
+      "text": "ok"
+    },
+    {
+      "start": 1302.56,
+      "end": 1303.56,
+      "text": "now"
+    },
+    {
+      "start": 1303.56,
+      "end": 1304.56,
+      "text": "knowledge"
+    },
+    {
+      "start": 1304.56,
+      "end": 1305.56,
+      "text": "load our knowledge"
+    },
+    {
+      "start": 1305.56,
+      "end": 1306.56,
+      "text": "so first of all"
+    },
+    {
+      "start": 1306.56,
+      "end": 1307.56,
+      "text": "make a knowledge.txt"
+    },
+    {
+      "start": 1307.56,
+      "end": 1308.56,
+      "text": "see in this"
+    },
+    {
+      "start": 1308.56,
+      "end": 1309.56,
+      "text": "the line which we had written last time"
+    },
+    {
+      "start": 1309.56,
+      "end": 1310.56,
+      "text": "in full rag"
+    },
+    {
+      "start": 1310.56,
+      "end": 1311.56,
+      "text": "in full rag also"
+    },
+    {
+      "start": 1311.56,
+      "end": 1312.56,
+      "text": "this knowledge was there"
+    },
+    {
+      "start": 1312.56,
+      "end": 1313.56,
+      "text": "by picking this"
+    },
+    {
+      "start": 1313.56,
+      "end": 1314.56,
+      "text": "in which we have pasted"
+    },
+    {
+      "start": 1314.56,
+      "end": 1315.56,
+      "text": "knowledge.txt"
+    },
+    {
+      "start": 1315.56,
+      "end": 1316.56,
+      "text": "this is simple text file"
+    },
+    {
+      "start": 1316.56,
+      "end": 1317.56,
+      "text": "what is simple"
+    },
+    {
+      "start": 1317.56,
+      "end": 1318.56,
+      "text": "text file"
+    },
+    {
+      "start": 1318.56,
+      "end": 1321.56,
+      "text": "as much as you want your knowledge base to be included"
+    },
+    {
+      "start": 1321.56,
+      "end": 1324.56,
+      "text": "paste all of them here"
+    },
+    {
+      "start": 1324.56,
+      "end": 1327.56,
+      "text": "how will we load?"
+    },
+    {
+      "start": 1327.56,
+      "end": 1330.56,
+      "text": "first we will open knowledge.txt"
+    },
+    {
+      "start": 1330.56,
+      "end": 1333.56,
+      "text": "then we will make documents"
+    },
+    {
+      "start": 1333.56,
+      "end": 1336.56,
+      "text": "what does it mean to make documents?"
+    },
+    {
+      "start": 1336.56,
+      "end": 1339.56,
+      "text": "it will make an array"
+    },
+    {
+      "start": 1339.56,
+      "end": 1342.56,
+      "text": "here will be line 1"
+    },
+    {
+      "start": 1342.56,
+      "end": 1345.56,
+      "text": "here will be line 2"
+    },
+    {
+      "start": 1345.56,
+      "end": 1348.56,
+      "text": "here will be line 3"
+    },
+    {
+      "start": 1348.56,
+      "end": 1351.56,
+      "text": "and so on and so forth"
+    },
+    {
+      "start": 1351.56,
+      "end": 1354.56,
+      "text": "so this will make a document structure"
+    },
+    {
+      "start": 1354.56,
+      "end": 1357.56,
+      "text": "so what did you do? you read your knowledge.txt"
+    },
+    {
+      "start": 1357.56,
+      "end": 1360.56,
+      "text": "and made the structure of the document"
+    },
+    {
+      "start": 1360.56,
+      "end": 1363.56,
+      "text": "the structure which was here"
+    },
+    {
+      "start": 1363.56,
+      "end": 1366.56,
+      "text": "you don't need to write a different structure"
+    },
+    {
+      "start": 1366.56,
+      "end": 1369.56,
+      "text": "you can write normal text"
+    },
+    {
+      "start": 1369.56,
+      "end": 1372.56,
+      "text": "python will convert it in this type of list"
+    },
+    {
+      "start": 1372.56,
+      "end": 1375.56,
+      "text": "after that do embedding"
+    },
+    {
+      "start": 1375.56,
+      "end": 1379.56,
+      "text": "In the previous program, you had the documents list in your Python program."
+    },
+    {
+      "start": 1379.56,
+      "end": 1383.56,
+      "text": "Here, you have made the document list with file handling."
+    },
+    {
+      "start": 1383.56,
+      "end": 1385.56,
+      "text": "Now you have that document. Now what will you do?"
+    },
+    {
+      "start": 1385.56,
+      "end": 1387.56,
+      "text": "Make an embedding. What will you make?"
+    },
+    {
+      "start": 1387.56,
+      "end": 1388.56,
+      "text": "Make an embedding."
+    },
+    {
+      "start": 1388.56,
+      "end": 1390.56,
+      "text": "Model. Which model?"
+    },
+    {
+      "start": 1390.56,
+      "end": 1391.56,
+      "text": "This model."
+    },
+    {
+      "start": 1391.56,
+      "end": 1393.56,
+      "text": "How many size vector will it produce?"
+    },
+    {
+      "start": 1393.56,
+      "end": 1395.56,
+      "text": "It will produce a vector of 384 size."
+    },
+    {
+      "start": 1395.56,
+      "end": 1399.56,
+      "text": "After that, embeddings is equal to model.encode documents."
+    },
+    {
+      "start": 1399.56,
+      "end": 1400.56,
+      "text": "Every line has an embedding."
+    },
+    {
+      "start": 1400.56,
+      "end": 1404.56,
+      "text": "If you have 6 lines, then you have 6 arrays ready."
+    },
+    {
+      "start": 1404.56,
+      "end": 1405.84,
+      "text": "So what has happened so far?"
+    },
+    {
+      "start": 1406.04,
+      "end": 1407.56,
+      "text": "A collection has been made in the quadrant."
+    },
+    {
+      "start": 1407.76,
+      "end": 1409.84,
+      "text": "The array is ready of your knowledge base."
+    },
+    {
+      "start": 1410.24,
+      "end": 1412.04,
+      "text": "Now, create quadrant points."
+    },
+    {
+      "start": 1412.24,
+      "end": 1413.76,
+      "text": "Create quadrant points."
+    },
+    {
+      "start": 1413.96,
+      "end": 1414.64,
+      "text": "What are points?"
+    },
+    {
+      "start": 1414.84,
+      "end": 1416.32,
+      "text": "ID, vector and payload."
+    },
+    {
+      "start": 1416.52,
+      "end": 1417.0,
+      "text": "Good."
+    },
+    {
+      "start": 1417.2,
+      "end": 1418.4,
+      "text": "Now what is happening here?"
+    },
+    {
+      "start": 1418.6,
+      "end": 1420.64,
+      "text": "We are going in every array of embeddings."
+    },
+    {
+      "start": 1420.84,
+      "end": 1422.32,
+      "text": "Meaning, there are 6 arrays in embeddings."
+    },
+    {
+      "start": 1422.52,
+      "end": 1424.28,
+      "text": "A loop is happening on every array."
+    },
+    {
+      "start": 1424.48,
+      "end": 1426.4,
+      "text": "After that, what is happening?"
+    },
+    {
+      "start": 1426.6,
+      "end": 1428.36,
+      "text": "Point is equal to point struct."
+    },
+    {
+      "start": 1428.56,
+      "end": 1430.44,
+      "text": "What is the first thing that comes in the point?"
+    },
+    {
+      "start": 1430.64,
+      "end": 1431.2,
+      "text": "ID."
+    },
+    {
+      "start": 1431.4,
+      "end": 1432.72,
+      "text": "ID is equal to i plus 1."
+    },
+    {
+      "start": 1432.72,
+      "end": 1436.72,
+      "text": "For example, if I is 0 here, then what will be the first ID?"
+    },
+    {
+      "start": 1436.72,
+      "end": 1438.72,
+      "text": "ID is equal to 1."
+    },
+    {
+      "start": 1438.72,
+      "end": 1440.72,
+      "text": "Vector is equal to embedding.toList."
+    },
+    {
+      "start": 1440.72,
+      "end": 1443.72,
+      "text": "Which one? The vector that is here is the vector."
+    },
+    {
+      "start": 1443.72,
+      "end": 1446.72,
+      "text": "Payload is equal to Documents I."
+    },
+    {
+      "start": 1446.72,
+      "end": 1449.72,
+      "text": "That means, suppose you are on this line,"
+    },
+    {
+      "start": 1449.72,
+      "end": 1451.72,
+      "text": "then the vector of this is gone."
+    },
+    {
+      "start": 1451.72,
+      "end": 1454.72,
+      "text": "But this actual line is taken from your document."
+    },
+    {
+      "start": 1454.72,
+      "end": 1455.72,
+      "text": "So how many things are there in the point?"
+    },
+    {
+      "start": 1455.72,
+      "end": 1457.72,
+      "text": "ID, Vector and Payload."
+    },
+    {
+      "start": 1457.72,
+      "end": 1459.72,
+      "text": "This has become your single point."
+    },
+    {
+      "start": 1459.72,
+      "end": 1461.72,
+      "text": "Now what will you do?"
+    },
+    {
+      "start": 1461.72,
+      "end": 1465.72,
+      "text": "Points.append points. What is this? Points. Array of points."
+    },
+    {
+      "start": 1465.72,
+      "end": 1473.72,
+      "text": "Now what did you do? You converted all the 6 vectors into points and stored all the points in a points list."
+    },
+    {
+      "start": 1473.72,
+      "end": 1479.72,
+      "text": "In each of your points, vector 1 with ID 1 is line 1, vector 2 with ID 2 is line 2."
+    },
+    {
+      "start": 1479.72,
+      "end": 1484.72,
+      "text": "This is ready. Now what will we do? We will upload these points to the quadrant."
+    },
+    {
+      "start": 1484.72,
+      "end": 1487.72,
+      "text": "What will we do? We will upload the quadrant."
+    },
+    {
+      "start": 1487.72,
+      "end": 1489.72,
+      "text": "Client.Upsert"
+    },
+    {
+      "start": 1489.72,
+      "end": 1491.72,
+      "text": "What is Upsert?"
+    },
+    {
+      "start": 1491.72,
+      "end": 1493.72,
+      "text": "Upsert means Upload"
+    },
+    {
+      "start": 1493.72,
+      "end": 1495.72,
+      "text": "plus Insert"
+    },
+    {
+      "start": 1495.72,
+      "end": 1497.72,
+      "text": "What does this mean?"
+    },
+    {
+      "start": 1497.72,
+      "end": 1499.72,
+      "text": "If there is a point in your table"
+    },
+    {
+      "start": 1499.72,
+      "end": 1501.72,
+      "text": "in your collection"
+    },
+    {
+      "start": 1501.72,
+      "end": 1503.72,
+      "text": "then don't do anything."
+    },
+    {
+      "start": 1503.72,
+      "end": 1505.72,
+      "text": "How will you know?"
+    },
+    {
+      "start": 1505.72,
+      "end": 1507.72,
+      "text": "You will know from the ID."
+    },
+    {
+      "start": 1507.72,
+      "end": 1509.72,
+      "text": "If there is no point in your collection"
+    },
+    {
+      "start": 1509.72,
+      "end": 1511.72,
+      "text": "then insert it."
+    },
+    {
+      "start": 1511.72,
+      "end": 1513.72,
+      "text": "What is insert? Insert it."
+    },
+    {
+      "start": 1513.72,
+      "end": 1515.72,
+      "text": "What is upload? Upload it."
+    },
+    {
+      "start": 1515.72,
+      "end": 1520.72,
+      "text": "means if there is a point, don't do anything. If there is no point, put it. How will it happen?"
+    },
+    {
+      "start": 1520.72,
+      "end": 1525.72,
+      "text": "In which collection to put? In the collection of knowledge. Which one? Points is equal to points."
+    },
+    {
+      "start": 1525.72,
+      "end": 1530.72,
+      "text": "Means pick up all the points and put them there. Where did your data get uploaded?"
+    },
+    {
+      "start": 1530.72,
+      "end": 1535.72,
+      "text": "Your data got uploaded in the quadrant. Now we will write the function of search."
+    },
+    {
+      "start": 1535.72,
+      "end": 1540.72,
+      "text": "Retrieval, retrieval which we had written last time, last time we were taking out our"
+    },
+    {
+      "start": 1540.72,
+      "end": 1545.72,
+      "text": "cosine similarity. We don't have to do it. We have to ask from quadrant. How to ask?"
+    },
+    {
+      "start": 1545.72,
+      "end": 1553.72,
+      "text": "What will be passed in search? Query and top k. How many top results do you need? How many things are similar to your query?"
+    },
+    {
+      "start": 1553.72,
+      "end": 1562.72,
+      "text": "So, we need three top sentences. But how will we tell the quadrant? We will tell the quadrant. First of all, query vector."
+    },
+    {
+      "start": 1562.72,
+      "end": 1568.72,
+      "text": "Query vector means make your query array. When the query is array, then the array will be compared against the array."
+    },
+    {
+      "start": 1568.72,
+      "end": 1573.72,
+      "text": "You can't do the query against the array. First of all, make the query vector."
+    },
+    {
+      "start": 1573.72,
+      "end": 1581.72,
+      "text": "Now results is equal to search quadrant. How will we do it? Client.query points. Query points means"
+    },
+    {
+      "start": 1581.72,
+      "end": 1590.72,
+      "text": "For this query, this query vector is similar to this. What are the top 3 points you have? What will you pass in this?"
+    },
+    {
+      "start": 1590.72,
+      "end": 1598.72,
+      "text": "Collection name. Which collection? Knowledge collection. Query is equal to query vector. For whom? For this query vector."
+    },
+    {
+      "start": 1598.72,
+      "end": 1605.92,
+      "text": "Limit means we need 3 results of top 3 and with payload is equal to true"
+    },
+    {
+      "start": 1605.92,
+      "end": 1610.92,
+      "text": "Means whatever you will return, do it with payload, don't just return vector"
+    },
+    {
+      "start": 1610.92,
+      "end": 1615.92,
+      "text": "Return its payload and actual line also so that we can send it to LLM"
+    },
+    {
+      "start": 1615.92,
+      "end": 1623.92,
+      "text": "What will you get in result? You will get top 3 vector and top 3 payload in result"
+    },
+    {
+      "start": 1623.92,
+      "end": 1625.92,
+      "text": "Now it is very good"
+    },
+    {
+      "start": 1625.92,
+      "end": 1628.22,
+      "text": "after that you can search it"
+    },
+    {
+      "start": 1628.22,
+      "end": 1629.22,
+      "text": "write the query"
+    },
+    {
+      "start": 1629.22,
+      "end": 1631.22,
+      "text": "result is equal to search"
+    },
+    {
+      "start": 1631.22,
+      "end": 1634.22,
+      "text": "now in every result there will be 3 results"
+    },
+    {
+      "start": 1634.22,
+      "end": 1635.22,
+      "text": "now what to do"
+    },
+    {
+      "start": 1635.22,
+      "end": 1637.22,
+      "text": "first we will print the score"
+    },
+    {
+      "start": 1637.22,
+      "end": 1639.22,
+      "text": "score means the score of cosine similarity"
+    },
+    {
+      "start": 1639.22,
+      "end": 1641.22,
+      "text": "the more the score means the better the match"
+    },
+    {
+      "start": 1641.22,
+      "end": 1643.22,
+      "text": "after that"
+    },
+    {
+      "start": 1643.22,
+      "end": 1645.22,
+      "text": "result.payload"
+    },
+    {
+      "start": 1645.22,
+      "end": 1647.22,
+      "text": "cut text"
+    },
+    {
+      "start": 1647.22,
+      "end": 1649.22,
+      "text": "because our knowledge is in text format"
+    },
+    {
+      "start": 1649.22,
+      "end": 1651.22,
+      "text": "ok"
+    },
+    {
+      "start": 1651.22,
+      "end": 1653.22,
+      "text": "now what we will do"
+    },
+    {
+      "start": 1653.22,
+      "end": 1655.22,
+      "text": "we will write our ASK LLM"
+    },
+    {
+      "start": 1655.22,
+      "end": 1658.98,
+      "text": "In today's LLM, we have to pass two things"
+    },
+    {
+      "start": 1658.98,
+      "end": 1660.42,
+      "text": "Question and Context"
+    },
+    {
+      "start": 1660.42,
+      "end": 1662.72,
+      "text": "Context comes from Quadrant Search"
+    },
+    {
+      "start": 1662.72,
+      "end": 1664.52,
+      "text": "Question will be your query"
+    },
+    {
+      "start": 1664.52,
+      "end": 1668.52,
+      "text": "It will ask you to read the context and give us the answer according to it"
+    },
+    {
+      "start": 1668.52,
+      "end": 1670.02,
+      "text": "Model is written here"
+    },
+    {
+      "start": 1670.02,
+      "end": 1671.72,
+      "text": "Now complete Rack Pipeline"
+    },
+    {
+      "start": 1671.72,
+      "end": 1672.72,
+      "text": "What will happen in this?"
+    },
+    {
+      "start": 1672.72,
+      "end": 1674.02,
+      "text": "Ask the question"
+    },
+    {
+      "start": 1674.02,
+      "end": 1675.42,
+      "text": "Get the results"
+    },
+    {
+      "start": 1675.42,
+      "end": 1676.92,
+      "text": "Get the context"
+    },
+    {
+      "start": 1676.92,
+      "end": 1680.22,
+      "text": "How? Get the result from the payload of the result"
+    },
+    {
+      "start": 1680.22,
+      "end": 1683.72,
+      "text": "And pass the question and the context in LLM"
+    },
+    {
+      "start": 1683.72,
+      "end": 1685.72,
+      "text": "and print the final answer"
+    },
+    {
+      "start": 1685.72,
+      "end": 1687.72,
+      "text": "so this is your end to end pipeline"
+    },
+    {
+      "start": 1687.72,
+      "end": 1689.72,
+      "text": "let's run it"
+    },
+    {
+      "start": 1689.72,
+      "end": 1691.72,
+      "text": "come let's run it"
+    },
+    {
+      "start": 1691.72,
+      "end": 1693.72,
+      "text": "let's see what happens"
+    },
+    {
+      "start": 1693.72,
+      "end": 1695.72,
+      "text": "ok so you understood"
+    },
+    {
+      "start": 1695.72,
+      "end": 1697.72,
+      "text": "we have been talking for 14-15 minutes"
+    },
+    {
+      "start": 1697.72,
+      "end": 1699.72,
+      "text": "you can see everything"
+    },
+    {
+      "start": 1699.72,
+      "end": 1701.72,
+      "text": "first connected to quadrant cloud"
+    },
+    {
+      "start": 1701.72,
+      "end": 1703.72,
+      "text": "we have already run it"
+    },
+    {
+      "start": 1703.72,
+      "end": 1705.72,
+      "text": "so it already had knowledge"
+    },
+    {
+      "start": 1705.72,
+      "end": 1707.72,
+      "text": "deleted it"
+    },
+    {
+      "start": 1707.72,
+      "end": 1709.72,
+      "text": "created it"
+    },
+    {
+      "start": 1709.72,
+      "end": 1711.72,
+      "text": "vector size is 384"
+    },
+    {
+      "start": 1711.72,
+      "end": 1713.72,
+      "text": "its distance method is cosine"
+    },
+    {
+      "start": 1713.72,
+      "end": 1715.72,
+      "text": "after that 6 documents were loaded"
+    },
+    {
+      "start": 1715.72,
+      "end": 1717.72,
+      "text": "from where? by reading knowledge.txt"
+    },
+    {
+      "start": 1717.72,
+      "end": 1719.72,
+      "text": "after that everyone's embedding was made"
+    },
+    {
+      "start": 1719.72,
+      "end": 1721.72,
+      "text": "then all the documents were uploaded in the quadrant"
+    },
+    {
+      "start": 1721.72,
+      "end": 1723.72,
+      "text": "how? by making points"
+    },
+    {
+      "start": 1723.72,
+      "end": 1725.72,
+      "text": "now see"
+    },
+    {
+      "start": 1725.72,
+      "end": 1727.72,
+      "text": "search results, what was our question?"
+    },
+    {
+      "start": 1727.72,
+      "end": 1729.72,
+      "text": "how many vacation days do I get?"
+    },
+    {
+      "start": 1729.72,
+      "end": 1731.72,
+      "text": "in search, what came first?"
+    },
+    {
+      "start": 1731.72,
+      "end": 1733.72,
+      "text": "with 0.480 score, employees received"
+    },
+    {
+      "start": 1733.72,
+      "end": 1735.72,
+      "text": "24 days of paid leave per year"
+    },
+    {
+      "start": 1735.72,
+      "end": 1737.72,
+      "text": "see this, this is the best result"
+    },
+    {
+      "start": 1737.72,
+      "end": 1739.72,
+      "text": "what was the second result?"
+    },
+    {
+      "start": 1739.72,
+      "end": 1741.72,
+      "text": "Monday and Friday are optional work from home days."
+    },
+    {
+      "start": 1741.72,
+      "end": 1742.72,
+      "text": "This is not related."
+    },
+    {
+      "start": 1742.72,
+      "end": 1744.72,
+      "text": "Employees having 90 day notice period."
+    },
+    {
+      "start": 1744.72,
+      "end": 1745.72,
+      "text": "This is also not related."
+    },
+    {
+      "start": 1745.72,
+      "end": 1748.72,
+      "text": "But because we had asked for 3 days."
+    },
+    {
+      "start": 1748.72,
+      "end": 1749.72,
+      "text": "This is their score."
+    },
+    {
+      "start": 1749.72,
+      "end": 1752.72,
+      "text": "You will see that this line's score is 0.41."
+    },
+    {
+      "start": 1752.72,
+      "end": 1754.72,
+      "text": "Which is less than this."
+    },
+    {
+      "start": 1754.72,
+      "end": 1756.72,
+      "text": "This line's score is 0.3."
+    },
+    {
+      "start": 1756.72,
+      "end": 1757.72,
+      "text": "Which is less than this."
+    },
+    {
+      "start": 1757.72,
+      "end": 1758.72,
+      "text": "Which is the best line?"
+    },
+    {
+      "start": 1758.72,
+      "end": 1759.72,
+      "text": "This is the best line."
+    },
+    {
+      "start": 1759.72,
+      "end": 1761.72,
+      "text": "After that, you have sent it to your LLM."
+    },
+    {
+      "start": 1761.72,
+      "end": 1763.72,
+      "text": "What did the LLM give you as the final answer?"
+    },
+    {
+      "start": 1763.72,
+      "end": 1767.72,
+      "text": "You received 24 days of paid leave per year."
+    },
+    {
+      "start": 1767.72,
+      "end": 1769.72,
+      "text": "did you understand the end-to-end rag or not?"
+    },
+    {
+      "start": 1769.72,
+      "end": 1771.72,
+      "text": "this is how you use"
+    },
+    {
+      "start": 1771.72,
+      "end": 1773.72,
+      "text": "quadrant in your program"
+    },
+    {
+      "start": 1773.72,
+      "end": 1775.72,
+      "text": "so what do you need to use quadrant?"
+    },
+    {
+      "start": 1775.72,
+      "end": 1777.72,
+      "text": "you don't need anything"
+    },
+    {
+      "start": 1777.72,
+      "end": 1779.72,
+      "text": "you need knowledge base"
+    },
+    {
+      "start": 1779.72,
+      "end": 1781.72,
+      "text": "you have to upload knowledge base"
+    },
+    {
+      "start": 1781.72,
+      "end": 1783.72,
+      "text": "how much top result do you need?"
+    },
+    {
+      "start": 1783.72,
+      "end": 1785.72,
+      "text": "all this you have to do in quadrant"
+    },
+    {
+      "start": 1785.72,
+      "end": 1787.72,
+      "text": "you don't have to write"
+    },
+    {
+      "start": 1787.72,
+      "end": 1789.72,
+      "text": "cosine similarity program"
+    },
+    {
+      "start": 1789.72,
+      "end": 1791.72,
+      "text": "you don't have to go to every vector"
+    },
+    {
+      "start": 1791.72,
+      "end": 1793.72,
+      "text": "you just have to upload every vector"
+    },
+    {
+      "start": 1793.72,
+      "end": 1795.72,
+      "text": "ok"
+    },
+    {
+      "start": 1795.72,
+      "end": 1799.72,
+      "text": "What will be the benefit of this? Even if we shut down the computer now, your data is stored in the quadrant."
+    },
+    {
+      "start": 1799.72,
+      "end": 1804.72,
+      "text": "You can query the same data of the next program and it will give you the same answer."
+    },
+    {
+      "start": 1804.72,
+      "end": 1811.72,
+      "text": "So your data will be stored in the quadrant. If my laptop breaks or my laptop runs out of electricity, then the problem of persistence will be solved."
+    },
+    {
+      "start": 1811.72,
+      "end": 1817.72,
+      "text": "We are not storing all the vectors. My laptop is not being stored. The problem of memory has been solved."
+    },
+    {
+      "start": 1817.72,
+      "end": 1820.72,
+      "text": "Time is taking less. Every vector is not searched in the same way."
+    },
+    {
+      "start": 1820.72,
+      "end": 1824.72,
+      "text": "Quadrant uses a good algorithm. So the problem of time has been solved."
+    },
+    {
+      "start": 1824.72,
+      "end": 1828.72,
+      "text": "So how all three problems were solved using only one quadrant."
+    },
+    {
+      "start": 1828.72,
+      "end": 1829.72,
+      "text": "So go and try this."
+    },
+    {
+      "start": 1829.72,
+      "end": 1835.72,
+      "text": "Tomorrow we will tell you the algorithm of quadrant and what are the improvements and tunings we can do in quadrant."
+    },
+    {
+      "start": 1835.72,
+      "end": 1838.72,
+      "text": "After that we will tell you a project which you will make fully."
+    },
+    {
+      "start": 1838.72,
+      "end": 1842.72,
+      "text": "Rag with quadrant with all the parameters with a large knowledge base."
+    },
+    {
+      "start": 1842.72,
+      "end": 1844.72,
+      "text": "We will tell you that project after this."
+    },
+    {
+      "start": 1844.72,
+      "end": 1846.72,
+      "text": "After that victory will be over."
+    },
+    {
+      "start": 1846.72,
+      "end": 1848.72,
+      "text": "Means half of the course will be over after that."
+    },
+    {
+      "start": 1848.72,
+      "end": 1850.72,
+      "text": "So you didn't understand anything in this."
+    },
+    {
+      "start": 1850.72,
+      "end": 1851.72,
+      "text": "Tell me."
+    },
+    {
+      "start": 1851.72,
+      "end": 1854.16,
+      "text": "update the quadrant url carefully"
+    },
+    {
+      "start": 1854.16,
+      "end": 1856.16,
+      "text": "your first day is expired"
+    },
+    {
+      "start": 1856.16,
+      "end": 1858.16,
+      "text": "that's all, see you in next lecture"
+    },
+    {
+      "start": 1858.16,
+      "end": 1860.16,
+      "text": "thanks for watching"
+    }
+  ],
+  "complete": true
+}

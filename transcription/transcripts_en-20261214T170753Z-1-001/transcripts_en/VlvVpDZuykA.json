@@ -1,0 +1,1785 @@
+{
+  "lecture": 27,
+  "video_id": "VlvVpDZuykA",
+  "title": "The Easiest Video On LangGraph",
+  "playlist_id": "PLW4OpyGE0RdY",
+  "model": "large-v3",
+  "source_language": "hi",
+  "language": "en",
+  "task": "translate",
+  "sample_only": false,
+  "duration": 1162.368,
+  "segments": [
+    {
+      "start": 0.34,
+      "end": 5.34,
+      "text": "Lang Graph, please teach Lang Graph, Lang Chain, when will you teach Lang Graph?"
+    },
+    {
+      "start": 5.34,
+      "end": 10.34,
+      "text": "Most of the comments that we have seen in this AI course are about this only."
+    },
+    {
+      "start": 10.34,
+      "end": 15.34,
+      "text": "That means a kid who doesn't know the full form of LLM was also asking from the beginning when will Lang Graph come."
+    },
+    {
+      "start": 15.34,
+      "end": 18.34,
+      "text": "Here it is, please read it, you will get the job."
+    },
+    {
+      "start": 18.34,
+      "end": 21.34,
+      "text": "So now see, Lang Graph is a simple thing."
+    },
+    {
+      "start": 21.34,
+      "end": 26.34,
+      "text": "Lang Graph looks complex because if you search on YouTube, you will get a playlist."
+    },
+    {
+      "start": 26.34,
+      "end": 31.34,
+      "text": "You will get a playlist of 100 lectures, 200 lectures, people are teaching a lot of things in Langraph."
+    },
+    {
+      "start": 31.34,
+      "end": 35.34,
+      "text": "It is not as complex as it is explained in depth."
+    },
+    {
+      "start": 35.34,
+      "end": 38.34,
+      "text": "It is a simple, small, logical thing."
+    },
+    {
+      "start": 38.34,
+      "end": 40.34,
+      "text": "So there are three parts of Langraph."
+    },
+    {
+      "start": 40.34,
+      "end": 43.34,
+      "text": "The first part is what is Langraph?"
+    },
+    {
+      "start": 43.34,
+      "end": 44.34,
+      "text": "Why is Langraph?"
+    },
+    {
+      "start": 44.34,
+      "end": 46.34,
+      "text": "And how is Langraph?"
+    },
+    {
+      "start": 46.34,
+      "end": 48.34,
+      "text": "There are only three ways to read anything."
+    },
+    {
+      "start": 48.34,
+      "end": 49.34,
+      "text": "There are only three parts."
+    },
+    {
+      "start": 49.34,
+      "end": 50.34,
+      "text": "What is that thing?"
+    },
+    {
+      "start": 50.34,
+      "end": 51.34,
+      "text": "Why is that thing?"
+    },
+    {
+      "start": 51.34,
+      "end": 53.34,
+      "text": "And how do we use that thing?"
+    },
+    {
+      "start": 53.34,
+      "end": 61.34,
+      "text": "In today's lecture, we will cover what and why and how to use it in tomorrow's lecture."
+    },
+    {
+      "start": 61.34,
+      "end": 67.34,
+      "text": "It will be simple, without any fancy words or complicated mathematics."
+    },
+    {
+      "start": 67.34,
+      "end": 69.34,
+      "text": "We will simply study it."
+    },
+    {
+      "start": 69.34,
+      "end": 73.34,
+      "text": "So see, there is a graph somewhere, so remember this."
+    },
+    {
+      "start": 73.34,
+      "end": 77.34,
+      "text": "Now see, what is a land graph in simple terms?"
+    },
+    {
+      "start": 77.34,
+      "end": 82.34,
+      "text": "In the previous lecture, what did we learn in the previous lecture in the AI series?"
+    },
+    {
+      "start": 82.34,
+      "end": 85.84,
+      "text": "In that, we learned how to make a simple AI agent, what did we learn?"
+    },
+    {
+      "start": 85.84,
+      "end": 88.84,
+      "text": "How to make a simple AI agent, what did we do in that?"
+    },
+    {
+      "start": 88.84,
+      "end": 92.84,
+      "text": "We told you that what does AI agent mean in Hindi?"
+    },
+    {
+      "start": 92.84,
+      "end": 99.34,
+      "text": "When you give LLM the access to a function or API, then what do you call these two together?"
+    },
+    {
+      "start": 99.34,
+      "end": 101.34,
+      "text": "An agent is called."
+    },
+    {
+      "start": 101.34,
+      "end": 106.84,
+      "text": "When you provide a functionality to LLM, like you give a calculator function to LLM,"
+    },
+    {
+      "start": 106.84,
+      "end": 110.84,
+      "text": "or you give a web search function to LLM, then we call it an AI agent."
+    },
+    {
+      "start": 110.84,
+      "end": 113.84,
+      "text": "So, we made the agent ourselves."
+    },
+    {
+      "start": 113.84,
+      "end": 115.84,
+      "text": "What does it mean to make it ourselves?"
+    },
+    {
+      "start": 115.84,
+      "end": 117.84,
+      "text": "We had written two functions."
+    },
+    {
+      "start": 117.84,
+      "end": 119.84,
+      "text": "What is called a function?"
+    },
+    {
+      "start": 119.84,
+      "end": 120.84,
+      "text": "It is called a tool."
+    },
+    {
+      "start": 120.84,
+      "end": 123.84,
+      "text": "After that, we had explained the LLM to those tools."
+    },
+    {
+      "start": 123.84,
+      "end": 125.84,
+      "text": "Now, what used to happen is,"
+    },
+    {
+      "start": 125.84,
+      "end": 127.84,
+      "text": "when you used to send a query,"
+    },
+    {
+      "start": 127.84,
+      "end": 129.84,
+      "text": "then our LLM, the LLM of our GROK,"
+    },
+    {
+      "start": 129.84,
+      "end": 131.84,
+      "text": "used to take the decision itself"
+    },
+    {
+      "start": 131.84,
+      "end": 133.84,
+      "text": "which tool to use."
+    },
+    {
+      "start": 133.84,
+      "end": 135.84,
+      "text": "And once he took the decision,"
+    },
+    {
+      "start": 135.84,
+      "end": 137.84,
+      "text": "he used that tool"
+    },
+    {
+      "start": 137.84,
+      "end": 139.84,
+      "text": "and returned the final answer."
+    },
+    {
+      "start": 139.84,
+      "end": 147.84,
+      "text": "If you are asking who is Pratyush Narayan, in that case LLM used to think that the web search tool would be better."
+    },
+    {
+      "start": 147.84,
+      "end": 153.84,
+      "text": "Or if you were asking what is 10x21, then he used to think that the calculator tool would be better."
+    },
+    {
+      "start": 153.84,
+      "end": 156.84,
+      "text": "And we had made an AI agent like this."
+    },
+    {
+      "start": 156.84,
+      "end": 158.84,
+      "text": "Now what is the problem?"
+    },
+    {
+      "start": 158.84,
+      "end": 163.84,
+      "text": "This was a simple AI agent, it had two functions, one calculator and one web search."
+    },
+    {
+      "start": 163.84,
+      "end": 165.84,
+      "text": "It was very good that it was made."
+    },
+    {
+      "start": 165.84,
+      "end": 172.84,
+      "text": "Imagine that you are joining a company and they ask you to become an AI agent."
+    },
+    {
+      "start": 172.84,
+      "end": 178.84,
+      "text": "There will not be 2 functions. There will be 20 functions."
+    },
+    {
+      "start": 178.84,
+      "end": 183.84,
+      "text": "There will be 20 functions or 20 types of tools."
+    },
+    {
+      "start": 183.84,
+      "end": 190.84,
+      "text": "It will not be the case that you have to use every tool only once."
+    },
+    {
+      "start": 190.84,
+      "end": 193.84,
+      "text": "You will have to use multiple tools."
+    },
+    {
+      "start": 193.84,
+      "end": 201.84,
+      "text": "Suppose you get a problem statement."
+    },
+    {
+      "start": 201.84,
+      "end": 203.84,
+      "text": "We are just explaining it to you."
+    },
+    {
+      "start": 203.84,
+      "end": 205.84,
+      "text": "We don't want you to read something"
+    },
+    {
+      "start": 205.84,
+      "end": 207.84,
+      "text": "and you don't know why you read it,"
+    },
+    {
+      "start": 207.84,
+      "end": 209.84,
+      "text": "why you read it in vain,"
+    },
+    {
+      "start": 209.84,
+      "end": 211.84,
+      "text": "why you wasted 2 hours."
+    },
+    {
+      "start": 211.84,
+      "end": 213.84,
+      "text": "Suppose you join a company"
+    },
+    {
+      "start": 213.84,
+      "end": 215.84,
+      "text": "and there you get a problem statement"
+    },
+    {
+      "start": 215.84,
+      "end": 219.84,
+      "text": "that make an agent who buys parts."
+    },
+    {
+      "start": 219.84,
+      "end": 221.84,
+      "text": "Suppose it is a hardware company,"
+    },
+    {
+      "start": 221.84,
+      "end": 226.84,
+      "text": "for example nvidia is a good example"
+    },
+    {
+      "start": 226.84,
+      "end": 229.84,
+      "text": "now you are told that nvidia will buy a lot of things"
+    },
+    {
+      "start": 229.84,
+      "end": 231.84,
+      "text": "for making a chip"
+    },
+    {
+      "start": 231.84,
+      "end": 233.84,
+      "text": "for example it will buy a semiconductor"
+    },
+    {
+      "start": 233.84,
+      "end": 235.84,
+      "text": "it will buy a ram"
+    },
+    {
+      "start": 235.84,
+      "end": 237.84,
+      "text": "it will buy any hardware"
+    },
+    {
+      "start": 237.84,
+      "end": 239.84,
+      "text": "it will buy any machine"
+    },
+    {
+      "start": 239.84,
+      "end": 241.84,
+      "text": "now you are told that"
+    },
+    {
+      "start": 241.84,
+      "end": 243.84,
+      "text": "this system of parts purchase"
+    },
+    {
+      "start": 243.84,
+      "end": 245.84,
+      "text": "now this is very human"
+    },
+    {
+      "start": 245.84,
+      "end": 247.84,
+      "text": "from somewhere"
+    },
+    {
+      "start": 247.84,
+      "end": 249.84,
+      "text": "an engineering team requests"
+    },
+    {
+      "start": 249.84,
+      "end": 251.84,
+      "text": "that we have to buy a ram"
+    },
+    {
+      "start": 251.84,
+      "end": 256.84,
+      "text": "then it goes to the desk, there is a manager sitting at the desk, the manager approves it,"
+    },
+    {
+      "start": 256.84,
+      "end": 262.84,
+      "text": "after that he sends the request to the shop, the shopkeeper sees it, then the part is delivered,"
+    },
+    {
+      "start": 262.84,
+      "end": 267.84,
+      "text": "so this is a very big cycle, so do one thing, automate this process, what to do with this process,"
+    },
+    {
+      "start": 267.84,
+      "end": 273.84,
+      "text": "automate the whole AI agent, okay, so you say that okay, let's make it, now you make an LLM for this,"
+    },
+    {
+      "start": 273.84,
+      "end": 278.84,
+      "text": "for whom, LLM, now see there can be a lot of tools in this, first of all, what can happen is that"
+    },
+    {
+      "start": 278.84,
+      "end": 280.84,
+      "text": "to make a review tool"
+    },
+    {
+      "start": 280.84,
+      "end": 282.84,
+      "text": "to make a review function"
+    },
+    {
+      "start": 282.84,
+      "end": 284.84,
+      "text": "for example someone is asking for RAM"
+    },
+    {
+      "start": 284.84,
+      "end": 286.84,
+      "text": "is it necessary or not"
+    },
+    {
+      "start": 286.84,
+      "end": 288.84,
+      "text": "because it costs money"
+    },
+    {
+      "start": 288.84,
+      "end": 290.84,
+      "text": "RAM is not free"
+    },
+    {
+      "start": 290.84,
+      "end": 292.84,
+      "text": "if someone is requesting something"
+    },
+    {
+      "start": 292.84,
+      "end": 294.84,
+      "text": "then you can't review it"
+    },
+    {
+      "start": 294.84,
+      "end": 296.84,
+      "text": "so there should be a review"
+    },
+    {
+      "start": 296.84,
+      "end": 298.84,
+      "text": "if someone is asking for a 3D printer"
+    },
+    {
+      "start": 298.84,
+      "end": 300.84,
+      "text": "there should be a review"
+    },
+    {
+      "start": 300.84,
+      "end": 302.84,
+      "text": "do you need a 3D printer"
+    },
+    {
+      "start": 302.84,
+      "end": 304.84,
+      "text": "send him a mail and ask"
+    },
+    {
+      "start": 304.84,
+      "end": 306.84,
+      "text": "why do you need a 3D printer"
+    },
+    {
+      "start": 306.84,
+      "end": 308.84,
+      "text": "why not?"
+    },
+    {
+      "start": 308.84,
+      "end": 310.84,
+      "text": "so it should be of review"
+    },
+    {
+      "start": 310.84,
+      "end": 312.84,
+      "text": "after that"
+    },
+    {
+      "start": 312.84,
+      "end": 314.84,
+      "text": "one should be of human approval"
+    },
+    {
+      "start": 314.84,
+      "end": 316.84,
+      "text": "that if the review is done"
+    },
+    {
+      "start": 316.84,
+      "end": 318.84,
+      "text": "then one should be of human approval"
+    },
+    {
+      "start": 318.84,
+      "end": 320.84,
+      "text": "that means a human should get a mail"
+    },
+    {
+      "start": 320.84,
+      "end": 322.84,
+      "text": "and ask him whether he approves or not"
+    },
+    {
+      "start": 322.84,
+      "end": 324.84,
+      "text": "this step is done"
+    },
+    {
+      "start": 324.84,
+      "end": 326.84,
+      "text": "after that"
+    },
+    {
+      "start": 326.84,
+      "end": 328.84,
+      "text": "one should be of database update"
+    },
+    {
+      "start": 328.84,
+      "end": 330.84,
+      "text": "that database should be updated"
+    },
+    {
+      "start": 330.84,
+      "end": 332.84,
+      "text": "how can database be?"
+    },
+    {
+      "start": 332.84,
+      "end": 334.84,
+      "text": "that what all expenses were incurred this month"
+    },
+    {
+      "start": 334.84,
+      "end": 343.84,
+      "text": "After that, the vendor will get a request."
+    },
+    {
+      "start": 343.84,
+      "end": 346.84,
+      "text": "Once the vendor says that they have it available,"
+    },
+    {
+      "start": 346.84,
+      "end": 348.84,
+      "text": "then there may be a payment function"
+    },
+    {
+      "start": 348.84,
+      "end": 352.84,
+      "text": "which will go to the bank account of NVIDIA"
+    },
+    {
+      "start": 352.84,
+      "end": 355.84,
+      "text": "and the final delivery will take place."
+    },
+    {
+      "start": 355.84,
+      "end": 358.84,
+      "text": "So you are understanding that this system is a bit complex."
+    },
+    {
+      "start": 358.84,
+      "end": 359.84,
+      "text": "What is this whole system?"
+    },
+    {
+      "start": 359.84,
+      "end": 362.84,
+      "text": "You will get a request from an engineering team"
+    },
+    {
+      "start": 362.84,
+      "end": 363.84,
+      "text": "that we need this thing."
+    },
+    {
+      "start": 363.84,
+      "end": 372.84,
+      "text": "First of all, you will review the LLM, then you will get the human approval, then the database will be updated that this thing is being purchased according to this person."
+    },
+    {
+      "start": 372.84,
+      "end": 380.84,
+      "text": "After that, the vendor i.e. the shopkeeper's request will go, after that the payment process will be done from NVIDIA, after that the delivery will be done."
+    },
+    {
+      "start": 380.84,
+      "end": 386.84,
+      "text": "So this is the whole cycle. Now see in this, all the tools are dependent on each other."
+    },
+    {
+      "start": 386.84,
+      "end": 392.84,
+      "text": "It is not that every tool is different, no, every tool is dependent on each other. Why is it dependent?"
+    },
+    {
+      "start": 392.84,
+      "end": 400.84,
+      "text": "Suppose your first tool is called review"
+    },
+    {
+      "start": 400.84,
+      "end": 404.84,
+      "text": "Suppose that review fails"
+    },
+    {
+      "start": 404.84,
+      "end": 407.84,
+      "text": "In this case, should we go to human approval?"
+    },
+    {
+      "start": 407.84,
+      "end": 410.84,
+      "text": "Yes, you can go to human approval"
+    },
+    {
+      "start": 410.84,
+      "end": 416.84,
+      "text": "If it fails, then you should go to human approval"
+    },
+    {
+      "start": 416.84,
+      "end": 418.84,
+      "text": "Suppose that review is passed"
+    },
+    {
+      "start": 418.84,
+      "end": 420.84,
+      "text": "LLM really needs it"
+    },
+    {
+      "start": 420.84,
+      "end": 427.84,
+      "text": "So, if the review is passed, then the next step is to update it in the database."
+    },
+    {
+      "start": 427.84,
+      "end": 432.84,
+      "text": "Suppose the database update fails."
+    },
+    {
+      "start": 432.84,
+      "end": 433.84,
+      "text": "Anything can happen, right?"
+    },
+    {
+      "start": 433.84,
+      "end": 434.84,
+      "text": "Update in the database."
+    },
+    {
+      "start": 434.84,
+      "end": 435.84,
+      "text": "It didn't work."
+    },
+    {
+      "start": 435.84,
+      "end": 436.84,
+      "text": "A lot of things don't work."
+    },
+    {
+      "start": 436.84,
+      "end": 437.84,
+      "text": "It failed."
+    },
+    {
+      "start": 437.84,
+      "end": 438.84,
+      "text": "Now what will happen?"
+    },
+    {
+      "start": 438.84,
+      "end": 439.84,
+      "text": "Some other things should happen."
+    },
+    {
+      "start": 439.84,
+      "end": 445.84,
+      "text": "If the database is passed, the next step should be to go to your vendor."
+    },
+    {
+      "start": 445.84,
+      "end": 447.84,
+      "text": "Suppose that vendor refused."
+    },
+    {
+      "start": 447.84,
+      "end": 454.84,
+      "text": "If the vendor says that he doesn't have it, then there will be some other process."
+    },
+    {
+      "start": 454.84,
+      "end": 461.84,
+      "text": "If by chance the vendor says that he also has it, then the next step should be payment."
+    },
+    {
+      "start": 461.84,
+      "end": 467.84,
+      "text": "If the payment fails and Nvidia doesn't have that much money to pay,"
+    },
+    {
+      "start": 467.84,
+      "end": 470.84,
+      "text": "then payment can also fail and there will be some other process."
+    },
+    {
+      "start": 470.84,
+      "end": 477.84,
+      "text": "If the payment is passed, then the final stage will come that the delivery is ready."
+    },
+    {
+      "start": 477.84,
+      "end": 479.84,
+      "text": "This is a complex process."
+    },
+    {
+      "start": 479.84,
+      "end": 482.84,
+      "text": "Other tools depend on the output of one tool."
+    },
+    {
+      "start": 482.84,
+      "end": 489.84,
+      "text": "It will not happen that you call the review and place the order irrespective of what happened in the review."
+    },
+    {
+      "start": 489.84,
+      "end": 491.84,
+      "text": "No. Everything is dependent on each other."
+    },
+    {
+      "start": 491.84,
+      "end": 496.84,
+      "text": "There is a small chain that this will happen, this will happen, this will happen."
+    },
+    {
+      "start": 496.84,
+      "end": 501.84,
+      "text": "let's say it takes time to get approval from a human"
+    },
+    {
+      "start": 501.84,
+      "end": 504.84,
+      "text": "even after that, it will ask you to retry the process"
+    },
+    {
+      "start": 504.84,
+      "end": 506.84,
+      "text": "ask the human again if it needs it"
+    },
+    {
+      "start": 506.84,
+      "end": 510.84,
+      "text": "it is possible that the manager who got approval said no"
+    },
+    {
+      "start": 510.84,
+      "end": 513.84,
+      "text": "now you are contacting the engineering team again"
+    },
+    {
+      "start": 513.84,
+      "end": 515.84,
+      "text": "you are telling them that this request has not been passed"
+    },
+    {
+      "start": 515.84,
+      "end": 517.84,
+      "text": "did the engineering team send you any other data?"
+    },
+    {
+      "start": 517.84,
+      "end": 518.84,
+      "text": "no, we need it"
+    },
+    {
+      "start": 518.84,
+      "end": 521.84,
+      "text": "we need the 3D printer for the product we are launching"
+    },
+    {
+      "start": 521.84,
+      "end": 523.84,
+      "text": "send it to the human again"
+    },
+    {
+      "start": 523.84,
+      "end": 528.84,
+      "text": "So you can see that there are so many to and fro cases."
+    },
+    {
+      "start": 528.84,
+      "end": 531.84,
+      "text": "What will happen if this doesn't happen? What will happen if this fails?"
+    },
+    {
+      "start": 531.84,
+      "end": 533.84,
+      "text": "What will happen if this is successful and what will happen if this fails?"
+    },
+    {
+      "start": 533.84,
+      "end": 535.84,
+      "text": "So it is a very complex system."
+    },
+    {
+      "start": 535.84,
+      "end": 538.84,
+      "text": "Now you can imagine the agent code that we had written,"
+    },
+    {
+      "start": 538.84,
+      "end": 540.84,
+      "text": "in which there were two Python functions."
+    },
+    {
+      "start": 540.84,
+      "end": 543.84,
+      "text": "Call this Python function and then call this one."
+    },
+    {
+      "start": 543.84,
+      "end": 545.84,
+      "text": "If you go to write this in code,"
+    },
+    {
+      "start": 545.84,
+      "end": 550.84,
+      "text": "then your code will look very useless, very ugly."
+    },
+    {
+      "start": 550.84,
+      "end": 552.84,
+      "text": "If else, if else it will look like this."
+    },
+    {
+      "start": 552.84,
+      "end": 558.84,
+      "text": "Your code will be a very useless if else type of code."
+    },
+    {
+      "start": 558.84,
+      "end": 562.84,
+      "text": "First of all, send here, here it failed, send here, here it passed, send there."
+    },
+    {
+      "start": 562.84,
+      "end": 564.84,
+      "text": "You will keep writing this."
+    },
+    {
+      "start": 564.84,
+      "end": 568.84,
+      "text": "In total, it will be very ugly and complex."
+    },
+    {
+      "start": 568.84,
+      "end": 571.84,
+      "text": "It will be very ugly and complex."
+    },
+    {
+      "start": 571.84,
+      "end": 576.84,
+      "text": "The person who wrote it, if someone is trying to understand what happened in it."
+    },
+    {
+      "start": 576.84,
+      "end": 580.84,
+      "text": "Assume that an engineer placed an order and it failed."
+    },
+    {
+      "start": 580.84,
+      "end": 590.84,
+      "text": "Now what has failed? The database has failed, the approval has not come, the payment has not gone, the vendor did not have it, something has come and it is faulty."
+    },
+    {
+      "start": 590.84,
+      "end": 597.84,
+      "text": "What happened? So this system will become so complex that you will not be able to handle it by yourself."
+    },
+    {
+      "start": 597.84,
+      "end": 603.84,
+      "text": "If you start writing its code yourself that we need this and that, you will not be able to handle it."
+    },
+    {
+      "start": 603.84,
+      "end": 610.84,
+      "text": "Here we have Lang Graph."
+    },
+    {
+      "start": 610.84,
+      "end": 619.84,
+      "text": "Lang Graph behaves like a management service."
+    },
+    {
+      "start": 619.84,
+      "end": 624.84,
+      "text": "Whenever you try to build a complex agentic system,"
+    },
+    {
+      "start": 624.84,
+      "end": 630.84,
+      "text": "so lank graph acts like a management service or orchestrator service"
+    },
+    {
+      "start": 630.84,
+      "end": 633.84,
+      "text": "which hides all these complexities"
+    },
+    {
+      "start": 633.84,
+      "end": 636.84,
+      "text": "you don't have to worry so much"
+    },
+    {
+      "start": 636.84,
+      "end": 640.84,
+      "text": "this lank graph makes everything easy"
+    },
+    {
+      "start": 640.84,
+      "end": 642.84,
+      "text": "now what does it mean? I will explain to you"
+    },
+    {
+      "start": 642.84,
+      "end": 645.84,
+      "text": "now you will say that how does lank graph solve this?"
+    },
+    {
+      "start": 645.84,
+      "end": 647.84,
+      "text": "you said that it will be such a complex system"
+    },
+    {
+      "start": 647.84,
+      "end": 650.84,
+      "text": "that how will we handle this and that"
+    },
+    {
+      "start": 650.84,
+      "end": 653.84,
+      "text": "how will we handle the options from which tool"
+    },
+    {
+      "start": 653.84,
+      "end": 654.84,
+      "text": "So, how will we handle that?"
+    },
+    {
+      "start": 654.84,
+      "end": 658.84,
+      "text": "So, see, line graph provides you with a structured way."
+    },
+    {
+      "start": 658.84,
+      "end": 660.84,
+      "text": "It provides you with a structured way."
+    },
+    {
+      "start": 660.84,
+      "end": 661.84,
+      "text": "What to do?"
+    },
+    {
+      "start": 661.84,
+      "end": 663.84,
+      "text": "To make an agentic system."
+    },
+    {
+      "start": 663.84,
+      "end": 665.84,
+      "text": "There are three things in this."
+    },
+    {
+      "start": 665.84,
+      "end": 667.84,
+      "text": "The first is state."
+    },
+    {
+      "start": 667.84,
+      "end": 669.84,
+      "text": "The second is nodes."
+    },
+    {
+      "start": 669.84,
+      "end": 671.84,
+      "text": "And the third is edges."
+    },
+    {
+      "start": 671.84,
+      "end": 672.84,
+      "text": "What is the third?"
+    },
+    {
+      "start": 672.84,
+      "end": 673.84,
+      "text": "Edges."
+    },
+    {
+      "start": 673.84,
+      "end": 674.84,
+      "text": "First of all, state."
+    },
+    {
+      "start": 674.84,
+      "end": 675.84,
+      "text": "What is state?"
+    },
+    {
+      "start": 675.84,
+      "end": 677.84,
+      "text": "You understand state like this."
+    },
+    {
+      "start": 677.84,
+      "end": 682.84,
+      "text": "A big white board."
+    },
+    {
+      "start": 682.84,
+      "end": 684.84,
+      "text": "Shared whiteboard"
+    },
+    {
+      "start": 684.84,
+      "end": 686.84,
+      "text": "Shared whiteboard"
+    },
+    {
+      "start": 686.84,
+      "end": 688.84,
+      "text": "What does this mean?"
+    },
+    {
+      "start": 688.84,
+      "end": 690.84,
+      "text": "Suppose in your agentic system"
+    },
+    {
+      "start": 690.84,
+      "end": 692.84,
+      "text": "there are 20 types of tools"
+    },
+    {
+      "start": 692.84,
+      "end": 694.84,
+      "text": "20 types of tools"
+    },
+    {
+      "start": 694.84,
+      "end": 696.84,
+      "text": "After this tool, this tool, that tool"
+    },
+    {
+      "start": 696.84,
+      "end": 698.84,
+      "text": "whatever is happening"
+    },
+    {
+      "start": 698.84,
+      "end": 700.84,
+      "text": "what is every tool doing"
+    },
+    {
+      "start": 700.84,
+      "end": 702.84,
+      "text": "what is the result of every tool"
+    },
+    {
+      "start": 702.84,
+      "end": 704.84,
+      "text": "Suppose you have used 4 tools"
+    },
+    {
+      "start": 704.84,
+      "end": 706.84,
+      "text": "according to that"
+    },
+    {
+      "start": 706.84,
+      "end": 708.84,
+      "text": "some result must have come"
+    },
+    {
+      "start": 708.84,
+      "end": 710.84,
+      "text": "used approval, used review"
+    },
+    {
+      "start": 710.84,
+      "end": 717.84,
+      "text": "database has been used for this request, now what will happen in that, review has been passed, human approval has been passed, database has been failed,"
+    },
+    {
+      "start": 717.84,
+      "end": 726.84,
+      "text": "so there is a state of your system for this request, what is the state, like if someone asks for an update from you, if 5 people are working together in an office,"
+    },
+    {
+      "start": 726.84,
+      "end": 734.84,
+      "text": "5 people are working separately, someone is making front-end, someone is making back-end, someone is making database, someone is making payment gateway,"
+    },
+    {
+      "start": 734.84,
+      "end": 737.84,
+      "text": "but suppose there is a manager"
+    },
+    {
+      "start": 737.84,
+      "end": 740.84,
+      "text": "the manager will come and ask the team"
+    },
+    {
+      "start": 740.84,
+      "end": 743.84,
+      "text": "what is the state of this project"
+    },
+    {
+      "start": 743.84,
+      "end": 746.84,
+      "text": "so the 5 people will have to tell the team"
+    },
+    {
+      "start": 746.84,
+      "end": 749.84,
+      "text": "that the backend is working, the payment gateway is working"
+    },
+    {
+      "start": 749.84,
+      "end": 752.84,
+      "text": "the database is not working, there is no red button in the frontend"
+    },
+    {
+      "start": 752.84,
+      "end": 755.84,
+      "text": "there is a green button, there is a bug"
+    },
+    {
+      "start": 755.84,
+      "end": 758.84,
+      "text": "so how will all this happen? it will only happen when"
+    },
+    {
+      "start": 758.84,
+      "end": 761.84,
+      "text": "these 5 people will write their things on this whiteboard"
+    },
+    {
+      "start": 761.84,
+      "end": 767.84,
+      "text": "Suppose a person makes a backend, then he will write on the backend, we have made the backend properly."
+    },
+    {
+      "start": 767.84,
+      "end": 772.84,
+      "text": "If the database person gets an error, he will write on the whiteboard that this error is coming in the database."
+    },
+    {
+      "start": 772.84,
+      "end": 777.84,
+      "text": "The frontend person will write that the red button had to be made, but the green button has been made and it is being debugged."
+    },
+    {
+      "start": 777.84,
+      "end": 781.84,
+      "text": "So whatever the state of the system is now, it is written on this whiteboard."
+    },
+    {
+      "start": 781.84,
+      "end": 784.84,
+      "text": "This is what state means in the lag graph."
+    },
+    {
+      "start": 784.84,
+      "end": 786.84,
+      "text": "What is happening till now?"
+    },
+    {
+      "start": 786.84,
+      "end": 795.84,
+      "text": "When all the tools are working together, LLM is sending a message to the tools, the output is coming from the tools, LLM is reading it."
+    },
+    {
+      "start": 795.84,
+      "end": 799.84,
+      "text": "According to that, what decision is being taken, where is all this found in the line graph?"
+    },
+    {
+      "start": 799.84,
+      "end": 804.84,
+      "text": "On a kind of shared whiteboard, which is called state."
+    },
+    {
+      "start": 804.84,
+      "end": 810.84,
+      "text": "When we will code and make an agent, then we will understand more, but what does state mean?"
+    },
+    {
+      "start": 810.84,
+      "end": 813.84,
+      "text": "It is a shared whiteboard, a shared update of everyone."
+    },
+    {
+      "start": 813.84,
+      "end": 816.84,
+      "text": "Here you can see the current status of the system."
+    },
+    {
+      "start": 816.84,
+      "end": 819.84,
+      "text": "What does nodes mean?"
+    },
+    {
+      "start": 819.84,
+      "end": 829.84,
+      "text": "Nodes means every tool that is working."
+    },
+    {
+      "start": 829.84,
+      "end": 831.84,
+      "text": "Suppose you have 20 tools."
+    },
+    {
+      "start": 831.84,
+      "end": 835.84,
+      "text": "T1, T2, T3, T4."
+    },
+    {
+      "start": 835.84,
+      "end": 837.84,
+      "text": "You have LLM too."
+    },
+    {
+      "start": 837.84,
+      "end": 840.84,
+      "text": "so every thing is a node"
+    },
+    {
+      "start": 840.84,
+      "end": 842.84,
+      "text": "like what used to happen in graph?"
+    },
+    {
+      "start": 842.84,
+      "end": 844.84,
+      "text": "vertex, what used to happen in graph?"
+    },
+    {
+      "start": 844.84,
+      "end": 846.84,
+      "text": "vertex, every thing is a node"
+    },
+    {
+      "start": 846.84,
+      "end": 848.84,
+      "text": "tool1 calculator is a node"
+    },
+    {
+      "start": 848.84,
+      "end": 850.84,
+      "text": "tool2 websearch is a node"
+    },
+    {
+      "start": 850.84,
+      "end": 852.84,
+      "text": "tool3 payment is a different node"
+    },
+    {
+      "start": 852.84,
+      "end": 854.84,
+      "text": "llm is a different node"
+    },
+    {
+      "start": 854.84,
+      "end": 855.84,
+      "text": "so what is all this?"
+    },
+    {
+      "start": 855.84,
+      "end": 858.84,
+      "text": "it is a graph node"
+    },
+    {
+      "start": 858.84,
+      "end": 860.84,
+      "text": "and what is the meaning of edges?"
+    },
+    {
+      "start": 860.84,
+      "end": 862.84,
+      "text": "edges means the same thing"
+    },
+    {
+      "start": 862.84,
+      "end": 863.84,
+      "text": "which is in the graph"
+    },
+    {
+      "start": 863.84,
+      "end": 865.84,
+      "text": "edges between nodes"
+    },
+    {
+      "start": 865.84,
+      "end": 867.84,
+      "text": "edges between nodes"
+    },
+    {
+      "start": 867.84,
+      "end": 875.84,
+      "text": "So, nodes means the things that work, for example, callllm is a function that calls LLM, that will be a node."
+    },
+    {
+      "start": 875.84,
+      "end": 881.84,
+      "text": "Human review is a function that mails a person and takes his response, that will be a different node."
+    },
+    {
+      "start": 881.84,
+      "end": 886.84,
+      "text": "Make payment is a function that transfers payment from a bank account, that will be a different node."
+    },
+    {
+      "start": 886.84,
+      "end": 888.84,
+      "text": "And what does edges mean?"
+    },
+    {
+      "start": 888.84,
+      "end": 896.84,
+      "text": "Edges means how all these nodes will connect with each other."
+    },
+    {
+      "start": 896.84,
+      "end": 905.84,
+      "text": "This means that your final agent can say that you have one node which is review and another node which is review."
+    },
+    {
+      "start": 905.84,
+      "end": 913.84,
+      "text": "If it passes, then you have to go to the next node which is human approval."
+    },
+    {
+      "start": 913.84,
+      "end": 923.84,
+      "text": "If it fails, then you have to go to the engineering team and tell them that your review has failed."
+    },
+    {
+      "start": 923.84,
+      "end": 931.44,
+      "text": "Similarly, if the human approval is passed, then you have to go to DB Entry and enter it."
+    },
+    {
+      "start": 931.44,
+      "end": 937.94,
+      "text": "If the human fails, then you have to mail it back to the engineering team."
+    },
+    {
+      "start": 937.94,
+      "end": 938.84,
+      "text": "So, what is this?"
+    },
+    {
+      "start": 938.84,
+      "end": 941.04,
+      "text": "This is a graph type structure."
+    },
+    {
+      "start": 941.04,
+      "end": 942.14,
+      "text": "What is this?"
+    },
+    {
+      "start": 942.14,
+      "end": 944.94,
+      "text": "This is a circle node where the actual work is done."
+    },
+    {
+      "start": 944.94,
+      "end": 946.14,
+      "text": "What are the edges?"
+    },
+    {
+      "start": 946.14,
+      "end": 948.64,
+      "text": "What should happen after each node?"
+    },
+    {
+      "start": 948.64,
+      "end": 951.74,
+      "text": "If this type of output comes in this node, then what should happen?"
+    },
+    {
+      "start": 951.74,
+      "end": 953.04,
+      "text": "Call this node."
+    },
+    {
+      "start": 953.04,
+      "end": 956.8,
+      "text": "If this node has this type of output, then what should happen to this node?"
+    },
+    {
+      "start": 956.8,
+      "end": 959.44,
+      "text": "So you can see that it is a graph type structure."
+    },
+    {
+      "start": 959.44,
+      "end": 962.14,
+      "text": "It will start and end at some point."
+    },
+    {
+      "start": 962.14,
+      "end": 965.34,
+      "text": "That is why this thing is called Lang graph."
+    },
+    {
+      "start": 965.34,
+      "end": 968.04,
+      "text": "That is why this thing is called Lang graph."
+    },
+    {
+      "start": 968.04,
+      "end": 971.64,
+      "text": "Because it represents your agentic system in this way."
+    },
+    {
+      "start": 971.64,
+      "end": 976.14,
+      "text": "It is not like that you will have to press a button to use Lang graph."
+    },
+    {
+      "start": 976.14,
+      "end": 978.44,
+      "text": "Or you will have to make a circle somewhere."
+    },
+    {
+      "start": 978.44,
+      "end": 980.44,
+      "text": "No, you will have to write a code."
+    },
+    {
+      "start": 980.44,
+      "end": 987.44,
+      "text": "but the best way to understand the line graph is that it converts your system into a graph"
+    },
+    {
+      "start": 987.44,
+      "end": 991.44,
+      "text": "and you can go and see what is happening in my system"
+    },
+    {
+      "start": 991.44,
+      "end": 997.44,
+      "text": "now suppose something has failed, now you can see very well which thing has failed"
+    },
+    {
+      "start": 997.44,
+      "end": 1001.44,
+      "text": "suppose something has failed here, it means human approval has failed"
+    },
+    {
+      "start": 1001.44,
+      "end": 1005.44,
+      "text": "so now you don't need to go and see the whole graph, what happened here?"
+    },
+    {
+      "start": 1005.44,
+      "end": 1007.44,
+      "text": "where exactly it failed."
+    },
+    {
+      "start": 1007.44,
+      "end": 1009.44,
+      "text": "So this is the work of LandGraph"
+    },
+    {
+      "start": 1009.44,
+      "end": 1011.44,
+      "text": "that it gives you a structured method"
+    },
+    {
+      "start": 1011.44,
+      "end": 1013.44,
+      "text": "of making your system."
+    },
+    {
+      "start": 1013.44,
+      "end": 1015.44,
+      "text": "So you define in this,"
+    },
+    {
+      "start": 1015.44,
+      "end": 1017.44,
+      "text": "what information will be stored in my state?"
+    },
+    {
+      "start": 1017.44,
+      "end": 1019.44,
+      "text": "What will be my nodes?"
+    },
+    {
+      "start": 1019.44,
+      "end": 1021.44,
+      "text": "Now what will be the relationship"
+    },
+    {
+      "start": 1021.44,
+      "end": 1023.44,
+      "text": "between the nodes?"
+    },
+    {
+      "start": 1023.44,
+      "end": 1025.44,
+      "text": "What will be my edges?"
+    },
+    {
+      "start": 1025.44,
+      "end": 1027.44,
+      "text": "If the output of one node comes,"
+    },
+    {
+      "start": 1027.44,
+      "end": 1029.44,
+      "text": "then after that which node should be called?"
+    },
+    {
+      "start": 1029.44,
+      "end": 1031.44,
+      "text": "Which node should be called in one type of output?"
+    },
+    {
+      "start": 1031.44,
+      "end": 1033.44,
+      "text": "Which node should be called in another type of output?"
+    },
+    {
+      "start": 1033.44,
+      "end": 1039.44,
+      "text": "So basically, you are converting your system into a graph."
+    },
+    {
+      "start": 1039.44,
+      "end": 1041.44,
+      "text": "This is called Langraph."
+    },
+    {
+      "start": 1041.44,
+      "end": 1043.44,
+      "text": "This is all there is to it."
+    },
+    {
+      "start": 1043.44,
+      "end": 1045.44,
+      "text": "Now, there will be another question."
+    },
+    {
+      "start": 1045.44,
+      "end": 1047.44,
+      "text": "When this was such a good thing,"
+    },
+    {
+      "start": 1047.44,
+      "end": 1049.44,
+      "text": "then why did you write that agent program yourself?"
+    },
+    {
+      "start": 1049.44,
+      "end": 1051.44,
+      "text": "Why didn't you use Langraph there?"
+    },
+    {
+      "start": 1051.44,
+      "end": 1053.44,
+      "text": "That's why you didn't use it."
+    },
+    {
+      "start": 1053.44,
+      "end": 1055.44,
+      "text": "Because you should know how to write yourself."
+    },
+    {
+      "start": 1055.44,
+      "end": 1057.44,
+      "text": "When we wrote Calculator and Web Search,"
+    },
+    {
+      "start": 1057.44,
+      "end": 1059.44,
+      "text": "we could have used Langraph there too."
+    },
+    {
+      "start": 1059.44,
+      "end": 1062.44,
+      "text": "But you should know how to write yourself."
+    },
+    {
+      "start": 1062.44,
+      "end": 1071.44,
+      "text": "If you have access to the lang graph, then you can make an agentic system, if not, then you won't be able to make it."
+    },
+    {
+      "start": 1071.44,
+      "end": 1075.44,
+      "text": "You should also know how to make it yourself. This was the purpose of it."
+    },
+    {
+      "start": 1075.44,
+      "end": 1080.44,
+      "text": "What is the purpose of the lang graph? Now take your learning towards the complex."
+    },
+    {
+      "start": 1080.44,
+      "end": 1083.44,
+      "text": "Now you will see how complex the system is, you will be able to make it very easily."
+    },
+    {
+      "start": 1083.44,
+      "end": 1086.44,
+      "text": "There are things of one or two lines in it."
+    },
+    {
+      "start": 1086.44,
+      "end": 1092.06,
+      "text": "like add a node, add a node, add an edge, add an edge between them"
+    },
+    {
+      "start": 1092.06,
+      "end": 1096.44,
+      "text": "which means whatever the graph is, there is a very simple syntax to make this graph"
+    },
+    {
+      "start": 1096.44,
+      "end": 1099.94,
+      "text": "which we will show you in the next lecture tomorrow or the day after tomorrow"
+    },
+    {
+      "start": 1099.94,
+      "end": 1102.44,
+      "text": "but in a nutshell, this is what a land graph is"
+    },
+    {
+      "start": 1102.44,
+      "end": 1104.44,
+      "text": "what is a land graph?"
+    },
+    {
+      "start": 1104.44,
+      "end": 1113.44,
+      "text": "it is a framework or a library that allows your agentic system to represent you in a structured way"
+    },
+    {
+      "start": 1113.44,
+      "end": 1115.44,
+      "text": "that is why a land graph is so important"
+    },
+    {
+      "start": 1115.44,
+      "end": 1120.32,
+      "text": "because whenever you will make a complex agentic system then you will have to use langraph"
+    },
+    {
+      "start": 1120.32,
+      "end": 1123.56,
+      "text": "that's why it happens, langraph is not a separate thing"
+    },
+    {
+      "start": 1123.56,
+      "end": 1125.26,
+      "text": "it is a different technology, no no no"
+    },
+    {
+      "start": 1125.26,
+      "end": 1129.3,
+      "text": "it is a management system, a way of doing management, a way of doing structure"
+    },
+    {
+      "start": 1129.3,
+      "end": 1135.4,
+      "text": "so a lot of the stuff like if else, if else, if else, it is done by langraph"
+    },
+    {
+      "start": 1135.4,
+      "end": 1140.52,
+      "text": "structured output is not coming, LLM has failed, all that is handled by langraph"
+    },
+    {
+      "start": 1140.52,
+      "end": 1143.68,
+      "text": "then you should know what you have to make"
+    },
+    {
+      "start": 1143.68,
+      "end": 1146.28,
+      "text": "then landgraph will give you the framework"
+    },
+    {
+      "start": 1146.28,
+      "end": 1147.78,
+      "text": "do you understand or not?"
+    },
+    {
+      "start": 1147.78,
+      "end": 1150.08,
+      "text": "do this much, leave this much for today"
+    },
+    {
+      "start": 1150.08,
+      "end": 1152.78,
+      "text": "because in a day if we will tell you what is landgraph"
+    },
+    {
+      "start": 1152.78,
+      "end": 1154.28,
+      "text": "then it will overload you"
+    },
+    {
+      "start": 1154.28,
+      "end": 1156.38,
+      "text": "listen to it, understand it"
+    },
+    {
+      "start": 1156.38,
+      "end": 1158.38,
+      "text": "if you don't get it in the comments then please ask"
+    },
+    {
+      "start": 1158.38,
+      "end": 1161.58,
+      "text": "and from tomorrow we will start using our landgraph"
+    },
+    {
+      "start": 1161.58,
+      "end": 1162.38,
+      "text": "ok, thank you"
+    }
+  ],
+  "complete": true
+}

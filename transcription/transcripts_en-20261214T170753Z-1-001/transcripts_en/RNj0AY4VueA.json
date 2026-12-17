@@ -1,0 +1,2875 @@
+{
+  "lecture": 25,
+  "video_id": "RNj0AY4VueA",
+  "title": "Our First AI Agent | AI Engineer Course",
+  "playlist_id": "PLW4OpyGE0RdY",
+  "model": "large-v3",
+  "source_language": "hi",
+  "language": "en",
+  "task": "translate",
+  "sample_only": false,
+  "duration": 2063.0826875,
+  "segments": [
+    {
+      "start": 0.43,
+      "end": 8.43,
+      "text": "Hello kids, today we will teach you how to make your first AI agent."
+    },
+    {
+      "start": 8.43,
+      "end": 15.43,
+      "text": "This lecture is going to be an introduction when we will learn Lang graph."
+    },
+    {
+      "start": 15.43,
+      "end": 18.43,
+      "text": "It is very important that you watch this lecture."
+    },
+    {
+      "start": 18.43,
+      "end": 23.43,
+      "text": "Lang graph is like a management system."
+    },
+    {
+      "start": 23.43,
+      "end": 28.93,
+      "text": "that if you make a system where there are AI agents who are doing a lot of work,"
+    },
+    {
+      "start": 28.93,
+      "end": 32.53,
+      "text": "there are more than one AI agent, then the line graph manages them."
+    },
+    {
+      "start": 32.53,
+      "end": 36.03,
+      "text": "But before learning this, you will have to see how to make it by yourself."
+    },
+    {
+      "start": 36.03,
+      "end": 38.53,
+      "text": "How to make it by yourself without using the line graph,"
+    },
+    {
+      "start": 38.53,
+      "end": 40.63,
+      "text": "we will teach you that in this lecture."
+    },
+    {
+      "start": 40.63,
+      "end": 46.33,
+      "text": "And don't worry about the code, today we will teach you how to write code live."
+    },
+    {
+      "start": 46.33,
+      "end": 47.93,
+      "text": "What does this mean?"
+    },
+    {
+      "start": 47.93,
+      "end": 51.13,
+      "text": "Today we will not write a single line of code by ourselves in front of you."
+    },
+    {
+      "start": 51.13,
+      "end": 61.13,
+      "text": "Whatever we have understood about Cloud or ChatGPT, we will explain it in English and see how Cloud makes your AI agent."
+    },
+    {
+      "start": 61.13,
+      "end": 65.13,
+      "text": "But it is very important to understand some things before we go into the code."
+    },
+    {
+      "start": 65.13,
+      "end": 71.13,
+      "text": "What is an agent? At the very simple core, in the previous video we told you that LLM cannot do Maths."
+    },
+    {
+      "start": 71.13,
+      "end": 73.13,
+      "text": "It is very important to watch that video, go and watch it."
+    },
+    {
+      "start": 73.13,
+      "end": 78.13,
+      "text": "But in the simplest possible language, what is an agent?"
+    },
+    {
+      "start": 78.13,
+      "end": 81.13,
+      "text": "When people say that we are making an AI agent, then what is that?"
+    },
+    {
+      "start": 81.13,
+      "end": 83.13,
+      "text": "AI agent is nothing."
+    },
+    {
+      "start": 83.13,
+      "end": 86.13,
+      "text": "Which is a normal LLM plus"
+    },
+    {
+      "start": 86.13,
+      "end": 89.13,
+      "text": "if you give it some functions or"
+    },
+    {
+      "start": 89.13,
+      "end": 92.13,
+      "text": "API access,"
+    },
+    {
+      "start": 92.13,
+      "end": 94.13,
+      "text": "when these two things are found,"
+    },
+    {
+      "start": 94.13,
+      "end": 97.13,
+      "text": "they are called an agent combined."
+    },
+    {
+      "start": 97.13,
+      "end": 100.13,
+      "text": "What is the meaning of this? Let's explain."
+    },
+    {
+      "start": 100.13,
+      "end": 102.13,
+      "text": "What is LLM? First of all, what is LLM?"
+    },
+    {
+      "start": 102.13,
+      "end": 104.13,
+      "text": "ChatGPT is an LLM. What is it?"
+    },
+    {
+      "start": 104.13,
+      "end": 106.13,
+      "text": "ChatGPT is an LLM."
+    },
+    {
+      "start": 106.13,
+      "end": 111.13,
+      "text": "This is a large language model. You ask a question in English and you get an answer in English."
+    },
+    {
+      "start": 111.13,
+      "end": 117.13,
+      "text": "But as we saw in the previous lecture that ChatGPT cannot do Maths by itself."
+    },
+    {
+      "start": 117.13,
+      "end": 126.13,
+      "text": "Maths means multiplication. If you give a big multiplication to ChatGPT, then it cannot do it by itself."
+    },
+    {
+      "start": 126.13,
+      "end": 128.13,
+      "text": "What does this mean?"
+    },
+    {
+      "start": 128.13,
+      "end": 130.13,
+      "text": "That chat GPT"
+    },
+    {
+      "start": 130.13,
+      "end": 132.13,
+      "text": "had to use a python interpreter"
+    },
+    {
+      "start": 132.13,
+      "end": 134.13,
+      "text": "of python"
+    },
+    {
+      "start": 134.13,
+      "end": 136.13,
+      "text": "call it python interpreter"
+    },
+    {
+      "start": 136.13,
+      "end": 138.13,
+      "text": "or call it python calculator"
+    },
+    {
+      "start": 138.13,
+      "end": 140.13,
+      "text": "whatever you want to call it"
+    },
+    {
+      "start": 140.13,
+      "end": 142.13,
+      "text": "chat GPT has to use"
+    },
+    {
+      "start": 142.13,
+      "end": 144.13,
+      "text": "python calculator"
+    },
+    {
+      "start": 144.13,
+      "end": 146.13,
+      "text": "to do what?"
+    },
+    {
+      "start": 146.13,
+      "end": 148.13,
+      "text": "to do multiplication"
+    },
+    {
+      "start": 148.13,
+      "end": 150.13,
+      "text": "we have shown this in the last lecture"
+    },
+    {
+      "start": 150.13,
+      "end": 152.13,
+      "text": "and explained why this happens"
+    },
+    {
+      "start": 152.13,
+      "end": 154.13,
+      "text": "so what happened in this case"
+    },
+    {
+      "start": 154.13,
+      "end": 157.13,
+      "text": "at the very core chat GPT is LLM"
+    },
+    {
+      "start": 157.13,
+      "end": 161.13,
+      "text": "if you give this LLM the access of a calculator"
+    },
+    {
+      "start": 161.13,
+      "end": 167.13,
+      "text": "then it can be said that it is an AI agent"
+    },
+    {
+      "start": 167.13,
+      "end": 173.13,
+      "text": "which can do calculation"
+    },
+    {
+      "start": 173.13,
+      "end": 174.13,
+      "text": "this is AI agent"
+    },
+    {
+      "start": 174.13,
+      "end": 176.13,
+      "text": "when you give any function to LLM"
+    },
+    {
+      "start": 176.13,
+      "end": 179.13,
+      "text": "or give any API access to LLM"
+    },
+    {
+      "start": 179.13,
+      "end": 181.13,
+      "text": "then it is called AI agent"
+    },
+    {
+      "start": 181.13,
+      "end": 192.13,
+      "text": "For example, you must have heard that we have made an AI agent for flight ticket booking."
+    },
+    {
+      "start": 192.13,
+      "end": 198.13,
+      "text": "What does this mean? This means that there is an LLM running in your core Python program."
+    },
+    {
+      "start": 198.13,
+      "end": 203.13,
+      "text": "Now how do we book flight tickets? From where do we book flight tickets?"
+    },
+    {
+      "start": 203.13,
+      "end": 208.13,
+      "text": "Suppose we book flight tickets on Paytm. What happens on Paytm?"
+    },
+    {
+      "start": 208.13,
+      "end": 211.13,
+      "text": "let's see what is the flight from bangalore to delhi"
+    },
+    {
+      "start": 211.13,
+      "end": 214.13,
+      "text": "now what will you give to llm"
+    },
+    {
+      "start": 214.13,
+      "end": 217.13,
+      "text": "you will give the api of paytm"
+    },
+    {
+      "start": 217.13,
+      "end": 220.13,
+      "text": "paytm is called api"
+    },
+    {
+      "start": 220.13,
+      "end": 223.13,
+      "text": "api means a person"
+    },
+    {
+      "start": 223.13,
+      "end": 226.13,
+      "text": "paytm is a person"
+    },
+    {
+      "start": 226.13,
+      "end": 229.13,
+      "text": "if someone asks that person"
+    },
+    {
+      "start": 229.13,
+      "end": 232.13,
+      "text": "what is the flight from bangalore to delhi"
+    },
+    {
+      "start": 232.13,
+      "end": 235.13,
+      "text": "then that person will give the answer"
+    },
+    {
+      "start": 235.13,
+      "end": 245.13,
+      "text": "So, if you make your LLM and give LLM the access of Paytm API so that it can find out whether the flight is there or not,"
+    },
+    {
+      "start": 245.13,
+      "end": 252.13,
+      "text": "can find out the price of the flight and can book the flight on your behalf by giving your details and payment access."
+    },
+    {
+      "start": 252.13,
+      "end": 260.13,
+      "text": "Then what do we call this whole thing? It is a flight booking agent. What is it? It is a flight booking agent."
+    },
+    {
+      "start": 260.13,
+      "end": 263.57,
+      "text": "Because how will LLM book a flight alone?"
+    },
+    {
+      "start": 263.57,
+      "end": 269.69,
+      "text": "If you want to book a hotel stay or if you want to watch a movie,"
+    },
+    {
+      "start": 269.69,
+      "end": 273.13,
+      "text": "then you have to book on BookMyShow."
+    },
+    {
+      "start": 273.13,
+      "end": 276.33,
+      "text": "How will ChatGPT book a movie ticket for you alone?"
+    },
+    {
+      "start": 276.33,
+      "end": 280.49,
+      "text": "For this, you have to give the access of BookMyShow API to ChatGPT."
+    },
+    {
+      "start": 280.49,
+      "end": 283.13,
+      "text": "Meaning, if a person from BookMyShow is standing,"
+    },
+    {
+      "start": 283.13,
+      "end": 286.83,
+      "text": "then ChatGPT will ask him that we want to watch Toxic tonight,"
+    },
+    {
+      "start": 286.83,
+      "end": 291.83,
+      "text": "how much is the ticket, what is the ticket above, book the ticket above, here we have given the payment"
+    },
+    {
+      "start": 291.83,
+      "end": 295.83,
+      "text": "so whenever you give function or API access to LLM"
+    },
+    {
+      "start": 295.83,
+      "end": 300.83,
+      "text": "like calculator, if LLM has access to a calculator so that it can do multiplication"
+    },
+    {
+      "start": 300.83,
+      "end": 302.83,
+      "text": "that thing is called agent"
+    },
+    {
+      "start": 302.83,
+      "end": 305.83,
+      "text": "now in our language this is a function"
+    },
+    {
+      "start": 305.83,
+      "end": 308.83,
+      "text": "in agent language these functions are called tools"
+    },
+    {
+      "start": 308.83,
+      "end": 310.83,
+      "text": "what is called? tools"
+    },
+    {
+      "start": 310.83,
+      "end": 312.83,
+      "text": "this LLM is tools available for you"
+    },
+    {
+      "start": 312.83,
+      "end": 314.83,
+      "text": "what happens in simple language?"
+    },
+    {
+      "start": 314.83,
+      "end": 322.83,
+      "text": "Let's say we want to make an agent who can do two things."
+    },
+    {
+      "start": 322.83,
+      "end": 330.83,
+      "text": "One, he can do Maths. Maths means basic calculations like addition, subtraction, multiplication, division."
+    },
+    {
+      "start": 330.83,
+      "end": 332.83,
+      "text": "He can do all basic calculations."
+    },
+    {
+      "start": 332.83,
+      "end": 336.83,
+      "text": "And his second job is to do web search. What to do?"
+    },
+    {
+      "start": 336.83,
+      "end": 338.83,
+      "text": "web search means"
+    },
+    {
+      "start": 338.83,
+      "end": 340.83,
+      "text": "if we are asking"
+    },
+    {
+      "start": 340.83,
+      "end": 342.83,
+      "text": "a recent question like"
+    },
+    {
+      "start": 342.83,
+      "end": 344.83,
+      "text": "what is the name of the Indian Prime Minister"
+    },
+    {
+      "start": 344.83,
+      "end": 346.83,
+      "text": "how will we know? by searching on the web"
+    },
+    {
+      "start": 346.83,
+      "end": 348.83,
+      "text": "who is the Prime Minister of India"
+    },
+    {
+      "start": 348.83,
+      "end": 350.83,
+      "text": "if we want to make an agent with two functions"
+    },
+    {
+      "start": 350.83,
+      "end": 352.83,
+      "text": "that you should have two tasks"
+    },
+    {
+      "start": 352.83,
+      "end": 354.83,
+      "text": "you know how to do calculation"
+    },
+    {
+      "start": 354.83,
+      "end": 356.83,
+      "text": "and you know how to search on the web"
+    },
+    {
+      "start": 356.83,
+      "end": 358.83,
+      "text": "if we ask a question then you search on the internet"
+    },
+    {
+      "start": 358.83,
+      "end": 360.83,
+      "text": "and give us the answer"
+    },
+    {
+      "start": 360.83,
+      "end": 362.83,
+      "text": "so what will you do? you will write different functions for both"
+    },
+    {
+      "start": 362.83,
+      "end": 364.83,
+      "text": "you will write one function"
+    },
+    {
+      "start": 364.83,
+      "end": 367.83,
+      "text": "calculate and write a function"
+    },
+    {
+      "start": 367.83,
+      "end": 368.83,
+      "text": "and what does this function mean?"
+    },
+    {
+      "start": 368.83,
+      "end": 371.83,
+      "text": "this is a general python function in python"
+    },
+    {
+      "start": 371.83,
+      "end": 372.83,
+      "text": "what is this general?"
+    },
+    {
+      "start": 372.83,
+      "end": 373.83,
+      "text": "it is a python function"
+    },
+    {
+      "start": 373.83,
+      "end": 374.83,
+      "text": "what is this?"
+    },
+    {
+      "start": 374.83,
+      "end": 375.83,
+      "text": "it is a general python function"
+    },
+    {
+      "start": 375.83,
+      "end": 378.83,
+      "text": "ok, now you will write calculate"
+    },
+    {
+      "start": 378.83,
+      "end": 380.83,
+      "text": "what will the input be?"
+    },
+    {
+      "start": 380.83,
+      "end": 381.83,
+      "text": "an expression"
+    },
+    {
+      "start": 381.83,
+      "end": 383.83,
+      "text": "what is the meaning of expression?"
+    },
+    {
+      "start": 383.83,
+      "end": 385.83,
+      "text": "expression is 2 plus 2"
+    },
+    {
+      "start": 385.83,
+      "end": 388.83,
+      "text": "2 plus 2 is an expression"
+    },
+    {
+      "start": 388.83,
+      "end": 390.83,
+      "text": "this calculate function has only one function"
+    },
+    {
+      "start": 390.83,
+      "end": 393.83,
+      "text": "to return the answer of 2 plus 2"
+    },
+    {
+      "start": 393.83,
+      "end": 396.83,
+      "text": "we will write a function called calculate"
+    },
+    {
+      "start": 396.83,
+      "end": 399.83,
+      "text": "for web search"
+    },
+    {
+      "start": 399.83,
+      "end": 402.83,
+      "text": "there is an API like bookmyshow"
+    },
+    {
+      "start": 402.83,
+      "end": 405.83,
+      "text": "or paytm"
+    },
+    {
+      "start": 405.83,
+      "end": 408.83,
+      "text": "the name of that company is Tavile"
+    },
+    {
+      "start": 408.83,
+      "end": 411.83,
+      "text": "Tavile gives you an API"
+    },
+    {
+      "start": 411.83,
+      "end": 414.83,
+      "text": "you don't need to open google"
+    },
+    {
+      "start": 414.83,
+      "end": 417.83,
+      "text": "you can use Tavile's API"
+    },
+    {
+      "start": 417.83,
+      "end": 420.83,
+      "text": "and ask any query"
+    },
+    {
+      "start": 420.83,
+      "end": 423.83,
+      "text": "you need the search result of the query, you can ask TAVELY"
+    },
+    {
+      "start": 423.83,
+      "end": 426.83,
+      "text": "TAVELY will give you the answer by searching"
+    },
+    {
+      "start": 426.83,
+      "end": 429.83,
+      "text": "TAVELY will give you the answer by searching"
+    },
+    {
+      "start": 429.83,
+      "end": 432.83,
+      "text": "so by using TAVELY, we can make another function"
+    },
+    {
+      "start": 432.83,
+      "end": 435.83,
+      "text": "WEB SEARCH, what can we make? WEB SEARCH"
+    },
+    {
+      "start": 435.83,
+      "end": 438.83,
+      "text": "what will WEB SEARCH take in the input? it will take a query"
+    },
+    {
+      "start": 438.83,
+      "end": 441.83,
+      "text": "suppose we are asking WHO IS PRAKTYUSH NARAYAN"
+    },
+    {
+      "start": 441.83,
+      "end": 444.83,
+      "text": "so it is a query which we want to search on the internet and we get the answer"
+    },
+    {
+      "start": 444.83,
+      "end": 447.83,
+      "text": "what will WEB SEARCH do? it will call TAVELY"
+    },
+    {
+      "start": 447.83,
+      "end": 450.33,
+      "text": "and tabily will give you its answer"
+    },
+    {
+      "start": 450.33,
+      "end": 452.73,
+      "text": "and you will return this answer"
+    },
+    {
+      "start": 452.73,
+      "end": 454.23,
+      "text": "you will return this answer"
+    },
+    {
+      "start": 454.23,
+      "end": 456.33,
+      "text": "whatever answer comes from usePratyushnanan"
+    },
+    {
+      "start": 456.33,
+      "end": 458.73,
+      "text": "according to internet, you will return it"
+    },
+    {
+      "start": 458.73,
+      "end": 460.53,
+      "text": "so how many functions did you make?"
+    },
+    {
+      "start": 460.53,
+      "end": 461.73,
+      "text": "two functions were made"
+    },
+    {
+      "start": 461.73,
+      "end": 463.43,
+      "text": "one became calculator function"
+    },
+    {
+      "start": 463.43,
+      "end": 464.53,
+      "text": "which happened here"
+    },
+    {
+      "start": 464.53,
+      "end": 465.73,
+      "text": "and one became websearch"
+    },
+    {
+      "start": 465.73,
+      "end": 467.93,
+      "text": "now we call them functions"
+    },
+    {
+      "start": 467.93,
+      "end": 471.03,
+      "text": "LLMs or AI agent calls them tools"
+    },
+    {
+      "start": 471.03,
+      "end": 473.33,
+      "text": "AI agent calls them tools"
+    },
+    {
+      "start": 473.33,
+      "end": 475.83,
+      "text": "but how will LLM get to know"
+    },
+    {
+      "start": 475.83,
+      "end": 477.73,
+      "text": "what tools are available to him?"
+    },
+    {
+      "start": 477.73,
+      "end": 486.73,
+      "text": "LLM will know, LLM will tell you what tools are available and how will LLM know that the query you are asking LLM,"
+    },
+    {
+      "start": 486.73,
+      "end": 498.73,
+      "text": "suppose you ask two queries from LLM, you ask the first query, give me answer of 10 into 21, this is the first query,"
+    },
+    {
+      "start": 498.73,
+      "end": 510.73,
+      "text": "So ask your grok LLM, give me answer of 10 into 21, and the second query you ask is, who is Pratyush Narayan, who is Pratyush Narayan."
+    },
+    {
+      "start": 510.73,
+      "end": 516.73,
+      "text": "Now see, to whom have these two queries gone? To LLM or to our grok."
+    },
+    {
+      "start": 516.73,
+      "end": 524.73,
+      "text": "Now tell me one thing, how will grok understand which tool to use for which query?"
+    },
+    {
+      "start": 524.73,
+      "end": 534.73,
+      "text": "How many tools does our LLM have? Two. One is Calculator and the other is Web Search."
+    },
+    {
+      "start": 534.73,
+      "end": 540.73,
+      "text": "What are these? These are its tools. But for this query, which tool do you think will be more beneficial?"
+    },
+    {
+      "start": 540.73,
+      "end": 548.73,
+      "text": "10x21 will be easier to answer by searching on Google or 10x21 will be easier to answer by searching on Calculator?"
+    },
+    {
+      "start": 548.73,
+      "end": 550.73,
+      "text": "It is easier to use a calculator."
+    },
+    {
+      "start": 550.73,
+      "end": 552.73,
+      "text": "Who is Pratyush Narayan?"
+    },
+    {
+      "start": 552.73,
+      "end": 554.73,
+      "text": "Which tool should you use?"
+    },
+    {
+      "start": 554.73,
+      "end": 556.73,
+      "text": "Should you type in calculator"
+    },
+    {
+      "start": 556.73,
+      "end": 558.73,
+      "text": "to get the answer?"
+    },
+    {
+      "start": 558.73,
+      "end": 560.73,
+      "text": "Or should you type in Google"
+    },
+    {
+      "start": 560.73,
+      "end": 562.73,
+      "text": "or Tably to get the answer?"
+    },
+    {
+      "start": 562.73,
+      "end": 564.73,
+      "text": "Or should you search on the web?"
+    },
+    {
+      "start": 564.73,
+      "end": 566.73,
+      "text": "So you and I"
+    },
+    {
+      "start": 566.73,
+      "end": 568.73,
+      "text": "are getting the answer by reading the questions."
+    },
+    {
+      "start": 568.73,
+      "end": 570.73,
+      "text": "LLM should also know"
+    },
+    {
+      "start": 570.73,
+      "end": 572.73,
+      "text": "which tool to use"
+    },
+    {
+      "start": 572.73,
+      "end": 574.73,
+      "text": "for which query."
+    },
+    {
+      "start": 574.73,
+      "end": 576.73,
+      "text": "So you have to write"
+    },
+    {
+      "start": 576.73,
+      "end": 578.73,
+      "text": "which you don't have to write"
+    },
+    {
+      "start": 578.73,
+      "end": 580.73,
+      "text": "Claude will write all this"
+    },
+    {
+      "start": 580.73,
+      "end": 582.73,
+      "text": "but you should understand"
+    },
+    {
+      "start": 582.73,
+      "end": 584.73,
+      "text": "what to write and how to write"
+    },
+    {
+      "start": 584.73,
+      "end": 586.73,
+      "text": "so you understood what is AI agent"
+    },
+    {
+      "start": 586.73,
+      "end": 588.73,
+      "text": "what is AI agent"
+    },
+    {
+      "start": 588.73,
+      "end": 590.73,
+      "text": "you are using an LLM of grok"
+    },
+    {
+      "start": 590.73,
+      "end": 592.73,
+      "text": "you give grok access to some tools"
+    },
+    {
+      "start": 592.73,
+      "end": 594.73,
+      "text": "that tool can be anything"
+    },
+    {
+      "start": 594.73,
+      "end": 596.73,
+      "text": "that tool can be python function"
+    },
+    {
+      "start": 596.73,
+      "end": 598.73,
+      "text": "that tool can be C++ function"
+    },
+    {
+      "start": 598.73,
+      "end": 600.73,
+      "text": "that tool can be API access"
+    },
+    {
+      "start": 600.73,
+      "end": 602.73,
+      "text": "anything can be"
+    },
+    {
+      "start": 602.73,
+      "end": 604.73,
+      "text": "but once you give LLM access to tools"
+    },
+    {
+      "start": 604.73,
+      "end": 609.73,
+      "text": "then the next problem arises that you will talk with LLM, not with the tool"
+    },
+    {
+      "start": 609.73,
+      "end": 613.73,
+      "text": "you will never call the calculator yourself, LLM will call the calculator or web search itself"
+    },
+    {
+      "start": 613.73,
+      "end": 620.73,
+      "text": "but how will LLM understand your query and how to call a tool for this query"
+    },
+    {
+      "start": 620.73,
+      "end": 625.73,
+      "text": "you will have to explain that, how to explain that, let's go ahead"
+    },
+    {
+      "start": 625.73,
+      "end": 629.73,
+      "text": "now there are many steps in this, it is a multi-step process"
+    },
+    {
+      "start": 629.73,
+      "end": 635.73,
+      "text": "Whose? From making a tool to explaining LLM, what all things you have to do."
+    },
+    {
+      "start": 635.73,
+      "end": 638.73,
+      "text": "So see, the first step is to write the function."
+    },
+    {
+      "start": 638.73,
+      "end": 642.73,
+      "text": "Let's assume that all our tools are Python functions, basic Python functions."
+    },
+    {
+      "start": 642.73,
+      "end": 645.73,
+      "text": "Write the function, write the function."
+    },
+    {
+      "start": 645.73,
+      "end": 652.73,
+      "text": "For example, if you want to make a tool that takes two numbers and returns the sum."
+    },
+    {
+      "start": 652.73,
+      "end": 659.73,
+      "text": "so you write definition of sum and whatever it is and whatever its expression is"
+    },
+    {
+      "start": 659.73,
+      "end": 663.73,
+      "text": "return a plus whatever function you want to write"
+    },
+    {
+      "start": 663.73,
+      "end": 667.73,
+      "text": "if you want to do web search then you will write definition of web search"
+    },
+    {
+      "start": 667.73,
+      "end": 671.73,
+      "text": "and after that you will write something like response is equal to"
+    },
+    {
+      "start": 671.73,
+      "end": 676.73,
+      "text": "and whatever is the end point of your table, it will take a query in the argument"
+    },
+    {
+      "start": 676.73,
+      "end": 679.73,
+      "text": "and you will ask the table to give its answer"
+    },
+    {
+      "start": 679.73,
+      "end": 683.95,
+      "text": "and whatever function you like to write"
+    },
+    {
+      "start": 683.95,
+      "end": 686.79,
+      "text": "that something should go in it, and an output should come, write that"
+    },
+    {
+      "start": 686.79,
+      "end": 688.99,
+      "text": "first of all write both of them"
+    },
+    {
+      "start": 688.99,
+      "end": 690.61,
+      "text": "after that what you have to do"
+    },
+    {
+      "start": 690.61,
+      "end": 693.43,
+      "text": "after that you have to make a Available Tools"
+    },
+    {
+      "start": 693.43,
+      "end": 694.49,
+      "text": "what you have to make"
+    },
+    {
+      "start": 694.49,
+      "end": 696.03,
+      "text": "avel.."
+    },
+    {
+      "start": 696.03,
+      "end": 697.47,
+      "text": "oh god what is this"
+    },
+    {
+      "start": 697.47,
+      "end": 700.55,
+      "text": "after that you have to make Available Tools"
+    },
+    {
+      "start": 700.55,
+      "end": 702.19,
+      "text": "Available Tools"
+    },
+    {
+      "start": 702.19,
+      "end": 705.65,
+      "text": "LLM has to tell that you have these tools available"
+    },
+    {
+      "start": 705.65,
+      "end": 707.55,
+      "text": "now what you have to tell to LLM"
+    },
+    {
+      "start": 707.55,
+      "end": 709.25,
+      "text": "that look bro"
+    },
+    {
+      "start": 709.25,
+      "end": 716.39,
+      "text": "you have web search available for web search"
+    },
+    {
+      "start": 716.39,
+      "end": 717.93,
+      "text": "which we have written in the function"
+    },
+    {
+      "start": 717.93,
+      "end": 718.93,
+      "text": "that you have"
+    },
+    {
+      "start": 718.93,
+      "end": 720.57,
+      "text": "and you have"
+    },
+    {
+      "start": 720.57,
+      "end": 725.27,
+      "text": "calculate function available for calculate"
+    },
+    {
+      "start": 725.27,
+      "end": 726.47,
+      "text": "so we have written that"
+    },
+    {
+      "start": 726.47,
+      "end": 728.37,
+      "text": "you have these available tools"
+    },
+    {
+      "start": 728.37,
+      "end": 729.93,
+      "text": "what does this tell LLM"
+    },
+    {
+      "start": 729.93,
+      "end": 731.73,
+      "text": "I have two tools available"
+    },
+    {
+      "start": 731.73,
+      "end": 733.81,
+      "text": "when we will need web search"
+    },
+    {
+      "start": 733.81,
+      "end": 736.17,
+      "text": "then we have web search function available"
+    },
+    {
+      "start": 736.17,
+      "end": 738.45,
+      "text": "and when we have to do any calculation"
+    },
+    {
+      "start": 738.45,
+      "end": 740.85,
+      "text": "then I have the thing called Calculate which is available."
+    },
+    {
+      "start": 740.85,
+      "end": 742.35,
+      "text": "It's good that I told you this."
+    },
+    {
+      "start": 742.35,
+      "end": 744.85,
+      "text": "But that problem hasn't been solved till now."
+    },
+    {
+      "start": 744.85,
+      "end": 746.45,
+      "text": "For which query?"
+    },
+    {
+      "start": 746.45,
+      "end": 747.55,
+      "text": "For which query?"
+    },
+    {
+      "start": 747.55,
+      "end": 748.45,
+      "text": "Which tool?"
+    },
+    {
+      "start": 748.45,
+      "end": 749.35,
+      "text": "For which query?"
+    },
+    {
+      "start": 749.35,
+      "end": 750.15,
+      "text": "Which tool?"
+    },
+    {
+      "start": 750.15,
+      "end": 751.95,
+      "text": "How will LLM understand this?"
+    },
+    {
+      "start": 751.95,
+      "end": 755.15,
+      "text": "And how to use these tools?"
+    },
+    {
+      "start": 755.15,
+      "end": 758.55,
+      "text": "Suppose this web search is taking a query."
+    },
+    {
+      "start": 758.55,
+      "end": 762.45,
+      "text": "Then you have to tell that this function is used in this way."
+    },
+    {
+      "start": 762.45,
+      "end": 765.05,
+      "text": "For example, if you write a function in Python."
+    },
+    {
+      "start": 765.05,
+      "end": 766.75,
+      "text": "If you write a function of sum."
+    },
+    {
+      "start": 766.75,
+      "end": 773.45,
+      "text": "now suppose there should be two parameters and your sum was giving return a plus b"
+    },
+    {
+      "start": 773.45,
+      "end": 778.41,
+      "text": "so you have to tell the person who is going to use this function how to use it"
+    },
+    {
+      "start": 778.41,
+      "end": 787.33,
+      "text": "now suppose someone calls sum of 10, this is wrong, give any other number, if you give 10 comma 20 then we will return 10 plus 20 to 30"
+    },
+    {
+      "start": 787.33,
+      "end": 794.25,
+      "text": "no, you have to tell, whenever you use sum, pass two numbers, pass 10 and any other number"
+    },
+    {
+      "start": 794.25,
+      "end": 797.95,
+      "text": "Now if you don't tell, then how will you understand what is the definition of sum?"
+    },
+    {
+      "start": 797.95,
+      "end": 799.55,
+      "text": "It is good that you didn't understand that."
+    },
+    {
+      "start": 799.55,
+      "end": 801.45,
+      "text": "Now what do you have to do in return?"
+    },
+    {
+      "start": 801.45,
+      "end": 803.35,
+      "text": "You are also doing a number in return."
+    },
+    {
+      "start": 803.35,
+      "end": 807.45,
+      "text": "That too you have to tell that listen, the answer that comes from sum is a number."
+    },
+    {
+      "start": 807.45,
+      "end": 812.05,
+      "text": "Now if you don't tell, you understood that the answer that comes from sum is a string."
+    },
+    {
+      "start": 812.05,
+      "end": 813.15,
+      "text": "Then it will be a mistake."
+    },
+    {
+      "start": 813.15,
+      "end": 816.95,
+      "text": "So you have to teach how to use that function."
+    },
+    {
+      "start": 816.95,
+      "end": 823.55,
+      "text": "So for this, you will get a big JSON, but these things are available from top to bottom."
+    },
+    {
+      "start": 823.55,
+      "end": 831.31,
+      "text": "After that, you make a big list of tools or JSON object type and see what happens in it."
+    },
+    {
+      "start": 831.31,
+      "end": 836.15,
+      "text": "First of all, you tell LLM that what is the type of my tools."
+    },
+    {
+      "start": 836.15,
+      "end": 840.95,
+      "text": "What is the type of tools? It is a function, means it is a normal Python function."
+    },
+    {
+      "start": 840.95,
+      "end": 845.55,
+      "text": "LLM understands that whatever tools are available to me, it is a normal Python function."
+    },
+    {
+      "start": 845.55,
+      "end": 846.55,
+      "text": "It is a good thing."
+    },
+    {
+      "start": 846.55,
+      "end": 852.05,
+      "text": "After that, you tell more things about this function."
+    },
+    {
+      "start": 852.05,
+      "end": 856.85,
+      "text": "Now what do you tell it? What is the name of its function on the first tool?"
+    },
+    {
+      "start": 856.85,
+      "end": 863.15,
+      "text": "Now assume what is the name of the function? You tell that listen, the name of my function is web search."
+    },
+    {
+      "start": 863.15,
+      "end": 865.45,
+      "text": "We will do the same thing for calculation, leave it."
+    },
+    {
+      "start": 865.45,
+      "end": 870.55,
+      "text": "What do you tell first? What is the type of the tool? What is the type of the first tool?"
+    },
+    {
+      "start": 870.55,
+      "end": 873.55,
+      "text": "It is a function, it is a python function. Okay, understood."
+    },
+    {
+      "start": 873.55,
+      "end": 877.55,
+      "text": "What is the name? A function named web search. Okay."
+    },
+    {
+      "start": 877.55,
+      "end": 892.55,
+      "text": "Now, what do you tell? Description tells LLM when to use it, when to use it, when to use it."
+    },
+    {
+      "start": 892.55,
+      "end": 901.55,
+      "text": "Here you can write something like this, search, search the web for current information,"
+    },
+    {
+      "start": 901.55,
+      "end": 904.55,
+      "text": "information means when a web searcher uses it"
+    },
+    {
+      "start": 904.55,
+      "end": 907.55,
+      "text": "when we have to search for current information"
+    },
+    {
+      "start": 907.55,
+      "end": 910.55,
+      "text": "when we have to search for current affairs that is why we use web search"
+    },
+    {
+      "start": 910.55,
+      "end": 913.55,
+      "text": "generally for this purpose or"
+    },
+    {
+      "start": 913.55,
+      "end": 916.55,
+      "text": "when you have to search for recent events"
+    },
+    {
+      "start": 916.55,
+      "end": 919.55,
+      "text": "or when you have to search for price of something"
+    },
+    {
+      "start": 919.55,
+      "end": 922.55,
+      "text": "or when you have to search for statistics"
+    },
+    {
+      "start": 922.55,
+      "end": 925.55,
+      "text": "or generally facts"
+    },
+    {
+      "start": 925.55,
+      "end": 928.55,
+      "text": "that may have changed"
+    },
+    {
+      "start": 928.55,
+      "end": 930.55,
+      "text": "that may have changed."
+    },
+    {
+      "start": 930.55,
+      "end": 932.55,
+      "text": "What is this?"
+    },
+    {
+      "start": 932.55,
+      "end": 934.55,
+      "text": "You have told your LLM the description"
+    },
+    {
+      "start": 934.55,
+      "end": 936.55,
+      "text": "that listen, use this time"
+    },
+    {
+      "start": 936.55,
+      "end": 938.55,
+      "text": "for this web search. What does this mean?"
+    },
+    {
+      "start": 938.55,
+      "end": 940.55,
+      "text": "Because LLM"
+    },
+    {
+      "start": 940.55,
+      "end": 942.55,
+      "text": "has training once."
+    },
+    {
+      "start": 942.55,
+      "end": 944.55,
+      "text": "For example,"
+    },
+    {
+      "start": 944.55,
+      "end": 946.55,
+      "text": "the recent model of ChatGPT"
+    },
+    {
+      "start": 946.55,
+      "end": 948.55,
+      "text": "suppose its training is done now."
+    },
+    {
+      "start": 948.55,
+      "end": 950.55,
+      "text": "What is today's date? 3 September."
+    },
+    {
+      "start": 950.55,
+      "end": 952.55,
+      "text": "ChatGPT's training"
+    },
+    {
+      "start": 952.55,
+      "end": 954.55,
+      "text": "is done on 3 September."
+    },
+    {
+      "start": 954.55,
+      "end": 956.55,
+      "text": "Now if you are asking from ChatGPT"
+    },
+    {
+      "start": 956.55,
+      "end": 960.55,
+      "text": "how much is the price of flight ticket from bangalore to delhi"
+    },
+    {
+      "start": 960.55,
+      "end": 961.55,
+      "text": "how will he tell this?"
+    },
+    {
+      "start": 961.55,
+      "end": 964.55,
+      "text": "it is not done, the training is over"
+    },
+    {
+      "start": 964.55,
+      "end": 967.55,
+      "text": "the training is done and he knows the knowledge"
+    },
+    {
+      "start": 967.55,
+      "end": 970.55,
+      "text": "now how much is the price of flight from bangalore to delhi on 4th september"
+    },
+    {
+      "start": 970.55,
+      "end": 972.55,
+      "text": "this is a current event"
+    },
+    {
+      "start": 972.55,
+      "end": 975.55,
+      "text": "this is a current event, it can be changed"
+    },
+    {
+      "start": 975.55,
+      "end": 978.55,
+      "text": "it can be changed after 1 hour"
+    },
+    {
+      "start": 978.55,
+      "end": 981.55,
+      "text": "this is a constantly changing fact"
+    },
+    {
+      "start": 981.55,
+      "end": 984.55,
+      "text": "in this case web search should be used"
+    },
+    {
+      "start": 984.55,
+      "end": 996.05,
+      "text": "where you tell them when to use it, in which case, what is the purpose of this function, so that they can understand your query and say yes, we should use this."
+    },
+    {
+      "start": 996.05,
+      "end": 1004.05,
+      "text": "After that, what do you tell them? Parameters, parameters, whatever we tell you, your sum function takes two numbers."
+    },
+    {
+      "start": 1004.05,
+      "end": 1010.55,
+      "text": "What do you call those two numbers? Arguments or parameters. You will have to tell them what it takes in the parameter."
+    },
+    {
+      "start": 1010.55,
+      "end": 1015.05,
+      "text": "now tell me what does websearch take?"
+    },
+    {
+      "start": 1015.05,
+      "end": 1019.05,
+      "text": "websearch takes a query"
+    },
+    {
+      "start": 1019.05,
+      "end": 1023.25,
+      "text": "so you will tell it that it will take a query as an input"
+    },
+    {
+      "start": 1023.25,
+      "end": 1027.15,
+      "text": "it will take a query which is of string type"
+    },
+    {
+      "start": 1027.15,
+      "end": 1028.85,
+      "text": "who is Pratyush Narayan? it is a query"
+    },
+    {
+      "start": 1028.85,
+      "end": 1030.85,
+      "text": "so it will take the input of the query"
+    },
+    {
+      "start": 1030.85,
+      "end": 1032.85,
+      "text": "and what will happen?"
+    },
+    {
+      "start": 1032.85,
+      "end": 1034.85,
+      "text": "and its description"
+    },
+    {
+      "start": 1034.85,
+      "end": 1036.85,
+      "text": "now the description of this parameter"
+    },
+    {
+      "start": 1036.85,
+      "end": 1037.85,
+      "text": "now what is this query?"
+    },
+    {
+      "start": 1037.85,
+      "end": 1067.83,
+      "text": "You can say that this is a string query, this is a string, concise web search query, concise web search query, concise web search query, okay, web search query, now your work is done, so see what you have done in it, don't worry how to write its code, you will have to tell all these things to cloud or chat GPT that we need this, it will write automatically, see how beautifully it will write, but if you do not understand all these things, then you will not tell it,"
+    },
+    {
+      "start": 1067.83,
+      "end": 1069.83,
+      "text": "if you don't know then you will write it wrong"
+    },
+    {
+      "start": 1069.83,
+      "end": 1071.83,
+      "text": "first of all write your tool"
+    },
+    {
+      "start": 1071.83,
+      "end": 1073.83,
+      "text": "write your function"
+    },
+    {
+      "start": 1073.83,
+      "end": 1075.83,
+      "text": "put it in available tools"
+    },
+    {
+      "start": 1075.83,
+      "end": 1077.83,
+      "text": "put two tools in available tools"
+    },
+    {
+      "start": 1077.83,
+      "end": 1079.83,
+      "text": "now for every tool"
+    },
+    {
+      "start": 1079.83,
+      "end": 1081.83,
+      "text": "you have to tell some things"
+    },
+    {
+      "start": 1081.83,
+      "end": 1083.83,
+      "text": "first of all its type is python function"
+    },
+    {
+      "start": 1083.83,
+      "end": 1085.83,
+      "text": "name is web search"
+    },
+    {
+      "start": 1085.83,
+      "end": 1087.83,
+      "text": "description means its purpose"
+    },
+    {
+      "start": 1087.83,
+      "end": 1089.83,
+      "text": "or when to use this tool"
+    },
+    {
+      "start": 1089.83,
+      "end": 1091.83,
+      "text": "use it for this and that"
+    },
+    {
+      "start": 1091.83,
+      "end": 1093.83,
+      "text": "after that its parameter"
+    },
+    {
+      "start": 1093.83,
+      "end": 1095.83,
+      "text": "what input it takes"
+    },
+    {
+      "start": 1095.83,
+      "end": 1097.83,
+      "text": "Can it work even without input?"
+    },
+    {
+      "start": 1097.83,
+      "end": 1099.83,
+      "text": "In the web search function,"
+    },
+    {
+      "start": 1099.83,
+      "end": 1101.83,
+      "text": "if no input is passed,"
+    },
+    {
+      "start": 1101.83,
+      "end": 1103.83,
+      "text": "then how will it work?"
+    },
+    {
+      "start": 1103.83,
+      "end": 1105.83,
+      "text": "So you have to tell"
+    },
+    {
+      "start": 1105.83,
+      "end": 1107.83,
+      "text": "what input it takes and"
+    },
+    {
+      "start": 1107.83,
+      "end": 1109.83,
+      "text": "how it works."
+    },
+    {
+      "start": 1109.83,
+      "end": 1111.83,
+      "text": "You have to do the same for Calculate."
+    },
+    {
+      "start": 1111.83,
+      "end": 1113.83,
+      "text": "What will change in Calculate?"
+    },
+    {
+      "start": 1113.83,
+      "end": 1115.83,
+      "text": "Type is a function,"
+    },
+    {
+      "start": 1115.83,
+      "end": 1117.83,
+      "text": "Calculator is also a function."
+    },
+    {
+      "start": 1117.83,
+      "end": 1119.83,
+      "text": "Calculator will appear in the name."
+    },
+    {
+      "start": 1119.83,
+      "end": 1121.83,
+      "text": "What does this calculator do in the description?"
+    },
+    {
+      "start": 1121.83,
+      "end": 1123.83,
+      "text": "Suppose we write here"
+    },
+    {
+      "start": 1123.83,
+      "end": 1133.83,
+      "text": "perform mathematical calculations such as addition or subtraction and so on and so forth."
+    },
+    {
+      "start": 1133.83,
+      "end": 1141.83,
+      "text": "After that, in its parameters, it will take an expression in string form."
+    },
+    {
+      "start": 1141.83,
+      "end": 1146.83,
+      "text": "For example, 25 x 15."
+    },
+    {
+      "start": 1146.83,
+      "end": 1149.83,
+      "text": "This is an expression and it will work like this."
+    },
+    {
+      "start": 1149.83,
+      "end": 1152.83,
+      "text": "You will have to write it in your tools."
+    },
+    {
+      "start": 1152.83,
+      "end": 1170.83,
+      "text": "Once you have written your tools, then the next step is to give instructions to your agent, give clear instructions to your agent through the system prompt."
+    },
+    {
+      "start": 1170.83,
+      "end": 1178.33,
+      "text": "The interesting thing in this is that your LLM or your GROK is very smart."
+    },
+    {
+      "start": 1178.33,
+      "end": 1185.83,
+      "text": "So if you give him a good system prompt and if you explain the story of this tool to him,"
+    },
+    {
+      "start": 1185.83,
+      "end": 1187.83,
+      "text": "then he will choose all the tools himself."
+    },
+    {
+      "start": 1187.83,
+      "end": 1188.83,
+      "text": "What do we do for this?"
+    },
+    {
+      "start": 1188.83,
+      "end": 1191.83,
+      "text": "First of all, we write a system prompt."
+    },
+    {
+      "start": 1191.83,
+      "end": 1201.83,
+      "text": "explain to him that you are an AI agent etc. and use tools for this"
+    },
+    {
+      "start": 1201.83,
+      "end": 1212.83,
+      "text": "and explain in one or two lines that use web search for changing or current information"
+    },
+    {
+      "start": 1212.83,
+      "end": 1220.83,
+      "text": "and use calculator for mathematical calculations"
+    },
+    {
+      "start": 1220.83,
+      "end": 1223.53,
+      "text": "we have to explain it in 2-3 lines in the system prompt"
+    },
+    {
+      "start": 1223.53,
+      "end": 1224.63,
+      "text": "now what will happen"
+    },
+    {
+      "start": 1224.63,
+      "end": 1225.93,
+      "text": "everything will remain the same"
+    },
+    {
+      "start": 1225.93,
+      "end": 1228.33,
+      "text": "you send your query to LLM"
+    },
+    {
+      "start": 1228.33,
+      "end": 1230.03,
+      "text": "how we used to get the answer"
+    },
+    {
+      "start": 1230.03,
+      "end": 1231.23,
+      "text": "we used to do this"
+    },
+    {
+      "start": 1231.23,
+      "end": 1233.03,
+      "text": "that we used to write"
+    },
+    {
+      "start": 1233.03,
+      "end": 1240.43,
+      "text": "grok.chat.completions.create"
+    },
+    {
+      "start": 1240.43,
+      "end": 1242.23,
+      "text": "after that we used to send a lot of things"
+    },
+    {
+      "start": 1242.23,
+      "end": 1244.23,
+      "text": "a message used to be written in it"
+    },
+    {
+      "start": 1244.23,
+      "end": 1246.23,
+      "text": "after that we used to choose our model"
+    },
+    {
+      "start": 1246.23,
+      "end": 1249.23,
+      "text": "in this if you add two more lines"
+    },
+    {
+      "start": 1249.23,
+      "end": 1252.83,
+      "text": "TOOLS is equal to TOOLS"
+    },
+    {
+      "start": 1252.83,
+      "end": 1255.07,
+      "text": "What is this?"
+    },
+    {
+      "start": 1255.07,
+      "end": 1260.91,
+      "text": "This big structure that you have made on the top"
+    },
+    {
+      "start": 1260.91,
+      "end": 1265.19,
+      "text": "in which type, name, description, parameter, query, description is written"
+    },
+    {
+      "start": 1265.19,
+      "end": 1266.47,
+      "text": "Give it to this"
+    },
+    {
+      "start": 1266.47,
+      "end": 1268.39,
+      "text": "It understands what is TOOLS"
+    },
+    {
+      "start": 1268.39,
+      "end": 1269.19,
+      "text": "It remembers"
+    },
+    {
+      "start": 1269.19,
+      "end": 1271.39,
+      "text": "It knows what is its structure"
+    },
+    {
+      "start": 1271.39,
+      "end": 1272.87,
+      "text": "It will understand it after reading it"
+    },
+    {
+      "start": 1272.87,
+      "end": 1275.23,
+      "text": "And you have to write one more thing"
+    },
+    {
+      "start": 1275.23,
+      "end": 1276.63,
+      "text": "TOOLS CHOICE"
+    },
+    {
+      "start": 1276.63,
+      "end": 1282.63,
+      "text": "Tools choice is equal to auto."
+    },
+    {
+      "start": 1282.63,
+      "end": 1285.63,
+      "text": "The game is over. Now what will happen?"
+    },
+    {
+      "start": 1285.63,
+      "end": 1287.63,
+      "text": "Whatever query you will ask to the client."
+    },
+    {
+      "start": 1287.63,
+      "end": 1290.63,
+      "text": "If you are asking who is Pratyush Narayan?"
+    },
+    {
+      "start": 1290.63,
+      "end": 1293.63,
+      "text": "Who is Pratyush Narayan?"
+    },
+    {
+      "start": 1293.63,
+      "end": 1298.63,
+      "text": "Now your client has access to the tools above."
+    },
+    {
+      "start": 1298.63,
+      "end": 1301.63,
+      "text": "He has read that we have two tools available."
+    },
+    {
+      "start": 1301.63,
+      "end": 1304.63,
+      "text": "One is for web search, its description is like this."
+    },
+    {
+      "start": 1304.63,
+      "end": 1315.63,
+      "text": "The description of the calculator is the same. Now, after reading this query, your client will take this decision that which tool should be used for who is Pratyush Narayan."
+    },
+    {
+      "start": 1315.63,
+      "end": 1324.63,
+      "text": "Which tool should be used and will give you the answer. This is the AI agent."
+    },
+    {
+      "start": 1324.63,
+      "end": 1331.63,
+      "text": "Instead of the calculator, if you would have given it the access of the flight, you would have said book a flight ticket from Bangalore to Delhi,"
+    },
+    {
+      "start": 1331.63,
+      "end": 1336.63,
+      "text": "to Delhi, it will book your flight ticket. It would have understood that you have to use that API for this."
+    },
+    {
+      "start": 1336.63,
+      "end": 1341.63,
+      "text": "To book a flight ticket, there is no need of web search, there is no need of calculation to book a flight ticket."
+    },
+    {
+      "start": 1341.63,
+      "end": 1347.63,
+      "text": "To book a flight ticket, we have to use the Paytm API that I have. So the more tools you give,"
+    },
+    {
+      "start": 1347.63,
+      "end": 1352.63,
+      "text": "the more advanced your agent will be. You must have heard that there is an agent who"
+    },
+    {
+      "start": 1352.63,
+      "end": 1357.63,
+      "text": "books calls, messages on telegram, sends mail. How is this possible?"
+    },
+    {
+      "start": 1357.63,
+      "end": 1359.63,
+      "text": "he gives access to everything"
+    },
+    {
+      "start": 1359.63,
+      "end": 1361.63,
+      "text": "he gives access to telegram, mail"
+    },
+    {
+      "start": 1361.63,
+      "end": 1363.63,
+      "text": "he gives access to everything to call"
+    },
+    {
+      "start": 1363.63,
+      "end": 1365.63,
+      "text": "he will decide himself"
+    },
+    {
+      "start": 1365.63,
+      "end": 1367.63,
+      "text": "what to do"
+    },
+    {
+      "start": 1367.63,
+      "end": 1369.63,
+      "text": "did you understand the theory?"
+    },
+    {
+      "start": 1369.63,
+      "end": 1371.63,
+      "text": "now let's go to code and"
+    },
+    {
+      "start": 1371.63,
+      "end": 1373.63,
+      "text": "we will show you how to write code"
+    },
+    {
+      "start": 1373.63,
+      "end": 1375.63,
+      "text": "using cloud"
+    },
+    {
+      "start": 1375.63,
+      "end": 1377.63,
+      "text": "first of all"
+    },
+    {
+      "start": 1377.63,
+      "end": 1379.63,
+      "text": "you have to come to table"
+    },
+    {
+      "start": 1379.63,
+      "end": 1381.63,
+      "text": "and take your api key"
+    },
+    {
+      "start": 1381.63,
+      "end": 1383.63,
+      "text": "like we took our api key from grok"
+    },
+    {
+      "start": 1383.63,
+      "end": 1385.63,
+      "text": "take it from table"
+    },
+    {
+      "start": 1385.63,
+      "end": 1392.63,
+      "text": "copy the key and paste it in the .env file where you have pasted the grok key"
+    },
+    {
+      "start": 1392.63,
+      "end": 1397.63,
+      "text": "paste the tabli API key in the tabli API key"
+    },
+    {
+      "start": 1397.63,
+      "end": 1399.63,
+      "text": "now see what we will do"
+    },
+    {
+      "start": 1399.63,
+      "end": 1402.63,
+      "text": "now we will explain cloud line by line what we need"
+    },
+    {
+      "start": 1402.63,
+      "end": 1406.63,
+      "text": "so see this is myagent.py we have written it ourselves"
+    },
+    {
+      "start": 1406.63,
+      "end": 1408.63,
+      "text": "same work we will do with cloud"
+    },
+    {
+      "start": 1408.63,
+      "end": 1410.63,
+      "text": "first of all we will make a new file"
+    },
+    {
+      "start": 1410.63,
+      "end": 1414.63,
+      "text": "code cloud agent"
+    },
+    {
+      "start": 1414.63,
+      "end": 1418.63,
+      "text": "you also want to see how the work is done"
+    },
+    {
+      "start": 1418.63,
+      "end": 1422.63,
+      "text": "the work is not done like this that you are telling Claude to make this"
+    },
+    {
+      "start": 1422.63,
+      "end": 1426.63,
+      "text": "no, you have to explain him, for this what we will do, I have Claude"
+    },
+    {
+      "start": 1426.63,
+      "end": 1430.63,
+      "text": "you have Gemini, use Gemini, if you have ChatGPT codex"
+    },
+    {
+      "start": 1430.63,
+      "end": 1434.63,
+      "text": "I mean whatever you have, use whatever you have, now see we"
+    },
+    {
+      "start": 1434.63,
+      "end": 1438.63,
+      "text": "start telling Claude, we start telling our Claude, ok"
+    },
+    {
+      "start": 1438.63,
+      "end": 1442.63,
+      "text": "see what we write, start telling that I am"
+    },
+    {
+      "start": 1442.63,
+      "end": 1452.87,
+      "text": "making a AI agent using grok LLM which can do two things two things concept two"
+    },
+    {
+      "start": 1452.87,
+      "end": 1464.53,
+      "text": "things web search and maths calculations for basic operations I wanted to define"
+    },
+    {
+      "start": 1464.53,
+      "end": 1479.59,
+      "text": "two tools for this one one will be web search which which will use tabily I"
+    },
+    {
+      "start": 1479.59,
+      "end": 1493.39,
+      "text": "have the tabily API key in my ENV file as tabily tabily API key okay"
+    },
+    {
+      "start": 1493.39,
+      "end": 1504.09,
+      "text": "It should take a query and return the answer by web-searching."
+    },
+    {
+      "start": 1504.09,
+      "end": 1506.09,
+      "text": "That's right, we have explained the first tool."
+    },
+    {
+      "start": 1506.09,
+      "end": 1520.09,
+      "text": "The second tool is a function CALCULATE which takes a string expression"
+    },
+    {
+      "start": 1520.09,
+      "end": 1532.49,
+      "text": "like 2x2 and gives a answer. Both the tools will be python functions."
+    },
+    {
+      "start": 1532.49,
+      "end": 1543.89,
+      "text": "That's good. For llm I will be using croc and the model I will be using is"
+    },
+    {
+      "start": 1543.89,
+      "end": 1550.09,
+      "text": "Let's copy the model, openai, don't do lama, lama has been decommissioned, it is closed."
+    },
+    {
+      "start": 1550.09,
+      "end": 1553.09,
+      "text": "Openai something like this, okay."
+    },
+    {
+      "start": 1553.09,
+      "end": 1562.09,
+      "text": "Now what will we call it, the tool choice should be auto and"
+    },
+    {
+      "start": 1562.09,
+      "end": 1574.87,
+      "text": "we should have a tools object which contains both my tools."
+    },
+    {
+      "start": 1574.87,
+      "end": 1587.19,
+      "text": "it should have it in the standard format which is type name type name ke baat kya tha type"
+    },
+    {
+      "start": 1587.19,
+      "end": 1601.47,
+      "text": "name ke baat kya hota hai description description parameters etc write all the code in this"
+    },
+    {
+      "start": 1601.47,
+      "end": 1616.03,
+      "text": "current file and make sure it is in one file the final the final uh the final input i want"
+    },
+    {
+      "start": 1616.03,
+      "end": 1629.11,
+      "text": "to give is a is a string which can be anything the llm should get that query uh then it should"
+    },
+    {
+      "start": 1629.11,
+      "end": 1638.89,
+      "text": "decide then it should decide which tool to call and and then it should give me"
+    },
+    {
+      "start": 1638.89,
+      "end": 1655.9,
+      "text": "an answer. Is there anything left? Yes, for API keys I am using python dot env and the"
+    },
+    {
+      "start": 1655.9,
+      "end": 1666.7,
+      "text": "the command I was using was, like how to remove the API key, if you don't tell it, it will do it, but how we were doing it till now, so till now we were doing it like this,"
+    },
+    {
+      "start": 1666.7,
+      "end": 1676.3,
+      "text": "see this, we tell it, we tell it that we were doing it like this till now, keep it in this, because don't change it much, it's done, see this is such a big prompt,"
+    },
+    {
+      "start": 1676.3,
+      "end": 1681.3,
+      "text": "We are making a KIA Jet, etc. etc. etc. etc."
+    },
+    {
+      "start": 1681.3,
+      "end": 1683.3,
+      "text": "Ok, let's see what it does."
+    },
+    {
+      "start": 1683.3,
+      "end": 1685.3,
+      "text": "It has given this way."
+    },
+    {
+      "start": 1685.3,
+      "end": 1688.3,
+      "text": "Prompt is not written like this that make it."
+    },
+    {
+      "start": 1688.3,
+      "end": 1690.3,
+      "text": "What is this?"
+    },
+    {
+      "start": 1690.3,
+      "end": 1692.3,
+      "text": "Tell me that it is like this."
+    },
+    {
+      "start": 1692.3,
+      "end": 1694.3,
+      "text": "Let's see what it will do."
+    },
+    {
+      "start": 1694.3,
+      "end": 1696.3,
+      "text": "Looking, looking, looking."
+    },
+    {
+      "start": 1696.3,
+      "end": 1700.3,
+      "text": "So in today's date, when we work in the office, this is the work."
+    },
+    {
+      "start": 1700.3,
+      "end": 1703.3,
+      "text": "You have to understand something and tell it."
+    },
+    {
+      "start": 1703.3,
+      "end": 1705.3,
+      "text": "If you don't understand, you won't be able to tell it."
+    },
+    {
+      "start": 1705.3,
+      "end": 1710.3,
+      "text": "Then you will keep doing the same thing that make this, then make it and it is not working, then you are sitting and watching,"
+    },
+    {
+      "start": 1710.3,
+      "end": 1715.3,
+      "text": "giving the output of this cloud to that Gemini, saying it is not working, giving it here, anything is there."
+    },
+    {
+      "start": 1715.3,
+      "end": 1718.61,
+      "text": "See, writing the agent now."
+    },
+    {
+      "start": 1718.61,
+      "end": 1719.61,
+      "text": "Okay."
+    },
+    {
+      "start": 1719.61,
+      "end": 1721.61,
+      "text": "See, I have written, I have written everything."
+    },
+    {
+      "start": 1721.61,
+      "end": 1724.61,
+      "text": "See, I have just written the cloud, now see."
+    },
+    {
+      "start": 1724.61,
+      "end": 1729.61,
+      "text": "It searches the web, it calculates, let's see if it works or not, then we will see what is written."
+    },
+    {
+      "start": 1729.61,
+      "end": 1731.61,
+      "text": "Then we will evaluate what is written."
+    },
+    {
+      "start": 1731.61,
+      "end": 1732.61,
+      "text": "Okay."
+    },
+    {
+      "start": 1732.61,
+      "end": 1735.61,
+      "text": "The work is done, let's run it and see."
+    },
+    {
+      "start": 1735.61,
+      "end": 1751.24,
+      "text": "Python, claudium.py, ask something, first of all we ask who is Pratyush Narayan?"
+    },
+    {
+      "start": 1751.24,
+      "end": 1755.24,
+      "text": "Pratyush Narayan is a mid level something something something something,"
+    },
+    {
+      "start": 1755.24,
+      "end": 1762.24,
+      "text": "Ok, in this let's see which tool is called, iteration 1, iteration 3,"
+    },
+    {
+      "start": 1762.24,
+      "end": 1765.24,
+      "text": "What is iteration, we forgot to tell you,"
+    },
+    {
+      "start": 1765.24,
+      "end": 1778.24,
+      "text": "Suppose you have given a task which is not in the use of one tool. For example, if you have given a big task that you have to achieve a big goal."
+    },
+    {
+      "start": 1778.24,
+      "end": 1784.24,
+      "text": "It is possible that the task is not in the use of one tool. It is possible that you have to use that tool again and again."
+    },
+    {
+      "start": 1784.24,
+      "end": 1790.24,
+      "text": "For example, you have given a task that first of all find out who is Pratyush Narayan."
+    },
+    {
+      "start": 1790.24,
+      "end": 1800.24,
+      "text": "After that, if you get to know about it, then go to its YouTube page and tell us how many videos are there."
+    },
+    {
+      "start": 1800.24,
+      "end": 1805.24,
+      "text": "So, this is a layered work. You have to do it one by one. First of all, you have to see who is Pratyush Narayan."
+    },
+    {
+      "start": 1805.24,
+      "end": 1809.24,
+      "text": "Then you have to see what is the name of his YouTube channel, then you will get to know that Padhavit Pratyush is there."
+    },
+    {
+      "start": 1809.24,
+      "end": 1813.24,
+      "text": "Then you have to see that let's see how many subscribers are there on Padhavit Pratyush's YouTube channel."
+    },
+    {
+      "start": 1813.24,
+      "end": 1816.24,
+      "text": "So, these are three tasks. So, you have to use the tool three times."
+    },
+    {
+      "start": 1816.24,
+      "end": 1824.92,
+      "text": "you can't do it in one go,web search doesn't work like who is Pratyush Narayan,if he has a youtube channel,give the youtube channel,if there is a youtube channel,no it doesn't work like that"
+    },
+    {
+      "start": 1824.92,
+      "end": 1833.46,
+      "text": "you have to do it one by one,for this we define iteration,how much iteration is allowed,why do we define iteration,why don't we leave it to do it"
+    },
+    {
+      "start": 1833.46,
+      "end": 1843.46,
+      "text": "that's why if you are given an impossible task, for example, you are asked to make a GTS 7, this is an impossible task."
+    },
+    {
+      "start": 1843.46,
+      "end": 1846.46,
+      "text": "In this case, it is possible that your LLM will go to the tool as soon as it is used."
+    },
+    {
+      "start": 1846.46,
+      "end": 1851.46,
+      "text": "This will have two functions, the token of the LLM will also get burned and you are also burning the tool."
+    },
+    {
+      "start": 1851.46,
+      "end": 1854.46,
+      "text": "The free credit of Tavili is also 1000 but it will be over."
+    },
+    {
+      "start": 1854.46,
+      "end": 1861.46,
+      "text": "So an iteration means that if the iteration is not done in three times, it has to be stopped and not done after three."
+    },
+    {
+      "start": 1861.46,
+      "end": 1865.46,
+      "text": "now if you ask him to write such a research paper so that we get a job in google"
+    },
+    {
+      "start": 1865.46,
+      "end": 1867.46,
+      "text": "then it is impossible because you are an old man"
+    },
+    {
+      "start": 1867.46,
+      "end": 1870.46,
+      "text": "so if you ask him to write such a research paper then he will do it"
+    },
+    {
+      "start": 1870.46,
+      "end": 1871.46,
+      "text": "so you have to bring a limit to it"
+    },
+    {
+      "start": 1871.46,
+      "end": 1873.46,
+      "text": "listen, iteration is 3"
+    },
+    {
+      "start": 1873.46,
+      "end": 1874.46,
+      "text": "there are 3 chances of using a tool"
+    },
+    {
+      "start": 1874.46,
+      "end": 1877.46,
+      "text": "if it is not happening in 3 times then tell him that it is not happening"
+    },
+    {
+      "start": 1877.46,
+      "end": 1878.46,
+      "text": "so see this"
+    },
+    {
+      "start": 1878.46,
+      "end": 1879.46,
+      "text": "you have sent this"
+    },
+    {
+      "start": 1879.46,
+      "end": 1882.46,
+      "text": "let's do one more and ask him to calculate"
+    },
+    {
+      "start": 1882.46,
+      "end": 1887.46,
+      "text": "what is 3 into 90"
+    },
+    {
+      "start": 1887.46,
+      "end": 1889.46,
+      "text": "3 into 90 is equal to 270"
+    },
+    {
+      "start": 1889.46,
+      "end": 1890.46,
+      "text": "so how did this come"
+    },
+    {
+      "start": 1890.46,
+      "end": 1894.46,
+      "text": "Now let's see what is written in the code."
+    },
+    {
+      "start": 1894.46,
+      "end": 1897.46,
+      "text": "First of all, I have taken out the key and modeled it."
+    },
+    {
+      "start": 1897.46,
+      "end": 1899.46,
+      "text": "This is the web search function."
+    },
+    {
+      "start": 1899.46,
+      "end": 1900.46,
+      "text": "Who is it using?"
+    },
+    {
+      "start": 1900.46,
+      "end": 1901.46,
+      "text": "It is using TAVELY."
+    },
+    {
+      "start": 1901.46,
+      "end": 1902.46,
+      "text": "What is this?"
+    },
+    {
+      "start": 1902.46,
+      "end": 1906.46,
+      "text": "Whatever your query is, it goes to TAVELY and TAVELY gives you the answer."
+    },
+    {
+      "start": 1906.46,
+      "end": 1907.46,
+      "text": "Okay."
+    },
+    {
+      "start": 1907.46,
+      "end": 1909.46,
+      "text": "After that, what is this?"
+    },
+    {
+      "start": 1909.46,
+      "end": 1910.46,
+      "text": "EvalNode."
+    },
+    {
+      "start": 1910.46,
+      "end": 1911.46,
+      "text": "All this is written for LLM."
+    },
+    {
+      "start": 1911.46,
+      "end": 1912.46,
+      "text": "Calculate."
+    },
+    {
+      "start": 1912.46,
+      "end": 1913.46,
+      "text": "What is calculate?"
+    },
+    {
+      "start": 1913.46,
+      "end": 1916.46,
+      "text": "Whatever expression you give, it will calculate it and tell you."
+    },
+    {
+      "start": 1916.46,
+      "end": 1917.46,
+      "text": "AST.parse is written for this."
+    },
+    {
+      "start": 1917.46,
+      "end": 1918.46,
+      "text": "EvalNode."
+    },
+    {
+      "start": 1918.46,
+      "end": 1919.46,
+      "text": "EvalNode."
+    },
+    {
+      "start": 1919.46,
+      "end": 1923.46,
+      "text": "This is written for this because now you are giving an expression in the calculator."
+    },
+    {
+      "start": 1923.46,
+      "end": 1924.46,
+      "text": "Expression can be anything."
+    },
+    {
+      "start": 1924.46,
+      "end": 1928.46,
+      "text": "2 plus 2 is equal to 5 into 2 is equal to 5 by 2."
+    },
+    {
+      "start": 1928.46,
+      "end": 1929.46,
+      "text": "It can be anything."
+    },
+    {
+      "start": 1929.46,
+      "end": 1931.46,
+      "text": "You can't say that there are two numbers in it."
+    },
+    {
+      "start": 1931.46,
+      "end": 1932.46,
+      "text": "There can be more than two numbers."
+    },
+    {
+      "start": 1932.46,
+      "end": 1933.46,
+      "text": "2 plus 2 plus 2."
+    },
+    {
+      "start": 1933.46,
+      "end": 1935.46,
+      "text": "Expression can be anything."
+    },
+    {
+      "start": 1935.46,
+      "end": 1936.46,
+      "text": "So what does it do?"
+    },
+    {
+      "start": 1936.46,
+      "end": 1937.46,
+      "text": "It is simple."
+    },
+    {
+      "start": 1937.46,
+      "end": 1938.46,
+      "text": "You understand that it is a calculator."
+    },
+    {
+      "start": 1938.46,
+      "end": 1941.46,
+      "text": "Whatever expression you write in it, it will give you the answer in maths."
+    },
+    {
+      "start": 1941.46,
+      "end": 1944.46,
+      "text": "Now see these tools are the most important."
+    },
+    {
+      "start": 1944.46,
+      "end": 1947.46,
+      "text": "Now it writes all the things in it."
+    },
+    {
+      "start": 1947.46,
+      "end": 1962.46,
+      "text": "type is function, web search, description is search the web for up to date information, parameters is object, query should be in string, required query should be there then only it will work"
+    },
+    {
+      "start": 1962.46,
+      "end": 1967.46,
+      "text": "2nd function is calculator, evaluate basic math expression etc etc etc"
+    },
+    {
+      "start": 1967.46,
+      "end": 1968.46,
+      "text": "do all this work"
+    },
+    {
+      "start": 1968.46,
+      "end": 1971.46,
+      "text": "available functions or available tools you can call it"
+    },
+    {
+      "start": 1971.46,
+      "end": 1974.46,
+      "text": "for web search, for web search calculate, for calculate"
+    },
+    {
+      "start": 1974.46,
+      "end": 1978.46,
+      "text": "after that run agent, what did I tell you in run agent, keep all the work same"
+    },
+    {
+      "start": 1978.46,
+      "end": 1981.46,
+      "text": "give tools in tools, auto in tool choice"
+    },
+    {
+      "start": 1981.46,
+      "end": 1983.46,
+      "text": "rest will be same"
+    },
+    {
+      "start": 1983.46,
+      "end": 1985.46,
+      "text": "after that what does it do, for tool call"
+    },
+    {
+      "start": 1985.46,
+      "end": 1988.46,
+      "text": "now it calls the tool, whatever query you have"
+    },
+    {
+      "start": 1988.46,
+      "end": 1992.22,
+      "text": "it extracts things from it and calls your actual function"
+    },
+    {
+      "start": 1992.22,
+      "end": 1994.22,
+      "text": "not you, you don't have any meaning"
+    },
+    {
+      "start": 1994.22,
+      "end": 1997.22,
+      "text": "you just have to ask a question and you will get the answer"
+    },
+    {
+      "start": 1997.22,
+      "end": 2000.22,
+      "text": "the whole work, how python function is being called"
+    },
+    {
+      "start": 2000.22,
+      "end": 2003.22,
+      "text": "and what is being passed and what is being returned"
+    },
+    {
+      "start": 2003.22,
+      "end": 2005.22,
+      "text": "all the work will be done by LLM itself"
+    },
+    {
+      "start": 2005.22,
+      "end": 2008.22,
+      "text": "we read this thing when we were reading react loop"
+    },
+    {
+      "start": 2008.22,
+      "end": 2012.22,
+      "text": "we did this work ourselves but react loop is written in LLM"
+    },
+    {
+      "start": 2012.22,
+      "end": 2014.72,
+      "text": "rest you just ask your query"
+    },
+    {
+      "start": 2014.72,
+      "end": 2017.22,
+      "text": "in answer it will put a query in run agent"
+    },
+    {
+      "start": 2017.22,
+      "end": 2020.52,
+      "text": "The agent will make a mess and will give you the answer in the end."
+    },
+    {
+      "start": 2020.52,
+      "end": 2022.02,
+      "text": "What is this whole thing?"
+    },
+    {
+      "start": 2022.02,
+      "end": 2023.62,
+      "text": "This is an AI agent."
+    },
+    {
+      "start": 2023.62,
+      "end": 2026.62,
+      "text": "You can make it complex as much as you want."
+    },
+    {
+      "start": 2026.62,
+      "end": 2029.62,
+      "text": "You can make it as complex as you want."
+    },
+    {
+      "start": 2029.62,
+      "end": 2032.12,
+      "text": "You can add as many complex functions as you want."
+    },
+    {
+      "start": 2032.12,
+      "end": 2034.72,
+      "text": "Your AI agent will become as complex as you want."
+    },
+    {
+      "start": 2034.72,
+      "end": 2036.72,
+      "text": "The land graph is made on top of this."
+    },
+    {
+      "start": 2036.72,
+      "end": 2039.22,
+      "text": "Now you can see that this is a very tedious task."
+    },
+    {
+      "start": 2039.22,
+      "end": 2041.22,
+      "text": "Because you made two functions,"
+    },
+    {
+      "start": 2041.22,
+      "end": 2043.72,
+      "text": "you had to write so much code, you had to explain so much to Claude."
+    },
+    {
+      "start": 2043.72,
+      "end": 2046.02,
+      "text": "Now you have added a lot of agents to this."
+    },
+    {
+      "start": 2046.02,
+      "end": 2048.02,
+      "text": "every agent has 20 functions"
+    },
+    {
+      "start": 2048.02,
+      "end": 2050.02,
+      "text": "so now you will keep writing this"
+    },
+    {
+      "start": 2050.02,
+      "end": 2052.02,
+      "text": "this is why we have made a langraph"
+    },
+    {
+      "start": 2052.02,
+      "end": 2054.02,
+      "text": "how to manage it"
+    },
+    {
+      "start": 2054.02,
+      "end": 2056.02,
+      "text": "now when we will go to the langraph"
+    },
+    {
+      "start": 2056.02,
+      "end": 2058.02,
+      "text": "we will read it"
+    },
+    {
+      "start": 2058.02,
+      "end": 2060.02,
+      "text": "for now do this"
+    },
+    {
+      "start": 2060.02,
+      "end": 2062.02,
+      "text": "understand it"
+    },
+    {
+      "start": 2062.02,
+      "end": 2064.02,
+      "text": "experiment and see you in the next lecture"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,1760 @@
+{
+  "lecture": 2,
+  "video_id": "ruxb9RjAv4E",
+  "title": "Free AI Engineer Course | 8 Weeks | Episode 01: Intro + Setup",
+  "playlist_id": "PLW4OpyGE0RdY",
+  "model": "large-v3",
+  "source_language": "hi",
+  "language": "en",
+  "task": "translate",
+  "sample_only": false,
+  "duration": 1514.4054375,
+  "segments": [
+    {
+      "start": 1.23,
+      "end": 6.23,
+      "text": "Welcome to Day 1 of Landing UA AI Engineer role in 2026"
+    },
+    {
+      "start": 6.23,
+      "end": 9.23,
+      "text": "Some of you must have come from YouTube and some from Instagram"
+    },
+    {
+      "start": 9.23,
+      "end": 11.23,
+      "text": "For those who don't know, my name is Pratyush Narayan"
+    },
+    {
+      "start": 11.23,
+      "end": 15.23,
+      "text": "I am a graduate from IIT, I work on SD2 post in Akamai"
+    },
+    {
+      "start": 15.23,
+      "end": 18.23,
+      "text": "Which is the world's largest networking company"
+    },
+    {
+      "start": 18.23,
+      "end": 21.23,
+      "text": "Before starting anything, let me tell you a few things"
+    },
+    {
+      "start": 21.23,
+      "end": 23.23,
+      "text": "Why does this course exist?"
+    },
+    {
+      "start": 23.23,
+      "end": 26.23,
+      "text": "This is episode 1, so we will see the setup here"
+    },
+    {
+      "start": 26.23,
+      "end": 28.23,
+      "text": "But before that, know some things"
+    },
+    {
+      "start": 28.23,
+      "end": 30.23,
+      "text": "If you are new to the channel, then you might not know"
+    },
+    {
+      "start": 30.23,
+      "end": 35.43,
+      "text": "There are many AI courses in today's date, both free and paid, so why is this one different?"
+    },
+    {
+      "start": 35.43,
+      "end": 43.11,
+      "text": "See, in today's date, any course of any AI agent or any such course is generally found in two ways."
+    },
+    {
+      "start": 43.11,
+      "end": 50.47,
+      "text": "The first way which is very much focused on math, that math and research means in that you will get to see transformer math,"
+    },
+    {
+      "start": 50.47,
+      "end": 57.27,
+      "text": "backdrop, pie torch internals, these are very good things, but these are very good things to do research, to do PhD."
+    },
+    {
+      "start": 57.27,
+      "end": 62.03,
+      "text": "This is a very good thing if you want a job in Anthropics to develop Opus."
+    },
+    {
+      "start": 62.03,
+      "end": 63.27,
+      "text": "So this is the first thing."
+    },
+    {
+      "start": 63.27,
+      "end": 68.03,
+      "text": "There are other types of courses which are Rapper courses or Rapper Tutorials."
+    },
+    {
+      "start": 68.03,
+      "end": 70.03,
+      "text": "You must have seen a lot of videos like this."
+    },
+    {
+      "start": 70.03,
+      "end": 72.27,
+      "text": "Build a chatbot with me in 10 minutes."
+    },
+    {
+      "start": 72.27,
+      "end": 75.03,
+      "text": "Build an end-to-end, end-to-end agent in 20 minutes."
+    },
+    {
+      "start": 75.03,
+      "end": 77.03,
+      "text": "It feels very good to watch this video."
+    },
+    {
+      "start": 77.03,
+      "end": 78.03,
+      "text": "We have also watched this video a lot."
+    },
+    {
+      "start": 78.03,
+      "end": 80.03,
+      "text": "It will feel good, you will make it."
+    },
+    {
+      "start": 80.03,
+      "end": 83.03,
+      "text": "You will feel productive but it will not teach you anything, okay?"
+    },
+    {
+      "start": 83.03,
+      "end": 85.03,
+      "text": "If you write this in your resume,"
+    },
+    {
+      "start": 85.03,
+      "end": 114.03,
+      "text": "You will not be able to tell anything to the interviewer, you will not be able to answer a single question, you will have to follow the steps that you saw in the tutorial, press this button, press that button, press the third button, it went like this, why did it go like this, so most of the AI courses are both extreme, one that goes so much into math that the children say, leave it, and one that does not happen, someone will call you for 5 minutes and say, look, your AI agent has become, so these courses are different from both the types of courses, in this course we will not teach you any useless thing,"
+    },
+    {
+      "start": 114.03,
+      "end": 117.03,
+      "text": "which will not be useful for you in AI interviews."
+    },
+    {
+      "start": 117.03,
+      "end": 119.03,
+      "text": "So we have made this course by reverse engineering."
+    },
+    {
+      "start": 119.03,
+      "end": 122.03,
+      "text": "Why have we made it by reverse engineering?"
+    },
+    {
+      "start": 122.03,
+      "end": 125.03,
+      "text": "Whatever things are being asked in today's date in an AI fresher interview"
+    },
+    {
+      "start": 125.03,
+      "end": 127.03,
+      "text": "or in an experience interview,"
+    },
+    {
+      "start": 127.03,
+      "end": 130.03,
+      "text": "we have made our content with those things."
+    },
+    {
+      "start": 130.03,
+      "end": 133.03,
+      "text": "After studying the content, you don't have to think about what is happening in the interview."
+    },
+    {
+      "start": 133.03,
+      "end": 138.03,
+      "text": "So you can understand that if the heap data structure is being asked in the interviews,"
+    },
+    {
+      "start": 138.03,
+      "end": 141.03,
+      "text": "then we will just teach you the heap data structure in a week"
+    },
+    {
+      "start": 141.03,
+      "end": 143.03,
+      "text": "so that you can give the answer to it."
+    },
+    {
+      "start": 143.03,
+      "end": 148.53,
+      "text": "So this is a reverse engineered course, it is not like a college course that you are being taught useless things,"
+    },
+    {
+      "start": 148.53,
+      "end": 152.43,
+      "text": "what is happening in the real world is not related to it, it is not related to it, it is similar to Neel Bata Sir."
+    },
+    {
+      "start": 152.43,
+      "end": 159.83,
+      "text": "That is why this course is different, this course is going to be completely free and it will not cost you a single rupee to do this."
+    },
+    {
+      "start": 159.83,
+      "end": 166.43,
+      "text": "What do you need to study this course? You need a laptop, you need an internet connection, you need a rough copy, that's it."
+    },
+    {
+      "start": 166.43,
+      "end": 175.73,
+      "text": "You don't need to take out any money or credit card and make an account there, this is my guarantee."
+    },
+    {
+      "start": 175.73,
+      "end": 179.53,
+      "text": "The second thing is, for which students or people is this course for?"
+    },
+    {
+      "start": 179.53,
+      "end": 188.93,
+      "text": "This course is for those who are in college and don't know anything about AI or DSA."
+    },
+    {
+      "start": 188.93,
+      "end": 194.53,
+      "text": "working professionals who are working from 1 to 3 years of experience"
+    },
+    {
+      "start": 194.53,
+      "end": 198.33,
+      "text": "you want to switch to an AI related domain, this is a course for you"
+    },
+    {
+      "start": 198.33,
+      "end": 201.47,
+      "text": "or those who are working in service based companies"
+    },
+    {
+      "start": 201.47,
+      "end": 203.89,
+      "text": "and they feel that whatever is happening in my company"
+    },
+    {
+      "start": 203.89,
+      "end": 206.59,
+      "text": "AI based development or AI based projects are going on"
+    },
+    {
+      "start": 206.59,
+      "end": 208.59,
+      "text": "we have to enter in that somehow"
+    },
+    {
+      "start": 208.59,
+      "end": 209.59,
+      "text": "this is for them"
+    },
+    {
+      "start": 209.59,
+      "end": 213.09,
+      "text": "those who want to do a PhD in AI"
+    },
+    {
+      "start": 213.09,
+      "end": 215.09,
+      "text": "those who want to understand AI math"
+    },
+    {
+      "start": 215.09,
+      "end": 218.67,
+      "text": "those who want to understand deep learning logic"
+    },
+    {
+      "start": 218.67,
+      "end": 247.85,
+      "text": "This is not a course for them, I don't even know that much, I am saying this with folded hands, sir, sir, this is not a course for you, please don't look at it, for the rest of the people who are called AI engineers in today's date, AI engineer or AI deployed engineer or agentic engineer, it is a course for those people, if your goal is to do a PhD in artificial intelligence or machine learning, that course, this is not a course of machine learning, we will not teach you machine learning in this, we will teach you exactly what is happening in the interview, prerequisite, as you said, what do you want?"
+    },
+    {
+      "start": 247.85,
+      "end": 275.09,
+      "text": "One more thing you need is that you know a little bit of basics of Python, now you have two ways to do the basics of Python, either you go to my channel, go to the playlist, there you will get a DSA basics in four days, beginner will get something like this, it is a four-day course, in which we have taught three things, C++, Java, Python, if you want, you can see the Python part of the four lectures, from that you will get a very good idea of what Python is, what is the variable, what is the dictionary, etc."
+    },
+    {
+      "start": 275.09,
+      "end": 284.09,
+      "text": "or if you don't want to study then you can go ahead and learn whatever you need in python"
+    },
+    {
+      "start": 284.09,
+      "end": 288.09,
+      "text": "but we will strongly recommend you that you don't have to go much, there are 4 lectures"
+    },
+    {
+      "start": 288.09,
+      "end": 291.09,
+      "text": "every lecture is of 1 hour and only one is of python"
+    },
+    {
+      "start": 291.09,
+      "end": 295.09,
+      "text": "so in total you have to do 4 by 3 lectures so in total you have to do 1 hour work"
+    },
+    {
+      "start": 295.09,
+      "end": 298.09,
+      "text": "in 1 hour you will learn enough basics of python"
+    },
+    {
+      "start": 298.09,
+      "end": 302.09,
+      "text": "you don't need any mastery in python that you know everything in python"
+    },
+    {
+      "start": 302.09,
+      "end": 311.09,
+      "text": "If you know the basics then it will be good, what is the list, what is the tuple, if you know the basic things then it will be good, you can do that once."
+    },
+    {
+      "start": 311.09,
+      "end": 319.09,
+      "text": "This course is going to run for 8 weeks or let me tell you by counting in the lecture from 40 to 45 episodes."
+    },
+    {
+      "start": 319.09,
+      "end": 323.09,
+      "text": "Every episode can be from half an hour to an hour, we haven't thought about it yet."
+    },
+    {
+      "start": 323.09,
+      "end": 351.09,
+      "text": "Till the time this course ends, you will learn all the things that are asked in the interview like LLM fundamental, RAG, document Q&A, agents, autonomous research agent, land graph, MCP server, observability, evaluation, deployment, fine tuning and at the end you will have made a full stack end to end AI project."
+    },
+    {
+      "start": 351.09,
+      "end": 356.09,
+      "text": "This is the same method which is used in the production level code of many companies."
+    },
+    {
+      "start": 356.09,
+      "end": 357.09,
+      "text": "Right?"
+    },
+    {
+      "start": 357.09,
+      "end": 360.09,
+      "text": "Now you must be feeling very complex to listen to what I have said."
+    },
+    {
+      "start": 360.09,
+      "end": 361.09,
+      "text": "Don't worry."
+    },
+    {
+      "start": 361.09,
+      "end": 362.09,
+      "text": "It is day 1."
+    },
+    {
+      "start": 362.09,
+      "end": 364.09,
+      "text": "Leave the rest in day 1."
+    },
+    {
+      "start": 364.09,
+      "end": 368.09,
+      "text": "We are just giving you an idea that what you will learn at the last."
+    },
+    {
+      "start": 368.09,
+      "end": 370.09,
+      "text": "What is your work today?"
+    },
+    {
+      "start": 370.09,
+      "end": 372.09,
+      "text": "What is your work in today's episode 1?"
+    },
+    {
+      "start": 372.09,
+      "end": 373.09,
+      "text": "There is nothing in it."
+    },
+    {
+      "start": 373.09,
+      "end": 375.09,
+      "text": "Open your laptop and sit in it."
+    },
+    {
+      "start": 375.09,
+      "end": 377.09,
+      "text": "And in today's date, we will just do a little setup."
+    },
+    {
+      "start": 377.09,
+      "end": 380.09,
+      "text": "Setup means basic setup that whether you have those things or not."
+    },
+    {
+      "start": 380.09,
+      "end": 385.09,
+      "text": "You may have all these things, then also we will recommend you to see the setup."
+    },
+    {
+      "start": 385.09,
+      "end": 392.09,
+      "text": "One more thing, in many AI courses, they use Ulama. Ulama is basically a free LLM."
+    },
+    {
+      "start": 392.09,
+      "end": 399.09,
+      "text": "ChatGPT is paid, so it comes free and paid. Ulama is fully free, so you can use it."
+    },
+    {
+      "start": 399.09,
+      "end": 405.09,
+      "text": "But Ulama runs on your local laptop. For example, I have a Windows laptop and a gaming laptop."
+    },
+    {
+      "start": 405.09,
+      "end": 409.59,
+      "text": "It has a graphics card of RTX 5050, so we can run Ollama very well."
+    },
+    {
+      "start": 409.59,
+      "end": 413.59,
+      "text": "If you don't have, when we were in college, we didn't have a gaming laptop."
+    },
+    {
+      "start": 413.59,
+      "end": 418.09,
+      "text": "I also had an 8GB RAM one. Many kids are using a 4GB RAM Windows laptop."
+    },
+    {
+      "start": 418.09,
+      "end": 423.09,
+      "text": "You will either not be able to run Ollama or you will be stuck and you will not enjoy it."
+    },
+    {
+      "start": 423.09,
+      "end": 427.59,
+      "text": "It can also happen that in some lectures we say that we have to use this one of Ollama,"
+    },
+    {
+      "start": 427.59,
+      "end": 430.09,
+      "text": "but it is not working in your laptop, so how will you learn?"
+    },
+    {
+      "start": 430.09,
+      "end": 433.59,
+      "text": "For this, we will use the cloud version of Grok."
+    },
+    {
+      "start": 433.59,
+      "end": 436.59,
+      "text": "and we will use one more thing which is called quadrant"
+    },
+    {
+      "start": 436.59,
+      "end": 439.59,
+      "text": "you will get these two things in the next setup part"
+    },
+    {
+      "start": 439.59,
+      "end": 442.59,
+      "text": "you don't have to do any setup, it is on cloud"
+    },
+    {
+      "start": 442.59,
+      "end": 445.59,
+      "text": "you just have to go there and make an account and note your API"
+    },
+    {
+      "start": 445.59,
+      "end": 448.59,
+      "text": "it will be very easy for you to learn"
+    },
+    {
+      "start": 448.59,
+      "end": 451.59,
+      "text": "for olama you have to download olama"
+    },
+    {
+      "start": 451.59,
+      "end": 454.59,
+      "text": "you have to pull the model, you have to run the model"
+    },
+    {
+      "start": 454.59,
+      "end": 457.59,
+      "text": "you don't know whether it works or not"
+    },
+    {
+      "start": 457.59,
+      "end": 460.59,
+      "text": "you don't have to do anything in cloud"
+    },
+    {
+      "start": 460.59,
+      "end": 462.59,
+      "text": "and paste the API key"
+    },
+    {
+      "start": 462.59,
+      "end": 464.59,
+      "text": "in the next setup part"
+    },
+    {
+      "start": 464.59,
+      "end": 466.59,
+      "text": "we will make you do it"
+    },
+    {
+      "start": 466.59,
+      "end": 468.59,
+      "text": "it will take 2-3 minutes"
+    },
+    {
+      "start": 468.59,
+      "end": 470.59,
+      "text": "in today's setup"
+    },
+    {
+      "start": 470.59,
+      "end": 472.59,
+      "text": "we will make you do 5-6 things"
+    },
+    {
+      "start": 472.59,
+      "end": 474.59,
+      "text": "basic like"
+    },
+    {
+      "start": 474.59,
+      "end": 476.59,
+      "text": "Python, Visual Studio code"
+    },
+    {
+      "start": 476.59,
+      "end": 478.59,
+      "text": "extension"
+    },
+    {
+      "start": 478.59,
+      "end": 480.59,
+      "text": "git"
+    },
+    {
+      "start": 480.59,
+      "end": 482.59,
+      "text": "if you don't have github account"
+    },
+    {
+      "start": 482.59,
+      "end": 484.59,
+      "text": "we will make you account"
+    },
+    {
+      "start": 484.59,
+      "end": 486.59,
+      "text": "we will register you on cloud of grok"
+    },
+    {
+      "start": 486.59,
+      "end": 488.59,
+      "text": "we will generate API key"
+    },
+    {
+      "start": 488.59,
+      "end": 493.59,
+      "text": "don't worry about the use of a rag, it's a very famous word,"
+    },
+    {
+      "start": 493.59,
+      "end": 495.59,
+      "text": "just keep it for now."
+    },
+    {
+      "start": 495.59,
+      "end": 498.59,
+      "text": "So quadrant and a uv is a package of python."
+    },
+    {
+      "start": 498.59,
+      "end": 504.59,
+      "text": "All these things we think that the next part of the setup will be completed in 15-20 minutes."
+    },
+    {
+      "start": 504.59,
+      "end": 507.59,
+      "text": "So see the setup part properly."
+    },
+    {
+      "start": 507.59,
+      "end": 511.59,
+      "text": "If you have any issue in the setup, whatever is used in the setup,"
+    },
+    {
+      "start": 511.59,
+      "end": 513.59,
+      "text": "you will get all the screen recording etc."
+    },
+    {
+      "start": 513.59,
+      "end": 518.59,
+      "text": "you will get the link of the whole command or the whole website in the description document."
+    },
+    {
+      "start": 518.59,
+      "end": 521.59,
+      "text": "So you can go and install yourself from the document."
+    },
+    {
+      "start": 521.59,
+      "end": 526.59,
+      "text": "If you get any error in the setup, then you can't ask us, we are not sitting there."
+    },
+    {
+      "start": 526.59,
+      "end": 530.59,
+      "text": "So don't be afraid for the setup that if there is an error in the setup, then what will we do?"
+    },
+    {
+      "start": 530.59,
+      "end": 534.59,
+      "text": "Simply go and ask that thing on chat GPT or cloud that if there is an error in the setup, what to do?"
+    },
+    {
+      "start": 534.59,
+      "end": 535.59,
+      "text": "It will tell you."
+    },
+    {
+      "start": 535.59,
+      "end": 539.59,
+      "text": "This install and uninstall is very helpful in chat GPT."
+    },
+    {
+      "start": 539.59,
+      "end": 540.59,
+      "text": "It was not like this in our time."
+    },
+    {
+      "start": 540.59,
+      "end": 542.59,
+      "text": "In our time, we had to read the documentation."
+    },
+    {
+      "start": 542.59,
+      "end": 551.59,
+      "text": "In today's date you have chat GPT, if any error comes, for example, you are installing python, it is stuck, it is not happening, the path is not getting set, you don't know what the path is, how to set it."
+    },
+    {
+      "start": 551.59,
+      "end": 559.59,
+      "text": "Tell chat GPT that the path is not getting set, it will tell you exactly what to do. So don't worry about the setup, watch the video of the setup, follow the document."
+    },
+    {
+      "start": 559.59,
+      "end": 565.59,
+      "text": "As far as we think it is straightforward, there should be no error, we have tried a lot that there should be no error."
+    },
+    {
+      "start": 565.59,
+      "end": 593.99,
+      "text": "And one more thing, this setup is for Windows users, now I have both, I have Mac and I have Windows, but because 90% of the kids have Windows, no one has Mac, we are doing this whole thing on Windows, it is the same for Mac, what can you do for Mac, the same thing that we are telling you, you can do the same, whatever is the command of Windows, run it same to same, it will work, it will work for 95% of the time, if there is any error, for example, there are some things that are not happening in Mac, if you write a command in Mac, then you give an error,"
+    },
+    {
+      "start": 593.99,
+      "end": 623.47,
+      "text": "Tell chat GPT that this is the installation of windows, I have the map, what should I do, tell me, your goal should be that everything should be installed, everything should be visible to you, yes, 1, 2, 3, 4, 5, 6 things have been installed, that's it, that should be the goal, okay, so don't be scared of setup, setup is a stupid thing, setup is today's database, setup work should not even be made a video, but let's make it, it's okay, it's day 1, so you do this work, set up and see the beginner of python and we will start real things from the next episode, so"
+    },
+    {
+      "start": 623.99,
+      "end": 630.99,
+      "text": "So let's start the setup, it won't take much time, it will take a little while, now we will just install the basic things without which the course can't move forward."
+    },
+    {
+      "start": 630.99,
+      "end": 642.99,
+      "text": "Local llm and docker will be done later, so first of all let's install python, so the link that you can see for python, you will get it in the document below, you can see that step if you want to do it yourself, you can do it yourself."
+    },
+    {
+      "start": 642.99,
+      "end": 646.99,
+      "text": "For now, let's click on this link and see if the link will open or not."
+    },
+    {
+      "start": 646.99,
+      "end": 648.99,
+      "text": "So this version will come to you."
+    },
+    {
+      "start": 648.99,
+      "end": 650.99,
+      "text": "You have to go to the bottom of everything."
+    },
+    {
+      "start": 650.99,
+      "end": 654.99,
+      "text": "Now select whatever you are in macOS or Windows."
+    },
+    {
+      "start": 654.99,
+      "end": 658.99,
+      "text": "And if you do this, then you will get the download installer below."
+    },
+    {
+      "start": 658.99,
+      "end": 660.99,
+      "text": "Click on it, let it install a little."
+    },
+    {
+      "start": 660.99,
+      "end": 662.99,
+      "text": "My internet is very fast, it will be fast."
+    },
+    {
+      "start": 662.99,
+      "end": 664.99,
+      "text": "If yours is slow, it will take a little while."
+    },
+    {
+      "start": 664.99,
+      "end": 665.99,
+      "text": "There is no problem with that."
+    },
+    {
+      "start": 665.99,
+      "end": 667.99,
+      "text": "And let it be, let it be."
+    },
+    {
+      "start": 667.99,
+      "end": 669.99,
+      "text": "As long as it happens, you can also fast forward."
+    },
+    {
+      "start": 669.99,
+      "end": 671.99,
+      "text": "There is no problem with that."
+    },
+    {
+      "start": 671.99,
+      "end": 701.97,
+      "text": "Open this and click on install python, whatever option you see, let it be, now you will see that the app installation may fail, so there is nothing to worry about, if you see any error, then there is nothing to worry about, the best solution for any error is to close it, start it again, it will start again, so we will start again, we will install python again, now it will be done, if it does not happen, you have chatgpt, tell chatgpt, there is no such error that chatgpt will not be solved in your installation or uninstallation,"
+    },
+    {
+      "start": 701.97,
+      "end": 731.95,
+      "text": "It will open, whatever you see here, do it, it means yes, and it means no, okay, it showed us something, there was no need for advanced app setting, so we will close it for now, by doing this, and okay, then update setting now, whatever you get the default option, generally everyone has to do Y, okay, you will get very few cases in which you will have to write no somewhere, there is no such case, okay, whatever happens, let it be,"
+    },
+    {
+      "start": 731.95,
+      "end": 758.95,
+      "text": "open it, close it, open it, close it, if someone tells you to install all this with python, install C python, install something else, then install everything at once, okay, don't leave anyone, we will do it later, because later it will be necessary, then you will not understand what to do, so see now installing 3.14.6 is done, it is done, now it is done, now it is saying that view online help, we have no interest in seeing online help, so we will close it,"
+    },
+    {
+      "start": 758.95,
+      "end": 762.95,
+      "text": "If you want to open PowerShell, then press Windows R and open PowerShell."
+    },
+    {
+      "start": 762.95,
+      "end": 769.95,
+      "text": "To check whether it has been done or not, you can see that the version of Python has been installed in your computer."
+    },
+    {
+      "start": 769.95,
+      "end": 771.95,
+      "text": "What is the next thing to install?"
+    },
+    {
+      "start": 771.95,
+      "end": 774.95,
+      "text": "I think the next thing is VS Code."
+    },
+    {
+      "start": 774.95,
+      "end": 776.95,
+      "text": "The next thing is Visual Studio Code."
+    },
+    {
+      "start": 776.95,
+      "end": 779.95,
+      "text": "So I already had VS Code but I have uninstalled it to show you."
+    },
+    {
+      "start": 779.95,
+      "end": 782.95,
+      "text": "You will click on this link and you will get it in your document."
+    },
+    {
+      "start": 782.95,
+      "end": 785.95,
+      "text": "Here you have to simply go and click on the download button."
+    },
+    {
+      "start": 785.95,
+      "end": 788.95,
+      "text": "By default, we think that your platform will be selected."
+    },
+    {
+      "start": 788.95,
+      "end": 791.95,
+      "text": "If there is Windows, then for Windows, if there is Mac, then for Mac."
+    },
+    {
+      "start": 791.95,
+      "end": 793.95,
+      "text": "Let this happen again."
+    },
+    {
+      "start": 793.95,
+      "end": 795.95,
+      "text": "And this setup is a simple setup."
+    },
+    {
+      "start": 795.95,
+      "end": 797.95,
+      "text": "Python, VS Code, this is a simple setup."
+    },
+    {
+      "start": 797.95,
+      "end": 802.95,
+      "text": "You have to pay attention when we will make our account on Grok Cloud."
+    },
+    {
+      "start": 802.95,
+      "end": 804.95,
+      "text": "We will make our account on Quadrant."
+    },
+    {
+      "start": 804.95,
+      "end": 805.95,
+      "text": "So pay attention there."
+    },
+    {
+      "start": 805.95,
+      "end": 806.95,
+      "text": "All this is a general case."
+    },
+    {
+      "start": 806.95,
+      "end": 808.95,
+      "text": "So let Visual Studio also happen."
+    },
+    {
+      "start": 808.95,
+      "end": 809.95,
+      "text": "It is a little big."
+    },
+    {
+      "start": 809.95,
+      "end": 810.95,
+      "text": "It is of 200 MB."
+    },
+    {
+      "start": 810.95,
+      "end": 814.95,
+      "text": "So according to your internet case, it may take 5, 10, half an hour."
+    },
+    {
+      "start": 814.95,
+      "end": 844.93,
+      "text": "let it be, there is no problem in this, many people might have visual studio, if you have, then don't do it, there is no need to do it at all, so it will open, tell it that I accept the agreement, do next next, whatever the default option is, let it be, there is no problem in it, do next next next, it will also start installing, yes, remember one thing, when this happens, then you have to select the add to path, don't uncheck the add to path, pay attention that it remains checked, it will remain checked, but once again you have to pay attention that"
+    },
+    {
+      "start": 844.93,
+      "end": 851.93,
+      "text": "add to path. If the path is in windows then it will be very difficult. Then you will have to take help of chat GPT etc."
+    },
+    {
+      "start": 851.93,
+      "end": 856.93,
+      "text": "It will be a little complex. That's why we are saying this again and again. Let it happen."
+    },
+    {
+      "start": 856.93,
+      "end": 861.93,
+      "text": "Fast forward the video till it happens. Till it happens, we will sit like this. We are making a video."
+    },
+    {
+      "start": 861.93,
+      "end": 866.93,
+      "text": "We will have to sit. It is over. Your visual studio is open. This was my plan from the beginning."
+    },
+    {
+      "start": 866.93,
+      "end": 871.93,
+      "text": "That's why it is remembered. A new window will open in you. There is no problem. Now you have to click on extension."
+    },
+    {
+      "start": 871.93,
+      "end": 880.93,
+      "text": "you have to install python by microsoft, there are many python extensions, you have to install microsoft, this one, I already had it,"
+    },
+    {
+      "start": 880.93,
+      "end": 889.93,
+      "text": "with python you have to install pylance, I already had pylance, if you don't have it, then install it, after pylance you have to install one thing,"
+    },
+    {
+      "start": 889.93,
+      "end": 897.93,
+      "text": "whose name is jupiter, j-u-p-y-t-e-r, jupiter, not jupiter planet, this jupiter, you have to install this too, you will also need three extensions,"
+    },
+    {
+      "start": 897.93,
+      "end": 903.93,
+      "text": "You will need Python, Pylance and Jupyter, all three are published by Microsoft."
+    },
+    {
+      "start": 903.93,
+      "end": 907.93,
+      "text": "Once this work is done, you have done Python and Visual Studio."
+    },
+    {
+      "start": 907.93,
+      "end": 911.93,
+      "text": "Now we will go ahead and install Git, not GitHub, just Git."
+    },
+    {
+      "start": 911.93,
+      "end": 915.93,
+      "text": "You will type this link, you will press the download button here, click here to download."
+    },
+    {
+      "start": 915.93,
+      "end": 918.93,
+      "text": "You will also see that Git is also being installed."
+    },
+    {
+      "start": 918.93,
+      "end": 922.93,
+      "text": "Let's wait for Git to be installed, its exe file is being installed, let it be."
+    },
+    {
+      "start": 922.93,
+      "end": 933.93,
+      "text": "It is not different for mac users, it is the same for mac users, whatever is happening is a default option, let it also happen."
+    },
+    {
+      "start": 933.93,
+      "end": 942.93,
+      "text": "Now you can see that it is removing the previous git version, I already had git, I already had all these things, but we have uninstalled it."
+    },
+    {
+      "start": 942.93,
+      "end": 946.93,
+      "text": "It will work normally in your laptop as it is working normally in my laptop."
+    },
+    {
+      "start": 946.93,
+      "end": 951.93,
+      "text": "So again fast forward fast forward fast forward fast forward let it happen let it happen let git install"
+    },
+    {
+      "start": 951.93,
+      "end": 955.93,
+      "text": "After installing git, you will see this page."
+    },
+    {
+      "start": 955.93,
+      "end": 957.93,
+      "text": "How to verify if git is installed or not?"
+    },
+    {
+      "start": 957.93,
+      "end": 963.93,
+      "text": "Again, press Windows R, type command and open git dash dash version."
+    },
+    {
+      "start": 963.93,
+      "end": 967.93,
+      "text": "As soon as you do git dash dash version, you will see git version installed."
+    },
+    {
+      "start": 967.93,
+      "end": 970.93,
+      "text": "This means that you are successful in your install."
+    },
+    {
+      "start": 970.93,
+      "end": 972.93,
+      "text": "You don't need to do anything."
+    },
+    {
+      "start": 972.93,
+      "end": 974.93,
+      "text": "Close this as well."
+    },
+    {
+      "start": 974.93,
+      "end": 977.93,
+      "text": "Now we will show you how to create a git username and password."
+    },
+    {
+      "start": 977.93,
+      "end": 981.93,
+      "text": "If you don't have a Github account, then how do you make it and how do you set it?"
+    },
+    {
+      "start": 981.93,
+      "end": 983.93,
+      "text": "Right? We will show you that."
+    },
+    {
+      "start": 983.93,
+      "end": 985.93,
+      "text": "After Git, now we will install UV."
+    },
+    {
+      "start": 985.93,
+      "end": 987.93,
+      "text": "UV is packaged like a pip."
+    },
+    {
+      "start": 987.93,
+      "end": 989.93,
+      "text": "You will get this command for UV."
+    },
+    {
+      "start": 989.93,
+      "end": 991.93,
+      "text": "Run this command."
+    },
+    {
+      "start": 991.93,
+      "end": 995.93,
+      "text": "You will see that downloading UV 0.1126 whatever it is."
+    },
+    {
+      "start": 995.93,
+      "end": 996.93,
+      "text": "Let it download."
+    },
+    {
+      "start": 996.93,
+      "end": 998.93,
+      "text": "It will take some time for it to download."
+    },
+    {
+      "start": 998.93,
+      "end": 999.93,
+      "text": "What is UV?"
+    },
+    {
+      "start": 999.93,
+      "end": 1002.93,
+      "text": "If you have used Python, then you must have done pip install something."
+    },
+    {
+      "start": 1002.93,
+      "end": 1004.93,
+      "text": "UV is a fast version of it."
+    },
+    {
+      "start": 1004.93,
+      "end": 1005.93,
+      "text": "Right?"
+    },
+    {
+      "start": 1005.93,
+      "end": 1006.93,
+      "text": "Once you have done UV."
+    },
+    {
+      "start": 1006.93,
+      "end": 1015.93,
+      "text": "Now it will ask you to set the path, so you don't have to do anything, you just have to close the terminal and open the PowerShell again."
+    },
+    {
+      "start": 1015.93,
+      "end": 1020.93,
+      "text": "You will open the PowerShell again, what you have to do is the same thing again, you have to check the uv-version."
+    },
+    {
+      "start": 1020.93,
+      "end": 1025.93,
+      "text": "If you can see the version, all the things are set, you don't have to worry about it."
+    },
+    {
+      "start": 1025.93,
+      "end": 1031.93,
+      "text": "You can see 0.11.26 whatever it is, perfect, you have reached here, you have installed all three things."
+    },
+    {
+      "start": 1031.93,
+      "end": 1060.93,
+      "text": "Now you can skip this and go to microsoft store and download microsoft terminal, let me show you what it is, first of all you have to open your microsoft store, so look at the store, we will open it now, the store is open, what does it type in the search above, microsoft terminal, don't worry if you don't remember what to do, everything is written in the document, step by step, whatever we have done is written exactly the same,"
+    },
+    {
+      "start": 1060.93,
+      "end": 1066.93,
+      "text": "Microsoft Terminal will be installed and terminal will be installed, you can also close this too."
+    },
+    {
+      "start": 1066.93,
+      "end": 1069.93,
+      "text": "So till now you have done all the basic things."
+    },
+    {
+      "start": 1069.93,
+      "end": 1072.93,
+      "text": "VS Code, Python, Git and Terminal."
+    },
+    {
+      "start": 1072.93,
+      "end": 1074.93,
+      "text": "This is the option I already had."
+    },
+    {
+      "start": 1074.93,
+      "end": 1077.93,
+      "text": "If you do LS then you will see all these things."
+    },
+    {
+      "start": 1077.93,
+      "end": 1079.93,
+      "text": "Now look at the next part carefully."
+    },
+    {
+      "start": 1079.93,
+      "end": 1082.93,
+      "text": "There is going to be some complex stuff in the next part."
+    },
+    {
+      "start": 1082.93,
+      "end": 1086.93,
+      "text": "Now if you don't have a GitHub account,"
+    },
+    {
+      "start": 1086.93,
+      "end": 1090.53,
+      "text": "Those who don't have an account on github, let's make an account on github."
+    },
+    {
+      "start": 1090.53,
+      "end": 1095.93,
+      "text": "Those who have an account, you should remember the username and email of the account."
+    },
+    {
+      "start": 1095.93,
+      "end": 1099.93,
+      "text": "I have an account on github, you don't have to do much in this, just google it."
+    },
+    {
+      "start": 1099.93,
+      "end": 1104.93,
+      "text": "It will show you some default options, it will ask you to make an account and you can make it."
+    },
+    {
+      "start": 1104.93,
+      "end": 1109.93,
+      "text": "Now come to your terminal, now we will set the variable of github."
+    },
+    {
+      "start": 1109.93,
+      "end": 1115.93,
+      "text": "You have to set your name in the line git config dash dash global user dot name."
+    },
+    {
+      "start": 1115.93,
+      "end": 1122.93,
+      "text": "you have to enter the email from which github account is made"
+    },
+    {
+      "start": 1122.93,
+      "end": 1125.93,
+      "text": "after that if you run this line git config global list"
+    },
+    {
+      "start": 1125.93,
+      "end": 1127.93,
+      "text": "then you should see both the things"
+    },
+    {
+      "start": 1127.93,
+      "end": 1128.93,
+      "text": "user name and user email"
+    },
+    {
+      "start": 1128.93,
+      "end": 1130.93,
+      "text": "you will see your own thing in this"
+    },
+    {
+      "start": 1130.93,
+      "end": 1131.93,
+      "text": "so make a github account"
+    },
+    {
+      "start": 1131.93,
+      "end": 1133.93,
+      "text": "do these two lines and set it"
+    },
+    {
+      "start": 1133.93,
+      "end": 1134.93,
+      "text": "and see"
+    },
+    {
+      "start": 1134.93,
+      "end": 1136.93,
+      "text": "now let's go to grok"
+    },
+    {
+      "start": 1136.93,
+      "end": 1138.93,
+      "text": "we were talking about the cloud grok"
+    },
+    {
+      "start": 1138.93,
+      "end": 1140.93,
+      "text": "so I already have a grok account"
+    },
+    {
+      "start": 1140.93,
+      "end": 1141.93,
+      "text": "but we will do one thing"
+    },
+    {
+      "start": 1141.93,
+      "end": 1142.93,
+      "text": "we will log out this"
+    },
+    {
+      "start": 1142.93,
+      "end": 1144.93,
+      "text": "we will show you again what you have to do"
+    },
+    {
+      "start": 1144.93,
+      "end": 1156.93,
+      "text": "simply you have to do continue with google, set your gmail account, as soon as you will do this, you will get a mail that you have used your email in grok cloud, now your grok page will open,"
+    },
+    {
+      "start": 1156.93,
+      "end": 1166.93,
+      "text": "why we will use grok, as I have told you for API keys and cloud based API, here you have to do, you can see API keys on the right hand side, click on API key,"
+    },
+    {
+      "start": 1166.93,
+      "end": 1176.93,
+      "text": "Click on create API key, you can use this API to use Grog."
+    },
+    {
+      "start": 1176.93,
+      "end": 1185.93,
+      "text": "After that, very important thing, copy this key and keep it somewhere on your notepad or whatsapp."
+    },
+    {
+      "start": 1185.93,
+      "end": 1188.93,
+      "text": "This is only visible now, it will never be visible in life."
+    },
+    {
+      "start": 1188.93,
+      "end": 1191.93,
+      "text": "If this is missed, then it will be spoiled."
+    },
+    {
+      "start": 1191.93,
+      "end": 1197.93,
+      "text": "copy it and keep it somewhere on your notepad or whatsapp"
+    },
+    {
+      "start": 1197.93,
+      "end": 1199.93,
+      "text": "I will also tell you what to do with it"
+    },
+    {
+      "start": 1199.93,
+      "end": 1203.93,
+      "text": "now you will see that API key has become something"
+    },
+    {
+      "start": 1203.93,
+      "end": 1204.93,
+      "text": "this is the key of this"
+    },
+    {
+      "start": 1204.93,
+      "end": 1206.93,
+      "text": "you paste this key and keep it"
+    },
+    {
+      "start": 1206.93,
+      "end": 1208.93,
+      "text": "don't turn it off"
+    },
+    {
+      "start": 1208.93,
+      "end": 1211.93,
+      "text": "now let's go to quadrant.io"
+    },
+    {
+      "start": 1211.93,
+      "end": 1215.93,
+      "text": "quadrant is used to use vector db and rag"
+    },
+    {
+      "start": 1215.93,
+      "end": 1218.93,
+      "text": "again all those things are there but we are just setting it up"
+    },
+    {
+      "start": 1218.93,
+      "end": 1221.93,
+      "text": "It was my account but we will log out from here."
+    },
+    {
+      "start": 1221.93,
+      "end": 1223.93,
+      "text": "Let me show you how to do it from the beginning."
+    },
+    {
+      "start": 1223.93,
+      "end": 1224.93,
+      "text": "You will find it here."
+    },
+    {
+      "start": 1224.93,
+      "end": 1225.93,
+      "text": "Do continue with google."
+    },
+    {
+      "start": 1225.93,
+      "end": 1226.93,
+      "text": "Do the same process like grok."
+    },
+    {
+      "start": 1226.93,
+      "end": 1228.93,
+      "text": "Do any gmail here as well."
+    },
+    {
+      "start": 1228.93,
+      "end": 1230.93,
+      "text": "Here you will get the option of continue."
+    },
+    {
+      "start": 1230.93,
+      "end": 1231.93,
+      "text": "Do continue."
+    },
+    {
+      "start": 1231.93,
+      "end": 1233.93,
+      "text": "Now it will open in a quadrant."
+    },
+    {
+      "start": 1233.93,
+      "end": 1235.93,
+      "text": "And a web page will open."
+    },
+    {
+      "start": 1235.93,
+      "end": 1237.93,
+      "text": "A web page will open by clustering it."
+    },
+    {
+      "start": 1237.93,
+      "end": 1239.93,
+      "text": "What is the meaning of cluster?"
+    },
+    {
+      "start": 1239.93,
+      "end": 1240.93,
+      "text": "What is used?"
+    },
+    {
+      "start": 1240.93,
+      "end": 1242.93,
+      "text": "We will do all this very easily."
+    },
+    {
+      "start": 1242.93,
+      "end": 1243.93,
+      "text": "But now we will set up."
+    },
+    {
+      "start": 1243.93,
+      "end": 1244.93,
+      "text": "Skip all this."
+    },
+    {
+      "start": 1244.93,
+      "end": 1245.93,
+      "text": "Whatever setup you see."
+    },
+    {
+      "start": 1245.93,
+      "end": 1246.93,
+      "text": "Now see."
+    },
+    {
+      "start": 1246.93,
+      "end": 1247.93,
+      "text": "We said in the cluster page."
+    },
+    {
+      "start": 1247.93,
+      "end": 1259.93,
+      "text": "it will ask you to create a free cluster, we don't have to do much work, there is no need to give money, name again, you can keep any name of your choice, we have kept the name of Paravit Pratyush, you can keep any name,"
+    },
+    {
+      "start": 1259.93,
+      "end": 1275.93,
+      "text": "whatever is the default option of AWS, select it and create a free cluster, it will take a little time in creating, again it is a very important thing, what you can see, copy API key, API key and cluster end point, both have to be copied,"
+    },
+    {
+      "start": 1275.93,
+      "end": 1289.93,
+      "text": "First of all, copy the API key of the quadrant, where the grok was pasted, write it down somewhere, copy the cluster end point and paste it there, this should not be missed because it will never be known further."
+    },
+    {
+      "start": 1289.93,
+      "end": 1302.93,
+      "text": "Then you will have to start again, copy both the things, keep both the API key and cluster end point in your notepad, do not tell anyone, this is your secret, do it like a password."
+    },
+    {
+      "start": 1302.93,
+      "end": 1314.93,
+      "text": "Now whatever you have, you will see your cluster here, this means your setup has also been completed, now your grok and quadrant both the setup has been completed, now let's go ahead and tell you."
+    },
+    {
+      "start": 1314.93,
+      "end": 1319.93,
+      "text": "Now come back to your PowerShell, press Windows R and type the command and it will open."
+    },
+    {
+      "start": 1319.93,
+      "end": 1326.93,
+      "text": "Now what we had saved, the API key and etc. that we had pasted, now we will show you how to use it, it is called the environment variable."
+    },
+    {
+      "start": 1326.93,
+      "end": 1331.93,
+      "text": "First of all, open the terminal and paste this line, see users environment username."
+    },
+    {
+      "start": 1331.93,
+      "end": 1335.93,
+      "text": "So this will open, see users, my username is Pratyush, so Pratyush will open."
+    },
+    {
+      "start": 1335.93,
+      "end": 1337.93,
+      "text": "Whatever your name is, it will open."
+    },
+    {
+      "start": 1337.93,
+      "end": 1338.93,
+      "text": "After this, what do you have to do?"
+    },
+    {
+      "start": 1338.93,
+      "end": 1340.93,
+      "text": "After this, you have to make a directory."
+    },
+    {
+      "start": 1340.93,
+      "end": 1341.93,
+      "text": "You can make any directory of yours."
+    },
+    {
+      "start": 1341.93,
+      "end": 1343.93,
+      "text": "Pratyush brother, AI code, mine, anything."
+    },
+    {
+      "start": 1343.93,
+      "end": 1346.93,
+      "text": "We make a directory, make directory, read with Pratyush."
+    },
+    {
+      "start": 1346.93,
+      "end": 1347.93,
+      "text": "What will it do?"
+    },
+    {
+      "start": 1347.93,
+      "end": 1349.93,
+      "text": "A folder will be created inside Pratyush."
+    },
+    {
+      "start": 1349.93,
+      "end": 1351.93,
+      "text": "Come to the folder, do cd read with Pratyush."
+    },
+    {
+      "start": 1351.93,
+      "end": 1353.93,
+      "text": "Now this folder is completely empty."
+    },
+    {
+      "start": 1353.93,
+      "end": 1355.93,
+      "text": "Now here we will make a text file."
+    },
+    {
+      "start": 1355.93,
+      "end": 1357.93,
+      "text": "How to make a text file?"
+    },
+    {
+      "start": 1357.93,
+      "end": 1359.93,
+      "text": "Notepad.env"
+    },
+    {
+      "start": 1359.93,
+      "end": 1361.93,
+      "text": "As soon as you write it here, your notepad will open."
+    },
+    {
+      "start": 1361.93,
+      "end": 1363.93,
+      "text": "It will tell you that it does not exist."
+    },
+    {
+      "start": 1363.93,
+      "end": 1365.93,
+      "text": "Make it."
+    },
+    {
+      "start": 1365.93,
+      "end": 1367.93,
+      "text": "This notepad has opened."
+    },
+    {
+      "start": 1367.93,
+      "end": 1369.93,
+      "text": "Now here you have to write all those things."
+    },
+    {
+      "start": 1369.93,
+      "end": 1371.93,
+      "text": "Means you have to copy paste."
+    },
+    {
+      "start": 1371.93,
+      "end": 1373.93,
+      "text": "See how to copy paste."
+    },
+    {
+      "start": 1373.93,
+      "end": 1375.93,
+      "text": "Here you have to write grok api key."
+    },
+    {
+      "start": 1375.93,
+      "end": 1377.93,
+      "text": "grok underscore api key is equal to"
+    },
+    {
+      "start": 1377.93,
+      "end": 1379.93,
+      "text": "Now here whatever your"
+    },
+    {
+      "start": 1379.93,
+      "end": 1381.93,
+      "text": "grok api key was, paste it."
+    },
+    {
+      "start": 1381.93,
+      "end": 1383.93,
+      "text": "We are not showing our own by pasting."
+    },
+    {
+      "start": 1383.93,
+      "end": 1387.93,
+      "text": "because again we are saying that this is a secret API key, it can be misused."
+    },
+    {
+      "start": 1387.93,
+      "end": 1389.93,
+      "text": "Don't tell anyone now."
+    },
+    {
+      "start": 1389.93,
+      "end": 1393.93,
+      "text": "Whatever was the grog API key, you have to paste it here without space."
+    },
+    {
+      "start": 1393.93,
+      "end": 1395.93,
+      "text": "grog API key is equal to that key."
+    },
+    {
+      "start": 1395.93,
+      "end": 1397.93,
+      "text": "No space, no full stop."
+    },
+    {
+      "start": 1397.93,
+      "end": 1401.93,
+      "text": "Quadrant URL, QDRAT or whatever is the URL is equal to"
+    },
+    {
+      "start": 1401.93,
+      "end": 1405.93,
+      "text": "Paste the URL you copied here."
+    },
+    {
+      "start": 1405.93,
+      "end": 1408.93,
+      "text": "Paste the URL you copied of the Quadrant API key here."
+    },
+    {
+      "start": 1408.93,
+      "end": 1412.93,
+      "text": "No space, no comma, no inverted comma."
+    },
+    {
+      "start": 1412.93,
+      "end": 1420.93,
+      "text": "Once you have copied and pasted it in your windows, now if you do ls here, you will see"
+    },
+    {
+      "start": 1420.93,
+      "end": 1421.93,
+      "text": "a dot env file."
+    },
+    {
+      "start": 1421.93,
+      "end": 1422.93,
+      "text": "What is it called?"
+    },
+    {
+      "start": 1422.93,
+      "end": 1425.93,
+      "text": "Whatever secret work you have, it is in your dot env file."
+    },
+    {
+      "start": 1425.93,
+      "end": 1429.93,
+      "text": "We will make another folder here whose name is mkdir week one."
+    },
+    {
+      "start": 1429.93,
+      "end": 1432.93,
+      "text": "We have made another folder here for week one."
+    },
+    {
+      "start": 1432.93,
+      "end": 1433.93,
+      "text": "Now what do you do?"
+    },
+    {
+      "start": 1433.93,
+      "end": 1438.93,
+      "text": "Open your visual studio code, open VS code, let it open, it may take a little time to open"
+    },
+    {
+      "start": 1438.93,
+      "end": 1439.93,
+      "text": "for the first time."
+    },
+    {
+      "start": 1439.93,
+      "end": 1448.93,
+      "text": "Now remember that your ENV file is your secret file, it should not go to Github or anyone should read it, it is just for you and your code, right?"
+    },
+    {
+      "start": 1448.93,
+      "end": 1455.93,
+      "text": "ENV file is a secret, open the folder in Visual Studio Code, where was your folder made?"
+    },
+    {
+      "start": 1455.93,
+      "end": 1462.93,
+      "text": "In users, in Pratyush, open local disk C, see users, see Pratyush, see in Pratyush, show a folder, read with Pratyush,"
+    },
+    {
+      "start": 1462.93,
+      "end": 1467.93,
+      "text": "so whatever folder you have made, select it, select folder, now this folder is open in your VS code,"
+    },
+    {
+      "start": 1467.93,
+      "end": 1472.93,
+      "text": "You can see here the week 1 folder and .env file are also visible."
+    },
+    {
+      "start": 1472.93,
+      "end": 1475.93,
+      "text": "After doing this much, your today's work is complete."
+    },
+    {
+      "start": 1475.93,
+      "end": 1477.93,
+      "text": "The entire setup is end-to-end."
+    },
+    {
+      "start": 1477.93,
+      "end": 1479.93,
+      "text": "You have opened the VS Code and opened your folder."
+    },
+    {
+      "start": 1479.93,
+      "end": 1481.93,
+      "text": "Now do some final checks."
+    },
+    {
+      "start": 1481.93,
+      "end": 1484.93,
+      "text": "If you have reached here in the video, then you can see some final checks."
+    },
+    {
+      "start": 1484.93,
+      "end": 1485.93,
+      "text": "What is the final check?"
+    },
+    {
+      "start": 1485.93,
+      "end": 1487.93,
+      "text": "Whatever we have installed, check it."
+    },
+    {
+      "start": 1487.93,
+      "end": 1488.93,
+      "text": "Do the python version."
+    },
+    {
+      "start": 1488.93,
+      "end": 1489.93,
+      "text": "The version should be visible."
+    },
+    {
+      "start": 1489.93,
+      "end": 1492.93,
+      "text": "After that, do the uv version."
+    },
+    {
+      "start": 1492.93,
+      "end": 1493.93,
+      "text": "The uv version should be visible."
+    },
+    {
+      "start": 1493.93,
+      "end": 1506.93,
+      "text": "Then you should see the git version, you should have a github account, you should have a username and password set in git, code slash slash dash dash version means the version of vs code."
+    },
+    {
+      "start": 1506.93,
+      "end": 1513.93,
+      "text": "If you can see these four or five things, then your work is done. So that's enough for today. You have done all the setup."
+    }
+  ],
+  "complete": true
+}

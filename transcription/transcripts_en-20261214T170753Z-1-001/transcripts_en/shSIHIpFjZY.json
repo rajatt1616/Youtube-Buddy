@@ -1,0 +1,535 @@
+{
+  "lecture": 26,
+  "video_id": "shSIHIpFjZY",
+  "title": "OpenAI Is Lying to US! Full Truth About ARC AGI 3 Test",
+  "playlist_id": "PLW4OpyGE0RdY",
+  "model": "large-v3",
+  "source_language": "hi",
+  "language": "en",
+  "task": "translate",
+  "sample_only": false,
+  "duration": 375.7866875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.8,
+      "text": "99.9% Open AI AGI. You will hear these 2-3 words everywhere since yesterday."
+    },
+    {
+      "start": 4.8,
+      "end": 9.8,
+      "text": "In Arc AGI 3, this is the score of the Astra model of Open AI, which Open AI is showing everywhere."
+    },
+    {
+      "start": 9.8,
+      "end": 12.1,
+      "text": "But what is this test? What is happening in this test?"
+    },
+    {
+      "start": 12.1,
+      "end": 16.4,
+      "text": "And why is it written 62.7 instead of 99.9 on the website of this test?"
+    },
+    {
+      "start": 16.4,
+      "end": 19.1,
+      "text": "How is the score of humans 100% in this test?"
+    },
+    {
+      "start": 19.1,
+      "end": 23.4,
+      "text": "There is an opus result of Anthropic in this. Why isn't it of Fable? Why isn't it of Mythos?"
+    },
+    {
+      "start": 23.4,
+      "end": 26.5,
+      "text": "Is Open AI lying? Isn't the test of Anthropic happening?"
+    },
+    {
+      "start": 26.5,
+      "end": 29.5,
+      "text": "Does passing this test make an AI an AGI?"
+    },
+    {
+      "start": 29.5,
+      "end": 33.5,
+      "text": "All these things are explained in a very simple language in this video and listen till the end"
+    },
+    {
+      "start": 33.5,
+      "end": 39.6,
+      "text": "because partial knowledge is a very harmful thing. Let's start."
+    },
+    {
+      "start": 39.6,
+      "end": 42.6,
+      "text": "First question, what is this test? ARC AGI 3?"
+    },
+    {
+      "start": 42.6,
+      "end": 45.6,
+      "text": "What does it mean? Is it a math problem? Is it a riddle? No."
+    },
+    {
+      "start": 45.6,
+      "end": 48.6,
+      "text": "Consider it like a game, GTA 5 for example."
+    },
+    {
+      "start": 48.6,
+      "end": 52.6,
+      "text": "Now when we start playing GTA 5, first we are shown a small story,"
+    },
+    {
+      "start": 52.6,
+      "end": 57.6,
+      "text": "control is explained that if you press X, you will shoot, if you press Y, you will jump, etc."
+    },
+    {
+      "start": 57.6,
+      "end": 65.6,
+      "text": "After that you get an easy mission in which you are told step by step what is the goal of the mission, what to do, from where to steal the car, everything."
+    },
+    {
+      "start": 65.6,
+      "end": 68.6,
+      "text": "But this test is like a game, sort of."
+    },
+    {
+      "start": 68.6,
+      "end": 75.6,
+      "text": "The problem is that now you will not be told anything, you will be taken directly to the GTA 5 mission and no one will tell you the goal,"
+    },
+    {
+      "start": 75.6,
+      "end": 81.6,
+      "text": "no one will tell you what to do, no one will tell you the controls, no one knows what the character is, nothing."
+    },
+    {
+      "start": 81.6,
+      "end": 87.6,
+      "text": "suddenly your keyboard will be given in your hand and you will get the player standing in the mission."
+    },
+    {
+      "start": 87.6,
+      "end": 92.6,
+      "text": "You have to pass the mission, how to do it, what to do to pass the mission, all this will not be told."
+    },
+    {
+      "start": 92.6,
+      "end": 96.6,
+      "text": "Now what will we do? We will try and error, we will press the button and see what is happening,"
+    },
+    {
+      "start": 96.6,
+      "end": 101.6,
+      "text": "we will learn to drive the car, we will roam here and there, we will learn while doing and after 3-5 hours"
+    },
+    {
+      "start": 101.6,
+      "end": 107.6,
+      "text": "we will understand what to do. This is the Arc AGI test. So AI model is given a puzzle."
+    },
+    {
+      "start": 107.6,
+      "end": 110.6,
+      "text": "Now it doesn't tell anything about the puzzle."
+    },
+    {
+      "start": 110.6,
+      "end": 113.6,
+      "text": "What to move, where to move, which piece to move."
+    },
+    {
+      "start": 113.6,
+      "end": 114.6,
+      "text": "Nothing."
+    },
+    {
+      "start": 114.6,
+      "end": 115.6,
+      "text": "What to do to clear the puzzle."
+    },
+    {
+      "start": 115.6,
+      "end": 116.6,
+      "text": "Not even this."
+    },
+    {
+      "start": 116.6,
+      "end": 118.6,
+      "text": "This AI has to learn by itself."
+    },
+    {
+      "start": 118.6,
+      "end": 120.6,
+      "text": "This makes this test hard."
+    },
+    {
+      "start": 120.6,
+      "end": 121.6,
+      "text": "Second question."
+    },
+    {
+      "start": 121.6,
+      "end": 124.6,
+      "text": "Now OpenAI is saying that I have 99.9% accuracy."
+    },
+    {
+      "start": 124.6,
+      "end": 126.6,
+      "text": "But it is written on the website that it is 62%."
+    },
+    {
+      "start": 126.6,
+      "end": 127.6,
+      "text": "So is anyone lying?"
+    },
+    {
+      "start": 127.6,
+      "end": 128.6,
+      "text": "No."
+    },
+    {
+      "start": 128.6,
+      "end": 129.6,
+      "text": "Now there are some details here."
+    },
+    {
+      "start": 129.6,
+      "end": 130.6,
+      "text": "There are two modes of this game."
+    },
+    {
+      "start": 130.6,
+      "end": 133.6,
+      "text": "The result of 99.9% has come on easy mode."
+    },
+    {
+      "start": 133.6,
+      "end": 135.6,
+      "text": "Which is called provider mode."
+    },
+    {
+      "start": 135.6,
+      "end": 139.6,
+      "text": "The 62% result is on the standard mode which is a little difficult mode."
+    },
+    {
+      "start": 139.6,
+      "end": 141.6,
+      "text": "But what is this mode? Let me explain."
+    },
+    {
+      "start": 141.6,
+      "end": 146.6,
+      "text": "What happens in the standard mode is that after every move, the AI is blacked out."
+    },
+    {
+      "start": 146.6,
+      "end": 150.6,
+      "text": "Suppose you started playing GTA 5 in this way."
+    },
+    {
+      "start": 150.6,
+      "end": 155.6,
+      "text": "Now if you play for 30 minutes, you must have learned something in 30 minutes."
+    },
+    {
+      "start": 155.6,
+      "end": 157.6,
+      "text": "Now what will happen? You will be picked up after 30 minutes."
+    },
+    {
+      "start": 157.6,
+      "end": 159.6,
+      "text": "That's it. Now you can do only this much."
+    },
+    {
+      "start": 159.6,
+      "end": 167.6,
+      "text": "You can just do one thing, whatever you learn in 30 minutes, whatever you find most important, you can write in a small paper."
+    },
+    {
+      "start": 167.6,
+      "end": 171.6,
+      "text": "You can't write everything, what happened, how it happened, what did you understand, the paper is very small."
+    },
+    {
+      "start": 171.6,
+      "end": 177.6,
+      "text": "Okay, so there is a half page paper, you can write whatever you find most important on that paper."
+    },
+    {
+      "start": 177.6,
+      "end": 183.6,
+      "text": "Now, for example, you can write control in this, you can write any specific thing in this that you don't have to go to this place."
+    },
+    {
+      "start": 183.6,
+      "end": 213.58,
+      "text": "Suppose you have written that you don't want to go to the factory, after playing for 30 minutes you got to know that there is a place in GTA where you don't want to go to the factory, it is a waste of time to go there, you have written that you don't want to go to the factory and you have written that by pressing the Y button, the gun gets reloaded, you have written these two things and got up, now after 30 minutes, an entirely new person will be made to sit, he also does not know anything, he has no knowledge of what you play for 30 minutes, he is starting from zero, he has that paper in which two lines are written, but now he has to read it and continue it,"
+    },
+    {
+      "start": 213.58,
+      "end": 214.58,
+      "text": "It is not that easy."
+    },
+    {
+      "start": 214.58,
+      "end": 218.58,
+      "text": "Now see, it is written in the paper that you don't have to go to the factory."
+    },
+    {
+      "start": 218.58,
+      "end": 219.58,
+      "text": "But what is the factory?"
+    },
+    {
+      "start": 219.58,
+      "end": 220.58,
+      "text": "Why don't you have to go?"
+    },
+    {
+      "start": 220.58,
+      "end": 221.58,
+      "text": "Where is the factory?"
+    },
+    {
+      "start": 221.58,
+      "end": 222.58,
+      "text": "He doesn't know."
+    },
+    {
+      "start": 222.58,
+      "end": 223.58,
+      "text": "Pressing Y reloads the gun."
+    },
+    {
+      "start": 223.58,
+      "end": 224.58,
+      "text": "What is the work of the gun?"
+    },
+    {
+      "start": 224.58,
+      "end": 225.58,
+      "text": "Where will you get the gun?"
+    },
+    {
+      "start": 225.58,
+      "end": 227.58,
+      "text": "Do you want the gun or not?"
+    },
+    {
+      "start": 227.58,
+      "end": 228.58,
+      "text": "He doesn't know anything."
+    },
+    {
+      "start": 228.58,
+      "end": 232.58,
+      "text": "It will again take a lot of time to learn what you have learned for 30 minutes."
+    },
+    {
+      "start": 232.58,
+      "end": 235.58,
+      "text": "And when he plays for 30 minutes, he will also be picked up."
+    },
+    {
+      "start": 235.58,
+      "end": 240.58,
+      "text": "He will also have the option that whatever he has understood, he can write 2-3 lines in his paper."
+    },
+    {
+      "start": 240.58,
+      "end": 242.58,
+      "text": "Remember, you can't write a lot of things in the paper."
+    },
+    {
+      "start": 242.58,
+      "end": 245.58,
+      "text": "You can only write what you find most important."
+    },
+    {
+      "start": 245.58,
+      "end": 247.58,
+      "text": "This is the standard mode."
+    },
+    {
+      "start": 247.58,
+      "end": 249.58,
+      "text": "After every move, the AI is blacked out."
+    },
+    {
+      "start": 249.58,
+      "end": 254.58,
+      "text": "The AI has the option to write what it finds most important."
+    },
+    {
+      "start": 254.58,
+      "end": 256.58,
+      "text": "From the next move, fresh start."
+    },
+    {
+      "start": 256.58,
+      "end": 262.58,
+      "text": "In this difficult mode, the accuracy of Astra is 62%, not 99.9%."
+    },
+    {
+      "start": 262.58,
+      "end": 264.58,
+      "text": "So where is the 99.9%?"
+    },
+    {
+      "start": 264.58,
+      "end": 267.58,
+      "text": "In the next easy mode, which is called the provider mode."
+    },
+    {
+      "start": 267.58,
+      "end": 268.58,
+      "text": "What is this mode?"
+    },
+    {
+      "start": 268.58,
+      "end": 270.58,
+      "text": "No one will pick you up, no one will disturb you."
+    },
+    {
+      "start": 270.58,
+      "end": 273.34,
+      "text": "You play the whole mission from start to end."
+    },
+    {
+      "start": 273.34,
+      "end": 278.58,
+      "text": "Now what will happen is that when you will keep playing, you will start to understand that there is no need to write this on paper."
+    },
+    {
+      "start": 278.58,
+      "end": 283.34,
+      "text": "You will slowly start to understand that you have to do this and that and you will pass the mission."
+    },
+    {
+      "start": 283.34,
+      "end": 287.08,
+      "text": "It will take less time, less effort and you will easily pass the mission."
+    },
+    {
+      "start": 287.08,
+      "end": 289.34,
+      "text": "This has an accuracy of 99.9%."
+    },
+    {
+      "start": 289.34,
+      "end": 291.08,
+      "text": "Third question, what about anthropic?"
+    },
+    {
+      "start": 291.08,
+      "end": 293.08,
+      "text": "Whose is the 32% of anthropic?"
+    },
+    {
+      "start": 293.08,
+      "end": 300.34,
+      "text": "So the 32% of anthropic is of the standard mode, it is not of the easy mode because when the test of anthropic was done, at that time it was not an easy mode."
+    },
+    {
+      "start": 300.34,
+      "end": 304.88,
+      "text": "So the 32% of Anthropica is the standard result of Opus model."
+    },
+    {
+      "start": 304.88,
+      "end": 308.44,
+      "text": "Now the second question is, where is the result of Fable and Mythos?"
+    },
+    {
+      "start": 308.44,
+      "end": 312.24,
+      "text": "Mythos has never been tested because Mythos is not publicly available."
+    },
+    {
+      "start": 312.24,
+      "end": 314.24,
+      "text": "They are not releasing Mythos."
+    },
+    {
+      "start": 314.24,
+      "end": 319.0,
+      "text": "Fable test was started but there was a technical difficulty in it, so it was not tested."
+    },
+    {
+      "start": 319.0,
+      "end": 327.34,
+      "text": "So in this result, Fable and Mythos both have a dash because they have never been tested."
+    },
+    {
+      "start": 327.34,
+      "end": 332.34,
+      "text": "Now the most important question is, does this test make an AI or AGI by passing? No."
+    },
+    {
+      "start": 332.34,
+      "end": 339.34,
+      "text": "This test is a necessary condition, not sufficient. What does it mean?"
+    },
+    {
+      "start": 339.34,
+      "end": 344.34,
+      "text": "If a model does not have AGI level intelligence, then it will not be able to pass this test."
+    },
+    {
+      "start": 344.34,
+      "end": 346.34,
+      "text": "Very good. But converse is not true."
+    },
+    {
+      "start": 346.34,
+      "end": 350.34,
+      "text": "If a model passes this test, then it does not mean that it is AGI."
+    },
+    {
+      "start": 350.34,
+      "end": 352.34,
+      "text": "So this class is like a 10th exam."
+    },
+    {
+      "start": 352.34,
+      "end": 356.34,
+      "text": "If you fail in the 10th exam, it means you cannot do engineering."
+    },
+    {
+      "start": 356.34,
+      "end": 363.34,
+      "text": "But even if you pass the 10th exam, it does not mean that you can do engineering, for that you will have to pass more exams."
+    },
+    {
+      "start": 363.34,
+      "end": 367.34,
+      "text": "So this was the whole game, which is happening, this was the whole thing."
+    },
+    {
+      "start": 367.34,
+      "end": 371.34,
+      "text": "So many people are telling partially that 99 is coming, 99 is coming, everything is over."
+    },
+    {
+      "start": 371.34,
+      "end": 373.34,
+      "text": "It is not like that, this is the whole process."
+    },
+    {
+      "start": 373.34,
+      "end": 374.34,
+      "text": "So if you liked the video, then subscribe."
+    },
+    {
+      "start": 374.34,
+      "end": 375.34,
+      "text": "Let's meet the next day."
+    }
+  ],
+  "complete": true
+}

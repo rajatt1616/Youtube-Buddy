@@ -1,0 +1,3640 @@
+{
+  "lecture": 10,
+  "video_id": "-aOdRksvZSo",
+  "title": "Free AI Engineer Course | 8 Weeks | Episode 09: Prompt Chaining",
+  "playlist_id": "PLW4OpyGE0RdY",
+  "model": "large-v3",
+  "source_language": "hi",
+  "language": "en",
+  "task": "translate",
+  "sample_only": false,
+  "duration": 2459.1146875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.5,
+      "text": "Hello guys, welcome to episode 9, whose name is prompt chaining."
+    },
+    {
+      "start": 3.5,
+      "end": 6.76,
+      "text": "Before starting prompt chaining, there were some comments on the last video."
+    },
+    {
+      "start": 6.76,
+      "end": 10.24,
+      "text": "I think I should reply to them, so let's reply to them quickly."
+    },
+    {
+      "start": 10.24,
+      "end": 15.88,
+      "text": "Thank you for the comments, we can't reply to them one by one."
+    },
+    {
+      "start": 15.88,
+      "end": 19.88,
+      "text": "I want a good project resume, I want a rag project."
+    },
+    {
+      "start": 19.88,
+      "end": 22.08,
+      "text": "So yes, when I get a rag, it will be made."
+    },
+    {
+      "start": 22.08,
+      "end": 27.5,
+      "text": "One good doubt was that, someone had a problem that what is react?"
+    },
+    {
+      "start": 27.5,
+      "end": 48.0,
+      "text": "LLM is using the tool itself, so what is react? react is the same concept, react is the full form of reasoning and action"
+    },
+    {
+      "start": 48.0,
+      "end": 50.0,
+      "text": "so react is the name of the same concept"
+    },
+    {
+      "start": 50.0,
+      "end": 53.0,
+      "text": "you don't need to implement react"
+    },
+    {
+      "start": 53.0,
+      "end": 55.0,
+      "text": "what LLM decides"
+    },
+    {
+      "start": 55.0,
+      "end": 57.0,
+      "text": "this AI agent works on its own"
+    },
+    {
+      "start": 57.0,
+      "end": 59.0,
+      "text": "how does it know on the basis of your prompt"
+    },
+    {
+      "start": 59.0,
+      "end": 61.0,
+      "text": "what to do and how to do"
+    },
+    {
+      "start": 61.0,
+      "end": 63.0,
+      "text": "which of the available tools to use"
+    },
+    {
+      "start": 63.0,
+      "end": 65.0,
+      "text": "where to use and when to use"
+    },
+    {
+      "start": 65.0,
+      "end": 67.0,
+      "text": "this is called react"
+    },
+    {
+      "start": 67.0,
+      "end": 70.0,
+      "text": "so react was taught to explain to you"
+    },
+    {
+      "start": 70.0,
+      "end": 71.0,
+      "text": "no need to implement"
+    },
+    {
+      "start": 71.0,
+      "end": 72.0,
+      "text": "LLM is right that"
+    },
+    {
+      "start": 72.0,
+      "end": 74.0,
+      "text": "if you write tool and prompt"
+    },
+    {
+      "start": 74.0,
+      "end": 76.0,
+      "text": "then LLM was thinking by itself"
+    },
+    {
+      "start": 76.0,
+      "end": 80.44,
+      "text": "react is a small concept that how is this happening and how do we understand it"
+    },
+    {
+      "start": 80.44,
+      "end": 82.44,
+      "text": "so react is the name of this concept"
+    },
+    {
+      "start": 82.44,
+      "end": 87.04,
+      "text": "so you will not be asked in the interview to implement react"
+    },
+    {
+      "start": 87.04,
+      "end": 89.04,
+      "text": "no no its a question for Betu"
+    },
+    {
+      "start": 89.04,
+      "end": 91.04,
+      "text": "you will be asked what is react"
+    },
+    {
+      "start": 91.04,
+      "end": 94.04,
+      "text": "then you have to explain that react is something"
+    },
+    {
+      "start": 94.04,
+      "end": 98.04,
+      "text": "in which LLM decides by itself what we have to do"
+    },
+    {
+      "start": 98.04,
+      "end": 100.04,
+      "text": "and becomes the base of AI agent"
+    },
+    {
+      "start": 100.04,
+      "end": 102.04,
+      "text": "by going to react"
+    },
+    {
+      "start": 102.04,
+      "end": 107.54,
+      "text": "one more problem was that the code you are telling seems a bit complex"
+    },
+    {
+      "start": 107.54,
+      "end": 110.54,
+      "text": "so how to do it by yourself, how to practice by yourself and what to do in this"
+    },
+    {
+      "start": 110.54,
+      "end": 113.04,
+      "text": "you have to give time to practice by yourself"
+    },
+    {
+      "start": 113.04,
+      "end": 116.04,
+      "text": "watch my video and print my code as it is"
+    },
+    {
+      "start": 116.04,
+      "end": 118.54,
+      "text": "this is one more reason that we don't give you notes"
+    },
+    {
+      "start": 118.54,
+      "end": 122.04,
+      "text": "we get a lot of comments that we upload notes also on ipad"
+    },
+    {
+      "start": 122.04,
+      "end": 123.54,
+      "text": "so we also see that, no"
+    },
+    {
+      "start": 123.54,
+      "end": 125.54,
+      "text": "if we also upload notes then what will you do"
+    },
+    {
+      "start": 125.54,
+      "end": 127.54,
+      "text": "will you stand on your legs and watch the video like this"
+    },
+    {
+      "start": 127.54,
+      "end": 128.54,
+      "text": "this is not a film"
+    },
+    {
+      "start": 128.54,
+      "end": 130.04,
+      "text": "make notes yourself"
+    },
+    {
+      "start": 130.04,
+      "end": 131.54,
+      "text": "write in copy, write in ipad"
+    },
+    {
+      "start": 131.54,
+      "end": 134.54,
+      "text": "write on the table"
+    },
+    {
+      "start": 134.54,
+      "end": 137.54,
+      "text": "don't copy the code as it is"
+    },
+    {
+      "start": 137.54,
+      "end": 140.54,
+      "text": "once you see the video you will know what to do"
+    },
+    {
+      "start": 140.54,
+      "end": 143.54,
+      "text": "start writing the code line by line"
+    },
+    {
+      "start": 143.54,
+      "end": 146.54,
+      "text": "if you are not stuck"
+    },
+    {
+      "start": 146.54,
+      "end": 149.54,
+      "text": "first of all you have to see the playlists of python basic"
+    },
+    {
+      "start": 149.54,
+      "end": 152.54,
+      "text": "if you are stuck while writing the code"
+    },
+    {
+      "start": 152.54,
+      "end": 155.54,
+      "text": "the basic code of AI is there"
+    },
+    {
+      "start": 155.54,
+      "end": 158.54,
+      "text": "if you are stuck in writing the code"
+    },
+    {
+      "start": 158.54,
+      "end": 160.54,
+      "text": "that we want to write this function"
+    },
+    {
+      "start": 160.54,
+      "end": 162.54,
+      "text": "we don't know the syntax of this function"
+    },
+    {
+      "start": 162.54,
+      "end": 164.54,
+      "text": "go and see that from chatgpt"
+    },
+    {
+      "start": 164.54,
+      "end": 166.54,
+      "text": "chatgpt will explain you"
+    },
+    {
+      "start": 166.54,
+      "end": 168.54,
+      "text": "come back and type"
+    },
+    {
+      "start": 168.54,
+      "end": 170.54,
+      "text": "you don't have to control from chatgpt"
+    },
+    {
+      "start": 170.54,
+      "end": 172.54,
+      "text": "so until we don't give time"
+    },
+    {
+      "start": 172.54,
+      "end": 174.54,
+      "text": "we won't know how to write code"
+    },
+    {
+      "start": 174.54,
+      "end": 176.54,
+      "text": "we also don't know python completely"
+    },
+    {
+      "start": 176.54,
+      "end": 178.54,
+      "text": "my primary language is C or C++"
+    },
+    {
+      "start": 178.54,
+      "end": 180.54,
+      "text": "we are also learning python slowly"
+    },
+    {
+      "start": 180.54,
+      "end": 182.54,
+      "text": "for this you have to give time"
+    },
+    {
+      "start": 182.54,
+      "end": 184.54,
+      "text": "there is no substitute or trick"
+    },
+    {
+      "start": 184.54,
+      "end": 186.54,
+      "text": "that we will give you some medicine"
+    },
+    {
+      "start": 186.54,
+      "end": 188.54,
+      "text": "you will be able to understand the code from that day"
+    },
+    {
+      "start": 188.54,
+      "end": 190.54,
+      "text": "so to learn syntax"
+    },
+    {
+      "start": 190.54,
+      "end": 192.54,
+      "text": "there is only one way to learn syntax in the world"
+    },
+    {
+      "start": 192.54,
+      "end": 194.54,
+      "text": "you will have to give time"
+    },
+    {
+      "start": 194.54,
+      "end": 196.54,
+      "text": "you will get syntax with time"
+    },
+    {
+      "start": 196.54,
+      "end": 198.54,
+      "text": "any other good comment"
+    },
+    {
+      "start": 198.54,
+      "end": 200.54,
+      "text": "yes one said that"
+    },
+    {
+      "start": 200.54,
+      "end": 202.54,
+      "text": "zero credit is shown in grok's api"
+    },
+    {
+      "start": 202.54,
+      "end": 204.54,
+      "text": "we don't know that"
+    },
+    {
+      "start": 204.54,
+      "end": 206.54,
+      "text": "we will see that in the next part of the video"
+    },
+    {
+      "start": 206.54,
+      "end": 208.54,
+      "text": "yes one more said that"
+    },
+    {
+      "start": 208.54,
+      "end": 210.54,
+      "text": "complex is understood in terms of code"
+    },
+    {
+      "start": 210.54,
+      "end": 212.54,
+      "text": "so you will have to give time to understand the syntax of code"
+    },
+    {
+      "start": 212.54,
+      "end": 214.54,
+      "text": "write for 1-2 hours"
+    },
+    {
+      "start": 214.54,
+      "end": 218.54,
+      "text": "We have not taught any syntax which is out of the box and we are not able to understand it."
+    },
+    {
+      "start": 218.54,
+      "end": 220.54,
+      "text": "Nothing like that has happened till now."
+    },
+    {
+      "start": 220.54,
+      "end": 223.54,
+      "text": "The questions that you get asked, you have to do it yourself."
+    },
+    {
+      "start": 223.54,
+      "end": 225.54,
+      "text": "We have told you to modify it."
+    },
+    {
+      "start": 225.54,
+      "end": 227.54,
+      "text": "My prompt will be something else and your prompt will be something else."
+    },
+    {
+      "start": 227.54,
+      "end": 228.54,
+      "text": "Make it complex."
+    },
+    {
+      "start": 228.54,
+      "end": 230.54,
+      "text": "See if there is any mistake in it or not."
+    },
+    {
+      "start": 230.54,
+      "end": 233.54,
+      "text": "If you are not able to understand, then ask in the chat or in the comments."
+    },
+    {
+      "start": 233.54,
+      "end": 234.54,
+      "text": "Did you understand?"
+    },
+    {
+      "start": 234.54,
+      "end": 235.54,
+      "text": "Yes, so these were the comments."
+    },
+    {
+      "start": 235.54,
+      "end": 237.54,
+      "text": "We think that we have answered it."
+    },
+    {
+      "start": 237.54,
+      "end": 238.54,
+      "text": "Okay."
+    },
+    {
+      "start": 238.54,
+      "end": 239.54,
+      "text": "Now let's move ahead."
+    },
+    {
+      "start": 239.54,
+      "end": 242.54,
+      "text": "Today's topic is prompt chaining."
+    },
+    {
+      "start": 242.54,
+      "end": 245.54,
+      "text": "What is the difference between prompt chaining and react?"
+    },
+    {
+      "start": 245.54,
+      "end": 248.54,
+      "text": "Yesterday we were teaching react and today we are teaching prompt chaining."
+    },
+    {
+      "start": 248.54,
+      "end": 251.54,
+      "text": "What is prompt chaining?"
+    },
+    {
+      "start": 251.54,
+      "end": 254.54,
+      "text": "Till now whatever work we were doing, whatever we were reading in the episode,"
+    },
+    {
+      "start": 254.54,
+      "end": 259.54,
+      "text": "In that generally what we used to do is that we used to make a prompt according to ourselves."
+    },
+    {
+      "start": 259.54,
+      "end": 261.54,
+      "text": "We used to make a prompt according to ourselves."
+    },
+    {
+      "start": 261.54,
+      "end": 263.54,
+      "text": "We used to give it to LLM."
+    },
+    {
+      "start": 263.54,
+      "end": 265.54,
+      "text": "LLM used to give you the output."
+    },
+    {
+      "start": 265.54,
+      "end": 269.54,
+      "text": "Now how we used to make the prompt depends on what we were reading that day."
+    },
+    {
+      "start": 269.54,
+      "end": 274.54,
+      "text": "If we are studying role and output format then we have made a prompt for that."
+    },
+    {
+      "start": 274.54,
+      "end": 277.54,
+      "text": "If we are studying resume parser then we have made two prompts for that."
+    },
+    {
+      "start": 277.54,
+      "end": 280.54,
+      "text": "If we have studied react then we have made a different prompt for that."
+    },
+    {
+      "start": 280.54,
+      "end": 282.54,
+      "text": "So what we were studying we were making a prompt for that."
+    },
+    {
+      "start": 282.54,
+      "end": 286.54,
+      "text": "And you used to pass LLM and LLM used to give you the output."
+    },
+    {
+      "start": 286.54,
+      "end": 288.54,
+      "text": "This is a very good thing."
+    },
+    {
+      "start": 288.54,
+      "end": 290.54,
+      "text": "What is prompt chaining?"
+    },
+    {
+      "start": 290.54,
+      "end": 295.54,
+      "text": "When you go to a company or work in a production environment."
+    },
+    {
+      "start": 295.54,
+      "end": 298.54,
+      "text": "When you go to a company and do some development of AI."
+    },
+    {
+      "start": 298.54,
+      "end": 307.54,
+      "text": "Your task will be very complex. Your task will not be that Raju has 100 rupees, he ate 50 rupees of mango, so how much money he has left."
+    },
+    {
+      "start": 307.54,
+      "end": 314.54,
+      "text": "This is a simple task. Your task will be a complex task. You will have to do a lot of things in it."
+    },
+    {
+      "start": 314.54,
+      "end": 319.54,
+      "text": "You will have to do a lot of things one after the other. Take the example of resume parser."
+    },
+    {
+      "start": 319.54,
+      "end": 324.54,
+      "text": "We made a mini project called resume parser. What were we doing in it?"
+    },
+    {
+      "start": 324.54,
+      "end": 327.54,
+      "text": "if we see this then it is a little complex task"
+    },
+    {
+      "start": 327.54,
+      "end": 330.54,
+      "text": "it was a little complex but there were a lot of things involved in it"
+    },
+    {
+      "start": 330.54,
+      "end": 333.54,
+      "text": "first of all you had to extract skills from it"
+    },
+    {
+      "start": 333.54,
+      "end": 336.54,
+      "text": "match with JD then you had to get a score"
+    },
+    {
+      "start": 336.54,
+      "end": 340.54,
+      "text": "you had to do a lot of things so this can be said that it is a good complex task"
+    },
+    {
+      "start": 340.54,
+      "end": 344.54,
+      "text": "so when you go to any company then you will get a complex task like this"
+    },
+    {
+      "start": 344.54,
+      "end": 346.54,
+      "text": "which you will have to do from LLM"
+    },
+    {
+      "start": 346.54,
+      "end": 348.54,
+      "text": "what is prompt chaining?"
+    },
+    {
+      "start": 348.54,
+      "end": 352.54,
+      "text": "you have two methods to solve this"
+    },
+    {
+      "start": 352.54,
+      "end": 359.54,
+      "text": "The first method is to write a big prompt of all the tasks that you are able to understand."
+    },
+    {
+      "start": 359.54,
+      "end": 367.54,
+      "text": "For example, if you want to make a house, you have to make a house and deliver it."
+    },
+    {
+      "start": 367.54,
+      "end": 373.54,
+      "text": "So the first method is to write all the steps required to make a house in your prompt."
+    },
+    {
+      "start": 373.54,
+      "end": 384.54,
+      "text": "First of all, go and buy the land, then make a map of its architecture, then pass its permission, then dig it, then make a room, then painting."
+    },
+    {
+      "start": 384.54,
+      "end": 391.54,
+      "text": "Means, write down all the steps in your mind in one prompt and give this prompt to some LLM."
+    },
+    {
+      "start": 391.54,
+      "end": 399.54,
+      "text": "This is one way to do any task. But there will be some problems or issues in this, which we will talk about."
+    },
+    {
+      "start": 399.54,
+      "end": 405.54,
+      "text": "Another way to build a house is to divide it into tasks."
+    },
+    {
+      "start": 405.54,
+      "end": 409.54,
+      "text": "What are the steps involved in building a house?"
+    },
+    {
+      "start": 409.54,
+      "end": 412.54,
+      "text": "For example, one is that you have to buy land."
+    },
+    {
+      "start": 412.54,
+      "end": 414.54,
+      "text": "So this is one task."
+    },
+    {
+      "start": 414.54,
+      "end": 416.54,
+      "text": "The second is that you have to make a map of this."
+    },
+    {
+      "start": 416.54,
+      "end": 418.54,
+      "text": "This is the second task."
+    },
+    {
+      "start": 418.54,
+      "end": 421.54,
+      "text": "The third is that you have to do nothing."
+    },
+    {
+      "start": 421.54,
+      "end": 423.54,
+      "text": "We don't know how to build a house."
+    },
+    {
+      "start": 423.54,
+      "end": 426.54,
+      "text": "We have to do whatever we have to do in building a house."
+    },
+    {
+      "start": 426.54,
+      "end": 431.54,
+      "text": "After that, what will happen is, provide an LLM to every task."
+    },
+    {
+      "start": 431.54,
+      "end": 435.54,
+      "text": "Provide an LLM by making a prompt for every task."
+    },
+    {
+      "start": 435.54,
+      "end": 438.54,
+      "text": "The LLM of the first task will give some answer."
+    },
+    {
+      "start": 438.54,
+      "end": 440.54,
+      "text": "For example, if your prompt is to buy land."
+    },
+    {
+      "start": 440.54,
+      "end": 442.54,
+      "text": "It is possible that the LLM went somewhere and bought the land."
+    },
+    {
+      "start": 442.54,
+      "end": 446.54,
+      "text": "And he said that your land is so and so on x into y coordinate."
+    },
+    {
+      "start": 446.54,
+      "end": 448.54,
+      "text": "We have bought such a big land for you."
+    },
+    {
+      "start": 448.54,
+      "end": 451.54,
+      "text": "Provide its output in the map."
+    },
+    {
+      "start": 451.54,
+      "end": 454.54,
+      "text": "Give it a prompt in a different LLM."
+    },
+    {
+      "start": 454.54,
+      "end": 458.54,
+      "text": "it will give you a different answer, it will give you a map"
+    },
+    {
+      "start": 458.54,
+      "end": 461.54,
+      "text": "you can give that map to your engineer"
+    },
+    {
+      "start": 461.54,
+      "end": 464.54,
+      "text": "and what does it mean to say that"
+    },
+    {
+      "start": 464.54,
+      "end": 468.54,
+      "text": "there are two ways, one is to write a very heavy prompt and give it in one go"
+    },
+    {
+      "start": 468.54,
+      "end": 472.54,
+      "text": "and don't expect that you will get the answer in the final"
+    },
+    {
+      "start": 472.54,
+      "end": 473.54,
+      "text": "it is a good thing to do"
+    },
+    {
+      "start": 473.54,
+      "end": 477.54,
+      "text": "the second way is to break your task into sub-tasks"
+    },
+    {
+      "start": 477.54,
+      "end": 479.54,
+      "text": "or break it into sub-prompts"
+    },
+    {
+      "start": 479.54,
+      "end": 481.54,
+      "text": "send every prompt to llm"
+    },
+    {
+      "start": 481.54,
+      "end": 484.54,
+      "text": "and use the answer of LLM in a different prompt"
+    },
+    {
+      "start": 484.54,
+      "end": 487.54,
+      "text": "now this thing"
+    },
+    {
+      "start": 487.54,
+      "end": 490.54,
+      "text": "this is called prompt chaining"
+    },
+    {
+      "start": 490.54,
+      "end": 493.54,
+      "text": "what is the meaning of prompt chaining"
+    },
+    {
+      "start": 493.54,
+      "end": 496.54,
+      "text": "one prompt will do one thing"
+    },
+    {
+      "start": 496.54,
+      "end": 499.54,
+      "text": "one prompt will always do one thing"
+    },
+    {
+      "start": 499.54,
+      "end": 502.54,
+      "text": "we will use that in the next prompt"
+    },
+    {
+      "start": 502.54,
+      "end": 505.54,
+      "text": "but why do we have to do this"
+    },
+    {
+      "start": 505.54,
+      "end": 508.54,
+      "text": "what is the need of this"
+    },
+    {
+      "start": 508.54,
+      "end": 511.54,
+      "text": "Some of you might be thinking that how is this react select?"
+    },
+    {
+      "start": 511.54,
+      "end": 512.54,
+      "text": "This was also happening in react."
+    },
+    {
+      "start": 512.54,
+      "end": 513.54,
+      "text": "I was using the tool again and again."
+    },
+    {
+      "start": 513.54,
+      "end": 515.54,
+      "text": "The answer of one tool used to go to another tool."
+    },
+    {
+      "start": 515.54,
+      "end": 517.54,
+      "text": "So why is this react select?"
+    },
+    {
+      "start": 517.54,
+      "end": 519.54,
+      "text": "So these two questions should come to your mind."
+    },
+    {
+      "start": 519.54,
+      "end": 521.54,
+      "text": "So the introduction of prompt training is that"
+    },
+    {
+      "start": 521.54,
+      "end": 523.54,
+      "text": "instead of writing a big prompt,"
+    },
+    {
+      "start": 523.54,
+      "end": 525.54,
+      "text": "we will write small prompts where"
+    },
+    {
+      "start": 525.54,
+      "end": 527.54,
+      "text": "every prompt will do one simple task."
+    },
+    {
+      "start": 527.54,
+      "end": 529.54,
+      "text": "One simple task will be performed."
+    },
+    {
+      "start": 529.54,
+      "end": 532.54,
+      "text": "Its answer will come and it will be sent to the second prompt."
+    },
+    {
+      "start": 532.54,
+      "end": 534.54,
+      "text": "From there the answer will come to the second prompt."
+    },
+    {
+      "start": 534.54,
+      "end": 537.54,
+      "text": "While doing this, you have to reach the final answer."
+    },
+    {
+      "start": 537.54,
+      "end": 543.54,
+      "text": "Now we will tackle why prompt chaining is needed and how it is different from React in the next part."
+    },
+    {
+      "start": 543.54,
+      "end": 546.54,
+      "text": "So the first part is why do we need to do prompt chaining?"
+    },
+    {
+      "start": 546.54,
+      "end": 547.54,
+      "text": "Why do we need to learn it?"
+    },
+    {
+      "start": 547.54,
+      "end": 554.54,
+      "text": "And why do we need to divide my work into small prompts when it will be done by a big prompt?"
+    },
+    {
+      "start": 554.54,
+      "end": 558.54,
+      "text": "Let me explain you with an example of that resume."
+    },
+    {
+      "start": 558.54,
+      "end": 560.54,
+      "text": "What was your work in the resume project?"
+    },
+    {
+      "start": 560.54,
+      "end": 562.54,
+      "text": "You had to take a resume of a child."
+    },
+    {
+      "start": 562.54,
+      "end": 564.54,
+      "text": "You used to get a job description."
+    },
+    {
+      "start": 564.54,
+      "end": 566.54,
+      "text": "You had to compare both and return a final score."
+    },
+    {
+      "start": 566.54,
+      "end": 571.54,
+      "text": "So you can write the whole thing in one big prompt"
+    },
+    {
+      "start": 571.54,
+      "end": 574.54,
+      "text": "See, the resume of the child is in this path of PDF"
+    },
+    {
+      "start": 574.54,
+      "end": 576.54,
+      "text": "I am giving you this job description"
+    },
+    {
+      "start": 576.54,
+      "end": 578.54,
+      "text": "Do one thing, read the resume of the child"
+    },
+    {
+      "start": 578.54,
+      "end": 580.54,
+      "text": "We have written function in PDF reader"
+    },
+    {
+      "start": 580.54,
+      "end": 582.54,
+      "text": "Read it from PDF reader or doc reader"
+    },
+    {
+      "start": 582.54,
+      "end": 584.54,
+      "text": "You will get the text of that"
+    },
+    {
+      "start": 584.54,
+      "end": 586.54,
+      "text": "Then you take out the skill of the child"
+    },
+    {
+      "start": 586.54,
+      "end": 593.54,
+      "text": "After that what you have to do is match the skill of the child and the skill in the job description"
+    },
+    {
+      "start": 593.54,
+      "end": 595.54,
+      "text": "After that what you have to do is give us a score"
+    },
+    {
+      "start": 595.54,
+      "end": 600.54,
+      "text": "after that what we have to do is that we have to give a verdict that whether we should select it or not"
+    },
+    {
+      "start": 600.54,
+      "end": 605.54,
+      "text": "if you want you can do this if you want you can break it in small parts how can you break it"
+    },
+    {
+      "start": 605.54,
+      "end": 610.54,
+      "text": "you can do one thing that first of all you will have a resume of some person"
+    },
+    {
+      "start": 610.54,
+      "end": 615.54,
+      "text": "assume that it is in simple text form we will not put you in pdf or pdf assume that it is in simple text form"
+    },
+    {
+      "start": 615.54,
+      "end": 620.54,
+      "text": "so you can have one what your prompt 1 says"
+    },
+    {
+      "start": 620.54,
+      "end": 622.54,
+      "text": "What does prompt 1 say?"
+    },
+    {
+      "start": 622.54,
+      "end": 624.54,
+      "text": "Do one thing, read this resume"
+    },
+    {
+      "start": 624.54,
+      "end": 626.54,
+      "text": "and extract the skills of this child"
+    },
+    {
+      "start": 626.54,
+      "end": 628.54,
+      "text": "Extract the skills of this child"
+    },
+    {
+      "start": 628.54,
+      "end": 630.54,
+      "text": "All you have to do is read the resume"
+    },
+    {
+      "start": 630.54,
+      "end": 632.54,
+      "text": "and extract the skills of this child"
+    },
+    {
+      "start": 632.54,
+      "end": 634.54,
+      "text": "that what does he know?"
+    },
+    {
+      "start": 634.54,
+      "end": 636.54,
+      "text": "Does he know DSA?"
+    },
+    {
+      "start": 636.54,
+      "end": 638.54,
+      "text": "Does he know Docker?"
+    },
+    {
+      "start": 638.54,
+      "end": 640.54,
+      "text": "Does he know web development?"
+    },
+    {
+      "start": 640.54,
+      "end": 642.54,
+      "text": "Just don't pay attention to the rest"
+    },
+    {
+      "start": 642.54,
+      "end": 644.54,
+      "text": "Just extract the skills"
+    },
+    {
+      "start": 644.54,
+      "end": 646.54,
+      "text": "This will be your LLM call 1"
+    },
+    {
+      "start": 646.54,
+      "end": 648.54,
+      "text": "What will you get from here in the answer?"
+    },
+    {
+      "start": 648.54,
+      "end": 652.54,
+      "text": "let's say you want to return a list of all the skills"
+    },
+    {
+      "start": 652.54,
+      "end": 656.54,
+      "text": "so let's say ILM call 1 returns 10 skills"
+    },
+    {
+      "start": 656.54,
+      "end": 658.54,
+      "text": "so this is prompt 1"
+    },
+    {
+      "start": 658.54,
+      "end": 662.54,
+      "text": "now you will write prompt 2"
+    },
+    {
+      "start": 662.54,
+      "end": 666.54,
+      "text": "in prompt 2 you will write JD"
+    },
+    {
+      "start": 666.54,
+      "end": 670.54,
+      "text": "and you will say match both the skills"
+    },
+    {
+      "start": 670.54,
+      "end": 672.54,
+      "text": "or there can be one more thing"
+    },
+    {
+      "start": 672.54,
+      "end": 676.54,
+      "text": "Match is prompt 2 can be extract JD skills."
+    },
+    {
+      "start": 676.54,
+      "end": 681.54,
+      "text": "Extract JD skills means the requirement of skills in job description."
+    },
+    {
+      "start": 681.54,
+      "end": 683.54,
+      "text": "Job description is a very big paragraph."
+    },
+    {
+      "start": 683.54,
+      "end": 685.54,
+      "text": "You will say that read a big paragraph."
+    },
+    {
+      "start": 685.54,
+      "end": 688.54,
+      "text": "And extract all the skills in a big paragraph."
+    },
+    {
+      "start": 688.54,
+      "end": 691.54,
+      "text": "Whatever skills are necessary, preferred, whatever."
+    },
+    {
+      "start": 691.54,
+      "end": 693.54,
+      "text": "This will be your LLM call 2."
+    },
+    {
+      "start": 693.54,
+      "end": 695.54,
+      "text": "LLM call 2."
+    },
+    {
+      "start": 695.54,
+      "end": 697.54,
+      "text": "Done. Now you have two."
+    },
+    {
+      "start": 697.54,
+      "end": 700.54,
+      "text": "After that, your prompt 3 can be."
+    },
+    {
+      "start": 700.54,
+      "end": 708.54,
+      "text": "In prompt 3, you can pass the list of the child's skill and JD's skill, both the answers of LLM."
+    },
+    {
+      "start": 708.54,
+      "end": 719.54,
+      "text": "And you can simply say, match the skills and generate a score."
+    },
+    {
+      "start": 719.54,
+      "end": 723.54,
+      "text": "Where did you send this? Send it in LLM call 3."
+    },
+    {
+      "start": 723.54,
+      "end": 727.54,
+      "text": "Ok, very good. Step by step skill analysis is going on."
+    },
+    {
+      "start": 727.54,
+      "end": 730.04,
+      "text": "after that what you can write is"
+    },
+    {
+      "start": 730.04,
+      "end": 733.04,
+      "text": "prompt 4"
+    },
+    {
+      "start": 733.04,
+      "end": 734.04,
+      "text": "after this what you can write is"
+    },
+    {
+      "start": 734.04,
+      "end": 738.04,
+      "text": "now the llm call 3 will return you a score between 1 to 100"
+    },
+    {
+      "start": 738.04,
+      "end": 741.04,
+      "text": "now you can do something conditional in this"
+    },
+    {
+      "start": 741.04,
+      "end": 743.04,
+      "text": "you can say that if"
+    },
+    {
+      "start": 743.04,
+      "end": 746.04,
+      "text": "score is greater than 60"
+    },
+    {
+      "start": 746.04,
+      "end": 748.04,
+      "text": "then call hr"
+    },
+    {
+      "start": 748.04,
+      "end": 750.04,
+      "text": "then call hr and take this kid's interview"
+    },
+    {
+      "start": 750.04,
+      "end": 752.04,
+      "text": "else"
+    },
+    {
+      "start": 752.04,
+      "end": 753.04,
+      "text": "reject"
+    },
+    {
+      "start": 753.04,
+      "end": 757.04,
+      "text": "else send rejection email to the kid"
+    },
+    {
+      "start": 757.04,
+      "end": 761.04,
+      "text": "It is possible that the LLM call will go to 4."
+    },
+    {
+      "start": 761.04,
+      "end": 765.04,
+      "text": "So let me tell you again what you are trying to do here."
+    },
+    {
+      "start": 765.04,
+      "end": 767.04,
+      "text": "You had to pass a resume."
+    },
+    {
+      "start": 767.04,
+      "end": 769.04,
+      "text": "You broke it in parts."
+    },
+    {
+      "start": 769.04,
+      "end": 772.04,
+      "text": "Your first LLM call comes in prompt 1."
+    },
+    {
+      "start": 772.04,
+      "end": 774.04,
+      "text": "Take out the skill of the child from the resume."
+    },
+    {
+      "start": 774.04,
+      "end": 775.04,
+      "text": "First call."
+    },
+    {
+      "start": 775.04,
+      "end": 777.04,
+      "text": "Take out the skill of JD from the job description."
+    },
+    {
+      "start": 777.04,
+      "end": 778.04,
+      "text": "Second call."
+    },
+    {
+      "start": 778.04,
+      "end": 780.04,
+      "text": "Match both the skills and generate the score."
+    },
+    {
+      "start": 780.04,
+      "end": 781.04,
+      "text": "Third call."
+    },
+    {
+      "start": 781.04,
+      "end": 783.04,
+      "text": "After that, in the fourth call, you put if-else."
+    },
+    {
+      "start": 783.04,
+      "end": 785.04,
+      "text": "In the fourth call, you put if-else."
+    },
+    {
+      "start": 785.04,
+      "end": 791.04,
+      "text": "If the score is more than 60, then call HR and interview the child."
+    },
+    {
+      "start": 791.04,
+      "end": 795.04,
+      "text": "If the score is less than 60, then send rejection email to the child."
+    },
+    {
+      "start": 795.04,
+      "end": 797.04,
+      "text": "This is called LLM call for."
+    },
+    {
+      "start": 797.04,
+      "end": 802.04,
+      "text": "This is called prompt chaining."
+    },
+    {
+      "start": 802.04,
+      "end": 804.04,
+      "text": "Now let's come to the question, why?"
+    },
+    {
+      "start": 804.04,
+      "end": 805.04,
+      "text": "What is required?"
+    },
+    {
+      "start": 805.04,
+      "end": 806.04,
+      "text": "Let's write it all in one."
+    },
+    {
+      "start": 806.04,
+      "end": 809.04,
+      "text": "You already know that we have to do all this work."
+    },
+    {
+      "start": 809.04,
+      "end": 811.04,
+      "text": "Let's write it all in one prompt."
+    },
+    {
+      "start": 811.04,
+      "end": 814.04,
+      "text": "Now I will tell you why it is used."
+    },
+    {
+      "start": 814.04,
+      "end": 831.04,
+      "text": "you will have to use it in any company, without this you will not be able to save, why is it used, why is it used, the first debugging, the first debugging, the program you make, the program you make, then you are not such a big hero that the program you make will always work properly,"
+    },
+    {
+      "start": 831.04,
+      "end": 837.54,
+      "text": "At some point, your program, your system, your software will get an error at some point."
+    },
+    {
+      "start": 837.54,
+      "end": 846.04,
+      "text": "Now assume that you didn't do all this work, you didn't care about chain win, you wrote a big prompt of 100 pages and gave it to him."
+    },
+    {
+      "start": 846.04,
+      "end": 849.04,
+      "text": "Now what is the meaning of debugging?"
+    },
+    {
+      "start": 849.04,
+      "end": 856.04,
+      "text": "Assume that Pratyush Narayan's resume went and the score of Pratyush Narayan's resume came 30."
+    },
+    {
+      "start": 856.04,
+      "end": 859.04,
+      "text": "How much did Pratyush Narayan's resume score come? 30 in the last."
+    },
+    {
+      "start": 859.04,
+      "end": 862.04,
+      "text": "HR will know the empty score, even you will know the empty score."
+    },
+    {
+      "start": 862.04,
+      "end": 865.04,
+      "text": "If you will write such a big prompt then what will you know in the last?"
+    },
+    {
+      "start": 865.04,
+      "end": 868.04,
+      "text": "That Pratyush Narayan's score is 30 out of 100."
+    },
+    {
+      "start": 868.04,
+      "end": 870.04,
+      "text": "And he will get rejected email."
+    },
+    {
+      "start": 870.04,
+      "end": 874.04,
+      "text": "Now Pratyush Narayan called HR and said that my resume was good."
+    },
+    {
+      "start": 874.04,
+      "end": 876.04,
+      "text": "This job distribution is matching me."
+    },
+    {
+      "start": 876.04,
+      "end": 878.04,
+      "text": "Then why did my score come 30?"
+    },
+    {
+      "start": 878.04,
+      "end": 880.04,
+      "text": "I mean we should have got the interview call."
+    },
+    {
+      "start": 880.04,
+      "end": 883.04,
+      "text": "HR came running to you and said that what have you made?"
+    },
+    {
+      "start": 883.04,
+      "end": 889.04,
+      "text": "Now tell me Pratyush Narayan's TEE score is here."
+    },
+    {
+      "start": 889.04,
+      "end": 892.04,
+      "text": "You should have known that this is not a wrong behavior."
+    },
+    {
+      "start": 892.04,
+      "end": 895.04,
+      "text": "His score should have been at least 80, 90 or 95."
+    },
+    {
+      "start": 895.04,
+      "end": 898.04,
+      "text": "Now it is 30, so this is a wrong behavior."
+    },
+    {
+      "start": 898.04,
+      "end": 900.04,
+      "text": "Now HR will ask you to correct it."
+    },
+    {
+      "start": 900.04,
+      "end": 902.04,
+      "text": "How will we correct this?"
+    },
+    {
+      "start": 902.04,
+      "end": 906.04,
+      "text": "Now tell me, there can be multiple reasons for the score to be 30."
+    },
+    {
+      "start": 906.04,
+      "end": 908.04,
+      "text": "Which step is wrong?"
+    },
+    {
+      "start": 908.04,
+      "end": 911.04,
+      "text": "It is possible that Pratyush's skill has not been extracted."
+    },
+    {
+      "start": 911.04,
+      "end": 914.32,
+      "text": "there must be a problem in pdf, there must be a problem anywhere"
+    },
+    {
+      "start": 914.32,
+      "end": 917.12,
+      "text": "there must be no skill extract, this is the first problem"
+    },
+    {
+      "start": 917.12,
+      "end": 919.52,
+      "text": "JD's skill may not have been properly extracted"
+    },
+    {
+      "start": 919.52,
+      "end": 922.36,
+      "text": "maybe it is written in JD, you have extracted a bit"
+    },
+    {
+      "start": 922.36,
+      "end": 924.56,
+      "text": "anything can happen in LLM"
+    },
+    {
+      "start": 924.56,
+      "end": 926.96,
+      "text": "anything can happen in LLM computer science"
+    },
+    {
+      "start": 926.96,
+      "end": 930.16,
+      "text": "so it is possible that JD's skill has not been properly extracted"
+    },
+    {
+      "start": 930.16,
+      "end": 932.64,
+      "text": "there may be a problem in your matching"
+    },
+    {
+      "start": 932.64,
+      "end": 935.44,
+      "text": "and after matching there may be a problem in your scoring algorithm"
+    },
+    {
+      "start": 935.44,
+      "end": 938.92,
+      "text": "it is possible that there is a bug in your match"
+    },
+    {
+      "start": 938.92,
+      "end": 941.92,
+      "text": "then the score should have been 90 and now it is 30, okay."
+    },
+    {
+      "start": 941.92,
+      "end": 944.22,
+      "text": "It is possible that there is a bug here,"
+    },
+    {
+      "start": 944.22,
+      "end": 946.12,
+      "text": "it is possible that you have written the opposite here,"
+    },
+    {
+      "start": 946.12,
+      "end": 949.32,
+      "text": "that if the score is more than 60 then send a rejection email,"
+    },
+    {
+      "start": 949.32,
+      "end": 951.32,
+      "text": "and if it is less than 60 then give him an interview."
+    },
+    {
+      "start": 951.32,
+      "end": 952.82,
+      "text": "What does it mean to say?"
+    },
+    {
+      "start": 952.82,
+      "end": 955.12,
+      "text": "There can be a mistake in any step."
+    },
+    {
+      "start": 955.12,
+      "end": 956.42,
+      "text": "The final answer is wrong,"
+    },
+    {
+      "start": 956.42,
+      "end": 959.42,
+      "text": "the final answer is confirmed by the HR that your final answer is wrong,"
+    },
+    {
+      "start": 959.42,
+      "end": 961.62,
+      "text": "your model is not working properly,"
+    },
+    {
+      "start": 961.62,
+      "end": 964.12,
+      "text": "your software is not working properly,"
+    },
+    {
+      "start": 964.12,
+      "end": 965.92,
+      "text": "this kid's score should not have been 30."
+    },
+    {
+      "start": 965.92,
+      "end": 968.12,
+      "text": "Now how will you debug this?"
+    },
+    {
+      "start": 968.12,
+      "end": 970.82,
+      "text": "There can be a mistake in any step."
+    },
+    {
+      "start": 970.82,
+      "end": 972.92,
+      "text": "You had written a big prompt."
+    },
+    {
+      "start": 972.92,
+      "end": 976.92,
+      "text": "Now you will have to read the entire output of AI from the beginning."
+    },
+    {
+      "start": 976.92,
+      "end": 979.72,
+      "text": "Now you will ask AI to leave G-score and everything."
+    },
+    {
+      "start": 979.72,
+      "end": 981.92,
+      "text": "Show us the entire output. What are you doing?"
+    },
+    {
+      "start": 981.92,
+      "end": 983.32,
+      "text": "After that, what is your job?"
+    },
+    {
+      "start": 983.32,
+      "end": 985.92,
+      "text": "That you read the entire output and debug it."
+    },
+    {
+      "start": 985.92,
+      "end": 987.92,
+      "text": "But, but, but,"
+    },
+    {
+      "start": 987.92,
+      "end": 990.92,
+      "text": "if you do prompt chaining,"
+    },
+    {
+      "start": 990.92,
+      "end": 992.92,
+      "text": "if you do prompt chaining,"
+    },
+    {
+      "start": 992.92,
+      "end": 995.52,
+      "text": "then you don't need to read it completely."
+    },
+    {
+      "start": 995.52,
+      "end": 999.78,
+      "text": "you can see the output of every step in a modular way"
+    },
+    {
+      "start": 999.78,
+      "end": 1002.08,
+      "text": "you can check every step"
+    },
+    {
+      "start": 1002.08,
+      "end": 1004.08,
+      "text": "first of all you will check the extraction"
+    },
+    {
+      "start": 1004.08,
+      "end": 1006.08,
+      "text": "that whether its skill is properly extracted"
+    },
+    {
+      "start": 1006.08,
+      "end": 1009.08,
+      "text": "if you think that the skill is properly extracted"
+    },
+    {
+      "start": 1009.08,
+      "end": 1012.46,
+      "text": "then at least this one, you don't need to interfere in this"
+    },
+    {
+      "start": 1012.46,
+      "end": 1013.46,
+      "text": "go to the next"
+    },
+    {
+      "start": 1013.46,
+      "end": 1015.26,
+      "text": "is JD properly extracted?"
+    },
+    {
+      "start": 1015.26,
+      "end": 1018.02,
+      "text": "if you think that JD is also properly extracted"
+    },
+    {
+      "start": 1018.02,
+      "end": 1020.78,
+      "text": "this step is also correct, you don't need to interfere in this"
+    },
+    {
+      "start": 1020.78,
+      "end": 1022.58,
+      "text": "after that you will come to the third step"
+    },
+    {
+      "start": 1022.58,
+      "end": 1026.38,
+      "text": "or you might come to know that there is a bug in the matching"
+    },
+    {
+      "start": 1026.38,
+      "end": 1032.28,
+      "text": "so what will you do? simply go and fix this prompt or this particular code"
+    },
+    {
+      "start": 1032.28,
+      "end": 1035.28,
+      "text": "so this was the first benefit that debugging became easy"
+    },
+    {
+      "start": 1035.28,
+      "end": 1038.88,
+      "text": "if you write a big prompt, take the example of making a house"
+    },
+    {
+      "start": 1038.88,
+      "end": 1041.28,
+      "text": "if you make a house and it is very bad"
+    },
+    {
+      "start": 1041.28,
+      "end": 1043.68,
+      "text": "then who was at fault in making a very bad house?"
+    },
+    {
+      "start": 1043.68,
+      "end": 1050.08,
+      "text": "the land was bad, the architecture was bad, the engineer was not well educated"
+    },
+    {
+      "start": 1050.08,
+      "end": 1054.58,
+      "text": "the laborer didn't work properly, the employer didn't give money to anyone, whose fault is it?"
+    },
+    {
+      "start": 1054.58,
+      "end": 1059.58,
+      "text": "So if you don't work step by step, in the example of building a house,"
+    },
+    {
+      "start": 1059.58,
+      "end": 1063.58,
+      "text": "you can understand that in the form chaining, only one person did everything."
+    },
+    {
+      "start": 1063.58,
+      "end": 1068.08,
+      "text": "Only one person bought the land, made the map, did the engineering, made it and also did the labor."
+    },
+    {
+      "start": 1068.08,
+      "end": 1072.08,
+      "text": "Now the house has become a mess. Now if you will scold that person, then on what will you scold?"
+    },
+    {
+      "start": 1072.08,
+      "end": 1077.08,
+      "text": "What did you do wrong? Now you will have to sit him down, you will have to join hands and tell him what you did to him."
+    },
+    {
+      "start": 1077.08,
+      "end": 1083.08,
+      "text": "step by step, that step by step modular process is already happening, you have step by step"
+    },
+    {
+      "start": 1083.08,
+      "end": 1089.08,
+      "text": "prompt, you can check which step is wrong, which step is wrong, only that is left, so"
+    },
+    {
+      "start": 1089.08,
+      "end": 1094.08,
+      "text": "first is debugging and when you go to any company, then more important than writing"
+    },
+    {
+      "start": 1094.08,
+      "end": 1103.08,
+      "text": "code is whether you can debug it or not, second in this point modularity, once you"
+    },
+    {
+      "start": 1103.08,
+      "end": 1110.08,
+      "text": "If you find that there is a mistake in step 3, then will you need to change the entire code?"
+    },
+    {
+      "start": 1110.08,
+      "end": 1116.08,
+      "text": "No, you just need to fix the matching function of step 3."
+    },
+    {
+      "start": 1116.08,
+      "end": 1126.08,
+      "text": "If there is a problem in extraction, then you can fix the bug in the PDF reader."
+    },
+    {
+      "start": 1126.08,
+      "end": 1131.08,
+      "text": "so modularity means that you don't have to do the whole code here and there"
+    },
+    {
+      "start": 1131.08,
+      "end": 1134.08,
+      "text": "we will change a small part and your work will be finished"
+    },
+    {
+      "start": 1134.08,
+      "end": 1138.08,
+      "text": "third function is different models"
+    },
+    {
+      "start": 1138.08,
+      "end": 1139.08,
+      "text": "yes different models"
+    },
+    {
+      "start": 1139.08,
+      "end": 1142.08,
+      "text": "see if you are using the free model then it is very fun"
+    },
+    {
+      "start": 1142.08,
+      "end": 1143.08,
+      "text": "it doesn't cost money"
+    },
+    {
+      "start": 1143.08,
+      "end": 1145.08,
+      "text": "the model used by the company"
+    },
+    {
+      "start": 1145.08,
+      "end": 1146.08,
+      "text": "it costs money"
+    },
+    {
+      "start": 1146.08,
+      "end": 1148.08,
+      "text": "it costs real money"
+    },
+    {
+      "start": 1148.08,
+      "end": 1149.08,
+      "text": "now tell me one thing"
+    },
+    {
+      "start": 1149.08,
+      "end": 1151.08,
+      "text": "whatever work you will do"
+    },
+    {
+      "start": 1151.08,
+      "end": 1153.08,
+      "text": "suppose there are four steps in it"
+    },
+    {
+      "start": 1153.08,
+      "end": 1154.08,
+      "text": "there are four steps in total"
+    },
+    {
+      "start": 1154.08,
+      "end": 1163.08,
+      "text": "2 steps are complex and 2 steps are very simple"
+    },
+    {
+      "start": 1163.08,
+      "end": 1165.08,
+      "text": "take it in this task"
+    },
+    {
+      "start": 1165.08,
+      "end": 1167.08,
+      "text": "from my point of view"
+    },
+    {
+      "start": 1167.08,
+      "end": 1170.08,
+      "text": "by reading skill extraction resume"
+    },
+    {
+      "start": 1170.08,
+      "end": 1172.08,
+      "text": "these two are a little complex work"
+    },
+    {
+      "start": 1172.08,
+      "end": 1174.08,
+      "text": "that you have to read the resume and get the skill out of it"
+    },
+    {
+      "start": 1174.08,
+      "end": 1178.08,
+      "text": "but the next work is to match the 2 tables"
+    },
+    {
+      "start": 1178.08,
+      "end": 1180.08,
+      "text": "this is an easy work"
+    },
+    {
+      "start": 1180.08,
+      "end": 1182.08,
+      "text": "if the score is less than 60"
+    },
+    {
+      "start": 1182.08,
+      "end": 1184.08,
+      "text": "if you have more than 60 then you have to send an email"
+    },
+    {
+      "start": 1184.08,
+      "end": 1186.08,
+      "text": "this is also a simple work"
+    },
+    {
+      "start": 1186.08,
+      "end": 1188.08,
+      "text": "now tell me one thing"
+    },
+    {
+      "start": 1188.08,
+      "end": 1190.08,
+      "text": "if you do all the work from one model"
+    },
+    {
+      "start": 1190.08,
+      "end": 1192.08,
+      "text": "suppose you do all the work from Claude's Fable"
+    },
+    {
+      "start": 1192.08,
+      "end": 1194.08,
+      "text": "from Claude's Fable"
+    },
+    {
+      "start": 1194.08,
+      "end": 1196.08,
+      "text": "now Claude's Fable"
+    },
+    {
+      "start": 1196.08,
+      "end": 1198.08,
+      "text": "which is such a strong model"
+    },
+    {
+      "start": 1198.08,
+      "end": 1200.08,
+      "text": "it is also doing your complex work"
+    },
+    {
+      "start": 1200.08,
+      "end": 1202.08,
+      "text": "it is also doing your simple work"
+    },
+    {
+      "start": 1202.08,
+      "end": 1204.08,
+      "text": "but tell me one thing"
+    },
+    {
+      "start": 1204.08,
+      "end": 1206.08,
+      "text": "is Claude's Fable made for simple task"
+    },
+    {
+      "start": 1206.08,
+      "end": 1208.08,
+      "text": "in which it takes a lot of money"
+    },
+    {
+      "start": 1208.08,
+      "end": 1210.08,
+      "text": "to use Claude's Fable"
+    },
+    {
+      "start": 1210.08,
+      "end": 1214.08,
+      "text": "he doesn't understand whether you are sending an email or quantum mechanics"
+    },
+    {
+      "start": 1214.08,
+      "end": 1217.08,
+      "text": "it will cost the same as the token you are using"
+    },
+    {
+      "start": 1217.08,
+      "end": 1221.08,
+      "text": "so tell me one thing, do you need cloud fable to send an email?"
+    },
+    {
+      "start": 1221.08,
+      "end": 1224.08,
+      "text": "no, chatgpt free email will do it"
+    },
+    {
+      "start": 1224.08,
+      "end": 1227.08,
+      "text": "do you need cloud fable to match two lists?"
+    },
+    {
+      "start": 1227.08,
+      "end": 1229.08,
+      "text": "no, chatgpt free email will do it"
+    },
+    {
+      "start": 1229.08,
+      "end": 1233.08,
+      "text": "so this is another benefit that for your complex task"
+    },
+    {
+      "start": 1233.08,
+      "end": 1238.08,
+      "text": "you can use expensive LLM"
+    },
+    {
+      "start": 1238.08,
+      "end": 1243.08,
+      "text": "For your simple task, you can use either free or cheap LLM."
+    },
+    {
+      "start": 1243.08,
+      "end": 1245.08,
+      "text": "This will save you a lot of money."
+    },
+    {
+      "start": 1245.08,
+      "end": 1247.08,
+      "text": "You are getting the point, right?"
+    },
+    {
+      "start": 1247.08,
+      "end": 1248.08,
+      "text": "There are two students in the class."
+    },
+    {
+      "start": 1248.08,
+      "end": 1251.08,
+      "text": "One is very smart and the other one is very old."
+    },
+    {
+      "start": 1251.08,
+      "end": 1255.08,
+      "text": "So, if you want to ask good and complex questions, ask smart students."
+    },
+    {
+      "start": 1255.08,
+      "end": 1257.08,
+      "text": "Because they don't have much time."
+    },
+    {
+      "start": 1257.08,
+      "end": 1262.08,
+      "text": "If you want to ask where you get the best golgappa outside the college, ask the old students."
+    },
+    {
+      "start": 1262.08,
+      "end": 1263.08,
+      "text": "Why are you disturbing the smart students?"
+    },
+    {
+      "start": 1263.08,
+      "end": 1265.08,
+      "text": "So, this is one more."
+    },
+    {
+      "start": 1265.08,
+      "end": 1277.08,
+      "text": "After that, you can do retry steps, you can debug every step as many times as you want."
+    },
+    {
+      "start": 1277.08,
+      "end": 1282.08,
+      "text": "For example, if extraction is not working properly, then you can do extraction again and again."
+    },
+    {
+      "start": 1282.08,
+      "end": 1286.08,
+      "text": "And until it is perfect, you can keep changing your prompt."
+    },
+    {
+      "start": 1286.08,
+      "end": 1293.08,
+      "text": "So this is why you should use it and you have to use it for these things."
+    },
+    {
+      "start": 1293.08,
+      "end": 1297.08,
+      "text": "The second thing is that it looks like React."
+    },
+    {
+      "start": 1297.08,
+      "end": 1300.08,
+      "text": "This looks like React."
+    },
+    {
+      "start": 1300.08,
+      "end": 1302.08,
+      "text": "No, there is a different thing in this."
+    },
+    {
+      "start": 1302.08,
+      "end": 1305.08,
+      "text": "In React, you used to make tools."
+    },
+    {
+      "start": 1305.08,
+      "end": 1308.08,
+      "text": "Tools or the functions that we used to make."
+    },
+    {
+      "start": 1308.08,
+      "end": 1312.08,
+      "text": "We didn't tell anything to LLM what to do."
+    },
+    {
+      "start": 1312.08,
+      "end": 1316.08,
+      "text": "LLM used to decide what to do."
+    },
+    {
+      "start": 1316.08,
+      "end": 1320.08,
+      "text": "It used to decide which tool to use."
+    },
+    {
+      "start": 1320.08,
+      "end": 1333.08,
+      "text": "In prompt chaining, you decide, you or the developer, we or the developer, we decide which step will be done."
+    },
+    {
+      "start": 1333.08,
+      "end": 1339.08,
+      "text": "This four-step step, we have decided that it will be done in four steps."
+    },
+    {
+      "start": 1339.08,
+      "end": 1343.08,
+      "text": "In react, you write the tool. Do you know what react means?"
+    },
+    {
+      "start": 1343.08,
+      "end": 1346.76,
+      "text": "react means that you write the function of pdf reader,"
+    },
+    {
+      "start": 1346.76,
+      "end": 1348.76,
+      "text": "write the function of taking out the score,"
+    },
+    {
+      "start": 1348.76,
+      "end": 1350.76,
+      "text": "write the function of extraction,"
+    },
+    {
+      "start": 1350.76,
+      "end": 1352.76,
+      "text": "write the function of emailing,"
+    },
+    {
+      "start": 1352.76,
+      "end": 1354.76,
+      "text": "and you give a big prompt to LLM,"
+    },
+    {
+      "start": 1354.76,
+      "end": 1356.76,
+      "text": "LLM thinks that what to do now,"
+    },
+    {
+      "start": 1356.76,
+      "end": 1358.76,
+      "text": "first we have to do extraction,"
+    },
+    {
+      "start": 1358.76,
+      "end": 1360.76,
+      "text": "if we do emailing first then how will it be,"
+    },
+    {
+      "start": 1360.76,
+      "end": 1362.76,
+      "text": "first we do extraction, then we take out the score,"
+    },
+    {
+      "start": 1362.76,
+      "end": 1364.76,
+      "text": "then we do emailing,"
+    },
+    {
+      "start": 1364.76,
+      "end": 1366.76,
+      "text": "if it was like that then it would be react,"
+    },
+    {
+      "start": 1366.76,
+      "end": 1370.76,
+      "text": "but here we are deciding sitting that no,"
+    },
+    {
+      "start": 1370.76,
+      "end": 1372.76,
+      "text": "first step you have to extract,"
+    },
+    {
+      "start": 1372.76,
+      "end": 1378.76,
+      "text": "then you have to extract JD, then match, and in the end you have to send an email or make a call"
+    },
+    {
+      "start": 1378.76,
+      "end": 1385.76,
+      "text": "so this is what we are deciding, so in prompt chaining, you or we decide which step will be executed"
+    },
+    {
+      "start": 1385.76,
+      "end": 1389.76,
+      "text": "and after which step what should happen, this is what we decide"
+    },
+    {
+      "start": 1389.76,
+      "end": 1395.76,
+      "text": "in react, you just give it a tool, you just give it a lot of tools"
+    },
+    {
+      "start": 1395.76,
+      "end": 1400.76,
+      "text": "and you tell it to make a house, now what should happen in making a house, where should it be"
+    },
+    {
+      "start": 1400.76,
+      "end": 1406.76,
+      "text": "If you don't understand the prerogative, then he will make a map first and then buy the land."
+    },
+    {
+      "start": 1406.76,
+      "end": 1408.76,
+      "text": "Or he will call the laborers first and then buy the land."
+    },
+    {
+      "start": 1408.76,
+      "end": 1410.76,
+      "text": "So it is his work, he will think about it."
+    },
+    {
+      "start": 1410.76,
+      "end": 1416.76,
+      "text": "In prompt chaining, we say that you do one thing, sit here, go and buy the land, do this much work."
+    },
+    {
+      "start": 1416.76,
+      "end": 1419.76,
+      "text": "He will buy the land and then he will ask you to go and buy the map."
+    },
+    {
+      "start": 1419.76,
+      "end": 1420.76,
+      "text": "So we are saying this."
+    },
+    {
+      "start": 1420.76,
+      "end": 1423.76,
+      "text": "So this is the difference between react and prompt chaining."
+    },
+    {
+      "start": 1423.76,
+      "end": 1424.76,
+      "text": "Do you understand or not?"
+    },
+    {
+      "start": 1424.76,
+      "end": 1426.76,
+      "text": "So what is this in total?"
+    },
+    {
+      "start": 1426.76,
+      "end": 1427.76,
+      "text": "This is called prompt chaining."
+    },
+    {
+      "start": 1427.76,
+      "end": 1428.76,
+      "text": "Now come to the code."
+    },
+    {
+      "start": 1428.76,
+      "end": 1431.56,
+      "text": "you will understand more by looking at the code"
+    },
+    {
+      "start": 1431.56,
+      "end": 1434.76,
+      "text": "come let's code with you"
+    },
+    {
+      "start": 1434.76,
+      "end": 1438.76,
+      "text": "so in week 2 make a day8 folder by doing uv"
+    },
+    {
+      "start": 1438.76,
+      "end": 1440.76,
+      "text": "and here we have printed hello llm"
+    },
+    {
+      "start": 1440.76,
+      "end": 1443.76,
+      "text": "now close it"
+    },
+    {
+      "start": 1443.76,
+      "end": 1446.76,
+      "text": "we have made a python program named chain.py"
+    },
+    {
+      "start": 1446.76,
+      "end": 1449.76,
+      "text": "now let's start writing our resume"
+    },
+    {
+      "start": 1449.76,
+      "end": 1452.76,
+      "text": "so first of all let's make jd"
+    },
+    {
+      "start": 1452.76,
+      "end": 1454.76,
+      "text": "job description is called"
+    },
+    {
+      "start": 1454.76,
+      "end": 1456.76,
+      "text": "let's make this jd"
+    },
+    {
+      "start": 1456.76,
+      "end": 1458.76,
+      "text": "and jd we have copied from somewhere"
+    },
+    {
+      "start": 1458.76,
+      "end": 1460.76,
+      "text": "so we will write this here"
+    },
+    {
+      "start": 1460.76,
+      "end": 1462.76,
+      "text": "jd from somewhere"
+    },
+    {
+      "start": 1462.76,
+      "end": 1464.76,
+      "text": "we will keep simple text not much"
+    },
+    {
+      "start": 1464.76,
+      "end": 1466.76,
+      "text": "now we will make this resume"
+    },
+    {
+      "start": 1466.76,
+      "end": 1468.76,
+      "text": "resume"
+    },
+    {
+      "start": 1468.76,
+      "end": 1470.76,
+      "text": "what to do"
+    },
+    {
+      "start": 1470.76,
+      "end": 1471.76,
+      "text": "1 2 3 ok"
+    },
+    {
+      "start": 1471.76,
+      "end": 1473.76,
+      "text": "now see we are coding with you"
+    },
+    {
+      "start": 1473.76,
+      "end": 1475.76,
+      "text": "so now don't say that you didn't do this"
+    },
+    {
+      "start": 1475.76,
+      "end": 1477.76,
+      "text": "let's do it together"
+    },
+    {
+      "start": 1477.76,
+      "end": 1479.76,
+      "text": "so we also made a resume from somewhere"
+    },
+    {
+      "start": 1479.76,
+      "end": 1481.76,
+      "text": "do this, Rahul Sharma is the name of this man"
+    },
+    {
+      "start": 1481.76,
+      "end": 1483.76,
+      "text": "3 years of experience"
+    },
+    {
+      "start": 1483.76,
+      "end": 1485.76,
+      "text": "and this is his work"
+    },
+    {
+      "start": 1485.76,
+      "end": 1495.46,
+      "text": "Now, let's write a function which will be of LLM, which we will use for LLM call only."
+    },
+    {
+      "start": 1495.46,
+      "end": 1504.66,
+      "text": "We will call it askLLM. In this, we will pass two things. One is system prompt and the other is user prompt."
+    },
+    {
+      "start": 1504.66,
+      "end": 1510.26,
+      "text": "So, this is a general function. You can pass whatever you want in this."
+    },
+    {
+      "start": 1510.26,
+      "end": 1520.26,
+      "text": "So, first of all, make a system message, system message is equal to, a sys message is equal to,"
+    },
+    {
+      "start": 1520.26,
+      "end": 1528.26,
+      "text": "what did we write, role, it used to be system, and content used to be system prompt, very good thing."
+    },
+    {
+      "start": 1528.26,
+      "end": 1534.26,
+      "text": "And one is user message, so see we have given autocomplete, if your autocomplete tells you, then congratulations to you."
+    },
+    {
+      "start": 1534.26,
+      "end": 1536.26,
+      "text": "and let's make one message"
+    },
+    {
+      "start": 1536.26,
+      "end": 1539.26,
+      "text": "let's make one message in which we will give sys message and user message"
+    },
+    {
+      "start": 1539.26,
+      "end": 1541.26,
+      "text": "very good see you can understand it"
+    },
+    {
+      "start": 1541.26,
+      "end": 1543.26,
+      "text": "let's take out its response"
+    },
+    {
+      "start": 1543.26,
+      "end": 1548.26,
+      "text": "response is equal to client.chat.completions.create model model"
+    },
+    {
+      "start": 1548.26,
+      "end": 1549.26,
+      "text": "absolutely correct"
+    },
+    {
+      "start": 1549.26,
+      "end": 1550.26,
+      "text": "return answer"
+    },
+    {
+      "start": 1550.26,
+      "end": 1551.26,
+      "text": "see how beautiful it is"
+    },
+    {
+      "start": 1551.26,
+      "end": 1553.26,
+      "text": "so ask llm is according to you"
+    },
+    {
+      "start": 1553.26,
+      "end": 1555.26,
+      "text": "you pass system user in this"
+    },
+    {
+      "start": 1555.26,
+      "end": 1556.26,
+      "text": "you will get the answer"
+    },
+    {
+      "start": 1556.26,
+      "end": 1558.26,
+      "text": "just pass whatever you want in this"
+    },
+    {
+      "start": 1558.26,
+      "end": 1559.26,
+      "text": "very good"
+    },
+    {
+      "start": 1559.26,
+      "end": 1560.26,
+      "text": "now what do we do"
+    },
+    {
+      "start": 1560.26,
+      "end": 1563.26,
+      "text": "let's start writing the steps one by one"
+    },
+    {
+      "start": 1563.26,
+      "end": 1572.02,
+      "text": "So first we will write our step 1, resume extraction, resume extract, okay?"
+    },
+    {
+      "start": 1572.02,
+      "end": 1574.68,
+      "text": "We will pass the resume in this."
+    },
+    {
+      "start": 1574.68,
+      "end": 1576.64,
+      "text": "Come on, don't pass it in that, everyone will know."
+    },
+    {
+      "start": 1576.64,
+      "end": 1579.24,
+      "text": "These two are called global variables, you can understand, right?"
+    },
+    {
+      "start": 1579.24,
+      "end": 1582.32,
+      "text": "What do we call this resume and this JD? Global variable."
+    },
+    {
+      "start": 1582.32,
+      "end": 1586.36,
+      "text": "Meaning, whatever function you write below this, everyone will know what a resume is."
+    },
+    {
+      "start": 1586.36,
+      "end": 1588.9,
+      "text": "Do you understand this? Global variables must be there somewhere."
+    },
+    {
+      "start": 1588.9,
+      "end": 1592.48,
+      "text": "So come on, you don't even need to pass this. Come on."
+    },
+    {
+      "start": 1592.48,
+      "end": 1595.14,
+      "text": "Step 1, resume extract. What will be the work of this?"
+    },
+    {
+      "start": 1595.92,
+      "end": 1600.28,
+      "text": "Extract skills from resume."
+    },
+    {
+      "start": 1600.46,
+      "end": 1603.46,
+      "text": "What will we do? We will make a system prompt."
+    },
+    {
+      "start": 1604.78,
+      "end": 1606.38,
+      "text": "1, 2, 3. Okay?"
+    },
+    {
+      "start": 1606.66,
+      "end": 1609.16,
+      "text": "Always keep in mind the indentation."
+    },
+    {
+      "start": 1609.24,
+      "end": 1609.78,
+      "text": "Okay? Let's go."
+    },
+    {
+      "start": 1610.52,
+      "end": 1612.2,
+      "text": "System prompt. What is this?"
+    },
+    {
+      "start": 1612.76,
+      "end": 1613.26,
+      "text": "Let's see."
+    },
+    {
+      "start": 1614.72,
+      "end": 1616.22,
+      "text": "Auto skill, extract skill."
+    },
+    {
+      "start": 1618.7,
+      "end": 1620.56,
+      "text": "Yes. System prompt."
+    },
+    {
+      "start": 1621.14,
+      "end": 1622.14,
+      "text": "1, 2, 3."
+    },
+    {
+      "start": 1622.14,
+      "end": 1640.24,
+      "text": "Ok, let's see, what's happening, it's so annoying, won't it let me write, what, oh, what is system prompt doing,"
+    },
+    {
+      "start": 1640.24,
+      "end": 1647.29,
+      "text": "Okay, we will see the syntax error later, then we will correct it."
+    },
+    {
+      "start": 1647.29,
+      "end": 1658.29,
+      "text": "What will be the system problem? You are a professional HR assistant."
+    },
+    {
+      "start": 1658.29,
+      "end": 1676.0,
+      "text": "extract the skills from the candidates resume provided only return return the"
+    },
+    {
+      "start": 1676.0,
+      "end": 1683.94,
+      "text": "skills no other information or this coham look bowling a key do not invent"
+    },
+    {
+      "start": 1683.94,
+      "end": 1688.18,
+      "text": "and any skills by yourself."
+    },
+    {
+      "start": 1688.18,
+      "end": 1689.7,
+      "text": "Is it a good thing? Okay."
+    },
+    {
+      "start": 1689.7,
+      "end": 1690.94,
+      "text": "System prompt is done."
+    },
+    {
+      "start": 1690.94,
+      "end": 1692.34,
+      "text": "Now we will write in the user prompt that"
+    },
+    {
+      "start": 1692.34,
+      "end": 1694.44,
+      "text": "look at Rahul Sharma's user"
+    },
+    {
+      "start": 1694.44,
+      "end": 1698.64,
+      "text": "and tell us what Rahul Sharma's was."
+    },
+    {
+      "start": 1698.64,
+      "end": 1701.54,
+      "text": "So what will we say in the user prompt?"
+    },
+    {
+      "start": 1701.54,
+      "end": 1706.62,
+      "text": "Extract the skills from this resume."
+    },
+    {
+      "start": 1706.62,
+      "end": 1708.54,
+      "text": "And what will we pass in this?"
+    },
+    {
+      "start": 1708.54,
+      "end": 1711.78,
+      "text": "We will pass the resume here and pass it as Rahul Sharma's."
+    },
+    {
+      "start": 1711.78,
+      "end": 1713.78,
+      "text": "User prompt is done. Okay."
+    },
+    {
+      "start": 1713.78,
+      "end": 1724.78,
+      "text": "Now what we will do is, return ask llm, in this system prompt, take this, what did system prompt say?"
+    },
+    {
+      "start": 1724.78,
+      "end": 1730.48,
+      "text": "No, there is no need to do it, it will be done automatically, just pass the user prompt in this."
+    },
+    {
+      "start": 1730.48,
+      "end": 1734.84,
+      "text": "Let's go, return ask llm, so step 1 is over, what will step 1 tell you?"
+    },
+    {
+      "start": 1734.84,
+      "end": 1740.92,
+      "text": "It will extract from the resume, exactly same, we will write for our JD as well, exactly same for whom?"
+    },
+    {
+      "start": 1740.92,
+      "end": 1768.94,
+      "text": "We will write it for JD, whose name will be step 2, and JD extract, JD, extract the skill from the job description provided, the thing is over, only other skills, okay, extract the skill from this JD, and what will we give here, we will give JD, it is over, we have written the second function too, we have written two functions, what was the third function, bro, match the skills, so let's write def, step 3, match, okay,"
+    },
+    {
+      "start": 1768.94,
+      "end": 1776.94,
+      "text": "What will we write in match? We will write that we will pass candidate and JD."
+    },
+    {
+      "start": 1776.94,
+      "end": 1783.94,
+      "text": "Now I will tell you why we will pass. And we will write a system prompt here."
+    },
+    {
+      "start": 1783.94,
+      "end": 1786.94,
+      "text": "You are a professional HR assistant."
+    },
+    {
+      "start": 1786.94,
+      "end": 1805.88,
+      "text": "compare the skills of candidate and the skills required in the JD and produce a final score"
+    },
+    {
+      "start": 1805.88,
+      "end": 1826.76,
+      "text": "Between 1 and 100 also produce a short verdict whether the candidate is a good fit for the role."
+    },
+    {
+      "start": 1826.76,
+      "end": 1828.76,
+      "text": "It's a very good thing. Write it down."
+    },
+    {
+      "start": 1828.76,
+      "end": 1830.76,
+      "text": "Exactly the same thing you will do."
+    },
+    {
+      "start": 1830.76,
+      "end": 1832.76,
+      "text": "Paste the user prompt too."
+    },
+    {
+      "start": 1832.76,
+      "end": 1834.76,
+      "text": "Paste the user prompt."
+    },
+    {
+      "start": 1834.76,
+      "end": 1836.76,
+      "text": "Now what will we say?"
+    },
+    {
+      "start": 1836.76,
+      "end": 1838.76,
+      "text": "Now we will say"
+    },
+    {
+      "start": 1838.76,
+      "end": 1840.76,
+      "text": "compare"
+    },
+    {
+      "start": 1840.76,
+      "end": 1842.76,
+      "text": "and match"
+    },
+    {
+      "start": 1842.76,
+      "end": 1844.76,
+      "text": "the skills."
+    },
+    {
+      "start": 1844.76,
+      "end": 1846.76,
+      "text": "For JD"
+    },
+    {
+      "start": 1846.76,
+      "end": 1848.76,
+      "text": "we will say"
+    },
+    {
+      "start": 1848.76,
+      "end": 1850.76,
+      "text": "this is your JD."
+    },
+    {
+      "start": 1850.76,
+      "end": 1852.76,
+      "text": "This is the JD variable you had passed."
+    },
+    {
+      "start": 1852.76,
+      "end": 1854.76,
+      "text": "And"
+    },
+    {
+      "start": 1854.76,
+      "end": 1865.76,
+      "text": "you can try to reduce the spelling mistake, it will work, it will bear the spelling mistake, but you try to reduce it as much as you can,"
+    },
+    {
+      "start": 1865.76,
+      "end": 1873.76,
+      "text": "we will do a little, my typing is a bit wrong, okay, no problem, after that what will we call it, we will pass both in today's LLM,"
+    },
+    {
+      "start": 1873.76,
+      "end": 1880.76,
+      "text": "we will pass system prompter and user prompter, your step 3 is also completed, it is correct, there is no problem here,"
+    },
+    {
+      "start": 1880.76,
+      "end": 1881.76,
+      "text": "No, there is no problem."
+    },
+    {
+      "start": 1881.76,
+      "end": 1884.76,
+      "text": "Now, let's execute all three and see."
+    },
+    {
+      "start": 1884.76,
+      "end": 1886.76,
+      "text": "So, first of all, what do you have to execute?"
+    },
+    {
+      "start": 1886.76,
+      "end": 1889.76,
+      "text": "First of all, you have to extract the skill of the candidate."
+    },
+    {
+      "start": 1889.76,
+      "end": 1896.76,
+      "text": "So, first of all, candidate is equal to step 1 resume extract."
+    },
+    {
+      "start": 1896.76,
+      "end": 1897.76,
+      "text": "Okay."
+    },
+    {
+      "start": 1897.76,
+      "end": 1900.76,
+      "text": "After that, see, JD is equal to step 3, score is equal to,"
+    },
+    {
+      "start": 1900.76,
+      "end": 1903.76,
+      "text": "and here we will print the score and see."
+    },
+    {
+      "start": 1903.76,
+      "end": 1907.76,
+      "text": "And whenever there is more than one LLM call,"
+    },
+    {
+      "start": 1907.76,
+      "end": 1913.76,
+      "text": "do one sleep import time and give a small sleep"
+    },
+    {
+      "start": 1913.76,
+      "end": 1920.76,
+      "text": "we will give 2 seconds sleep here also 2 seconds sleep and no need to give here also"
+    },
+    {
+      "start": 1920.76,
+      "end": 1923.76,
+      "text": "it will work i think we are not seeing any mistake here"
+    },
+    {
+      "start": 1923.76,
+      "end": 1930.97,
+      "text": "let's see python that's allah"
+    },
+    {
+      "start": 1930.97,
+      "end": 1937.97,
+      "text": "ok from import will it be from time import sleep"
+    },
+    {
+      "start": 1937.97,
+      "end": 1950.57,
+      "text": "let's see what happened"
+    },
+    {
+      "start": 1950.57,
+      "end": 1953.57,
+      "text": "hmmm"
+    },
+    {
+      "start": 1953.57,
+      "end": 1956.57,
+      "text": "now see something is wrong"
+    },
+    {
+      "start": 1956.57,
+      "end": 1959.57,
+      "text": "now let's see"
+    },
+    {
+      "start": 1959.57,
+      "end": 1962.57,
+      "text": "what is wrong"
+    },
+    {
+      "start": 1962.57,
+      "end": 1965.57,
+      "text": "we think it is global variable"
+    },
+    {
+      "start": 1965.57,
+      "end": 1968.57,
+      "text": "we think it is not global variable"
+    },
+    {
+      "start": 1968.57,
+      "end": 1971.57,
+      "text": "now let's see how to debug it"
+    },
+    {
+      "start": 1971.57,
+      "end": 1974.57,
+      "text": "now let's debug"
+    },
+    {
+      "start": 1974.57,
+      "end": 1976.57,
+      "text": "Let's see which step is wrong."
+    },
+    {
+      "start": 1976.57,
+      "end": 1978.57,
+      "text": "Print step 1."
+    },
+    {
+      "start": 1978.57,
+      "end": 1980.57,
+      "text": "Let's see what's going on."
+    },
+    {
+      "start": 1980.57,
+      "end": 1982.57,
+      "text": "Let's clear this."
+    },
+    {
+      "start": 1982.57,
+      "end": 1984.57,
+      "text": "It's looking good."
+    },
+    {
+      "start": 1984.57,
+      "end": 1986.57,
+      "text": "Now see,"
+    },
+    {
+      "start": 1986.57,
+      "end": 1988.57,
+      "text": "this is what we wanted to explain to you."
+    },
+    {
+      "start": 1988.57,
+      "end": 1990.57,
+      "text": "If you had written a very big BIM prompt,"
+    },
+    {
+      "start": 1990.57,
+      "end": 1992.57,
+      "text": "then also it would have been wrong."
+    },
+    {
+      "start": 1992.57,
+      "end": 1994.57,
+      "text": "If you had written it all at once, then also it would have been wrong."
+    },
+    {
+      "start": 1994.57,
+      "end": 1996.57,
+      "text": "After that, where do we start checking?"
+    },
+    {
+      "start": 1996.57,
+      "end": 1998.57,
+      "text": "But we know that first of all, step 1 will be called."
+    },
+    {
+      "start": 1998.57,
+      "end": 2000.57,
+      "text": "Let's start checking from here."
+    },
+    {
+      "start": 2000.57,
+      "end": 2002.57,
+      "text": "Let's see what's not working."
+    },
+    {
+      "start": 2002.57,
+      "end": 2006.57,
+      "text": "System prompt is running, let's see what it is."
+    },
+    {
+      "start": 2006.57,
+      "end": 2009.57,
+      "text": "Ok, ok, now let's see whether step 2 is running or not."
+    },
+    {
+      "start": 2009.57,
+      "end": 2013.57,
+      "text": "Print, step 2, ok."
+    },
+    {
+      "start": 2013.57,
+      "end": 2018.58,
+      "text": "Step 1, something happened."
+    },
+    {
+      "start": 2018.58,
+      "end": 2021.58,
+      "text": "Step 2 is also running, ok, ok."
+    },
+    {
+      "start": 2021.58,
+      "end": 2024.58,
+      "text": "Now let's do one thing, let's compare the output of both."
+    },
+    {
+      "start": 2024.58,
+      "end": 2025.58,
+      "text": "Step 3 must be running too."
+    },
+    {
+      "start": 2025.58,
+      "end": 2028.58,
+      "text": "I think the mistake is coming in step 3 only."
+    },
+    {
+      "start": 2028.58,
+      "end": 2031.58,
+      "text": "It is coming in step 3 only."
+    },
+    {
+      "start": 2031.58,
+      "end": 2033.58,
+      "text": "Let's see."
+    },
+    {
+      "start": 2033.58,
+      "end": 2037.18,
+      "text": "I think it worked."
+    },
+    {
+      "start": 2037.18,
+      "end": 2039.18,
+      "text": "Did step 3 work?"
+    },
+    {
+      "start": 2039.18,
+      "end": 2041.18,
+      "text": "Step 3."
+    },
+    {
+      "start": 2041.18,
+      "end": 2043.18,
+      "text": "Yes, it worked."
+    },
+    {
+      "start": 2043.18,
+      "end": 2045.18,
+      "text": "It didn't work."
+    },
+    {
+      "start": 2045.18,
+      "end": 2047.18,
+      "text": "It is saying to"
+    },
+    {
+      "start": 2047.18,
+      "end": 2049.18,
+      "text": "provide a comparison and score,"
+    },
+    {
+      "start": 2049.18,
+      "end": 2051.18,
+      "text": "I will need the actual job description"
+    },
+    {
+      "start": 2051.18,
+      "end": 2053.18,
+      "text": "and the candidate details."
+    },
+    {
+      "start": 2053.18,
+      "end": 2055.18,
+      "text": "There was some problem in our prompt."
+    },
+    {
+      "start": 2055.18,
+      "end": 2057.18,
+      "text": "What prompt did we give in step 3?"
+    },
+    {
+      "start": 2057.18,
+      "end": 2059.18,
+      "text": "What prompt did we write in step 3?"
+    },
+    {
+      "start": 2059.18,
+      "end": 2061.18,
+      "text": "You are a professional."
+    },
+    {
+      "start": 2061.18,
+      "end": 2063.18,
+      "text": "Compare the skills of the candidate"
+    },
+    {
+      "start": 2063.18,
+      "end": 2066.3,
+      "text": "and the skills required in the JD and produce a final score."
+    },
+    {
+      "start": 2066.3,
+      "end": 2068.3,
+      "text": "And..."
+    },
+    {
+      "start": 2068.3,
+      "end": 2070.3,
+      "text": "Okay."
+    },
+    {
+      "start": 2070.3,
+      "end": 2072.3,
+      "text": "Compare the"
+    },
+    {
+      "start": 2072.3,
+      "end": 2074.3,
+      "text": "skills."
+    },
+    {
+      "start": 2074.3,
+      "end": 2076.3,
+      "text": "Okay."
+    },
+    {
+      "start": 2076.3,
+      "end": 2078.3,
+      "text": "Now let's see what's the output of this."
+    },
+    {
+      "start": 2078.3,
+      "end": 2080.3,
+      "text": "Let's print the candidate here."
+    },
+    {
+      "start": 2080.3,
+      "end": 2082.3,
+      "text": "What's this return doing?"
+    },
+    {
+      "start": 2082.3,
+      "end": 2084.3,
+      "text": "What we said, tell us the skill."
+    },
+    {
+      "start": 2084.3,
+      "end": 2086.3,
+      "text": "So let's see what's the return doing."
+    },
+    {
+      "start": 2086.3,
+      "end": 2088.3,
+      "text": "Okay."
+    },
+    {
+      "start": 2088.3,
+      "end": 2090.3,
+      "text": "It's in step 1 that there is no resume"
+    },
+    {
+      "start": 2090.3,
+      "end": 2092.3,
+      "text": "provided."
+    },
+    {
+      "start": 2092.3,
+      "end": 2094.3,
+      "text": "He didn't understand resume."
+    },
+    {
+      "start": 2094.3,
+      "end": 2098.3,
+      "text": "Okay, pass resume to him."
+    },
+    {
+      "start": 2098.3,
+      "end": 2101.3,
+      "text": "We thought global variable happens in Python."
+    },
+    {
+      "start": 2101.3,
+      "end": 2103.3,
+      "text": "Doesn't global variable happen in Python?"
+    },
+    {
+      "start": 2103.3,
+      "end": 2104.3,
+      "text": "Okay, let's see."
+    },
+    {
+      "start": 2104.3,
+      "end": 2107.3,
+      "text": "Let's work on resume."
+    },
+    {
+      "start": 2107.3,
+      "end": 2110.3,
+      "text": "In step 1, a resume has been passed."
+    },
+    {
+      "start": 2110.3,
+      "end": 2112.3,
+      "text": "And in step 2, a JD has been passed."
+    },
+    {
+      "start": 2112.3,
+      "end": 2115.3,
+      "text": "Here is the content of resume."
+    },
+    {
+      "start": 2115.3,
+      "end": 2116.3,
+      "text": "Let's see."
+    },
+    {
+      "start": 2116.3,
+      "end": 2118.3,
+      "text": "Then he won't run global."
+    },
+    {
+      "start": 2118.3,
+      "end": 2120.3,
+      "text": "Okay."
+    },
+    {
+      "start": 2120.3,
+      "end": 2155.27,
+      "text": "Oh, he's saying again that he is not, step one has passed the resume, man, he doesn't understand, user resume system, user prompt, extract the skills from this resume, he has already done the resume here, what will he pass now, user here, user, ok, system message, user message, user prompt, extract the skills from this resume,"
+    },
+    {
+      "start": 2155.29,
+      "end": 2164.29,
+      "text": "See, if you want to write a variable in a string, you have to use the f-string."
+    },
+    {
+      "start": 2164.29,
+      "end": 2170.29,
+      "text": "Wherever you want to use a variable in a string, you have to use the f-string in Python."
+    },
+    {
+      "start": 2170.29,
+      "end": 2173.29,
+      "text": "That's why it wasn't reading. It wasn't taking the resume."
+    },
+    {
+      "start": 2173.29,
+      "end": 2179.29,
+      "text": "You know, when we didn't use the f, the user prompted us to extract the string from the resume and resume."
+    },
+    {
+      "start": 2179.29,
+      "end": 2183.29,
+      "text": "Not resume content, only resume in the form of a string. Now it will read."
+    },
+    {
+      "start": 2183.29,
+      "end": 2186.09,
+      "text": "again wherever you are using write there"
+    },
+    {
+      "start": 2186.09,
+      "end": 2188.09,
+      "text": "and where is it being used here is being used"
+    },
+    {
+      "start": 2188.09,
+      "end": 2192.76,
+      "text": "see everything will be fine now everything will be fine see"
+    },
+    {
+      "start": 2192.76,
+      "end": 2194.76,
+      "text": "in my opinion"
+    },
+    {
+      "start": 2194.76,
+      "end": 2195.66,
+      "text": "hey"
+    },
+    {
+      "start": 2195.66,
+      "end": 2197.16,
+      "text": "ok it is not saved it is not saved"
+    },
+    {
+      "start": 2197.16,
+      "end": 2200.16,
+      "text": "hey it is not saved it is not my fault"
+    },
+    {
+      "start": 2200.16,
+      "end": 2202.26,
+      "text": "it is not saved"
+    },
+    {
+      "start": 2202.26,
+      "end": 2204.46,
+      "text": "save"
+    },
+    {
+      "start": 2204.46,
+      "end": 2205.76,
+      "text": "yes see it is done"
+    },
+    {
+      "start": 2205.76,
+      "end": 2209.36,
+      "text": "it is getting right yes"
+    },
+    {
+      "start": 2209.36,
+      "end": 2211.86,
+      "text": "step 2 output is not coming"
+    },
+    {
+      "start": 2211.86,
+      "end": 2213.06,
+      "text": "yes see this"
+    },
+    {
+      "start": 2213.06,
+      "end": 2216.06,
+      "text": "Now let's see the output of this."
+    },
+    {
+      "start": 2216.06,
+      "end": 2220.06,
+      "text": "Again, it was very important that we show you this debug live."
+    },
+    {
+      "start": 2220.06,
+      "end": 2224.06,
+      "text": "Let's not talk about it."
+    },
+    {
+      "start": 2224.06,
+      "end": 2229.06,
+      "text": "First of all, I said that this is its skill in step 1."
+    },
+    {
+      "start": 2229.06,
+      "end": 2232.06,
+      "text": "Required skills in JD."
+    },
+    {
+      "start": 2232.06,
+      "end": 2236.06,
+      "text": "Python, FastAPI, Django, Postgres, Docker."
+    },
+    {
+      "start": 2236.06,
+      "end": 2238.06,
+      "text": "It should have been selected."
+    },
+    {
+      "start": 2238.06,
+      "end": 2241.06,
+      "text": "Why didn't it happen? Let's see why it didn't happen."
+    },
+    {
+      "start": 2241.06,
+      "end": 2247.06,
+      "text": "Candidate skills, this is it. Matching skills, Python, FastAPI, Docker, REST API."
+    },
+    {
+      "start": 2247.06,
+      "end": 2252.06,
+      "text": "In non-matching skills, Django, PostgreSQL, AWS, Git. Doesn't he know this?"
+    },
+    {
+      "start": 2252.06,
+      "end": 2257.06,
+      "text": "Doesn't this kid know Django? No, he doesn't know Django."
+    },
+    {
+      "start": 2257.06,
+      "end": 2261.06,
+      "text": "And this kid knows PostgreSQL, AWS, Git."
+    },
+    {
+      "start": 2261.06,
+      "end": 2266.06,
+      "text": "Does he know Git? Does he know Git? Yes, yes, he knows Git."
+    },
+    {
+      "start": 2266.06,
+      "end": 2269.06,
+      "text": "Where is non-matching? There is no non-matching."
+    },
+    {
+      "start": 2269.06,
+      "end": 2299.5,
+      "text": "So see, something is wrong, it means it is possible that LLM, we try to do it a little more now, it is possible that the story that is printing here and there is making a mistake in it, wait, let's do the JD one, only do not invent any other skills by yourself, let's tell it an output format, wait, let's tell it an output format, output format, skills should be separate."
+    },
+    {
+      "start": 2300.5,
+      "end": 2316.66,
+      "text": "Rated by commas, just return comma separated skills, do not return any other filler information."
+    },
+    {
+      "start": 2316.66,
+      "end": 2322.02,
+      "text": "We tell it to listen, just give skills, no one is interested in listening to your story now."
+    },
+    {
+      "start": 2322.02,
+      "end": 2325.42,
+      "text": "So we give this to it, here where, in system prompt."
+    },
+    {
+      "start": 2325.42,
+      "end": 2330.78,
+      "text": "See this, in output format, because we have read the output format, we want to use it."
+    },
+    {
+      "start": 2330.78,
+      "end": 2332.78,
+      "text": "Let's see what it says."
+    },
+    {
+      "start": 2332.78,
+      "end": 2334.78,
+      "text": "Now let's print step 2 as well."
+    },
+    {
+      "start": 2334.78,
+      "end": 2336.78,
+      "text": "Let's print step 2 as well."
+    },
+    {
+      "start": 2336.78,
+      "end": 2338.78,
+      "text": "This JD here,"
+    },
+    {
+      "start": 2338.78,
+      "end": 2340.78,
+      "text": "print JD."
+    },
+    {
+      "start": 2340.78,
+      "end": 2342.78,
+      "text": "Okay."
+    },
+    {
+      "start": 2342.78,
+      "end": 2344.78,
+      "text": "Okay? Okay? Come on."
+    },
+    {
+      "start": 2344.78,
+      "end": 2346.78,
+      "text": "I think there should be some change."
+    },
+    {
+      "start": 2346.78,
+      "end": 2348.78,
+      "text": "Python, FastAPI, MySQL."
+    },
+    {
+      "start": 2348.78,
+      "end": 2355.33,
+      "text": "Okay. Very good. Very good."
+    },
+    {
+      "start": 2355.33,
+      "end": 2357.33,
+      "text": "Now see, 60 has come. Very good."
+    },
+    {
+      "start": 2357.33,
+      "end": 2359.33,
+      "text": "Now let's see what it says."
+    },
+    {
+      "start": 2359.33,
+      "end": 2361.33,
+      "text": "It did something."
+    },
+    {
+      "start": 2361.33,
+      "end": 2363.33,
+      "text": "Compare the skills, select breakdown."
+    },
+    {
+      "start": 2363.33,
+      "end": 2369.33,
+      "text": "Jango is in JD but the candidate doesn't have it, so it is a mismatch."
+    },
+    {
+      "start": 2369.33,
+      "end": 2375.33,
+      "text": "PostgreSQL is a mismatch. The candidate knows MySQL but doesn't know PostgreSQL."
+    },
+    {
+      "start": 2375.33,
+      "end": 2381.33,
+      "text": "Docker is a match. AWS is required but it is a mismatch. The child doesn't know it."
+    },
+    {
+      "start": 2381.33,
+      "end": 2386.33,
+      "text": "REST API is a match and Git is an additional skill. The child knows it but it is not required."
+    },
+    {
+      "start": 2386.33,
+      "end": 2392.33,
+      "text": "Out of the 7 skills, 4 matches, 3 doesn't match but has an additional skill, Git."
+    },
+    {
+      "start": 2392.33,
+      "end": 2399.33,
+      "text": "scoring something, using your own algorithm, if you want you can make your own algorithm as per your faith"
+    },
+    {
+      "start": 2399.33,
+      "end": 2405.33,
+      "text": "considering the candidate's additional skill git which is valuable but not required, we might add a few points"
+    },
+    {
+      "start": 2405.33,
+      "end": 2412.33,
+      "text": "so by doing this it says that your final score is 60 and verdict says that candidate is a fair fit, strong foundation"
+    },
+    {
+      "start": 2412.33,
+      "end": 2420.33,
+      "text": "and whatever it is, so see this, so in this whole exercise you will understand why prompt chaining is required"
+    },
+    {
+      "start": 2420.33,
+      "end": 2425.45,
+      "text": "because it is not possible to debug this much if we send it all in one prompt"
+    },
+    {
+      "start": 2425.45,
+      "end": 2432.99,
+      "text": "if you don't understand where it is wrong then you have to do that step by step"
+    },
+    {
+      "start": 2432.99,
+      "end": 2437.09,
+      "text": "here you can change function by function, prompt by prompt"
+    },
+    {
+      "start": 2437.09,
+      "end": 2441.29,
+      "text": "means was there a mistake in the prompt of step 3? No, it was in the prompt of step 2"
+    },
+    {
+      "start": 2441.29,
+      "end": 2445.39,
+      "text": "if you wanted to refine then who? the prompt of step 2 and step 1, not the prompt of step 3"
+    },
+    {
+      "start": 2445.39,
+      "end": 2453.97,
+      "text": "So this is prompt chaining, try to implement it and if possible make it more complex and if possible add it to your resume project."
+    },
+    {
+      "start": 2453.97,
+      "end": 2458.57,
+      "text": "Do whatever you want and see you in the next lecture where we will explain you the idea of a project."
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,3005 @@
+{
+  "lecture": 15,
+  "video_id": "dU5Nz-sMTdk",
+  "title": "12. What is RAG | Free AI Engineer Course | 8 Weeks",
+  "playlist_id": "PLW4OpyGE0RdY",
+  "model": "large-v3",
+  "source_language": "hi",
+  "language": "en",
+  "task": "translate",
+  "sample_only": false,
+  "duration": 1737.536,
+  "segments": [
+    {
+      "start": 0.62,
+      "end": 8.62,
+      "text": "If you go to chat GPT and ask him how many subscribers he has then he will tell you that he has 83000 subscribers."
+    },
+    {
+      "start": 8.62,
+      "end": 13.62,
+      "text": "If you ask him how many subscribers he has on his Instagram then he will tell you that he has 200000 subscribers."
+    },
+    {
+      "start": 13.62,
+      "end": 19.62,
+      "text": "But if you ask him from the same chat GPT that which company does Pratyush Narayan wear underwear, he will not tell you."
+    },
+    {
+      "start": 19.62,
+      "end": 23.62,
+      "text": "He will guess. LLM has a special thing that he never says that he doesn't know."
+    },
+    {
+      "start": 23.62,
+      "end": 26.62,
+      "text": "He will guess and tell you that he is a smart guy and wears a jockey."
+    },
+    {
+      "start": 26.62,
+      "end": 29.62,
+      "text": "But he will not tell you clearly or give you the correct information."
+    },
+    {
+      "start": 29.62,
+      "end": 33.62,
+      "text": "Why is this happening? Same ChatGPT, same Pratyush Narayan, everything is the same."
+    },
+    {
+      "start": 33.62,
+      "end": 38.62,
+      "text": "This is happening because your first question that how many subscribers you have is public information."
+    },
+    {
+      "start": 38.62,
+      "end": 41.62,
+      "text": "We can't hide it. We can't hide that we have so many subscribers on YouTube."
+    },
+    {
+      "start": 41.62,
+      "end": 45.62,
+      "text": "No, it is available on the internet. You can also go and see today's Ritmo."
+    },
+    {
+      "start": 45.62,
+      "end": 49.62,
+      "text": "That's why he will tell you. The second question is my personal information."
+    },
+    {
+      "start": 49.62,
+      "end": 52.62,
+      "text": "Which brand we wear, we don't put it anywhere on the internet."
+    },
+    {
+      "start": 52.62,
+      "end": 54.62,
+      "text": "That's why ChatGPT doesn't know."
+    },
+    {
+      "start": 54.62,
+      "end": 61.62,
+      "text": "To solve this exact problem, RAG is made. RAG means Retrieval Augmented Generation."
+    },
+    {
+      "start": 61.62,
+      "end": 67.62,
+      "text": "It is not 10% complex to listen to. It is a very simple and small thing. But it is very important."
+    },
+    {
+      "start": 67.62,
+      "end": 71.62,
+      "text": "And you have entered week 3. Now your real learning will start."
+    },
+    {
+      "start": 71.62,
+      "end": 77.62,
+      "text": "Till now you were warming up that you have learned this, you have learned LLM, you have done this, you have done this."
+    },
+    {
+      "start": 77.62,
+      "end": 82.62,
+      "text": "Now you are learning real things that are really used and asked in the interview."
+    },
+    {
+      "start": 82.62,
+      "end": 112.6,
+      "text": "So what happened to this problem? In 2022, ChatGPT was launched and it was very magical at that time, it used to do all the code, it used to understand all the bugs, everything used to happen, so the software companies of the company said wow, call ChatGPT, put him in our company, they said okay sir, put him, now they started asking ChatGPT that listen, there is such a thing that a bug has come here, this service is not working, so they saw that ChatGPT gave a strange answer, that means a completely wrong thing,"
+    },
+    {
+      "start": 112.6,
+      "end": 114.6,
+      "text": "that this might be wrong"
+    },
+    {
+      "start": 114.6,
+      "end": 116.6,
+      "text": "so no one understood"
+    },
+    {
+      "start": 116.6,
+      "end": 118.6,
+      "text": "day went on, month went on"
+    },
+    {
+      "start": 118.6,
+      "end": 120.6,
+      "text": "slowly this thing started spreading"
+    },
+    {
+      "start": 120.6,
+      "end": 122.6,
+      "text": "that chat GPT does general code"
+    },
+    {
+      "start": 122.6,
+      "end": 124.6,
+      "text": "if you ask him to write binary search then he will write it immediately"
+    },
+    {
+      "start": 124.6,
+      "end": 126.6,
+      "text": "when we ask that this is not working in my company"
+    },
+    {
+      "start": 126.6,
+      "end": 128.6,
+      "text": "this feature is not working"
+    },
+    {
+      "start": 128.6,
+      "end": 130.6,
+      "text": "so he makes something from his own mind"
+    },
+    {
+      "start": 130.6,
+      "end": 132.6,
+      "text": "then we understood"
+    },
+    {
+      "start": 132.6,
+      "end": 134.6,
+      "text": "that now the company is Akamai"
+    },
+    {
+      "start": 134.6,
+      "end": 136.6,
+      "text": "Akamai's code"
+    },
+    {
+      "start": 136.6,
+      "end": 138.6,
+      "text": "Akamai's software"
+    },
+    {
+      "start": 138.6,
+      "end": 140.6,
+      "text": "how Akamai works"
+    },
+    {
+      "start": 140.6,
+      "end": 148.6,
+      "text": "how it works, it is not available on the internet, someone has put it on the internet, no, only AkaMai knows what it is doing,"
+    },
+    {
+      "start": 148.6,
+      "end": 154.6,
+      "text": "what does Amazon do, Amazon's website is visible on the internet, but how did Amazon's website get made, what is the coding in it,"
+    },
+    {
+      "start": 154.6,
+      "end": 162.6,
+      "text": "it is not available on the internet, it is available on Amazon's internal, so everyone understood that my internal knowledge of the company,"
+    },
+    {
+      "start": 162.6,
+      "end": 166.2,
+      "text": "ChatGPT, Claude, Gemini will never get to know about it"
+    },
+    {
+      "start": 166.2,
+      "end": 170.84,
+      "text": "because ChatGPT is trained on the internet data"
+    },
+    {
+      "start": 170.84,
+      "end": 175.6,
+      "text": "your personal information, Akamai's personal code is not trained on ChatGPT"
+    },
+    {
+      "start": 175.6,
+      "end": 178.0,
+      "text": "it will never give the correct answer"
+    },
+    {
+      "start": 178.0,
+      "end": 180.16,
+      "text": "and what is more terrifying than that"
+    },
+    {
+      "start": 180.16,
+      "end": 181.8,
+      "text": "that it was not giving the correct answer"
+    },
+    {
+      "start": 181.8,
+      "end": 184.36,
+      "text": "it was giving the wrong answer by thinking of itself"
+    },
+    {
+      "start": 184.36,
+      "end": 186.36,
+      "text": "that maybe this might have gone wrong"
+    },
+    {
+      "start": 186.36,
+      "end": 190.16,
+      "text": "so the best solution for this problem is Rag"
+    },
+    {
+      "start": 190.16,
+      "end": 194.16,
+      "text": "the best solution for this problem and the simplest solution is RAG."
+    },
+    {
+      "start": 194.16,
+      "end": 197.16,
+      "text": "Now what is RAG in simple words?"
+    },
+    {
+      "start": 197.16,
+      "end": 199.16,
+      "text": "First of all, what is the full form of RAG?"
+    },
+    {
+      "start": 199.16,
+      "end": 202.16,
+      "text": "The full form of RAG is R for retrieval."
+    },
+    {
+      "start": 202.16,
+      "end": 204.16,
+      "text": "What is R for? Retrieval."
+    },
+    {
+      "start": 204.16,
+      "end": 207.16,
+      "text": "What is A for? Augmented."
+    },
+    {
+      "start": 207.16,
+      "end": 209.16,
+      "text": "A for is augmented."
+    },
+    {
+      "start": 209.16,
+      "end": 212.16,
+      "text": "And what is G for? Generation."
+    },
+    {
+      "start": 212.16,
+      "end": 214.16,
+      "text": "What is G for? Generation."
+    },
+    {
+      "start": 214.16,
+      "end": 217.16,
+      "text": "In simple words, what does it mean in Hindi?"
+    },
+    {
+      "start": 217.16,
+      "end": 227.16,
+      "text": "that you have an LLM, you ask him a question, if that question is publicly available in the knowledge"
+    },
+    {
+      "start": 227.16,
+      "end": 231.16,
+      "text": "that how many subscribers this channel has, he will tell you immediately."
+    },
+    {
+      "start": 231.16,
+      "end": 237.16,
+      "text": "If that information is not publicly available, if that information is the personal information of someone,"
+    },
+    {
+      "start": 237.16,
+      "end": 241.16,
+      "text": "the internal information of a company, the personal information of a person,"
+    },
+    {
+      "start": 241.16,
+      "end": 249.16,
+      "text": "then you have to give him some additional knowledge or additional information"
+    },
+    {
+      "start": 249.16,
+      "end": 252.16,
+      "text": "he can read that information and give you the answer"
+    },
+    {
+      "start": 252.16,
+      "end": 257.16,
+      "text": "for example if you ask him chat GPT tell me one thing"
+    },
+    {
+      "start": 257.16,
+      "end": 259.16,
+      "text": "will I get a job or not"
+    },
+    {
+      "start": 259.16,
+      "end": 263.16,
+      "text": "then chat GPT can't tell you because he doesn't know anything about you"
+    },
+    {
+      "start": 263.16,
+      "end": 266.16,
+      "text": "you are not a public figure so he doesn't know anything about you"
+    },
+    {
+      "start": 266.16,
+      "end": 273.16,
+      "text": "But if you give him your resume, he can read it and tell you whether you will get a job or not."
+    },
+    {
+      "start": 273.16,
+      "end": 279.16,
+      "text": "He can read your resume and tell you whether you will get a job or not."
+    },
+    {
+      "start": 279.16,
+      "end": 290.16,
+      "text": "When you ask LLM a question which he is not aware of, you give him some additional information."
+    },
+    {
+      "start": 290.16,
+      "end": 294.16,
+      "text": "After reading that information, LLM will give you the answer."
+    },
+    {
+      "start": 294.16,
+      "end": 298.16,
+      "text": "In simple words, this is the meaning of retrieval augmented generation."
+    },
+    {
+      "start": 298.16,
+      "end": 299.16,
+      "text": "So don't worry after listening to this."
+    },
+    {
+      "start": 299.16,
+      "end": 301.16,
+      "text": "There is no problem if you don't understand English."
+    },
+    {
+      "start": 301.16,
+      "end": 302.16,
+      "text": "No one can understand."
+    },
+    {
+      "start": 302.16,
+      "end": 303.16,
+      "text": "Okay."
+    },
+    {
+      "start": 303.16,
+      "end": 304.16,
+      "text": "We were talking about other things."
+    },
+    {
+      "start": 304.16,
+      "end": 305.16,
+      "text": "What is the meaning of retrieval?"
+    },
+    {
+      "start": 305.16,
+      "end": 307.16,
+      "text": "What is the meaning of augmented generation?"
+    },
+    {
+      "start": 307.16,
+      "end": 308.16,
+      "text": "These are all things."
+    },
+    {
+      "start": 308.16,
+      "end": 310.16,
+      "text": "But at its core, what is the meaning of RAC?"
+    },
+    {
+      "start": 310.16,
+      "end": 312.16,
+      "text": "Tell him something."
+    },
+    {
+      "start": 312.16,
+      "end": 314.16,
+      "text": "He will read it and give you the answer."
+    },
+    {
+      "start": 314.16,
+      "end": 316.16,
+      "text": "In simple words, this is the meaning."
+    },
+    {
+      "start": 316.16,
+      "end": 317.16,
+      "text": "Let's move ahead."
+    },
+    {
+      "start": 317.16,
+      "end": 318.16,
+      "text": "Let's open it slowly."
+    },
+    {
+      "start": 318.16,
+      "end": 320.16,
+      "text": "what happened, how it happened"
+    },
+    {
+      "start": 320.16,
+      "end": 322.16,
+      "text": "so now when this problem came"
+    },
+    {
+      "start": 322.16,
+      "end": 324.16,
+      "text": "what was the problem?"
+    },
+    {
+      "start": 324.16,
+      "end": 326.16,
+      "text": "that you have to tell something to LLM"
+    },
+    {
+      "start": 326.16,
+      "end": 328.16,
+      "text": "about internal information"
+    },
+    {
+      "start": 328.16,
+      "end": 330.16,
+      "text": "then it spread that how to do this"
+    },
+    {
+      "start": 330.16,
+      "end": 332.16,
+      "text": "it is a problem, how to solve it"
+    },
+    {
+      "start": 332.16,
+      "end": 334.16,
+      "text": "so someone came first"
+    },
+    {
+      "start": 334.16,
+      "end": 336.16,
+      "text": "and said do one thing"
+    },
+    {
+      "start": 336.16,
+      "end": 338.16,
+      "text": "tell in system prompt"
+    },
+    {
+      "start": 338.16,
+      "end": 340.16,
+      "text": "tell in system prompt"
+    },
+    {
+      "start": 340.16,
+      "end": 342.16,
+      "text": "that means whatever you have to ask"
+    },
+    {
+      "start": 342.16,
+      "end": 344.16,
+      "text": "you know that there is something internal"
+    },
+    {
+      "start": 344.16,
+      "end": 346.16,
+      "text": "tell in system prompt, write 2 lines in system prompt"
+    },
+    {
+      "start": 346.16,
+      "end": 348.16,
+      "text": "so he will read it and answer"
+    },
+    {
+      "start": 348.16,
+      "end": 350.16,
+      "text": "so for this clap your hands"
+    },
+    {
+      "start": 350.16,
+      "end": 352.16,
+      "text": "this is very ground breaking"
+    },
+    {
+      "start": 352.16,
+      "end": 354.16,
+      "text": "but then problem started"
+    },
+    {
+      "start": 354.16,
+      "end": 356.16,
+      "text": "engineers started saying"
+    },
+    {
+      "start": 356.16,
+      "end": 358.16,
+      "text": "what is this amazing thing"
+    },
+    {
+      "start": 358.16,
+      "end": 360.16,
+      "text": "what does amazon do"
+    },
+    {
+      "start": 360.16,
+      "end": 362.16,
+      "text": "how can we explain this in 10 lines"
+    },
+    {
+      "start": 362.16,
+      "end": 364.16,
+      "text": "if someone asks you what does google do"
+    },
+    {
+      "start": 364.16,
+      "end": 366.16,
+      "text": "you will say google search"
+    },
+    {
+      "start": 366.16,
+      "end": 368.16,
+      "text": "but what does google internally do"
+    },
+    {
+      "start": 368.16,
+      "end": 370.16,
+      "text": "what is its architecture"
+    },
+    {
+      "start": 370.16,
+      "end": 372.16,
+      "text": "what is its distribution"
+    },
+    {
+      "start": 372.16,
+      "end": 374.16,
+      "text": "if someone tells you to explain it in 10 lines"
+    },
+    {
+      "start": 374.16,
+      "end": 378.16,
+      "text": "Then someone said that sir don't say such a strange thing, how can we explain in system problem what Google does?"
+    },
+    {
+      "start": 378.16,
+      "end": 380.16,
+      "text": "In that, only small things can be told."
+    },
+    {
+      "start": 380.16,
+      "end": 383.16,
+      "text": "In system problem, you can give information of one or two lines that"
+    },
+    {
+      "start": 383.16,
+      "end": 388.16,
+      "text": "you can tell that I am studying from this college, this can be told."
+    },
+    {
+      "start": 388.16,
+      "end": 390.16,
+      "text": "My C.G.P. is the same, this can be told."
+    },
+    {
+      "start": 390.16,
+      "end": 394.16,
+      "text": "If someone tells you to do one thing, tell your whole resume in system problem."
+    },
+    {
+      "start": 394.16,
+      "end": 397.16,
+      "text": "Or your educational journey from you till now."
+    },
+    {
+      "start": 397.16,
+      "end": 401.16,
+      "text": "From L.K.G to B.Tech second year, tell everyone in system problem in five lines."
+    },
+    {
+      "start": 401.16,
+      "end": 406.16,
+      "text": "So he said that no, this will not work. It will be made in small things."
+    },
+    {
+      "start": 406.16,
+      "end": 410.16,
+      "text": "It will not work in big problems when there is a lot of information."
+    },
+    {
+      "start": 410.16,
+      "end": 412.16,
+      "text": "It cannot be made in System Prompt."
+    },
+    {
+      "start": 412.16,
+      "end": 415.16,
+      "text": "He thought of something else and said that it cannot be made in System Prompt."
+    },
+    {
+      "start": 415.16,
+      "end": 418.16,
+      "text": "So let's do one thing, make a big PDF."
+    },
+    {
+      "start": 418.16,
+      "end": 420.16,
+      "text": "Make a big PDF file."
+    },
+    {
+      "start": 420.16,
+      "end": 423.16,
+      "text": "In that, write everything you know."
+    },
+    {
+      "start": 423.16,
+      "end": 426.16,
+      "text": "Meaning, suppose someone is working in Akamai."
+    },
+    {
+      "start": 426.16,
+      "end": 428.16,
+      "text": "Someone said in Akamai that make a PDF."
+    },
+    {
+      "start": 428.16,
+      "end": 429.66,
+      "text": "name it as Akamai PDF"
+    },
+    {
+      "start": 429.66,
+      "end": 431.66,
+      "text": "whatever you know about Akamai"
+    },
+    {
+      "start": 431.66,
+      "end": 433.66,
+      "text": "how it works, where it works"
+    },
+    {
+      "start": 433.66,
+      "end": 435.66,
+      "text": "in which office it works, in which country"
+    },
+    {
+      "start": 435.66,
+      "end": 437.16,
+      "text": "write everything in PDF"
+    },
+    {
+      "start": 437.16,
+      "end": 439.16,
+      "text": "he said wow, ok let's write in PDF"
+    },
+    {
+      "start": 439.16,
+      "end": 441.16,
+      "text": "and LLM will tell you"
+    },
+    {
+      "start": 441.16,
+      "end": 443.16,
+      "text": "to read this PDF, like we did"
+    },
+    {
+      "start": 443.16,
+      "end": 445.16,
+      "text": "in the resume project, this is what we did"
+    },
+    {
+      "start": 445.16,
+      "end": 447.16,
+      "text": "whatever you know is written in your resume"
+    },
+    {
+      "start": 447.16,
+      "end": 449.16,
+      "text": "upload resume, LLM read that resume"
+    },
+    {
+      "start": 449.16,
+      "end": 451.16,
+      "text": "and gave you the answer"
+    },
+    {
+      "start": 451.16,
+      "end": 453.16,
+      "text": "so this went on for a long time,"
+    },
+    {
+      "start": 453.16,
+      "end": 455.16,
+      "text": "yes this is its solution"
+    },
+    {
+      "start": 455.16,
+      "end": 457.16,
+      "text": "ok now"
+    },
+    {
+      "start": 457.16,
+      "end": 472.16,
+      "text": "Now this PDF has become very big and not just big, there are a lot of PDFs like this."
+    },
+    {
+      "start": 472.16,
+      "end": 479.16,
+      "text": "Why? Because when you try to write the data of the entire company in one place,"
+    },
+    {
+      "start": 479.16,
+      "end": 484.16,
+      "text": "then it will not move in one pdf. First of all, the pdf will be of one million line."
+    },
+    {
+      "start": 484.16,
+      "end": 488.16,
+      "text": "Similarly, there will be a hundred types of pdf. Now tell me one thing,"
+    },
+    {
+      "start": 488.16,
+      "end": 492.16,
+      "text": "suppose you are working in Akamai and you have been given an LLM."
+    },
+    {
+      "start": 492.16,
+      "end": 496.16,
+      "text": "You have to ask it that it is not working. Now we have to know what to do with that LLM."
+    },
+    {
+      "start": 496.16,
+      "end": 501.16,
+      "text": "The pdf which is made of a thousand types of pdf, which is called knowledge base."
+    },
+    {
+      "start": 501.16,
+      "end": 505.16,
+      "text": "This is its knowledge base. In any company, there is a document."
+    },
+    {
+      "start": 505.16,
+      "end": 507.16,
+      "text": "means people have been making documents for 20 years"
+    },
+    {
+      "start": 507.16,
+      "end": 509.16,
+      "text": "what happens is that you work on something"
+    },
+    {
+      "start": 509.16,
+      "end": 511.16,
+      "text": "different types of documents are made"
+    },
+    {
+      "start": 511.16,
+      "end": 513.16,
+      "text": "architecture document is made"
+    },
+    {
+      "start": 513.16,
+      "end": 515.16,
+      "text": "software design document is made"
+    },
+    {
+      "start": 515.16,
+      "end": 517.16,
+      "text": "implementation document is made"
+    },
+    {
+      "start": 517.16,
+      "end": 519.16,
+      "text": "coding document is made"
+    },
+    {
+      "start": 519.16,
+      "end": 521.16,
+      "text": "testing document is made"
+    },
+    {
+      "start": 521.16,
+      "end": 523.16,
+      "text": "how to use it is made"
+    },
+    {
+      "start": 523.16,
+      "end": 525.16,
+      "text": "and thousands of people have been making such documents for 20 years"
+    },
+    {
+      "start": 525.16,
+      "end": 527.16,
+      "text": "lakhs of documents will be made in Akamai"
+    },
+    {
+      "start": 527.16,
+      "end": 529.16,
+      "text": "so someone said that"
+    },
+    {
+      "start": 529.16,
+      "end": 531.16,
+      "text": "uploading lakhs of documents"
+    },
+    {
+      "start": 531.16,
+      "end": 533.16,
+      "text": "LLM will read lakhs of documents"
+    },
+    {
+      "start": 533.16,
+      "end": 537.16,
+      "text": "In this case, the whole token of LLM will be finished."
+    },
+    {
+      "start": 537.16,
+      "end": 539.16,
+      "text": "Do you know what is token price?"
+    },
+    {
+      "start": 539.16,
+      "end": 542.16,
+      "text": "The more data you have to consume in LLM,"
+    },
+    {
+      "start": 542.16,
+      "end": 544.16,
+      "text": "or the more data you have to write in LLM,"
+    },
+    {
+      "start": 544.16,
+      "end": 546.16,
+      "text": "the more the token will burn."
+    },
+    {
+      "start": 546.16,
+      "end": 549.16,
+      "text": "Someone said that if this lakh of PDFs are uploaded"
+    },
+    {
+      "start": 549.16,
+      "end": 551.16,
+      "text": "and LLM comes to read them,"
+    },
+    {
+      "start": 551.16,
+      "end": 553.16,
+      "text": "and they are reading LLM on every question,"
+    },
+    {
+      "start": 553.16,
+      "end": 555.16,
+      "text": "then LLM will not work for more than a day."
+    },
+    {
+      "start": 555.16,
+      "end": 557.16,
+      "text": "More than the profit of your company,"
+    },
+    {
+      "start": 557.16,
+      "end": 560.16,
+      "text": "you will get a bill of 2-3 crore rupees every month."
+    },
+    {
+      "start": 560.16,
+      "end": 562.16,
+      "text": "Someone said that sir,"
+    },
+    {
+      "start": 562.16,
+      "end": 565.16,
+      "text": "this pdf file is fine in small problems"
+    },
+    {
+      "start": 565.16,
+      "end": 568.16,
+      "text": "if you want to read your resume, then upload it"
+    },
+    {
+      "start": 568.16,
+      "end": 571.16,
+      "text": "if you want to read your hospital bill, then upload it"
+    },
+    {
+      "start": 571.16,
+      "end": 574.16,
+      "text": "but in big problems, you can try it yourself"
+    },
+    {
+      "start": 574.16,
+      "end": 577.16,
+      "text": "today make an excel file"
+    },
+    {
+      "start": 577.16,
+      "end": 580.16,
+      "text": "put 50000 rows in it"
+    },
+    {
+      "start": 580.16,
+      "end": 583.16,
+      "text": "and 200 columns"
+    },
+    {
+      "start": 583.16,
+      "end": 586.16,
+      "text": "and try to upload it in chatgpt"
+    },
+    {
+      "start": 586.16,
+      "end": 589.16,
+      "text": "it will tell you that your prompt is too long"
+    },
+    {
+      "start": 589.16,
+      "end": 592.16,
+      "text": "that the bigger the document is, the bigger the token will be"
+    },
+    {
+      "start": 592.16,
+      "end": 594.16,
+      "text": "and the usage of your day will end."
+    },
+    {
+      "start": 594.16,
+      "end": 596.16,
+      "text": "So someone said, sir, will it work for small problems?"
+    },
+    {
+      "start": 596.16,
+      "end": 599.16,
+      "text": "Even now, it won't work in big companies."
+    },
+    {
+      "start": 599.16,
+      "end": 601.16,
+      "text": "Sir, PDF can't be uploaded anywhere."
+    },
+    {
+      "start": 601.16,
+      "end": 603.16,
+      "text": "He said, okay, brother."
+    },
+    {
+      "start": 603.16,
+      "end": 605.16,
+      "text": "Now, another trick came from this."
+    },
+    {
+      "start": 605.16,
+      "end": 607.16,
+      "text": "Do one thing, do one thing."
+    },
+    {
+      "start": 607.16,
+      "end": 609.16,
+      "text": "Retrieval, what do you do?"
+    },
+    {
+      "start": 609.16,
+      "end": 611.16,
+      "text": "Retrieval, what does retrieval mean?"
+    },
+    {
+      "start": 611.16,
+      "end": 614.16,
+      "text": "Taking things, taking, removing things."
+    },
+    {
+      "start": 614.16,
+      "end": 616.16,
+      "text": "Someone said, okay, do one thing,"
+    },
+    {
+      "start": 616.16,
+      "end": 618.16,
+      "text": "let LLM be there, make a software."
+    },
+    {
+      "start": 618.16,
+      "end": 624.16,
+      "text": "Make a software. What will be the work of the software?"
+    },
+    {
+      "start": 624.16,
+      "end": 632.16,
+      "text": "Your knowledge base, suppose your knowledge base is a PDF."
+    },
+    {
+      "start": 632.16,
+      "end": 640.16,
+      "text": "What will the retrieval software do? First of all, it will see your question."
+    },
+    {
+      "start": 640.16,
+      "end": 647.16,
+      "text": "Suppose you are asking a question like how to play cricket?"
+    },
+    {
+      "start": 647.16,
+      "end": 649.16,
+      "text": "How to play cricket."
+    },
+    {
+      "start": 649.16,
+      "end": 651.16,
+      "text": "Okay, what else will you do?"
+    },
+    {
+      "start": 651.16,
+      "end": 653.16,
+      "text": "Now, what will you do?"
+    },
+    {
+      "start": 653.16,
+      "end": 655.16,
+      "text": "In your knowledge base,"
+    },
+    {
+      "start": 655.16,
+      "end": 657.16,
+      "text": "you will find these keywords."
+    },
+    {
+      "start": 657.16,
+      "end": 659.16,
+      "text": "In your knowledge base, you will find these keywords."
+    },
+    {
+      "start": 659.16,
+      "end": 661.16,
+      "text": "Which keywords?"
+    },
+    {
+      "start": 661.16,
+      "end": 663.16,
+      "text": "Cricket became a keyword."
+    },
+    {
+      "start": 663.16,
+      "end": 665.16,
+      "text": "Play became a keyword."
+    },
+    {
+      "start": 665.16,
+      "end": 667.16,
+      "text": "To became a keyword."
+    },
+    {
+      "start": 667.16,
+      "end": 669.16,
+      "text": "How became a keyword."
+    },
+    {
+      "start": 669.16,
+      "end": 671.16,
+      "text": "You will find these keywords in your knowledge base."
+    },
+    {
+      "start": 671.16,
+      "end": 673.16,
+      "text": "The keywords that match with them"
+    },
+    {
+      "start": 673.16,
+      "end": 675.16,
+      "text": "in your knowledge base,"
+    },
+    {
+      "start": 675.16,
+      "end": 677.16,
+      "text": "What are those lines?"
+    },
+    {
+      "start": 677.16,
+      "end": 682.16,
+      "text": "Suppose your knowledge base has different types of information"
+    },
+    {
+      "start": 682.16,
+      "end": 689.16,
+      "text": "It has information about cricket, football and also about khokho"
+    },
+    {
+      "start": 689.16,
+      "end": 694.16,
+      "text": "Earlier when you asked LLM how to play cricket"
+    },
+    {
+      "start": 694.16,
+      "end": 696.16,
+      "text": "LLM would have given you the entire PDF"
+    },
+    {
+      "start": 696.16,
+      "end": 698.16,
+      "text": "It would have been a waste of time"
+    },
+    {
+      "start": 698.16,
+      "end": 700.16,
+      "text": "Someone asked you to write a software"
+    },
+    {
+      "start": 700.16,
+      "end": 701.16,
+      "text": "What software should I write?"
+    },
+    {
+      "start": 701.16,
+      "end": 703.16,
+      "text": "User is asking how to play cricket"
+    },
+    {
+      "start": 703.16,
+      "end": 711.16,
+      "text": "Assume that all this is written in a chapter, suppose there is a chapter of cricket, a chapter of football, there is a chapter of that."
+    },
+    {
+      "start": 711.16,
+      "end": 717.16,
+      "text": "Do one thing, if any chapter matches with this keyword, with cricket, then remove that chapter."
+    },
+    {
+      "start": 717.16,
+      "end": 720.16,
+      "text": "Remove that chapter and keep it in one place."
+    },
+    {
+      "start": 720.16,
+      "end": 728.16,
+      "text": "Now this information which is kept out, which will be very small information, give it to your LLM."
+    },
+    {
+      "start": 728.16,
+      "end": 732.16,
+      "text": "LLM will just read this small information and give you the answer."
+    },
+    {
+      "start": 732.16,
+      "end": 736.16,
+      "text": "In simple words, this was the first iteration of RAB."
+    },
+    {
+      "start": 736.16,
+      "end": 738.16,
+      "text": "This doesn't happen in today's date."
+    },
+    {
+      "start": 738.16,
+      "end": 740.16,
+      "text": "But this was the first iteration of RAB."
+    },
+    {
+      "start": 740.16,
+      "end": 742.16,
+      "text": "Because what are you doing in this?"
+    },
+    {
+      "start": 742.16,
+      "end": 746.16,
+      "text": "First of all, you are making a knowledge base in this."
+    },
+    {
+      "start": 746.16,
+      "end": 749.16,
+      "text": "Now that knowledge base can be anything."
+    },
+    {
+      "start": 749.16,
+      "end": 754.16,
+      "text": "It can be PDF, it can be JSON file, it can be dictionary, it can be anything."
+    },
+    {
+      "start": 754.16,
+      "end": 757.16,
+      "text": "After that, when the user asks a question,"
+    },
+    {
+      "start": 757.16,
+      "end": 762.74,
+      "text": "Not LLM, some other software, retrieves it. What does it retrieve?"
+    },
+    {
+      "start": 762.74,
+      "end": 765.8,
+      "text": "It retrieves relevant information. What does it do?"
+    },
+    {
+      "start": 765.8,
+      "end": 767.8,
+      "text": "Relevant information because"
+    },
+    {
+      "start": 767.8,
+      "end": 770.8,
+      "text": "in knowledge base, there is a lot of information written."
+    },
+    {
+      "start": 770.8,
+      "end": 772.6,
+      "text": "What is relevant information?"
+    },
+    {
+      "start": 772.6,
+      "end": 774.6,
+      "text": "Which chapter is relevant to the question?"
+    },
+    {
+      "start": 774.6,
+      "end": 777.6,
+      "text": "It will say that there is only one chapter, cricket chapter, that is relevant."
+    },
+    {
+      "start": 777.6,
+      "end": 780.1,
+      "text": "Where does this relevant information go?"
+    },
+    {
+      "start": 780.1,
+      "end": 782.52,
+      "text": "It goes to LLM as a context."
+    },
+    {
+      "start": 782.52,
+      "end": 784.02,
+      "text": "This is called context."
+    },
+    {
+      "start": 784.02,
+      "end": 786.02,
+      "text": "Do you understand what context means in Hindi?"
+    },
+    {
+      "start": 786.02,
+      "end": 790.02,
+      "text": "What does this mean?"
+    },
+    {
+      "start": 790.02,
+      "end": 792.02,
+      "text": "This context goes to LLM."
+    },
+    {
+      "start": 792.02,
+      "end": 796.02,
+      "text": "LLM reads this context and gives you the answer."
+    },
+    {
+      "start": 796.02,
+      "end": 802.02,
+      "text": "This is the first iteration of RAG."
+    },
+    {
+      "start": 802.02,
+      "end": 806.02,
+      "text": "When RAG was made, it was like this."
+    },
+    {
+      "start": 806.02,
+      "end": 810.02,
+      "text": "That is why RAG is called retrieval augmented generation."
+    },
+    {
+      "start": 810.02,
+      "end": 812.02,
+      "text": "retrieve the information"
+    },
+    {
+      "start": 812.02,
+      "end": 814.02,
+      "text": "give it to LLM"
+    },
+    {
+      "start": 814.02,
+      "end": 816.02,
+      "text": "LLM will read it and"
+    },
+    {
+      "start": 816.02,
+      "end": 818.02,
+      "text": "generate the answer"
+    },
+    {
+      "start": 818.02,
+      "end": 820.02,
+      "text": "that's why RAC is called"
+    },
+    {
+      "start": 820.02,
+      "end": 822.02,
+      "text": "retrieval augmented generation"
+    },
+    {
+      "start": 822.02,
+      "end": 824.02,
+      "text": "so what was this?"
+    },
+    {
+      "start": 824.02,
+      "end": 826.02,
+      "text": "it was the first iteration of RAC"
+    },
+    {
+      "start": 826.02,
+      "end": 828.02,
+      "text": "but it has a lot of problems"
+    },
+    {
+      "start": 828.02,
+      "end": 830.02,
+      "text": "you can't imagine the problems"
+    },
+    {
+      "start": 830.02,
+      "end": 832.02,
+      "text": "we will tell you in the code"
+    },
+    {
+      "start": 832.02,
+      "end": 834.02,
+      "text": "what are the problems"
+    },
+    {
+      "start": 834.02,
+      "end": 836.02,
+      "text": "in today's date"
+    },
+    {
+      "start": 836.02,
+      "end": 838.02,
+      "text": "what is used in today's date"
+    },
+    {
+      "start": 838.02,
+      "end": 852.02,
+      "text": "The software of retrieval has been changed and the way of storing the knowledge base has also been changed."
+    },
+    {
+      "start": 852.02,
+      "end": 854.02,
+      "text": "This is called vector DB."
+    },
+    {
+      "start": 854.02,
+      "end": 857.02,
+      "text": "You must have heard somewhere in the real world that this vector DB."
+    },
+    {
+      "start": 857.02,
+      "end": 861.02,
+      "text": "When we were in day 1, we went to one place."
+    },
+    {
+      "start": 861.02,
+      "end": 862.02,
+      "text": "What was its name?"
+    },
+    {
+      "start": 862.02,
+      "end": 863.02,
+      "text": "Quadrant DB."
+    },
+    {
+      "start": 863.02,
+      "end": 865.02,
+      "text": "We told you that this is vector DB."
+    },
+    {
+      "start": 865.02,
+      "end": 866.02,
+      "text": "It will be useful."
+    },
+    {
+      "start": 866.02,
+      "end": 869.02,
+      "text": "What is the use of vector db for this subject?"
+    },
+    {
+      "start": 869.02,
+      "end": 874.02,
+      "text": "We will discuss it slowly but it is important to understand that what is rag in simple words?"
+    },
+    {
+      "start": 874.02,
+      "end": 877.02,
+      "text": "Rag in simple words is knowledge."
+    },
+    {
+      "start": 877.02,
+      "end": 880.02,
+      "text": "Read the question and give LLM."
+    },
+    {
+      "start": 880.02,
+      "end": 883.02,
+      "text": "LLM will read it and answer will be generated."
+    },
+    {
+      "start": 883.02,
+      "end": 885.02,
+      "text": "Retrieval augmented generation."
+    },
+    {
+      "start": 885.02,
+      "end": 889.02,
+      "text": "In today's class, forget vector db and embedding."
+    },
+    {
+      "start": 889.02,
+      "end": 890.02,
+      "text": "Forget everything."
+    },
+    {
+      "start": 890.02,
+      "end": 895.02,
+      "text": "We will discuss it slowly but in today's date we will show you this first iteration rag."
+    },
+    {
+      "start": 895.02,
+      "end": 898.02,
+      "text": "and also tell us what is the problem in this"
+    },
+    {
+      "start": 898.02,
+      "end": 901.02,
+      "text": "there are many problems, if there were no problems then vector db would be the same"
+    },
+    {
+      "start": 901.02,
+      "end": 904.02,
+      "text": "vector db is not a mad man, if there were no problems then it would be the same"
+    },
+    {
+      "start": 904.02,
+      "end": 907.02,
+      "text": "there are many problems in this, small and big problems"
+    },
+    {
+      "start": 907.02,
+      "end": 911.02,
+      "text": "let's go to code and I will tell you how to code this"
+    },
+    {
+      "start": 911.02,
+      "end": 915.02,
+      "text": "come to code and I will show you how to code this"
+    },
+    {
+      "start": 915.02,
+      "end": 918.02,
+      "text": "I will tell you how the first iteration rag looked like"
+    },
+    {
+      "start": 918.02,
+      "end": 921.02,
+      "text": "make a week 3 folder, make a day 11 rag"
+    },
+    {
+      "start": 921.02,
+      "end": 923.02,
+      "text": "uvenit, uvi-add, grok etc."
+    },
+    {
+      "start": 923.02,
+      "end": 925.02,
+      "text": "We will not waste time in that."
+    },
+    {
+      "start": 925.02,
+      "end": 927.02,
+      "text": "So this is a skeleton"
+    },
+    {
+      "start": 927.02,
+      "end": 929.02,
+      "text": "which we were using."
+    },
+    {
+      "start": 929.02,
+      "end": 931.02,
+      "text": "So first of all,"
+    },
+    {
+      "start": 931.02,
+      "end": 933.02,
+      "text": "let's make a function of askllm"
+    },
+    {
+      "start": 933.02,
+      "end": 935.02,
+      "text": "as we make it repeatedly."
+    },
+    {
+      "start": 935.02,
+      "end": 937.02,
+      "text": "So what have we made?"
+    },
+    {
+      "start": 937.02,
+      "end": 939.02,
+      "text": "In askllm, a question will go"
+    },
+    {
+      "start": 939.02,
+      "end": 941.02,
+      "text": "and it will answer that question."
+    },
+    {
+      "start": 941.02,
+      "end": 943.02,
+      "text": "First of all, you make your user prompt."
+    },
+    {
+      "start": 943.02,
+      "end": 945.02,
+      "text": "In user prompt,"
+    },
+    {
+      "start": 945.02,
+      "end": 947.02,
+      "text": "make your message."
+    },
+    {
+      "start": 947.02,
+      "end": 949.02,
+      "text": "Give your role in the message"
+    },
+    {
+      "start": 949.02,
+      "end": 955.52,
+      "text": "Give it a role as a user, as a what? User and what did you give in its content?"
+    },
+    {
+      "start": 955.52,
+      "end": 957.78,
+      "text": "You gave a question, so your message is ready."
+    },
+    {
+      "start": 957.78,
+      "end": 961.52,
+      "text": "After that, you add it to the messages, as we used to do."
+    },
+    {
+      "start": 961.52,
+      "end": 964.52,
+      "text": "Okay, after that, remove the response."
+    },
+    {
+      "start": 964.52,
+      "end": 965.52,
+      "text": "After that, what did you remove?"
+    },
+    {
+      "start": 965.52,
+      "end": 972.02,
+      "text": "Response is equal to client dot, sorry, client dot chat dot completions,"
+    },
+    {
+      "start": 972.02,
+      "end": 977.02,
+      "text": "chat dot completions dot create, dot create model is equal to this"
+    },
+    {
+      "start": 977.02,
+      "end": 979.02,
+      "text": "And we will remove this."
+    },
+    {
+      "start": 979.02,
+      "end": 982.02,
+      "text": "This autocomplete is spoiled."
+    },
+    {
+      "start": 982.02,
+      "end": 984.02,
+      "text": "Model is equal to model."
+    },
+    {
+      "start": 984.02,
+      "end": 987.02,
+      "text": "And messages is equal to messages."
+    },
+    {
+      "start": 987.02,
+      "end": 988.02,
+      "text": "Right?"
+    },
+    {
+      "start": 988.02,
+      "end": 990.02,
+      "text": "Messages is equal to messages."
+    },
+    {
+      "start": 990.02,
+      "end": 992.02,
+      "text": "So everyone understands this much."
+    },
+    {
+      "start": 992.02,
+      "end": 994.02,
+      "text": "We have not done any rocket science in this."
+    },
+    {
+      "start": 994.02,
+      "end": 995.02,
+      "text": "Extract the answer from this."
+    },
+    {
+      "start": 995.02,
+      "end": 996.02,
+      "text": "How do we do it?"
+    },
+    {
+      "start": 996.02,
+      "end": 999.02,
+      "text": "You get the choices of the response."
+    },
+    {
+      "start": 999.02,
+      "end": 1000.02,
+      "text": "So from the zero of the choices."
+    },
+    {
+      "start": 1000.02,
+      "end": 1001.02,
+      "text": "Because we have given only one."
+    },
+    {
+      "start": 1001.02,
+      "end": 1002.02,
+      "text": "And its content."
+    },
+    {
+      "start": 1002.02,
+      "end": 1005.02,
+      "text": "And in the last, we have answered the return."
+    },
+    {
+      "start": 1005.02,
+      "end": 1006.02,
+      "text": "This is simple."
+    },
+    {
+      "start": 1006.02,
+      "end": 1021.02,
+      "text": "Now let's make our question below. First, let's ask a public question. Do you know Padhavit Pratyush?"
+    },
+    {
+      "start": 1021.02,
+      "end": 1022.38,
+      "text": "It's a good thing, okay."
+    },
+    {
+      "start": 1022.38,
+      "end": 1026.54,
+      "text": "Let's make one more system prompt because we don't want that to go away."
+    },
+    {
+      "start": 1026.54,
+      "end": 1028.54,
+      "text": "What do we call it?"
+    },
+    {
+      "start": 1028.54,
+      "end": 1029.88,
+      "text": "Let the token go away."
+    },
+    {
+      "start": 1029.88,
+      "end": 1031.88,
+      "text": "So what will we call it in system prompt?"
+    },
+    {
+      "start": 1031.88,
+      "end": 1034.12,
+      "text": "First of all, let's make a system prompt."
+    },
+    {
+      "start": 1034.12,
+      "end": 1044.8,
+      "text": "sys prompt omp t is equal to answer in one line only."
+    },
+    {
+      "start": 1044.8,
+      "end": 1046.14,
+      "text": "We don't want the token to go away."
+    },
+    {
+      "start": 1046.14,
+      "end": 1048.46,
+      "text": "If you want, you can skip it, but you can do it."
+    },
+    {
+      "start": 1048.46,
+      "end": 1053.46,
+      "text": "What will we do in system message? We will give its role as a system"
+    },
+    {
+      "start": 1053.46,
+      "end": 1057.46,
+      "text": "and we will give its content. What will we give?"
+    },
+    {
+      "start": 1057.46,
+      "end": 1060.46,
+      "text": "We will give this in its content. We have given sysprompt."
+    },
+    {
+      "start": 1060.46,
+      "end": 1063.46,
+      "text": "It's a good thing. Don't forget to add system message in this."
+    },
+    {
+      "start": 1063.46,
+      "end": 1066.46,
+      "text": "It won't work in the message list."
+    },
+    {
+      "start": 1066.46,
+      "end": 1069.46,
+      "text": "Done. System message is done. Do you know Padovit Pratyush?"
+    },
+    {
+      "start": 1069.46,
+      "end": 1074.46,
+      "text": "And what will we do? We will ask LLM a question and return it."
+    },
+    {
+      "start": 1074.46,
+      "end": 1077.46,
+      "text": "Now let's run it."
+    },
+    {
+      "start": 1077.46,
+      "end": 1079.46,
+      "text": "Let's see what happens."
+    },
+    {
+      "start": 1079.46,
+      "end": 1081.46,
+      "text": "What happened?"
+    },
+    {
+      "start": 1081.46,
+      "end": 1083.46,
+      "text": "Ask LLM."
+    },
+    {
+      "start": 1083.46,
+      "end": 1085.46,
+      "text": "Ask LLM."
+    },
+    {
+      "start": 1085.46,
+      "end": 1087.46,
+      "text": "That's good. No problem."
+    },
+    {
+      "start": 1087.46,
+      "end": 1089.46,
+      "text": "Ask LLM question."
+    },
+    {
+      "start": 1089.46,
+      "end": 1091.46,
+      "text": "It happened again."
+    },
+    {
+      "start": 1091.46,
+      "end": 1093.46,
+      "text": "What does it do?"
+    },
+    {
+      "start": 1093.46,
+      "end": 1095.46,
+      "text": "Answer is equal to response dot"
+    },
+    {
+      "start": 1095.46,
+      "end": 1097.46,
+      "text": "choice zero dot"
+    },
+    {
+      "start": 1097.46,
+      "end": 1099.46,
+      "text": "dot dot dot dot"
+    },
+    {
+      "start": 1099.46,
+      "end": 1101.46,
+      "text": "What is this?"
+    },
+    {
+      "start": 1101.46,
+      "end": 1103.46,
+      "text": "Message dot random."
+    },
+    {
+      "start": 1103.46,
+      "end": 1106.74,
+      "text": "Right. I missed the message."
+    },
+    {
+      "start": 1106.74,
+      "end": 1111.74,
+      "text": "Model is equal to model, messages is equal to messages, still not working."
+    },
+    {
+      "start": 1111.74,
+      "end": 1113.74,
+      "text": "Have you gone mad?"
+    },
+    {
+      "start": 1113.74,
+      "end": 1116.74,
+      "text": "What is wrong? What is wrong?"
+    },
+    {
+      "start": 1116.74,
+      "end": 1120.74,
+      "text": "See, we also forget the syntax, there is nothing to worry about."
+    },
+    {
+      "start": 1120.74,
+      "end": 1121.74,
+      "text": "What is it saying?"
+    },
+    {
+      "start": 1121.74,
+      "end": 1123.74,
+      "text": "Ask LLM, this has happened."
+    },
+    {
+      "start": 1123.74,
+      "end": 1124.74,
+      "text": "No attribute."
+    },
+    {
+      "start": 1124.74,
+      "end": 1127.74,
+      "text": "Chat completion has no attribute choice."
+    },
+    {
+      "start": 1127.74,
+      "end": 1128.74,
+      "text": "Okay, choices."
+    },
+    {
+      "start": 1128.74,
+      "end": 1129.74,
+      "text": "Choices."
+    },
+    {
+      "start": 1129.74,
+      "end": 1130.74,
+      "text": "Yes, choices."
+    },
+    {
+      "start": 1130.74,
+      "end": 1131.74,
+      "text": "Okay."
+    },
+    {
+      "start": 1131.74,
+      "end": 1132.74,
+      "text": "Here it is."
+    },
+    {
+      "start": 1132.74,
+      "end": 1133.74,
+      "text": "Read with Pratyusha sir online teaching."
+    },
+    {
+      "start": 1133.74,
+      "end": 1134.74,
+      "text": "This is publicly available."
+    },
+    {
+      "start": 1134.74,
+      "end": 1135.74,
+      "text": "This is public."
+    },
+    {
+      "start": 1135.74,
+      "end": 1140.74,
+      "text": "Now we will ask a question which he will not know."
+    },
+    {
+      "start": 1140.74,
+      "end": 1149.74,
+      "text": "Now we have asked in this question that how old is Pratyush Narayan?"
+    },
+    {
+      "start": 1149.74,
+      "end": 1151.74,
+      "text": "He will not know this generally."
+    },
+    {
+      "start": 1151.74,
+      "end": 1154.74,
+      "text": "I don't have information of Pratyush Narayan's age. Could you provide?"
+    },
+    {
+      "start": 1154.74,
+      "end": 1157.74,
+      "text": "So this problem came that I have internal information."
+    },
+    {
+      "start": 1157.74,
+      "end": 1159.74,
+      "text": "He doesn't know. So he didn't tell."
+    },
+    {
+      "start": 1159.74,
+      "end": 1161.74,
+      "text": "Now how to make a rag?"
+    },
+    {
+      "start": 1161.74,
+      "end": 1169.24,
+      "text": "What is rag? In rag, step 1 is to make your knowledge base."
+    },
+    {
+      "start": 1169.24,
+      "end": 1177.74,
+      "text": "We make knowledge base in pdf or dictionary, we make it as per your wish."
+    },
+    {
+      "start": 1177.74,
+      "end": 1181.74,
+      "text": "In this, we will provide knowledge according to keywords."
+    },
+    {
+      "start": 1181.74,
+      "end": 1195.74,
+      "text": "First of all, we will write the age and we will say that the age of Pratyush is 25 years, this is the information."
+    },
+    {
+      "start": 1195.74,
+      "end": 1209.74,
+      "text": "After that, we will say the net worth, so we will say the net worth of Pratyush is 2000."
+    },
+    {
+      "start": 1209.74,
+      "end": 1211.74,
+      "text": "so this is my personal information"
+    },
+    {
+      "start": 1211.74,
+      "end": 1213.74,
+      "text": "we have given it in knowledge base"
+    },
+    {
+      "start": 1213.74,
+      "end": 1215.74,
+      "text": "but now you have given it in knowledge base"
+    },
+    {
+      "start": 1215.74,
+      "end": 1217.74,
+      "text": "how will LLM get to know"
+    },
+    {
+      "start": 1217.74,
+      "end": 1219.74,
+      "text": "after that what happens"
+    },
+    {
+      "start": 1219.74,
+      "end": 1221.74,
+      "text": "step 2"
+    },
+    {
+      "start": 1221.74,
+      "end": 1223.74,
+      "text": "retrieval"
+    },
+    {
+      "start": 1223.74,
+      "end": 1225.74,
+      "text": "yes remove this"
+    },
+    {
+      "start": 1225.74,
+      "end": 1227.74,
+      "text": "now what happens for retrieval"
+    },
+    {
+      "start": 1227.74,
+      "end": 1229.74,
+      "text": "simple function"
+    },
+    {
+      "start": 1229.74,
+      "end": 1231.74,
+      "text": "there is no rocket science software"
+    },
+    {
+      "start": 1231.74,
+      "end": 1233.74,
+      "text": "you can write simple software"
+    },
+    {
+      "start": 1233.74,
+      "end": 1235.74,
+      "text": "what simple software you can write"
+    },
+    {
+      "start": 1235.74,
+      "end": 1237.74,
+      "text": "def retrieve"
+    },
+    {
+      "start": 1237.74,
+      "end": 1246.74,
+      "text": "Retrieve info. Now a question will come in this. We will pass the user's question in this."
+    },
+    {
+      "start": 1246.74,
+      "end": 1251.74,
+      "text": "The work of this person is to retrieve this according to the question."
+    },
+    {
+      "start": 1251.74,
+      "end": 1255.74,
+      "text": "What we will do is that first of all we will convert the question into lower case."
+    },
+    {
+      "start": 1255.74,
+      "end": 1260.74,
+      "text": "So that there is no worry about its syntax. So the question is in lower case."
+    },
+    {
+      "start": 1260.74,
+      "end": 1266.74,
+      "text": "Now what have we done? Now we know that there are some things in knowledge base."
+    },
+    {
+      "start": 1266.74,
+      "end": 1268.74,
+      "text": "If it is in the knowledge base, what will we do?"
+    },
+    {
+      "start": 1268.74,
+      "end": 1270.74,
+      "text": "If age in question,"
+    },
+    {
+      "start": 1270.74,
+      "end": 1272.74,
+      "text": "If age in question,"
+    },
+    {
+      "start": 1272.74,
+      "end": 1274.74,
+      "text": "What did we return? Age of knowledge base."
+    },
+    {
+      "start": 1274.74,
+      "end": 1276.74,
+      "text": "Else if net worth,"
+    },
+    {
+      "start": 1276.74,
+      "end": 1278.74,
+      "text": "Else if net worth in question,"
+    },
+    {
+      "start": 1278.74,
+      "end": 1280.74,
+      "text": "Else if net worth in question,"
+    },
+    {
+      "start": 1280.74,
+      "end": 1282.74,
+      "text": "What will we do?"
+    },
+    {
+      "start": 1282.74,
+      "end": 1284.74,
+      "text": "Return knowledge base's"
+    },
+    {
+      "start": 1284.74,
+      "end": 1286.74,
+      "text": "Net worth, return knowledge base's"
+    },
+    {
+      "start": 1286.74,
+      "end": 1288.74,
+      "text": "Net worth. Else,"
+    },
+    {
+      "start": 1288.74,
+      "end": 1290.74,
+      "text": "Else, if we didn't get it, then"
+    },
+    {
+      "start": 1290.74,
+      "end": 1292.74,
+      "text": "Return none. Now look,"
+    },
+    {
+      "start": 1292.74,
+      "end": 1294.74,
+      "text": "What is this software doing? It is doing a very simple work."
+    },
+    {
+      "start": 1294.74,
+      "end": 1298.74,
+      "text": "I have written it so simply so that you understand what retrieval is."
+    },
+    {
+      "start": 1298.74,
+      "end": 1300.74,
+      "text": "Look at this question."
+    },
+    {
+      "start": 1300.74,
+      "end": 1301.74,
+      "text": "Any question can be asked."
+    },
+    {
+      "start": 1301.74,
+      "end": 1303.74,
+      "text": "Any problem can be asked."
+    },
+    {
+      "start": 1303.74,
+      "end": 1306.74,
+      "text": "He said that if the age is written in the question,"
+    },
+    {
+      "start": 1306.74,
+      "end": 1308.74,
+      "text": "if the age is written anywhere in the question,"
+    },
+    {
+      "start": 1308.74,
+      "end": 1310.74,
+      "text": "then give the age of the knowledge base."
+    },
+    {
+      "start": 1310.74,
+      "end": 1313.74,
+      "text": "The age of the knowledge base means give this information."
+    },
+    {
+      "start": 1313.74,
+      "end": 1314.74,
+      "text": "Okay."
+    },
+    {
+      "start": 1314.74,
+      "end": 1317.74,
+      "text": "If the network is written anywhere in the question,"
+    },
+    {
+      "start": 1317.74,
+      "end": 1318.74,
+      "text": "then give this line."
+    },
+    {
+      "start": 1318.74,
+      "end": 1321.74,
+      "text": "This means that when you return this of the knowledge base,"
+    },
+    {
+      "start": 1321.74,
+      "end": 1324.74,
+      "text": "What is a dictionary? What is a key value? You can understand it as a hash map."
+    },
+    {
+      "start": 1324.74,
+      "end": 1327.74,
+      "text": "So, give this line. If these two things are not in the question,"
+    },
+    {
+      "start": 1327.74,
+      "end": 1330.74,
+      "text": "then there is nothing else in my knowledge base."
+    },
+    {
+      "start": 1330.74,
+      "end": 1333.74,
+      "text": "So, don't do anything. Give none. Now, how is it used?"
+    },
+    {
+      "start": 1333.74,
+      "end": 1336.74,
+      "text": "How can it be used? See. Now, see."
+    },
+    {
+      "start": 1336.74,
+      "end": 1339.74,
+      "text": "Now, you have come to your LLM. The same thing is happening."
+    },
+    {
+      "start": 1339.74,
+      "end": 1342.74,
+      "text": "You are asking your question from this only in Ask LLM. First of all,"
+    },
+    {
+      "start": 1342.74,
+      "end": 1345.74,
+      "text": "it will find its context. How will it find its context?"
+    },
+    {
+      "start": 1345.74,
+      "end": 1348.74,
+      "text": "How will it find its context? By passing information"
+    },
+    {
+      "start": 1348.74,
+      "end": 1350.98,
+      "text": "by passing the information in the info"
+    },
+    {
+      "start": 1350.98,
+      "end": 1353.5,
+      "text": "by passing the question in the retrieve info"
+    },
+    {
+      "start": 1353.5,
+      "end": 1355.3,
+      "text": "now here you will get the context"
+    },
+    {
+      "start": 1355.3,
+      "end": 1356.5,
+      "text": "what will happen in the context?"
+    },
+    {
+      "start": 1356.5,
+      "end": 1358.4,
+      "text": "in the context either this line will be there"
+    },
+    {
+      "start": 1358.4,
+      "end": 1359.6,
+      "text": "or this line will be there"
+    },
+    {
+      "start": 1359.6,
+      "end": 1361.1,
+      "text": "or none will be there"
+    },
+    {
+      "start": 1361.1,
+      "end": 1363.5,
+      "text": "now see how we change our system pronoun"
+    },
+    {
+      "start": 1363.5,
+      "end": 1365.9,
+      "text": "let the answer in one line only be kept"
+    },
+    {
+      "start": 1365.9,
+      "end": 1366.9,
+      "text": "and"
+    },
+    {
+      "start": 1366.9,
+      "end": 1368.9,
+      "text": "answer"
+    },
+    {
+      "start": 1368.9,
+      "end": 1369.9,
+      "text": "oh"
+    },
+    {
+      "start": 1369.9,
+      "end": 1371.3,
+      "text": "what did we say?"
+    },
+    {
+      "start": 1371.3,
+      "end": 1372.3,
+      "text": "answer"
+    },
+    {
+      "start": 1372.3,
+      "end": 1373.5,
+      "text": "only"
+    },
+    {
+      "start": 1373.5,
+      "end": 1376.5,
+      "text": "based on this context"
+    },
+    {
+      "start": 1376.5,
+      "end": 1380.5,
+      "text": "Do not hallucinate."
+    },
+    {
+      "start": 1380.5,
+      "end": 1382.5,
+      "text": "Now we will put context in our system brown."
+    },
+    {
+      "start": 1382.5,
+      "end": 1383.5,
+      "text": "How will we do it?"
+    },
+    {
+      "start": 1383.5,
+      "end": 1384.5,
+      "text": "f strings."
+    },
+    {
+      "start": 1384.5,
+      "end": 1386.5,
+      "text": "We had taught how to put f strings."
+    },
+    {
+      "start": 1386.5,
+      "end": 1387.5,
+      "text": "1, 2."
+    },
+    {
+      "start": 1387.5,
+      "end": 1389.5,
+      "text": "Now what will we give in this?"
+    },
+    {
+      "start": 1389.5,
+      "end": 1390.5,
+      "text": "We will give context."
+    },
+    {
+      "start": 1390.5,
+      "end": 1391.5,
+      "text": "How will we give context?"
+    },
+    {
+      "start": 1391.5,
+      "end": 1393.5,
+      "text": "Our context variable."
+    },
+    {
+      "start": 1393.5,
+      "end": 1394.5,
+      "text": "See this."
+    },
+    {
+      "start": 1394.5,
+      "end": 1395.5,
+      "text": "What happened?"
+    },
+    {
+      "start": 1395.5,
+      "end": 1396.5,
+      "text": "Three things happened in this."
+    },
+    {
+      "start": 1396.5,
+      "end": 1397.5,
+      "text": "Retrieval."
+    },
+    {
+      "start": 1397.5,
+      "end": 1398.5,
+      "text": "Retrieved."
+    },
+    {
+      "start": 1398.5,
+      "end": 1399.5,
+      "text": "Augmented generation."
+    },
+    {
+      "start": 1399.5,
+      "end": 1402.5,
+      "text": "Now LLM will answer you according to this context."
+    },
+    {
+      "start": 1402.5,
+      "end": 1405.5,
+      "text": "If LLM knows something from public information,"
+    },
+    {
+      "start": 1405.5,
+      "end": 1410.7,
+      "text": "you will not get the answer because we have written the answer only based on this context"
+    },
+    {
+      "start": 1410.7,
+      "end": 1411.7,
+      "text": "which context?"
+    },
+    {
+      "start": 1411.7,
+      "end": 1415.7,
+      "text": "this context, the one which came from retrieving, give the answer according to this, you don't"
+    },
+    {
+      "start": 1415.7,
+      "end": 1421.9,
+      "text": "need to do the math according to yourself, now see what comes, now see what comes, now"
+    },
+    {
+      "start": 1421.9,
+      "end": 1431.9,
+      "text": "see, now we ask in the question what is Pratyusha's age, now see what happens, now see, Pratyusha"
+    },
+    {
+      "start": 1431.9,
+      "end": 1444.9,
+      "text": "is 25 years old. How did you get to know? From knowledge base. What is Pratyusha's net worth?"
+    },
+    {
+      "start": 1444.9,
+      "end": 1453.9,
+      "text": "Now see. What is Pratyusha's net worth? Yes. Pratyusha's net worth is 2000 rupees. So it started working."
+    },
+    {
+      "start": 1453.9,
+      "end": 1458.9,
+      "text": "Rag started working. First iteration started working. But if it was working then why did they change it?"
+    },
+    {
+      "start": 1458.9,
+      "end": 1461.9,
+      "text": "Some people think that this is a good thing and some people think that this is a good thing."
+    },
+    {
+      "start": 1461.9,
+      "end": 1464.9,
+      "text": "So this is a rag? No, this is not a rag. Now see what happens."
+    },
+    {
+      "start": 1464.9,
+      "end": 1467.9,
+      "text": "Now see what we do. There are many things which are wrong in this."
+    },
+    {
+      "start": 1467.9,
+      "end": 1470.9,
+      "text": "How rich is Pratyush?"
+    },
+    {
+      "start": 1470.9,
+      "end": 1473.9,
+      "text": "How rich is Pratyush?"
+    },
+    {
+      "start": 1473.9,
+      "end": 1476.9,
+      "text": "Now tell me one thing, how rich is Pratyush?"
+    },
+    {
+      "start": 1476.9,
+      "end": 1479.9,
+      "text": "Let's run this and see. There is no information"
+    },
+    {
+      "start": 1479.9,
+      "end": 1482.9,
+      "text": "provided about Pratyush. It is impossible to determine their wealth."
+    },
+    {
+      "start": 1482.9,
+      "end": 1485.9,
+      "text": "Now tell me one thing, what is Pratyush's"
+    },
+    {
+      "start": 1485.9,
+      "end": 1487.9,
+      "text": "How rich is net worth and how rich is Pratyush?"
+    },
+    {
+      "start": 1487.9,
+      "end": 1489.9,
+      "text": "Is there any difference in these two questions?"
+    },
+    {
+      "start": 1489.9,
+      "end": 1491.9,
+      "text": "Is there any difference in the meaning of these two questions?"
+    },
+    {
+      "start": 1491.9,
+      "end": 1493.9,
+      "text": "No, there is no difference."
+    },
+    {
+      "start": 1493.9,
+      "end": 1495.9,
+      "text": "You didn't get the answer. Now see."
+    },
+    {
+      "start": 1495.9,
+      "end": 1497.9,
+      "text": "Now see. Instead of how rich,"
+    },
+    {
+      "start": 1497.9,
+      "end": 1499.9,
+      "text": "how old is Pratyush?"
+    },
+    {
+      "start": 1499.9,
+      "end": 1501.9,
+      "text": "There is no information about Pratyush."
+    },
+    {
+      "start": 1501.9,
+      "end": 1503.9,
+      "text": "Tell me one thing, what is Pratyush's age"
+    },
+    {
+      "start": 1503.9,
+      "end": 1505.9,
+      "text": "and how old is Pratyush?"
+    },
+    {
+      "start": 1505.9,
+      "end": 1507.9,
+      "text": "Is there any difference in these two questions?"
+    },
+    {
+      "start": 1507.9,
+      "end": 1509.9,
+      "text": "No, there is not. You got the answer to one question"
+    },
+    {
+      "start": 1509.9,
+      "end": 1511.9,
+      "text": "and you got the answer to the other."
+    },
+    {
+      "start": 1511.9,
+      "end": 1513.9,
+      "text": "Why? Because"
+    },
+    {
+      "start": 1513.9,
+      "end": 1518.9,
+      "text": "Retrieval software is a very rigid software, what does it do?"
+    },
+    {
+      "start": 1518.9,
+      "end": 1524.9,
+      "text": "If age is not written in your question, then you won't get knowledge about age."
+    },
+    {
+      "start": 1524.9,
+      "end": 1528.9,
+      "text": "How old is Pratyush? Where is age? He is looking for age."
+    },
+    {
+      "start": 1528.9,
+      "end": 1532.9,
+      "text": "First of all, it is very rigid, so this is a very rigid software."
+    },
+    {
+      "start": 1532.9,
+      "end": 1538.9,
+      "text": "It is matching word by word with your question."
+    },
+    {
+      "start": 1538.9,
+      "end": 1541.9,
+      "text": "This is not the only problem."
+    },
+    {
+      "start": 1541.9,
+      "end": 1544.9,
+      "text": "Let's see what we do."
+    },
+    {
+      "start": 1544.9,
+      "end": 1549.9,
+      "text": "What is Sumit's age?"
+    },
+    {
+      "start": 1549.9,
+      "end": 1551.9,
+      "text": "Now let's see what will happen."
+    },
+    {
+      "start": 1551.9,
+      "end": 1554.9,
+      "text": "There is no information about Sumit's age in the context."
+    },
+    {
+      "start": 1554.9,
+      "end": 1556.9,
+      "text": "There is no information about Sumit's age in the context."
+    },
+    {
+      "start": 1556.9,
+      "end": 1557.9,
+      "text": "So this worked."
+    },
+    {
+      "start": 1557.9,
+      "end": 1559.9,
+      "text": "Sometimes what will happen is that"
+    },
+    {
+      "start": 1559.9,
+      "end": 1561.9,
+      "text": "What is age?"
+    },
+    {
+      "start": 1561.9,
+      "end": 1563.9,
+      "text": "This can be what is age."
+    },
+    {
+      "start": 1563.9,
+      "end": 1565.9,
+      "text": "Age of Pratyush is 25 years."
+    },
+    {
+      "start": 1565.9,
+      "end": 1566.9,
+      "text": "What is age?"
+    },
+    {
+      "start": 1566.9,
+      "end": 1568.9,
+      "text": "Did it have anything to do with Pratyusha?"
+    },
+    {
+      "start": 1568.9,
+      "end": 1570.9,
+      "text": "Was the age of Pratyusha asked?"
+    },
+    {
+      "start": 1570.9,
+      "end": 1572.9,
+      "text": "No. What is age? Whose age?"
+    },
+    {
+      "start": 1572.9,
+      "end": 1574.9,
+      "text": "You should have asked LLM. You didn't ask. Why?"
+    },
+    {
+      "start": 1574.9,
+      "end": 1576.9,
+      "text": "Because as soon as you saw the age of your retrieval"
+    },
+    {
+      "start": 1576.9,
+      "end": 1578.9,
+      "text": "it took you away with this knowledge base."
+    },
+    {
+      "start": 1578.9,
+      "end": 1580.9,
+      "text": "So all these problems started coming in."
+    },
+    {
+      "start": 1580.9,
+      "end": 1582.9,
+      "text": "Now see one more thing."
+    },
+    {
+      "start": 1582.9,
+      "end": 1584.9,
+      "text": "What is Pratyusha's age?"
+    },
+    {
+      "start": 1584.9,
+      "end": 1586.9,
+      "text": "What is Pratyusha's age?"
+    },
+    {
+      "start": 1586.9,
+      "end": 1588.9,
+      "text": "What is Pratyusha's age?"
+    },
+    {
+      "start": 1588.9,
+      "end": 1590.9,
+      "text": "What is Pratyusha's age?"
+    },
+    {
+      "start": 1590.9,
+      "end": 1592.9,
+      "text": "What is Pratyusha's age?"
+    },
+    {
+      "start": 1592.9,
+      "end": 1594.9,
+      "text": "Make a spelling mistake in age."
+    },
+    {
+      "start": 1594.9,
+      "end": 1596.9,
+      "text": "there is no context."
+    },
+    {
+      "start": 1596.9,
+      "end": 1598.9,
+      "text": "There is a small spelling mistake in age."
+    },
+    {
+      "start": 1598.9,
+      "end": 1600.9,
+      "text": "Is there no spelling mistake in ChatGPT? Yes there is."
+    },
+    {
+      "start": 1600.9,
+      "end": 1602.9,
+      "text": "Does ChatGPT understand? Yes it does."
+    },
+    {
+      "start": 1602.9,
+      "end": 1604.9,
+      "text": "Will your retrieval software understand it?"
+    },
+    {
+      "start": 1604.9,
+      "end": 1606.9,
+      "text": "No it won't understand. Why?"
+    },
+    {
+      "start": 1606.9,
+      "end": 1608.9,
+      "text": "Because it is a very rigid system."
+    },
+    {
+      "start": 1608.9,
+      "end": 1610.9,
+      "text": "You are taking questions and"
+    },
+    {
+      "start": 1610.9,
+      "end": 1612.9,
+      "text": "you are matching the keywords of the question"
+    },
+    {
+      "start": 1612.9,
+      "end": 1614.9,
+      "text": "that you will give it wherever you get it."
+    },
+    {
+      "start": 1614.9,
+      "end": 1616.9,
+      "text": "Now some people will argue that"
+    },
+    {
+      "start": 1616.9,
+      "end": 1618.9,
+      "text": "this is a strict match."
+    },
+    {
+      "start": 1618.9,
+      "end": 1620.9,
+      "text": "Regular expression matching is one thing."
+    },
+    {
+      "start": 1620.9,
+      "end": 1622.9,
+      "text": "If age comes with spelling mistake"
+    },
+    {
+      "start": 1622.9,
+      "end": 1634.9,
+      "text": "Now some people will say that put age in the synonym, if the question is old, then put the age one, but how much work will you do, how many synonyms will you put in the age?"
+    },
+    {
+      "start": 1634.9,
+      "end": 1640.9,
+      "text": "You are saying that you will put the age synonym, that if the question is old, then you will give this one."
+    },
+    {
+      "start": 1640.9,
+      "end": 1645.9,
+      "text": "Tell me how many if-else will you write like this, you will write lakhs of if-else, you will write as many if-else as possible."
+    },
+    {
+      "start": 1645.9,
+      "end": 1647.9,
+      "text": "that's why it didn't work."
+    },
+    {
+      "start": 1647.9,
+      "end": 1649.9,
+      "text": "this was the first iteration."
+    },
+    {
+      "start": 1649.9,
+      "end": 1651.9,
+      "text": "this is the rag at its core."
+    },
+    {
+      "start": 1651.9,
+      "end": 1654.9,
+      "text": "but it can't work when you go to the real world."
+    },
+    {
+      "start": 1654.9,
+      "end": 1656.9,
+      "text": "do you understand why it can't work?"
+    },
+    {
+      "start": 1656.9,
+      "end": 1658.9,
+      "text": "it can't work because of all these problems."
+    },
+    {
+      "start": 1658.9,
+      "end": 1662.9,
+      "text": "now, after that this knowledge base will also keep on increasing."
+    },
+    {
+      "start": 1662.9,
+      "end": 1664.9,
+      "text": "another problem will come that it is a very big knowledge base."
+    },
+    {
+      "start": 1664.9,
+      "end": 1666.9,
+      "text": "it has a different problem."
+    },
+    {
+      "start": 1666.9,
+      "end": 1669.9,
+      "text": "but the simple reason why it can't work,"
+    },
+    {
+      "start": 1669.9,
+      "end": 1670.9,
+      "text": "see it won't work."
+    },
+    {
+      "start": 1670.9,
+      "end": 1672.9,
+      "text": "you will change anything in it."
+    },
+    {
+      "start": 1672.9,
+      "end": 1675.9,
+      "text": "So if there is a small change in your prompt, your RAID will be broken."
+    },
+    {
+      "start": 1675.9,
+      "end": 1676.9,
+      "text": "Do you understand?"
+    },
+    {
+      "start": 1676.9,
+      "end": 1678.9,
+      "text": "That's why it was born in the future."
+    },
+    {
+      "start": 1678.9,
+      "end": 1683.9,
+      "text": "Embedding, Chum, VectorDB, Tokenization, etc."
+    },
+    {
+      "start": 1683.9,
+      "end": 1684.9,
+      "text": "What was all that?"
+    },
+    {
+      "start": 1684.9,
+      "end": 1687.9,
+      "text": "To make this system error prone."
+    },
+    {
+      "start": 1687.9,
+      "end": 1689.9,
+      "text": "To make this system better."
+    },
+    {
+      "start": 1689.9,
+      "end": 1690.9,
+      "text": "This is the system."
+    },
+    {
+      "start": 1690.9,
+      "end": 1691.9,
+      "text": "This is the concept."
+    },
+    {
+      "start": 1691.9,
+      "end": 1692.9,
+      "text": "This is the whole thing."
+    },
+    {
+      "start": 1692.9,
+      "end": 1693.9,
+      "text": "How can we do it better?"
+    },
+    {
+      "start": 1693.9,
+      "end": 1696.9,
+      "text": "How can we do this retrieval better?"
+    },
+    {
+      "start": 1696.9,
+      "end": 1698.9,
+      "text": "Knowledge base is still in the dictionary."
+    },
+    {
+      "start": 1698.9,
+      "end": 1700.9,
+      "text": "How can we store it better?"
+    },
+    {
+      "start": 1700.9,
+      "end": 1705.9,
+      "text": "LLM is reading the context now, how can it be done in a better way?"
+    },
+    {
+      "start": 1705.9,
+      "end": 1710.9,
+      "text": "So all the things that will come ahead, there is a small optimization on it"
+    },
+    {
+      "start": 1710.9,
+      "end": 1713.9,
+      "text": "so that this system becomes good, fast and error-prone."
+    },
+    {
+      "start": 1713.9,
+      "end": 1715.9,
+      "text": "We will see that in the coming lectures."
+    },
+    {
+      "start": 1715.9,
+      "end": 1717.9,
+      "text": "You go and make this for sure."
+    },
+    {
+      "start": 1717.9,
+      "end": 1720.9,
+      "text": "If someone asks you in the interview, if you tell this much,"
+    },
+    {
+      "start": 1720.9,
+      "end": 1724.9,
+      "text": "then it shows that the fundamentals of basic knowledge are clear."
+    },
+    {
+      "start": 1724.9,
+      "end": 1727.9,
+      "text": "You have not taken any risk that go and make a count on the quadrant and do this."
+    },
+    {
+      "start": 1727.9,
+      "end": 1728.9,
+      "text": "But what happened in that?"
+    },
+    {
+      "start": 1728.9,
+      "end": 1732.9,
+      "text": "What happened? It happened at the under the hood which is known as this."
+    },
+    {
+      "start": 1732.9,
+      "end": 1734.9,
+      "text": "So let's meet in the next lecture, do this for sure."
+    },
+    {
+      "start": 1734.9,
+      "end": 1736.9,
+      "text": "Now you can get into the serious territory."
+    }
+  ],
+  "complete": true
+}

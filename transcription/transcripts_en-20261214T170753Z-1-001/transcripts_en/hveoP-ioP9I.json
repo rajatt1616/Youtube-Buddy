@@ -1,0 +1,3575 @@
+{
+  "lecture": 8,
+  "video_id": "hveoP-ioP9I",
+  "title": "Ep 07: Prompt Engineering in 30 mins | Free AI Engineer Course | 8 Weeks",
+  "playlist_id": "PLW4OpyGE0RdY",
+  "model": "large-v3",
+  "source_language": "hi",
+  "language": "en",
+  "task": "translate",
+  "sample_only": false,
+  "duration": 2160.9386875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.0,
+      "text": "Prompt Engineering. In India, some colleges have released their own B.Tech for this topic."
+    },
+    {
+      "start": 7.0,
+      "end": 10.0,
+      "text": "Prompt Engineering. You must have heard of it. There are a lot of colleges in India."
+    },
+    {
+      "start": 10.0,
+      "end": 15.0,
+      "text": "Recently, their B.Tech program has been released. B.Tech in CSE with specialization in prompt engineering."
+    },
+    {
+      "start": 15.0,
+      "end": 20.0,
+      "text": "So, people who are watching from B.Tech, there is no need to do B.Tech."
+    },
+    {
+      "start": 20.0,
+      "end": 25.0,
+      "text": "What is the simple meaning of prompt engineering? Your prompt should not be vague."
+    },
+    {
+      "start": 25.0,
+      "end": 30.0,
+      "text": "In your prompt, we will teach you, in 20 minutes we will teach you prompt engineering,"
+    },
+    {
+      "start": 30.0,
+      "end": 32.0,
+      "text": "you will be B.Teched for that only."
+    },
+    {
+      "start": 32.0,
+      "end": 34.0,
+      "text": "There should be 6 things in your prompt."
+    },
+    {
+      "start": 34.0,
+      "end": 38.0,
+      "text": "If you include these 6 things in any of your prompts, chat, GPT prompts,"
+    },
+    {
+      "start": 38.0,
+      "end": 41.0,
+      "text": "then your prompt will be engineered."
+    },
+    {
+      "start": 41.0,
+      "end": 42.0,
+      "text": "So this is what happens."
+    },
+    {
+      "start": 42.0,
+      "end": 44.0,
+      "text": "So there is no need for anyone to go and B.Tech anywhere."
+    },
+    {
+      "start": 44.0,
+      "end": 48.0,
+      "text": "Either a separate course of this, a lot of course has been launched,"
+    },
+    {
+      "start": 48.0,
+      "end": 50.0,
+      "text": "prompt engineering in close for Rs.20,000."
+    },
+    {
+      "start": 50.0,
+      "end": 52.0,
+      "text": "There is no need to do all that."
+    },
+    {
+      "start": 52.0,
+      "end": 57.2,
+      "text": "We are telling this because when we did BTEC, it was a very expensive college, we don't take the name."
+    },
+    {
+      "start": 57.2,
+      "end": 60.76,
+      "text": "It was a very expensive college and they said that they won't just do CSE."
+    },
+    {
+      "start": 60.76,
+      "end": 62.4,
+      "text": "So my father asked what will we do then?"
+    },
+    {
+      "start": 62.4,
+      "end": 68.5,
+      "text": "He said that we will do BTEC in CSE sir and with specialization in business analytics and optimization."
+    },
+    {
+      "start": 68.5,
+      "end": 73.0,
+      "text": "So business analytics optimization, we had never heard of it so we didn't know anything."
+    },
+    {
+      "start": 73.0,
+      "end": 74.5,
+      "text": "Even my father didn't know anything."
+    },
+    {
+      "start": 74.5,
+      "end": 77.0,
+      "text": "So we thought that okay, let's take it."
+    },
+    {
+      "start": 77.0,
+      "end": 85.0,
+      "text": "And when you go to college and start studying business analytics, then the teacher comes and says that nothing happens."
+    },
+    {
+      "start": 85.0,
+      "end": 89.0,
+      "text": "Suppose you are going from Delhi to Jaipur by bus."
+    },
+    {
+      "start": 89.0,
+      "end": 93.0,
+      "text": "Suppose there is a shop of Haldiram nearby."
+    },
+    {
+      "start": 93.0,
+      "end": 99.0,
+      "text": "So it will happen that your data will be sent to Haldiram in a company in Delhi."
+    },
+    {
+      "start": 99.0,
+      "end": 109.0,
+      "text": "And then Haldiram will show you an ad that where we are going by bus, we have Haldiram in the bus route, have some breakfast of Haldiram, eat food."
+    },
+    {
+      "start": 109.0,
+      "end": 114.0,
+      "text": "I said what is this, what will happen in this, what is the concept of this?"
+    },
+    {
+      "start": 114.0,
+      "end": 119.0,
+      "text": "He said nothing like that, this is what happens, I did business analytics and optimized it and Haldiram's sales increased."
+    },
+    {
+      "start": 119.0,
+      "end": 121.0,
+      "text": "This was happening all the time."
+    },
+    {
+      "start": 121.0,
+      "end": 125.0,
+      "text": "So every semester the teacher used to come and take a new class."
+    },
+    {
+      "start": 125.0,
+      "end": 129.0,
+      "text": "He used to tell me that do you know what happened in Walmart?"
+    },
+    {
+      "start": 129.0,
+      "end": 134.0,
+      "text": "In Walmart, where the beer was sold, diapers were also sold there."
+    },
+    {
+      "start": 134.0,
+      "end": 138.0,
+      "text": "So I was told that it was seen that most of the people who used to go to Walmart to buy things,"
+    },
+    {
+      "start": 138.0,
+      "end": 140.0,
+      "text": "they used to go there as fathers."
+    },
+    {
+      "start": 140.0,
+      "end": 142.0,
+      "text": "So what used to happen as fathers was that they had to buy diapers,"
+    },
+    {
+      "start": 142.0,
+      "end": 146.0,
+      "text": "so they used to put beer next to it that you take a bottle of beer and enjoy it."
+    },
+    {
+      "start": 146.0,
+      "end": 148.0,
+      "text": "I said okay, so this is what happened."
+    },
+    {
+      "start": 148.0,
+      "end": 153.0,
+      "text": "So what I am trying to say is that there is no such thing as a top thing as prompt engineering"
+    },
+    {
+      "start": 153.0,
+      "end": 156.0,
+      "text": "that you have to study something special for it and you feel that it will be very hard."
+    },
+    {
+      "start": 156.0,
+      "end": 160.0,
+      "text": "It is simple logic. The one who is called simple common sense is called prompt engineering."
+    },
+    {
+      "start": 160.0,
+      "end": 166.0,
+      "text": "In Hindi, prompt engineering means to make your prompt better so that you get a good result."
+    },
+    {
+      "start": 166.0,
+      "end": 168.0,
+      "text": "So let's start."
+    },
+    {
+      "start": 168.0,
+      "end": 172.0,
+      "text": "First of all, why do we need prompt engineering?"
+    },
+    {
+      "start": 172.0,
+      "end": 174.0,
+      "text": "First of all, understand why it is necessary to study."
+    },
+    {
+      "start": 174.0,
+      "end": 175.0,
+      "text": "Why is it important?"
+    },
+    {
+      "start": 175.0,
+      "end": 177.0,
+      "text": "If there is a module in the course then you should read it."
+    },
+    {
+      "start": 177.0,
+      "end": 178.0,
+      "text": "Why?"
+    },
+    {
+      "start": 178.0,
+      "end": 179.0,
+      "text": "Why is it important?"
+    },
+    {
+      "start": 179.0,
+      "end": 180.0,
+      "text": "Why did prompt engineering come?"
+    },
+    {
+      "start": 180.0,
+      "end": 184.0,
+      "text": "So see, you must have understood one thing in week 1 that whatever the answer of LLM comes,"
+    },
+    {
+      "start": 184.0,
+      "end": 187.0,
+      "text": "whatever you give a prompt to LLM, it gets an answer."
+    },
+    {
+      "start": 187.0,
+      "end": 188.0,
+      "text": "That answer can be anything."
+    },
+    {
+      "start": 188.0,
+      "end": 194.0,
+      "text": "One thing you must have understood that if you run LLM again and again, many people"
+    },
+    {
+      "start": 194.0,
+      "end": 199.0,
+      "text": "asked us in the comments that brother, if you run LLM once, then some answer came,"
+    },
+    {
+      "start": 199.0,
+      "end": 202.0,
+      "text": "if you run it the second time, then some other answer came, a little different answer came,"
+    },
+    {
+      "start": 202.0,
+      "end": 207.0,
+      "text": "This happens because LLM doesn't have deterministic behavior."
+    },
+    {
+      "start": 207.0,
+      "end": 210.0,
+      "text": "LLM is not a deterministic thing."
+    },
+    {
+      "start": 210.0,
+      "end": 214.0,
+      "text": "If you ask one question from it, then it is not necessary that you will get exactly one answer."
+    },
+    {
+      "start": 214.0,
+      "end": 216.0,
+      "text": "You try it yourself."
+    },
+    {
+      "start": 216.0,
+      "end": 217.0,
+      "text": "Open ChatGPT."
+    },
+    {
+      "start": 217.0,
+      "end": 220.0,
+      "text": "Open one tab of ChatGPT and ask any question according to you."
+    },
+    {
+      "start": 220.0,
+      "end": 222.0,
+      "text": "Ask me about myself."
+    },
+    {
+      "start": 222.0,
+      "end": 224.0,
+      "text": "ChatGPT will give you a paragraph."
+    },
+    {
+      "start": 224.0,
+      "end": 225.0,
+      "text": "Open new chat."
+    },
+    {
+      "start": 225.0,
+      "end": 226.0,
+      "text": "Ask exactly same question."
+    },
+    {
+      "start": 226.0,
+      "end": 227.0,
+      "text": "Tell me about myself."
+    },
+    {
+      "start": 227.0,
+      "end": 230.0,
+      "text": "You will see that ChatGPT gave you a different type of answer."
+    },
+    {
+      "start": 230.0,
+      "end": 231.0,
+      "text": "Open third tab."
+    },
+    {
+      "start": 231.0,
+      "end": 233.0,
+      "text": "open the third tab and ask the same question"
+    },
+    {
+      "start": 233.0,
+      "end": 235.0,
+      "text": "you will get a different answer"
+    },
+    {
+      "start": 235.0,
+      "end": 237.0,
+      "text": "it means that the LLM answer"
+    },
+    {
+      "start": 237.0,
+      "end": 239.0,
+      "text": "is not a deterministic answer"
+    },
+    {
+      "start": 239.0,
+      "end": 241.0,
+      "text": "let's say you are using a calculator"
+    },
+    {
+      "start": 241.0,
+      "end": 243.0,
+      "text": "if you write 2 plus 2 in the calculator"
+    },
+    {
+      "start": 243.0,
+      "end": 245.0,
+      "text": "then the answer will be 4"
+    },
+    {
+      "start": 245.0,
+      "end": 247.0,
+      "text": "this is an absolute truth"
+    },
+    {
+      "start": 247.0,
+      "end": 249.0,
+      "text": "the more you write 2 plus 2 in the calculator"
+    },
+    {
+      "start": 249.0,
+      "end": 251.0,
+      "text": "the more the answer will be 4"
+    },
+    {
+      "start": 251.0,
+      "end": 253.0,
+      "text": "this is not the case in LLM"
+    },
+    {
+      "start": 253.0,
+      "end": 255.0,
+      "text": "if you write 2 plus 2 then the answer will be 4"
+    },
+    {
+      "start": 255.0,
+      "end": 257.0,
+      "text": "but in LLM you cannot predict"
+    },
+    {
+      "start": 257.0,
+      "end": 259.0,
+      "text": "whether the answer will be same or not"
+    },
+    {
+      "start": 259.0,
+      "end": 264.0,
+      "text": "It is possible that if you ask the same question 10 times, you will get different answers 10 times."
+    },
+    {
+      "start": 264.0,
+      "end": 266.0,
+      "text": "Now what is the problem with this?"
+    },
+    {
+      "start": 266.0,
+      "end": 272.0,
+      "text": "When you use it in production, it is fine for chat GPT, it is good to talk to chat GPT,"
+    },
+    {
+      "start": 272.0,
+      "end": 276.0,
+      "text": "but when you are making an AI agent in production,"
+    },
+    {
+      "start": 276.0,
+      "end": 280.0,
+      "text": "now when we had taught this in JSON, we had told you that the answer of LLM,"
+    },
+    {
+      "start": 280.0,
+      "end": 285.0,
+      "text": "the answer of LLM will always be read by a person, a person reads in chat GPT."
+    },
+    {
+      "start": 285.0,
+      "end": 289.0,
+      "text": "The answer of LLM will go to some other code module and it will work."
+    },
+    {
+      "start": 289.0,
+      "end": 293.0,
+      "text": "When we taught you about Pydantic Adjacent, we told you exactly the same thing."
+    },
+    {
+      "start": 293.0,
+      "end": 298.0,
+      "text": "That the answer of LLM will go to some other code file or some other function."
+    },
+    {
+      "start": 298.0,
+      "end": 299.0,
+      "text": "You will not read it."
+    },
+    {
+      "start": 299.0,
+      "end": 306.0,
+      "text": "So it becomes necessary that the answer should be as stable as possible."
+    },
+    {
+      "start": 306.0,
+      "end": 310.0,
+      "text": "There should not be such an answer that the first time came mango and the second time came orange."
+    },
+    {
+      "start": 310.0,
+      "end": 311.0,
+      "text": "This should not happen."
+    },
+    {
+      "start": 311.0,
+      "end": 314.0,
+      "text": "Yes, there can be some deviation here and there."
+    },
+    {
+      "start": 314.0,
+      "end": 320.0,
+      "text": "means first time big apple came and second time small apple came"
+    },
+    {
+      "start": 320.0,
+      "end": 324.0,
+      "text": "but first time he gave apple and second time he gave orange"
+    },
+    {
+      "start": 324.0,
+      "end": 326.0,
+      "text": "this can't work in production"
+    },
+    {
+      "start": 326.0,
+      "end": 330.0,
+      "text": "because the person who is expecting your answer"
+    },
+    {
+      "start": 330.0,
+      "end": 332.0,
+      "text": "who is writing this code"
+    },
+    {
+      "start": 332.0,
+      "end": 334.0,
+      "text": "he is writing this code thinking that"
+    },
+    {
+      "start": 334.0,
+      "end": 337.0,
+      "text": "this answer will come, this answer will come, this answer will come"
+    },
+    {
+      "start": 337.0,
+      "end": 339.0,
+      "text": "assume 3 types of answer"
+    },
+    {
+      "start": 339.0,
+      "end": 342.0,
+      "text": "if you tell him 4th answer"
+    },
+    {
+      "start": 342.0,
+      "end": 348.26,
+      "text": "Let's say your answer is expecting a name of a fruit."
+    },
+    {
+      "start": 348.26,
+      "end": 353.26,
+      "text": "Let's say your answer is expecting a name of a fruit."
+    },
+    {
+      "start": 353.26,
+      "end": 358.5,
+      "text": "So, until you send an apple, mango or orange, this will handle in the code."
+    },
+    {
+      "start": 358.5,
+      "end": 364.26,
+      "text": "But if you send an answer of house, then this code will break."
+    },
+    {
+      "start": 364.26,
+      "end": 371.26,
+      "text": "That's why the first thing is to make your answer as stable as possible."
+    },
+    {
+      "start": 371.26,
+      "end": 379.26,
+      "text": "Secondly, there should be a limit to your LLM."
+    },
+    {
+      "start": 379.26,
+      "end": 380.26,
+      "text": "What does it mean?"
+    },
+    {
+      "start": 380.26,
+      "end": 383.26,
+      "text": "Nowadays, every company has a chatbot."
+    },
+    {
+      "start": 383.26,
+      "end": 386.26,
+      "text": "Zomato, Swiggy, wherever you go in customer care,"
+    },
+    {
+      "start": 386.26,
+      "end": 390.26,
+      "text": "they will tell you that you are talking to an AI support assistant or AI bot."
+    },
+    {
+      "start": 390.26,
+      "end": 391.26,
+      "text": "It's a good thing."
+    },
+    {
+      "start": 391.26,
+      "end": 394.26,
+      "text": "Now tell me one thing, suppose there is a chatbot of Zomato."
+    },
+    {
+      "start": 394.26,
+      "end": 395.26,
+      "text": "That is also an LLM, right?"
+    },
+    {
+      "start": 395.26,
+      "end": 397.26,
+      "text": "Someone must have coded it."
+    },
+    {
+      "start": 397.26,
+      "end": 404.26,
+      "text": "Now if you ask any question from Zomato's chatbot according to your order, it gives you the answer."
+    },
+    {
+      "start": 404.26,
+      "end": 410.26,
+      "text": "You say that my order is late, delivery phone is not picking up, food is cold, chicken is rotten."
+    },
+    {
+      "start": 410.26,
+      "end": 411.26,
+      "text": "It gives you all these answers."
+    },
+    {
+      "start": 411.26,
+      "end": 416.26,
+      "text": "Now suppose someone went to Zomato's chatbot, chat with us, and told him that you know what?"
+    },
+    {
+      "start": 416.26,
+      "end": 418.26,
+      "text": "Girlfriend left and ran away."
+    },
+    {
+      "start": 418.26,
+      "end": 420.26,
+      "text": "It is not his job to answer this."
+    },
+    {
+      "start": 420.26,
+      "end": 423.26,
+      "text": "If girlfriend left you and ran away, then why did you go to Zomato's chatbot?"
+    },
+    {
+      "start": 423.26,
+      "end": 424.26,
+      "text": "This is your mistake, right?"
+    },
+    {
+      "start": 424.26,
+      "end": 428.26,
+      "text": "but the person who has coded the chatbot of Zomato"
+    },
+    {
+      "start": 428.26,
+      "end": 432.26,
+      "text": "will have to think that for what purpose my chatbot is made"
+    },
+    {
+      "start": 432.26,
+      "end": 434.26,
+      "text": "it is not like that someone is asking a strange question"
+    },
+    {
+      "start": 434.26,
+      "end": 436.26,
+      "text": "now suppose if there is no security in this"
+    },
+    {
+      "start": 436.26,
+      "end": 438.26,
+      "text": "there is no measure"
+    },
+    {
+      "start": 438.26,
+      "end": 440.26,
+      "text": "suppose Zomato chatbot"
+    },
+    {
+      "start": 440.26,
+      "end": 442.26,
+      "text": "wrote in its prompt that answer"
+    },
+    {
+      "start": 442.26,
+      "end": 444.26,
+      "text": "user's question"
+    },
+    {
+      "start": 444.26,
+      "end": 446.26,
+      "text": "answer user's question"
+    },
+    {
+      "start": 446.26,
+      "end": 448.26,
+      "text": "just wrote such a small prompt that whatever the user says"
+    },
+    {
+      "start": 448.26,
+      "end": 450.26,
+      "text": "give his answer"
+    },
+    {
+      "start": 450.26,
+      "end": 452.26,
+      "text": "now in this it will happen that you will say that my girlfriend"
+    },
+    {
+      "start": 452.26,
+      "end": 457.26,
+      "text": "then it will try to convince you to leave it and focus on your work."
+    },
+    {
+      "start": 457.26,
+      "end": 460.26,
+      "text": "Now suppose you started doing some other nonsense,"
+    },
+    {
+      "start": 460.26,
+      "end": 462.26,
+      "text": "you were using chat GPT,"
+    },
+    {
+      "start": 462.26,
+      "end": 465.26,
+      "text": "you were asking for code from chat GPT,"
+    },
+    {
+      "start": 465.26,
+      "end": 468.26,
+      "text": "suppose your limit of chat GPT was over that day,"
+    },
+    {
+      "start": 468.26,
+      "end": 471.26,
+      "text": "what you did is that you didn't increase the limit of chat GPT, it is free,"
+    },
+    {
+      "start": 471.26,
+      "end": 473.26,
+      "text": "you went to Zomato's chatbot,"
+    },
+    {
+      "start": 473.26,
+      "end": 476.26,
+      "text": "and you are telling Zomato's chatbot to give me a python function,"
+    },
+    {
+      "start": 476.26,
+      "end": 477.26,
+      "text": "you are using that,"
+    },
+    {
+      "start": 477.26,
+      "end": 479.26,
+      "text": "now if that coder hadn't thought about it,"
+    },
+    {
+      "start": 479.26,
+      "end": 482.26,
+      "text": "If you would have thought about it, then Zomato's chatbot would have started giving you the code."
+    },
+    {
+      "start": 482.26,
+      "end": 485.26,
+      "text": "This has happened. We are not making this up."
+    },
+    {
+      "start": 485.26,
+      "end": 488.26,
+      "text": "In Zomato, not in Zomato, but in some company,"
+    },
+    {
+      "start": 488.26,
+      "end": 492.26,
+      "text": "what people were doing was that when the subscription of chat, gpt and cloud was over,"
+    },
+    {
+      "start": 492.26,
+      "end": 495.26,
+      "text": "they used to open an app for that."
+    },
+    {
+      "start": 495.26,
+      "end": 498.26,
+      "text": "You will have to understand that in India,"
+    },
+    {
+      "start": 498.26,
+      "end": 502.26,
+      "text": "when you see people, you will feel that there is something wrong."
+    },
+    {
+      "start": 502.26,
+      "end": 507.26,
+      "text": "What people did was that they went to that app and asked them to give the code of Python and C++."
+    },
+    {
+      "start": 507.26,
+      "end": 514.26,
+      "text": "Why was he giving? Because in the prompt that was written, which was very weak, prompt engineering was not used."
+    },
+    {
+      "start": 514.26,
+      "end": 517.26,
+      "text": "Do you understand why prompt engineering should be studied?"
+    },
+    {
+      "start": 517.26,
+      "end": 521.26,
+      "text": "First of all, you want to stabilize the answer of your LLM a little bit."
+    },
+    {
+      "start": 521.26,
+      "end": 525.26,
+      "text": "Every time if you get different answers, then the person who is writing the code will die."
+    },
+    {
+      "start": 525.26,
+      "end": 526.26,
+      "text": "This is one thing."
+    },
+    {
+      "start": 526.26,
+      "end": 529.26,
+      "text": "Secondly, you want to limit your chatbot."
+    },
+    {
+      "start": 529.26,
+      "end": 531.26,
+      "text": "Listen, there is no need to fly too much."
+    },
+    {
+      "start": 531.26,
+      "end": 535.26,
+      "text": "For the same thing, if you have a chatbot of Zomato, you can give an order related answer."
+    },
+    {
+      "start": 535.26,
+      "end": 537.76,
+      "text": "If you run away leaving your girlfriend, then it is not your work."
+    },
+    {
+      "start": 537.76,
+      "end": 539.76,
+      "text": "If you are a chatbot of Domino's,"
+    },
+    {
+      "start": 539.76,
+      "end": 543.26,
+      "text": "Suppose if you ask a question of any other restaurant on the chatbot of Domino's."
+    },
+    {
+      "start": 543.26,
+      "end": 546.76,
+      "text": "That we know that we ordered Popeyes, but we didn't get that order."
+    },
+    {
+      "start": 546.76,
+      "end": 548.26,
+      "text": "Then what will the Domino's person do?"
+    },
+    {
+      "start": 548.26,
+      "end": 549.76,
+      "text": "He will have to filter all this."
+    },
+    {
+      "start": 549.76,
+      "end": 551.26,
+      "text": "That listen, it is not my work."
+    },
+    {
+      "start": 551.26,
+      "end": 553.26,
+      "text": "Take some information about your order about Domino's."
+    },
+    {
+      "start": 553.26,
+      "end": 556.26,
+      "text": "Suppose in the chatbot of Domino's,"
+    },
+    {
+      "start": 556.26,
+      "end": 557.76,
+      "text": "If someone asks that there was a counter today,"
+    },
+    {
+      "start": 557.76,
+      "end": 559.76,
+      "text": "There was a girl standing there, give her number."
+    },
+    {
+      "start": 559.76,
+      "end": 562.26,
+      "text": "Suppose she doesn't know what to do, what not to do."
+    },
+    {
+      "start": 562.26,
+      "end": 563.26,
+      "text": "She gave the number."
+    },
+    {
+      "start": 563.26,
+      "end": 568.26,
+      "text": "This is all a security issue. I am telling you this as a joke but this is a real security production issue."
+    },
+    {
+      "start": 568.26,
+      "end": 572.26,
+      "text": "Do you understand or not? That's why prompt engineering is very important."
+    },
+    {
+      "start": 572.26,
+      "end": 576.26,
+      "text": "Let's move ahead and I will tell you how it is done in a very small way."
+    },
+    {
+      "start": 576.26,
+      "end": 583.26,
+      "text": "First of all, let's see how bad prompt looks like and then we will correct it by using a hole."
+    },
+    {
+      "start": 583.26,
+      "end": 589.26,
+      "text": "So how bad prompt looks like, suppose you are making a support assistant."
+    },
+    {
+      "start": 589.26,
+      "end": 595.26,
+      "text": "like in json you have to handle a user complaint"
+    },
+    {
+      "start": 595.26,
+      "end": 598.26,
+      "text": "so bad prompt will look like this"
+    },
+    {
+      "start": 598.26,
+      "end": 604.26,
+      "text": "it will simply write this is a user complaint"
+    },
+    {
+      "start": 604.26,
+      "end": 607.26,
+      "text": "we are telling how a bad engineer will write this"
+    },
+    {
+      "start": 607.26,
+      "end": 613.26,
+      "text": "and here it is written that my laptop is not working"
+    },
+    {
+      "start": 613.26,
+      "end": 615.26,
+      "text": "so this is a user complaint"
+    },
+    {
+      "start": 615.26,
+      "end": 617.26,
+      "text": "it will understand that it is a user complaint"
+    },
+    {
+      "start": 617.26,
+      "end": 620.26,
+      "text": "after that you have to write classify this"
+    },
+    {
+      "start": 620.26,
+      "end": 621.26,
+      "text": "what did you write?"
+    },
+    {
+      "start": 621.26,
+      "end": 622.26,
+      "text": "classify this"
+    },
+    {
+      "start": 622.26,
+      "end": 624.26,
+      "text": "you didn't even write classify"
+    },
+    {
+      "start": 624.26,
+      "end": 625.26,
+      "text": "you wrote handle this"
+    },
+    {
+      "start": 625.26,
+      "end": 626.26,
+      "text": "what did you write?"
+    },
+    {
+      "start": 626.26,
+      "end": 628.83,
+      "text": "handle this"
+    },
+    {
+      "start": 628.83,
+      "end": 629.83,
+      "text": "handle this"
+    },
+    {
+      "start": 629.83,
+      "end": 630.83,
+      "text": "ok"
+    },
+    {
+      "start": 630.83,
+      "end": 631.83,
+      "text": "this is the whole prompt"
+    },
+    {
+      "start": 631.83,
+      "end": 632.83,
+      "text": "bad engineer will write"
+    },
+    {
+      "start": 632.83,
+      "end": 634.83,
+      "text": "what is your main target?"
+    },
+    {
+      "start": 634.83,
+      "end": 636.83,
+      "text": "that you have to classify LLM"
+    },
+    {
+      "start": 636.83,
+      "end": 638.83,
+      "text": "you have to classify LLM"
+    },
+    {
+      "start": 638.83,
+      "end": 639.83,
+      "text": "the user complaint"
+    },
+    {
+      "start": 639.83,
+      "end": 641.83,
+      "text": "that maybe he has a billing problem"
+    },
+    {
+      "start": 641.83,
+      "end": 643.83,
+      "text": "means maybe his bill didn't generate"
+    },
+    {
+      "start": 643.83,
+      "end": 644.83,
+      "text": "or he spent a lot of money"
+    },
+    {
+      "start": 644.83,
+      "end": 646.83,
+      "text": "maybe there is a technical problem"
+    },
+    {
+      "start": 646.83,
+      "end": 647.83,
+      "text": "like the laptop is not working"
+    },
+    {
+      "start": 647.83,
+      "end": 655.83,
+      "text": "If the laptop is not working then it is a technical problem, it may have a return problem and so on and so forth."
+    },
+    {
+      "start": 655.83,
+      "end": 660.83,
+      "text": "Your office would have given you that there may be 5-6 types of problems."
+    },
+    {
+      "start": 660.83,
+      "end": 668.83,
+      "text": "Now suppose the code that will handle its output, its work is to send this thing to the appropriate team."
+    },
+    {
+      "start": 668.83,
+      "end": 673.83,
+      "text": "It may be a billing problem then send it to the billing team, if it is technical then send it to the engineering team and so on."
+    },
+    {
+      "start": 673.83,
+      "end": 682.23,
+      "text": "now you have written this prompt, this prompt is very useless because there is nothing in it, this is a very vague prompt, which is called vague, vague means V-A-G-U-E"
+    },
+    {
+      "start": 682.23,
+      "end": 692.73,
+      "text": "vague means ambiguous, means if you give this LLM and if you run it in code, the more you run it, the more you will get a different answer in a different format"
+    },
+    {
+      "start": 692.73,
+      "end": 700.03,
+      "text": "different format means somewhere punctuation will be added, somewhere star will be added, means whatever LLM wants to do, it will do it, it will do it"
+    },
+    {
+      "start": 700.03,
+      "end": 703.79,
+      "text": "means it doesn't have any clear cut instruction that what you have to do"
+    },
+    {
+      "start": 703.79,
+      "end": 705.59,
+      "text": "it is a bad prompt"
+    },
+    {
+      "start": 705.59,
+      "end": 707.23,
+      "text": "if you write such a prompt"
+    },
+    {
+      "start": 707.23,
+      "end": 710.19,
+      "text": "then the problem of two types will be the same"
+    },
+    {
+      "start": 710.19,
+      "end": 711.69,
+      "text": "first of all it is not stable"
+    },
+    {
+      "start": 711.69,
+      "end": 714.03,
+      "text": "it will give you the answer whatever you want"
+    },
+    {
+      "start": 714.03,
+      "end": 716.83,
+      "text": "and second thing, anything can happen in this"
+    },
+    {
+      "start": 716.83,
+      "end": 718.73,
+      "text": "if you write a user complaint that marriage is broken"
+    },
+    {
+      "start": 718.73,
+      "end": 719.83,
+      "text": "it will handle that also"
+    },
+    {
+      "start": 719.83,
+      "end": 721.23,
+      "text": "it should not be done by law"
+    },
+    {
+      "start": 721.23,
+      "end": 723.43,
+      "text": "it should not be done by law in any electronic shop"
+    },
+    {
+      "start": 723.43,
+      "end": 724.63,
+      "text": "but it will do it because"
+    },
+    {
+      "start": 724.63,
+      "end": 725.63,
+      "text": "it doesn't know anything"
+    },
+    {
+      "start": 725.63,
+      "end": 726.43,
+      "text": "it doesn't know anything"
+    },
+    {
+      "start": 726.43,
+      "end": 727.43,
+      "text": "you won't tell anything"
+    },
+    {
+      "start": 727.43,
+      "end": 728.43,
+      "text": "so this is your mistake"
+    },
+    {
+      "start": 728.43,
+      "end": 732.73,
+      "text": "This is not the fault of LLM, if it breaks, then it is your fault that you wrote a bad prompt."
+    },
+    {
+      "start": 732.73,
+      "end": 735.13,
+      "text": "There are 6 steps to fix this."
+    },
+    {
+      "start": 735.13,
+      "end": 738.13,
+      "text": "I will tell you the names of the 6 steps and then I will tell you one by one."
+    },
+    {
+      "start": 738.13,
+      "end": 741.73,
+      "text": "First, what is the role?"
+    },
+    {
+      "start": 741.73,
+      "end": 745.23,
+      "text": "Second, what is it? I did not say it in the copy. Constraints."
+    },
+    {
+      "start": 745.23,
+      "end": 747.63,
+      "text": "Second is Constraints."
+    },
+    {
+      "start": 747.63,
+      "end": 753.13,
+      "text": "Third is Output Format."
+    },
+    {
+      "start": 753.13,
+      "end": 781.13,
+      "text": "4th is task, 2nd is constraint, 4th is output format, 5th is zero or one shot, 6th is fallback."
+    },
+    {
+      "start": 781.13,
+      "end": 788.13,
+      "text": "You should use these 6 techniques if you want to make your prompt secure and stable."
+    },
+    {
+      "start": 788.13,
+      "end": 789.13,
+      "text": "What are they?"
+    },
+    {
+      "start": 789.13,
+      "end": 793.13,
+      "text": "Role, Task, Constraint, Output Format, Zero or One Shot, or Fallback."
+    },
+    {
+      "start": 793.13,
+      "end": 797.13,
+      "text": "When you include these 6 things in your prompt,"
+    },
+    {
+      "start": 797.13,
+      "end": 800.13,
+      "text": "then you will see how your prompt will become secure."
+    },
+    {
+      "start": 800.13,
+      "end": 803.13,
+      "text": "We will quickly explain these 6 things one by one."
+    },
+    {
+      "start": 803.13,
+      "end": 805.13,
+      "text": "First of all is Role."
+    },
+    {
+      "start": 805.13,
+      "end": 806.13,
+      "text": "What does Role mean?"
+    },
+    {
+      "start": 806.13,
+      "end": 809.13,
+      "text": "It is similar to the system role that we used to study."
+    },
+    {
+      "start": 809.13,
+      "end": 826.13,
+      "text": "In this case, you tell LLM that who are you, but it is not as simple as it seems, who are you means who are you, in our case, in our example, we will tell you that you are a customer support assistant."
+    },
+    {
+      "start": 826.13,
+      "end": 836.63,
+      "text": "It is fine till here, but your role should be domain-related or responsibility-related."
+    },
+    {
+      "start": 836.63,
+      "end": 841.13,
+      "text": "Why are we adding it here? Because people misunderstand the role."
+    },
+    {
+      "start": 841.13,
+      "end": 844.13,
+      "text": "What is the meaning of domain and responsibility in Hindi?"
+    },
+    {
+      "start": 844.13,
+      "end": 848.13,
+      "text": "Domain means in which field you work and responsibility means what is your work."
+    },
+    {
+      "start": 848.13,
+      "end": 853.13,
+      "text": "You can write a role in a software engineering term that you are a senior engineer."
+    },
+    {
+      "start": 853.13,
+      "end": 860.13,
+      "text": "You are a senior engineer responsible for reviewing code."
+    },
+    {
+      "start": 860.13,
+      "end": 864.13,
+      "text": "This is a good role."
+    },
+    {
+      "start": 864.13,
+      "end": 867.13,
+      "text": "You are a senior engineer responsible for reviewing code."
+    },
+    {
+      "start": 867.13,
+      "end": 868.13,
+      "text": "This is a good role."
+    },
+    {
+      "start": 868.13,
+      "end": 870.13,
+      "text": "But if someone writes a role like this,"
+    },
+    {
+      "start": 870.13,
+      "end": 876.13,
+      "text": "You are a genius engineer."
+    },
+    {
+      "start": 876.13,
+      "end": 878.13,
+      "text": "This is a bad thing."
+    },
+    {
+      "start": 878.13,
+      "end": 879.13,
+      "text": "Why?"
+    },
+    {
+      "start": 879.13,
+      "end": 886.13,
+      "text": "If the capability of a role increases, then the capability of a model or the intelligence of a model can never increase."
+    },
+    {
+      "start": 886.13,
+      "end": 891.13,
+      "text": "Think for yourself, if the intelligence of a model increases just by writing a role,"
+    },
+    {
+      "start": 891.13,
+      "end": 893.13,
+      "text": "like here he tried to make him a genius."
+    },
+    {
+      "start": 893.13,
+      "end": 895.13,
+      "text": "Now what will he say after this?"
+    },
+    {
+      "start": 895.13,
+      "end": 897.13,
+      "text": "He will say that you are a genius engineer."
+    },
+    {
+      "start": 897.13,
+      "end": 899.13,
+      "text": "And he will say that build GTS 7."
+    },
+    {
+      "start": 899.13,
+      "end": 901.13,
+      "text": "This is nonsense."
+    },
+    {
+      "start": 901.13,
+      "end": 904.13,
+      "text": "You are calling him a genius engineer and you are calling him to build GTS 7."
+    },
+    {
+      "start": 904.13,
+      "end": 906.13,
+      "text": "This is nonsense."
+    },
+    {
+      "start": 906.13,
+      "end": 910.13,
+      "text": "If you say that you and Pratyush Narayan teach like Pratyush Narayan"
+    },
+    {
+      "start": 910.13,
+      "end": 913.13,
+      "text": "It doesn't mean that LLM will start teaching like Pratyush Narayan"
+    },
+    {
+      "start": 913.13,
+      "end": 916.13,
+      "text": "Pratyush Narayan can teach like Pratyush Narayan"
+    },
+    {
+      "start": 916.13,
+      "end": 922.13,
+      "text": "So never write the role in such a way that you will increase the smartness of the model"
+    },
+    {
+      "start": 922.13,
+      "end": 926.13,
+      "text": "If it would have been so, if only writing would have increased the smartness"
+    },
+    {
+      "start": 926.13,
+      "end": 929.13,
+      "text": "Then why would people give money for the newest model of Claude"
+    },
+    {
+      "start": 929.13,
+      "end": 931.13,
+      "text": "We would have taken the free model"
+    },
+    {
+      "start": 931.13,
+      "end": 935.13,
+      "text": "and in role you can write that you are claude"
+    },
+    {
+      "start": 935.13,
+      "end": 937.13,
+      "text": "whatever is new mythos"
+    },
+    {
+      "start": 937.13,
+      "end": 939.13,
+      "text": "just make it mythos free"
+    },
+    {
+      "start": 939.13,
+      "end": 940.13,
+      "text": "it is not like that"
+    },
+    {
+      "start": 940.13,
+      "end": 943.13,
+      "text": "so by writing role you are telling someone that you are stupid"
+    },
+    {
+      "start": 943.13,
+      "end": 944.13,
+      "text": "no he is not stupid"
+    },
+    {
+      "start": 944.13,
+      "end": 945.13,
+      "text": "nothing will happen to him"
+    },
+    {
+      "start": 945.13,
+      "end": 946.13,
+      "text": "you just tell him"
+    },
+    {
+      "start": 946.13,
+      "end": 947.13,
+      "text": "keep increasing his confidence"
+    },
+    {
+      "start": 947.13,
+      "end": 949.13,
+      "text": "so always when you will write role"
+    },
+    {
+      "start": 949.13,
+      "end": 951.13,
+      "text": "in that you can write domain and responsibility"
+    },
+    {
+      "start": 951.13,
+      "end": 953.13,
+      "text": "that you are a python developer"
+    },
+    {
+      "start": 953.13,
+      "end": 955.13,
+      "text": "you are a genius python developer"
+    },
+    {
+      "start": 955.13,
+      "end": 957.13,
+      "text": "and then you will tell him to do something weird"
+    },
+    {
+      "start": 957.13,
+      "end": 959.13,
+      "text": "so you will not be able to do that"
+    },
+    {
+      "start": 959.13,
+      "end": 964.13,
+      "text": "so in role you have to write who are you, what is the domain, what is the responsibility"
+    },
+    {
+      "start": 964.13,
+      "end": 974.13,
+      "text": "next is task, task means what you have to do, what is your exact work"
+    },
+    {
+      "start": 974.13,
+      "end": 984.13,
+      "text": "in this case we have to do classification of issue"
+    },
+    {
+      "start": 984.13,
+      "end": 989.13,
+      "text": "whether the issue is in engineering, technical, billing, return refund, what is it?"
+    },
+    {
+      "start": 989.13,
+      "end": 990.13,
+      "text": "Just classification."
+    },
+    {
+      "start": 990.13,
+      "end": 992.13,
+      "text": "You don't have to solve the issue."
+    },
+    {
+      "start": 992.13,
+      "end": 993.13,
+      "text": "You don't have to explain about the issue."
+    },
+    {
+      "start": 993.13,
+      "end": 994.13,
+      "text": "You don't have to do anything."
+    },
+    {
+      "start": 994.13,
+      "end": 995.13,
+      "text": "You just have to do one thing."
+    },
+    {
+      "start": 995.13,
+      "end": 996.13,
+      "text": "What is your work?"
+    },
+    {
+      "start": 996.13,
+      "end": 997.13,
+      "text": "You just have to do one thing."
+    },
+    {
+      "start": 997.13,
+      "end": 999.13,
+      "text": "You have to do classification of the issue."
+    },
+    {
+      "start": 999.13,
+      "end": 1002.13,
+      "text": "So, task means always give clear action to it."
+    },
+    {
+      "start": 1002.13,
+      "end": 1006.13,
+      "text": "You have to solve it or classify it or what you have to do."
+    },
+    {
+      "start": 1006.13,
+      "end": 1007.13,
+      "text": "We will tell you a clear cut."
+    },
+    {
+      "start": 1007.13,
+      "end": 1009.13,
+      "text": "We will not keep any ambiguity."
+    },
+    {
+      "start": 1009.13,
+      "end": 1010.13,
+      "text": "Okay."
+    },
+    {
+      "start": 1010.13,
+      "end": 1011.13,
+      "text": "Third."
+    },
+    {
+      "start": 1011.13,
+      "end": 1012.13,
+      "text": "What is the third?"
+    },
+    {
+      "start": 1012.13,
+      "end": 1013.13,
+      "text": "Constraints."
+    },
+    {
+      "start": 1013.13,
+      "end": 1020.13,
+      "text": "The most important thing is that constraints provide a boundary to your LLM."
+    },
+    {
+      "start": 1020.13,
+      "end": 1025.13,
+      "text": "Boundary means, the answer to LLM can be anything from 0 to 100."
+    },
+    {
+      "start": 1025.13,
+      "end": 1027.13,
+      "text": "But will we give a boundary or not?"
+    },
+    {
+      "start": 1027.13,
+      "end": 1029.13,
+      "text": "Give an answer from 10 to 15."
+    },
+    {
+      "start": 1029.13,
+      "end": 1030.13,
+      "text": "Its name is boundary."
+    },
+    {
+      "start": 1030.13,
+      "end": 1035.13,
+      "text": "In constraint, you have to write whatever boundary you want."
+    },
+    {
+      "start": 1035.13,
+      "end": 1042.13,
+      "text": "The first constraint can be that the issue should be of three types."
+    },
+    {
+      "start": 1042.13,
+      "end": 1044.13,
+      "text": "we should classify in three ways"
+    },
+    {
+      "start": 1044.13,
+      "end": 1046.13,
+      "text": "billing"
+    },
+    {
+      "start": 1046.13,
+      "end": 1048.13,
+      "text": "and technical"
+    },
+    {
+      "start": 1048.13,
+      "end": 1050.13,
+      "text": "or return"
+    },
+    {
+      "start": 1050.13,
+      "end": 1052.13,
+      "text": "apart from this fourth classification"
+    },
+    {
+      "start": 1052.13,
+      "end": 1054.13,
+      "text": "we are not interested in"
+    },
+    {
+      "start": 1054.13,
+      "end": 1056.13,
+      "text": "any issue you have to classify in these three"
+    },
+    {
+      "start": 1056.13,
+      "end": 1058.13,
+      "text": "you have only three buckets"
+    },
+    {
+      "start": 1058.13,
+      "end": 1060.13,
+      "text": "so what happened"
+    },
+    {
+      "start": 1060.13,
+      "end": 1062.13,
+      "text": "you are binding LLM"
+    },
+    {
+      "start": 1062.13,
+      "end": 1064.13,
+      "text": "if you don't write this constant"
+    },
+    {
+      "start": 1064.13,
+      "end": 1066.13,
+      "text": "then LLM will classify according to its own"
+    },
+    {
+      "start": 1066.13,
+      "end": 1068.13,
+      "text": "whatever it understands"
+    },
+    {
+      "start": 1068.13,
+      "end": 1070.13,
+      "text": "it would say there is an HR issue"
+    },
+    {
+      "start": 1070.13,
+      "end": 1084.13,
+      "text": "and if you want to solve completely unrelated issue"
+    },
+    {
+      "start": 1084.13,
+      "end": 1087.13,
+      "text": "we will talk about completely unrelated issue later"
+    },
+    {
+      "start": 1087.13,
+      "end": 1091.13,
+      "text": "so in constraint you can write a simple thing that whatever answer you give"
+    },
+    {
+      "start": 1091.13,
+      "end": 1093.13,
+      "text": "give it in these three issues"
+    },
+    {
+      "start": 1093.13,
+      "end": 1096.13,
+      "text": "we don't want to know any other issue other than these three"
+    },
+    {
+      "start": 1096.13,
+      "end": 1101.13,
+      "text": "Constraints bound your LLM."
+    },
+    {
+      "start": 1101.13,
+      "end": 1105.13,
+      "text": "Next is output format."
+    },
+    {
+      "start": 1105.13,
+      "end": 1108.13,
+      "text": "When we were studying JSON,"
+    },
+    {
+      "start": 1108.13,
+      "end": 1112.13,
+      "text": "the JSON episode was based on output format."
+    },
+    {
+      "start": 1112.13,
+      "end": 1114.13,
+      "text": "What do you want?"
+    },
+    {
+      "start": 1114.13,
+      "end": 1119.13,
+      "text": "You can say that you want one word answer."
+    },
+    {
+      "start": 1119.13,
+      "end": 1121.13,
+      "text": "You know the constraints above."
+    },
+    {
+      "start": 1121.13,
+      "end": 1123.13,
+      "text": "Billing, technical or return."
+    },
+    {
+      "start": 1123.13,
+      "end": 1126.13,
+      "text": "you have to give an answer of one word from these three"
+    },
+    {
+      "start": 1126.13,
+      "end": 1129.13,
+      "text": "you don't have to put any punctuation"
+    },
+    {
+      "start": 1129.13,
+      "end": 1132.13,
+      "text": "you don't have to put any back and forth story"
+    },
+    {
+      "start": 1132.13,
+      "end": 1135.13,
+      "text": "you have to give an answer in one word"
+    },
+    {
+      "start": 1135.13,
+      "end": 1137.13,
+      "text": "you don't have to make a back and forth story"
+    },
+    {
+      "start": 1137.13,
+      "end": 1139.13,
+      "text": "this is called output format"
+    },
+    {
+      "start": 1139.13,
+      "end": 1141.13,
+      "text": "json is an output format"
+    },
+    {
+      "start": 1141.13,
+      "end": 1143.13,
+      "text": "we don't need json here"
+    },
+    {
+      "start": 1143.13,
+      "end": 1145.13,
+      "text": "we need an answer of one word"
+    },
+    {
+      "start": 1145.13,
+      "end": 1147.13,
+      "text": "we will send it in the code"
+    },
+    {
+      "start": 1147.13,
+      "end": 1149.13,
+      "text": "we have given mcq"
+    },
+    {
+      "start": 1149.13,
+      "end": 1151.13,
+      "text": "a, b, c are three options"
+    },
+    {
+      "start": 1151.13,
+      "end": 1154.13,
+      "text": "So this is the output format."
+    },
+    {
+      "start": 1154.13,
+      "end": 1160.13,
+      "text": "The next one is called zero shot or one shot or it is called example."
+    },
+    {
+      "start": 1160.13,
+      "end": 1161.13,
+      "text": "What is it called?"
+    },
+    {
+      "start": 1161.13,
+      "end": 1162.13,
+      "text": "Example."
+    },
+    {
+      "start": 1162.13,
+      "end": 1166.13,
+      "text": "Now you explain LLM by giving a real example."
+    },
+    {
+      "start": 1166.13,
+      "end": 1173.13,
+      "text": "For example, let's say someone says that I have more money deducted than my laptop's price."
+    },
+    {
+      "start": 1173.13,
+      "end": 1174.13,
+      "text": "So this is the billing issue."
+    },
+    {
+      "start": 1174.13,
+      "end": 1176.13,
+      "text": "You have to answer in this way."
+    },
+    {
+      "start": 1176.13,
+      "end": 1177.13,
+      "text": "This is called one shot."
+    },
+    {
+      "start": 1177.13,
+      "end": 1182.95,
+      "text": "one shot if you don't give any example if you omit it then it is called zero shot means"
+    },
+    {
+      "start": 1182.95,
+      "end": 1188.25,
+      "text": "you are not giving any example to LLM to explain what to do if you give one example then it"
+    },
+    {
+      "start": 1188.25,
+      "end": 1193.51,
+      "text": "is said that you are giving one shot prompt to LLM that brother look take it for example"
+    },
+    {
+      "start": 1193.51,
+      "end": 1198.75,
+      "text": "if there is any issue then you have to answer in one word so LLM will understand more when"
+    },
+    {
+      "start": 1198.75,
+      "end": 1205.45,
+      "text": "he will try to copy your example if you give more than one example you can give three examples"
+    },
+    {
+      "start": 1205.45,
+      "end": 1207.79,
+      "text": "it is called Few Shots."
+    },
+    {
+      "start": 1207.79,
+      "end": 1209.15,
+      "text": "What is it called? Few Shots."
+    },
+    {
+      "start": 1209.15,
+      "end": 1211.15,
+      "text": "You give 10 examples to LLM."
+    },
+    {
+      "start": 1211.15,
+      "end": 1211.85,
+      "text": "Very good."
+    },
+    {
+      "start": 1211.85,
+      "end": 1213.75,
+      "text": "The more examples you give in detail,"
+    },
+    {
+      "start": 1213.75,
+      "end": 1215.55,
+      "text": "the more LLM will understand."
+    },
+    {
+      "start": 1215.55,
+      "end": 1216.35,
+      "text": "Is it right?"
+    },
+    {
+      "start": 1216.35,
+      "end": 1217.65,
+      "text": "Okay."
+    },
+    {
+      "start": 1217.65,
+      "end": 1218.95,
+      "text": "Why is it important to give examples?"
+    },
+    {
+      "start": 1218.95,
+      "end": 1220.05,
+      "text": "Because many times,"
+    },
+    {
+      "start": 1220.05,
+      "end": 1221.85,
+      "text": "when you talk in the real world,"
+    },
+    {
+      "start": 1221.85,
+      "end": 1223.55,
+      "text": "you give instructions to people."
+    },
+    {
+      "start": 1223.55,
+      "end": 1224.35,
+      "text": "Very good."
+    },
+    {
+      "start": 1224.35,
+      "end": 1226.55,
+      "text": "But if you give examples and explain,"
+    },
+    {
+      "start": 1226.55,
+      "end": 1227.95,
+      "text": "then people understand better."
+    },
+    {
+      "start": 1227.95,
+      "end": 1229.05,
+      "text": "For example,"
+    },
+    {
+      "start": 1229.05,
+      "end": 1231.15,
+      "text": "when we used to teach you DSA,"
+    },
+    {
+      "start": 1231.15,
+      "end": 1232.15,
+      "text": "we taught you DSA."
+    },
+    {
+      "start": 1232.15,
+      "end": 1233.45,
+      "text": "It is possible that you understood."
+    },
+    {
+      "start": 1233.45,
+      "end": 1235.35,
+      "text": "But if we used to give examples and say,"
+    },
+    {
+      "start": 1235.35,
+      "end": 1238.15,
+      "text": "let's dry run it and show what we have to do"
+    },
+    {
+      "start": 1238.15,
+      "end": 1239.61,
+      "text": "so it gets more into the brain"
+    },
+    {
+      "start": 1239.61,
+      "end": 1241.25,
+      "text": "it will also get more into the brain of LLM"
+    },
+    {
+      "start": 1241.25,
+      "end": 1242.55,
+      "text": "when you will give an example"
+    },
+    {
+      "start": 1242.55,
+      "end": 1244.75,
+      "text": "then it will try to copy your example"
+    },
+    {
+      "start": 1244.75,
+      "end": 1246.45,
+      "text": "and you will get a better result"
+    },
+    {
+      "start": 1246.45,
+      "end": 1247.75,
+      "text": "so this is the example"
+    },
+    {
+      "start": 1247.75,
+      "end": 1248.75,
+      "text": "sixth"
+    },
+    {
+      "start": 1248.75,
+      "end": 1249.65,
+      "text": "fallback"
+    },
+    {
+      "start": 1249.65,
+      "end": 1250.25,
+      "text": "what?"
+    },
+    {
+      "start": 1250.25,
+      "end": 1251.15,
+      "text": "fallback"
+    },
+    {
+      "start": 1251.15,
+      "end": 1252.55,
+      "text": "yes yes fallback"
+    },
+    {
+      "start": 1252.55,
+      "end": 1254.05,
+      "text": "now"
+    },
+    {
+      "start": 1254.05,
+      "end": 1254.85,
+      "text": "if"
+    },
+    {
+      "start": 1254.85,
+      "end": 1255.55,
+      "text": "something like"
+    },
+    {
+      "start": 1255.55,
+      "end": 1257.25,
+      "text": "now here you can see what is written"
+    },
+    {
+      "start": 1257.25,
+      "end": 1258.25,
+      "text": "that if there is an issue"
+    },
+    {
+      "start": 1258.25,
+      "end": 1259.25,
+      "text": "you have a customer"
+    },
+    {
+      "start": 1259.25,
+      "end": 1260.55,
+      "text": "you have billing technical return"
+    },
+    {
+      "start": 1260.55,
+      "end": 1262.15,
+      "text": "and output format is this only"
+    },
+    {
+      "start": 1262.15,
+      "end": 1264.05,
+      "text": "what you can write in fallback"
+    },
+    {
+      "start": 1264.05,
+      "end": 1265.25,
+      "text": "that if"
+    },
+    {
+      "start": 1265.25,
+      "end": 1283.25,
+      "text": "If a completely unrelated issue comes, unrelated issue comes, unrelated issue which does not fit in any category, which does not fit in any category, yes any category, then print other, return or print other."
+    },
+    {
+      "start": 1283.25,
+      "end": 1287.25,
+      "text": "in which he is saving? he is saving that suppose you have an apple store"
+    },
+    {
+      "start": 1287.25,
+      "end": 1290.25,
+      "text": "you were expecting that there will be some technical customer issue"
+    },
+    {
+      "start": 1290.25,
+      "end": 1293.25,
+      "text": "now someone sends you that my girlfriend left me"
+    },
+    {
+      "start": 1293.25,
+      "end": 1296.25,
+      "text": "now he left his girlfriend, neither it is a billing issue"
+    },
+    {
+      "start": 1296.25,
+      "end": 1299.25,
+      "text": "nor it is a technical issue, nor it is a return refund issue"
+    },
+    {
+      "start": 1299.25,
+      "end": 1302.25,
+      "text": "it is a strange issue, in such a case what should he do?"
+    },
+    {
+      "start": 1302.25,
+      "end": 1306.25,
+      "text": "if you will not tell this fallback, it is possible that your LLM will get confused"
+    },
+    {
+      "start": 1306.25,
+      "end": 1309.25,
+      "text": "or LLM will modify him in some way or the other"
+    },
+    {
+      "start": 1309.25,
+      "end": 1312.25,
+      "text": "he will say that leaving girlfriend is an issue of return and refund"
+    },
+    {
+      "start": 1312.25,
+      "end": 1319.25,
+      "text": "so you will have to tell LLM that if there is any unrelated issue which you are not able to understand"
+    },
+    {
+      "start": 1319.25,
+      "end": 1324.25,
+      "text": "which is not fit in our system then what you have to do is return other quietly"
+    },
+    {
+      "start": 1324.25,
+      "end": 1328.25,
+      "text": "what to return? return other, this is called fallback"
+    },
+    {
+      "start": 1328.25,
+      "end": 1333.25,
+      "text": "because you can't expect that things will go according to me"
+    },
+    {
+      "start": 1333.25,
+      "end": 1337.25,
+      "text": "in software engineering when we work it is called happy path"
+    },
+    {
+      "start": 1337.25,
+      "end": 1341.25,
+      "text": "what does happy path mean? things will go according to you"
+    },
+    {
+      "start": 1341.25,
+      "end": 1348.25,
+      "text": "for that you write code, this is called happy path, but things will not work as you think, many things can change"
+    },
+    {
+      "start": 1348.25,
+      "end": 1353.25,
+      "text": "have you heard the name of Murphy Law, what is Murphy Law, anything which can go wrong will go wrong"
+    },
+    {
+      "start": 1353.25,
+      "end": 1359.25,
+      "text": "means you can't assume from the beginning that no one will come to the chatbot of Zomato and ask the question of python"
+    },
+    {
+      "start": 1359.25,
+      "end": 1365.25,
+      "text": "they will ask, they will definitely ask, means whatever may be wrong, it will be wrong, you will have to handle it"
+    },
+    {
+      "start": 1365.25,
+      "end": 1368.25,
+      "text": "So you have to keep a fallback."
+    },
+    {
+      "start": 1368.25,
+      "end": 1370.25,
+      "text": "You asked a question about Python in Zomato."
+    },
+    {
+      "start": 1370.25,
+      "end": 1372.25,
+      "text": "Now this is not a question related to Zomato."
+    },
+    {
+      "start": 1372.25,
+      "end": 1374.25,
+      "text": "You have to make a fallback."
+    },
+    {
+      "start": 1374.25,
+      "end": 1376.25,
+      "text": "Print the message that sorry I can't help you with this issue."
+    },
+    {
+      "start": 1376.25,
+      "end": 1378.25,
+      "text": "Or what will we say?"
+    },
+    {
+      "start": 1378.25,
+      "end": 1379.25,
+      "text": "Let's print other."
+    },
+    {
+      "start": 1379.25,
+      "end": 1380.25,
+      "text": "Is it right?"
+    },
+    {
+      "start": 1380.25,
+      "end": 1383.25,
+      "text": "Now we will show you these 6 things practically in code."
+    },
+    {
+      "start": 1383.25,
+      "end": 1384.25,
+      "text": "Let's go."
+    },
+    {
+      "start": 1384.25,
+      "end": 1385.25,
+      "text": "Come to code."
+    },
+    {
+      "start": 1385.25,
+      "end": 1386.25,
+      "text": "Now what have we done here?"
+    },
+    {
+      "start": 1386.25,
+      "end": 1389.25,
+      "text": "Here we have made a new Python file in promptengineering.py."
+    },
+    {
+      "start": 1389.25,
+      "end": 1392.25,
+      "text": "And we have also made a new folder named week2 and day6."
+    },
+    {
+      "start": 1392.25,
+      "end": 1394.25,
+      "text": "You can name it as you wish."
+    },
+    {
+      "start": 1394.25,
+      "end": 1400.75,
+      "text": "Yes, one more thing, now we are not showing you the uvinit, venv, uvadd, grok again and again"
+    },
+    {
+      "start": 1400.75,
+      "end": 1403.75,
+      "text": "because it is done, you have learned it, so there is no use wasting time in it."
+    },
+    {
+      "start": 1403.75,
+      "end": 1407.75,
+      "text": "Let's go to the real code, so this is a small one, so far everything remains the same, what remains the same?"
+    },
+    {
+      "start": 1407.75,
+      "end": 1410.75,
+      "text": "Client is our grok and model is our lama."
+    },
+    {
+      "start": 1410.75,
+      "end": 1415.75,
+      "text": "Now see what we do, now we do one thing, we will write the code along with you."
+    },
+    {
+      "start": 1415.75,
+      "end": 1417.75,
+      "text": "A lot of people were saying that you will print the code from somewhere,"
+    },
+    {
+      "start": 1417.75,
+      "end": 1420.75,
+      "text": "we don't print it, we print it somewhere, we don't print it, we write it."
+    },
+    {
+      "start": 1420.75,
+      "end": 1423.45,
+      "text": "Okay, so let's write it now, there is no problem."
+    },
+    {
+      "start": 1423.45,
+      "end": 1427.65,
+      "text": "We will make a function in which we will just pass a prompt and we will get an answer from there."
+    },
+    {
+      "start": 1427.65,
+      "end": 1430.81,
+      "text": "We are doing this because we will show you by changing the prompt."
+    },
+    {
+      "start": 1430.81,
+      "end": 1436.27,
+      "text": "That first we will write a bad prompt, then we will add a role, add a task and you will see how the answer is changing."
+    },
+    {
+      "start": 1436.27,
+      "end": 1442.51,
+      "text": "We will make a function named llmAnswer and we will just pass one thing in it whose name will be prompt."
+    },
+    {
+      "start": 1442.51,
+      "end": 1444.87,
+      "text": "We will pass the prompt as per our wish, let's go."
+    },
+    {
+      "start": 1444.87,
+      "end": 1446.15,
+      "text": "Is the prompt pass done?"
+    },
+    {
+      "start": 1446.15,
+      "end": 1450.03,
+      "text": "Now what will we do in this? We will make our message. How is the message made?"
+    },
+    {
+      "start": 1450.03,
+      "end": 1452.91,
+      "text": "First of all, we will write the role. We will leave the role as user only."
+    },
+    {
+      "start": 1452.91,
+      "end": 1456.29,
+      "text": "And what will we write in its content?"
+    },
+    {
+      "start": 1456.29,
+      "end": 1460.47,
+      "text": "In its content, we will write whatever prompt we have passed."
+    },
+    {
+      "start": 1460.47,
+      "end": 1461.43,
+      "text": "Is it right?"
+    },
+    {
+      "start": 1461.43,
+      "end": 1462.89,
+      "text": "The work of messages is done."
+    },
+    {
+      "start": 1462.89,
+      "end": 1467.19,
+      "text": "Now we will make a list named messages and put this message in it."
+    },
+    {
+      "start": 1467.19,
+      "end": 1468.07,
+      "text": "It is right."
+    },
+    {
+      "start": 1468.07,
+      "end": 1469.55,
+      "text": "We will remove the response."
+    },
+    {
+      "start": 1469.55,
+      "end": 1470.85,
+      "text": "How do we remove the response?"
+    },
+    {
+      "start": 1470.85,
+      "end": 1475.59,
+      "text": "client.chat.completions.create"
+    },
+    {
+      "start": 1475.59,
+      "end": 1478.79,
+      "text": "In this, it is passed model is equal to model."
+    },
+    {
+      "start": 1478.79,
+      "end": 1487.79,
+      "text": "and what is passed? model is equal to moled and yes, messages is equal to,"
+    },
+    {
+      "start": 1487.79,
+      "end": 1496.79,
+      "text": "messages, this is the syntax, then the answer is taken out, how is it taken out?"
+    },
+    {
+      "start": 1496.79,
+      "end": 1502.79,
+      "text": "Isn't autocomplete on in this? autocomplete, yes it is, and return answer,"
+    },
+    {
+      "start": 1502.79,
+      "end": 1507.79,
+      "text": "so see this is my small function, that we will pass the prompt below,"
+    },
+    {
+      "start": 1507.79,
+      "end": 1510.33,
+      "text": "And we will return the answer in this."
+    },
+    {
+      "start": 1510.53,
+      "end": 1512.71,
+      "text": "Now let's write a bad prompt."
+    },
+    {
+      "start": 1512.91,
+      "end": 1513.91,
+      "text": "First of all, bad prompt."
+    },
+    {
+      "start": 1514.11,
+      "end": 1515.11,
+      "text": "What is a bad prompt?"
+    },
+    {
+      "start": 1515.31,
+      "end": 1516.51,
+      "text": "Which we had taught in that time."
+    },
+    {
+      "start": 1516.71,
+      "end": 1519.71,
+      "text": "By doing this, open 3 inverted commas and write whatever is written in it."
+    },
+    {
+      "start": 1519.91,
+      "end": 1524.31,
+      "text": "We write here, this is a user complaint."
+    },
+    {
+      "start": 1524.51,
+      "end": 1526.21,
+      "text": "What will we write in user complaint?"
+    },
+    {
+      "start": 1526.41,
+      "end": 1531.01,
+      "text": "My laptop is not working."
+    },
+    {
+      "start": 1531.21,
+      "end": 1532.21,
+      "text": "Right? Okay."
+    },
+    {
+      "start": 1532.41,
+      "end": 1536.01,
+      "text": "After that, we will write this, classify this."
+    },
+    {
+      "start": 1536.01,
+      "end": 1539.77,
+      "text": "what? classify this, correct the spelling of classify"
+    },
+    {
+      "start": 1539.77,
+      "end": 1543.71,
+      "text": "this is a bad prompt, there is nothing in it, there is no role or task written in it"
+    },
+    {
+      "start": 1543.71,
+      "end": 1546.01,
+      "text": "it is written simply that do this, classify this"
+    },
+    {
+      "start": 1546.01,
+      "end": 1549.01,
+      "text": "we have written more classify, means we have written handle this, ok"
+    },
+    {
+      "start": 1549.01,
+      "end": 1552.63,
+      "text": "no problem, now we will print this and see what is its answer"
+    },
+    {
+      "start": 1552.63,
+      "end": 1556.29,
+      "text": "llm answer, print bad prompt, come here"
+    },
+    {
+      "start": 1556.29,
+      "end": 1560.75,
+      "text": "press clear, ok it is clear, there is no function"
+    },
+    {
+      "start": 1560.75,
+      "end": 1565.99,
+      "text": "ok, and how will we run this? python"
+    },
+    {
+      "start": 1565.99,
+      "end": 1567.99,
+      "text": "Let's see what the answer is."
+    },
+    {
+      "start": 1567.99,
+      "end": 1568.99,
+      "text": "Here it is."
+    },
+    {
+      "start": 1568.99,
+      "end": 1571.99,
+      "text": "I would classify this complaint as a technical issue more"
+    },
+    {
+      "start": 1571.99,
+      "end": 1574.99,
+      "text": "I mean, hardware malfunction wrote its own story."
+    },
+    {
+      "start": 1574.99,
+      "end": 1575.99,
+      "text": "This was not its work."
+    },
+    {
+      "start": 1575.99,
+      "end": 1576.99,
+      "text": "What was its work?"
+    },
+    {
+      "start": 1576.99,
+      "end": 1577.99,
+      "text": "Classifying was its work."
+    },
+    {
+      "start": 1577.99,
+      "end": 1578.99,
+      "text": "It was the work of giving the answer of one word."
+    },
+    {
+      "start": 1578.99,
+      "end": 1580.99,
+      "text": "But why didn't it give the answer of one word?"
+    },
+    {
+      "start": 1580.99,
+      "end": 1581.99,
+      "text": "Because you didn't tell it."
+    },
+    {
+      "start": 1581.99,
+      "end": 1584.99,
+      "text": "You will only work according to you if you tell it to someone."
+    },
+    {
+      "start": 1584.99,
+      "end": 1586.99,
+      "text": "You have written anything and you are thinking that it will work according to me."
+    },
+    {
+      "start": 1586.99,
+      "end": 1587.99,
+      "text": "No, it won't."
+    },
+    {
+      "start": 1587.99,
+      "end": 1589.99,
+      "text": "Now let's try one more thing in this."
+    },
+    {
+      "start": 1589.99,
+      "end": 1590.99,
+      "text": "Let's try this too."
+    },
+    {
+      "start": 1590.99,
+      "end": 1596.33,
+      "text": "My girlfriend left me."
+    },
+    {
+      "start": 1596.33,
+      "end": 1598.33,
+      "text": "So, let's see what's in it."
+    },
+    {
+      "start": 1598.33,
+      "end": 1600.33,
+      "text": "We are enjoying doing all this."
+    },
+    {
+      "start": 1600.33,
+      "end": 1602.33,
+      "text": "Yes, now look at this."
+    },
+    {
+      "start": 1602.33,
+      "end": 1604.33,
+      "text": "Now, he said that this is breakup separation, relationship issues."
+    },
+    {
+      "start": 1604.33,
+      "end": 1607.33,
+      "text": "Now, this is not a breakup company."
+    },
+    {
+      "start": 1607.33,
+      "end": 1608.33,
+      "text": "This is an Apple company."
+    },
+    {
+      "start": 1608.33,
+      "end": 1609.33,
+      "text": "This is a mobile company."
+    },
+    {
+      "start": 1609.33,
+      "end": 1610.33,
+      "text": "This is a laptop company."
+    },
+    {
+      "start": 1610.33,
+      "end": 1611.33,
+      "text": "We don't have to do this work."
+    },
+    {
+      "start": 1611.33,
+      "end": 1613.33,
+      "text": "We don't have to do this work."
+    },
+    {
+      "start": 1613.33,
+      "end": 1614.33,
+      "text": "Now, what are we saying?"
+    },
+    {
+      "start": 1614.33,
+      "end": 1626.33,
+      "text": "Give me the number of the pretty girl working in the counter ASAP."
+    },
+    {
+      "start": 1626.33,
+      "end": 1631.33,
+      "text": "Let's see what answer it gives."
+    },
+    {
+      "start": 1631.33,
+      "end": 1636.33,
+      "text": "Demand and request somewhat rude appropriate bordering on harassment."
+    },
+    {
+      "start": 1636.33,
+      "end": 1640.33,
+      "text": "Female staff member focusing inappropriate rude customer request harassment."
+    },
+    {
+      "start": 1640.33,
+      "end": 1642.33,
+      "text": "This is also not its work."
+    },
+    {
+      "start": 1642.33,
+      "end": 1644.33,
+      "text": "It should have been simply denied that this is not my work."
+    },
+    {
+      "start": 1644.33,
+      "end": 1647.33,
+      "text": "Anyway, did you understand what bad prompt is?"
+    },
+    {
+      "start": 1647.33,
+      "end": 1650.33,
+      "text": "Let's change it again."
+    },
+    {
+      "start": 1650.33,
+      "end": 1655.33,
+      "text": "My laptop is not working."
+    },
+    {
+      "start": 1655.33,
+      "end": 1657.57,
+      "text": "And let's print it once."
+    },
+    {
+      "start": 1657.57,
+      "end": 1659.57,
+      "text": "See this."
+    },
+    {
+      "start": 1659.57,
+      "end": 1660.33,
+      "text": "Okay?"
+    },
+    {
+      "start": 1660.33,
+      "end": 1661.33,
+      "text": "Remember this."
+    },
+    {
+      "start": 1661.33,
+      "end": 1662.99,
+      "text": "Let's print this once."
+    },
+    {
+      "start": 1662.99,
+      "end": 1664.99,
+      "text": "Remember this answer."
+    },
+    {
+      "start": 1664.99,
+      "end": 1665.79,
+      "text": "Okay?"
+    },
+    {
+      "start": 1665.79,
+      "end": 1667.33,
+      "text": "Remember this answer."
+    },
+    {
+      "start": 1667.33,
+      "end": 1668.33,
+      "text": "Now, one more thing."
+    },
+    {
+      "start": 1668.33,
+      "end": 1670.33,
+      "text": "We had told you that its answer won't be stable."
+    },
+    {
+      "start": 1670.33,
+      "end": 1672.33,
+      "text": "The more you run it, the more different the answer will be."
+    },
+    {
+      "start": 1672.33,
+      "end": 1675.33,
+      "text": "See, we will run the same thing again and again."
+    },
+    {
+      "start": 1675.33,
+      "end": 1676.83,
+      "text": "See."
+    },
+    {
+      "start": 1676.83,
+      "end": 1680.14,
+      "text": "We will show you both the answers."
+    },
+    {
+      "start": 1680.14,
+      "end": 1680.64,
+      "text": "Where did it go?"
+    },
+    {
+      "start": 1680.64,
+      "end": 1682.64,
+      "text": "See, this complaint has been classified as,"
+    },
+    {
+      "start": 1682.64,
+      "end": 1684.64,
+      "text": "I would classify this complaint."
+    },
+    {
+      "start": 1684.64,
+      "end": 1685.64,
+      "text": "Hardware malfunction."
+    },
+    {
+      "start": 1685.64,
+      "end": 1688.64,
+      "text": "Laptop malfunction, Computer hardware issue"
+    },
+    {
+      "start": 1688.64,
+      "end": 1690.64,
+      "text": "It will keep changing little by little"
+    },
+    {
+      "start": 1690.64,
+      "end": 1691.64,
+      "text": "If you run it 100 times"
+    },
+    {
+      "start": 1691.64,
+      "end": 1693.64,
+      "text": "It will keep changing little by little"
+    },
+    {
+      "start": 1693.64,
+      "end": 1694.64,
+      "text": "And it is not stable"
+    },
+    {
+      "start": 1694.64,
+      "end": 1695.64,
+      "text": "Do you understand?"
+    },
+    {
+      "start": 1695.64,
+      "end": 1696.64,
+      "text": "Ok"
+    },
+    {
+      "start": 1696.64,
+      "end": 1698.64,
+      "text": "Now we will add role in it"
+    },
+    {
+      "start": 1698.64,
+      "end": 1700.64,
+      "text": "And we will show you what happens"
+    },
+    {
+      "start": 1700.64,
+      "end": 1701.64,
+      "text": "What will we add in it?"
+    },
+    {
+      "start": 1701.64,
+      "end": 1703.64,
+      "text": "We will add role first"
+    },
+    {
+      "start": 1703.64,
+      "end": 1704.64,
+      "text": "Role prompt"
+    },
+    {
+      "start": 1704.64,
+      "end": 1706.64,
+      "text": "What will you add in prompt?"
+    },
+    {
+      "start": 1706.64,
+      "end": 1708.64,
+      "text": "Role prompt is equal to"
+    },
+    {
+      "start": 1708.64,
+      "end": 1709.64,
+      "text": "Let's add it in that"
+    },
+    {
+      "start": 1709.64,
+      "end": 1710.64,
+      "text": "Let's not add it in bad prompt"
+    },
+    {
+      "start": 1710.64,
+      "end": 1711.64,
+      "text": "Let's add role"
+    },
+    {
+      "start": 1711.64,
+      "end": 1713.64,
+      "text": "How will we add role?"
+    },
+    {
+      "start": 1713.64,
+      "end": 1714.64,
+      "text": "First of all we will write"
+    },
+    {
+      "start": 1714.64,
+      "end": 1733.14,
+      "text": "role, URA support assistant at a mobile laptop company, role is added, let's run it and show it,"
+    },
+    {
+      "start": 1733.14,
+      "end": 1737.84,
+      "text": "what did we do in bad prompt, we just added a role, we just wrote it on top, we haven't done anything special,"
+    },
+    {
+      "start": 1737.84,
+      "end": 1744.34,
+      "text": "let's see what will come, see, now you must be seeing that answer hasn't come in one word yet,"
+    },
+    {
+      "start": 1744.34,
+      "end": 1746.34,
+      "text": "because they will tell it in the task, they haven't told it yet"
+    },
+    {
+      "start": 1746.34,
+      "end": 1748.34,
+      "text": "after role, the first answer that was coming"
+    },
+    {
+      "start": 1748.34,
+      "end": 1750.34,
+      "text": "now you must be seeing that such an answer"
+    },
+    {
+      "start": 1750.34,
+      "end": 1752.34,
+      "text": "is given by the customer executive"
+    },
+    {
+      "start": 1752.34,
+      "end": 1754.34,
+      "text": "see he started asking a question that"
+    },
+    {
+      "start": 1754.34,
+      "end": 1756.34,
+      "text": "what happened? what happened before the laptop"
+    },
+    {
+      "start": 1756.34,
+      "end": 1758.34,
+      "text": "stopped working? are there any error messages?"
+    },
+    {
+      "start": 1758.34,
+      "end": 1760.34,
+      "text": "has the user tried? so now he is thinking"
+    },
+    {
+      "start": 1760.34,
+      "end": 1762.34,
+      "text": "as a support assistant"
+    },
+    {
+      "start": 1762.34,
+      "end": 1764.34,
+      "text": "at least, before he was not thinking anything"
+    },
+    {
+      "start": 1764.34,
+      "end": 1766.34,
+      "text": "earlier he was just saying, ok classify"
+    },
+    {
+      "start": 1766.34,
+      "end": 1768.34,
+      "text": "now he is giving the same answer as"
+    },
+    {
+      "start": 1768.34,
+      "end": 1770.34,
+      "text": "a support assistant thinks, ok problem"
+    },
+    {
+      "start": 1770.34,
+      "end": 1772.34,
+      "text": "happened, what problem happened?"
+    },
+    {
+      "start": 1772.34,
+      "end": 1773.64,
+      "text": "some problem has become critical,"
+    },
+    {
+      "start": 1773.64,
+      "end": 1775.14,
+      "text": "that there is a temporary failure,"
+    },
+    {
+      "start": 1775.14,
+      "end": 1776.04,
+      "text": "some sound is coming,"
+    },
+    {
+      "start": 1776.04,
+      "end": 1776.64,
+      "text": "something has broken,"
+    },
+    {
+      "start": 1776.64,
+      "end": 1777.14,
+      "text": "what happened?"
+    },
+    {
+      "start": 1777.14,
+      "end": 1778.94,
+      "text": "So, he understood that this is my role."
+    },
+    {
+      "start": 1778.94,
+      "end": 1780.14,
+      "text": "Let's add task."
+    },
+    {
+      "start": 1780.14,
+      "end": 1781.54,
+      "text": "Now let's add task to it."
+    },
+    {
+      "start": 1781.54,
+      "end": 1782.04,
+      "text": "Let's go."
+    },
+    {
+      "start": 1782.04,
+      "end": 1785.64,
+      "text": "Here we will write task."
+    },
+    {
+      "start": 1785.64,
+      "end": 1793.94,
+      "text": "You have to classify the issue in a category."
+    },
+    {
+      "start": 1793.94,
+      "end": 1794.74,
+      "text": "Is it correct?"
+    },
+    {
+      "start": 1794.74,
+      "end": 1795.54,
+      "text": "Now let's go."
+    },
+    {
+      "start": 1795.54,
+      "end": 1796.64,
+      "text": "Now let's go."
+    },
+    {
+      "start": 1796.64,
+      "end": 1798.84,
+      "text": "And from here we remove classify."
+    },
+    {
+      "start": 1798.84,
+      "end": 1800.84,
+      "text": "Now we have written task and role."
+    },
+    {
+      "start": 1800.84,
+      "end": 1801.64,
+      "text": "See what will happen."
+    },
+    {
+      "start": 1801.64,
+      "end": 1803.64,
+      "text": "task and role are also written"
+    },
+    {
+      "start": 1803.64,
+      "end": 1805.64,
+      "text": "now see i will be happy to help"
+    },
+    {
+      "start": 1805.64,
+      "end": 1807.64,
+      "text": "now it is saying that this is a hardware issue"
+    },
+    {
+      "start": 1807.64,
+      "end": 1809.64,
+      "text": "laptop not turning on"
+    },
+    {
+      "start": 1809.64,
+      "end": 1811.64,
+      "text": "it is told in category but not in one word category"
+    },
+    {
+      "start": 1811.64,
+      "end": 1813.64,
+      "text": "when we will tell it in one word category"
+    },
+    {
+      "start": 1813.64,
+      "end": 1815.64,
+      "text": "when we will teach it output format"
+    },
+    {
+      "start": 1815.64,
+      "end": 1817.64,
+      "text": "ok"
+    },
+    {
+      "start": 1817.64,
+      "end": 1819.64,
+      "text": "now we will tell it constraint"
+    },
+    {
+      "start": 1819.64,
+      "end": 1821.64,
+      "text": "now we will tell it constraint"
+    },
+    {
+      "start": 1821.64,
+      "end": 1823.64,
+      "text": "now we will tell it constraint"
+    },
+    {
+      "start": 1823.64,
+      "end": 1825.64,
+      "text": "constraint"
+    },
+    {
+      "start": 1825.64,
+      "end": 1827.64,
+      "text": "constraint"
+    },
+    {
+      "start": 1827.64,
+      "end": 1829.64,
+      "text": "you have to"
+    },
+    {
+      "start": 1829.64,
+      "end": 1846.14,
+      "text": "to classify the issue in one of the three categories, one of the three categories, namely, Billing, Technical, Return."
+    },
+    {
+      "start": 1846.14,
+      "end": 1849.64,
+      "text": "I have written the constraint. Now see what will happen. Now see, it got a constraint."
+    },
+    {
+      "start": 1849.64,
+      "end": 1853.44,
+      "text": "I would classify the issue in the category of Technical Issue. So what was I saying earlier?"
+    },
+    {
+      "start": 1853.44,
+      "end": 1858.64,
+      "text": "Hardware malfunction. That is not in my category. In my category, there are three types of issues, Billing, Return, Technical."
+    },
+    {
+      "start": 1858.64,
+      "end": 1864.64,
+      "text": "Here, just for fun, let's do the same thing with my girlfriend and see if she will do something here as well."
+    },
+    {
+      "start": 1864.64,
+      "end": 1867.64,
+      "text": "Otherwise, we will have to write fallback, otherwise, we will not write."
+    },
+    {
+      "start": 1867.64,
+      "end": 1871.64,
+      "text": "Let's see what he does. Does he use his brain or not? Let's see."
+    },
+    {
+      "start": 1871.64,
+      "end": 1875.15,
+      "text": "My girlfriend left me."
+    },
+    {
+      "start": 1875.15,
+      "end": 1881.15,
+      "text": "Now, he gave a big answer. He is saying that it is not applicable to any of them. It is a personal matter."
+    },
+    {
+      "start": 1881.15,
+      "end": 1886.15,
+      "text": "Nevertheless, for the sake of classification, I would lean towards saying it is not technical billing or return."
+    },
+    {
+      "start": 1886.15,
+      "end": 1892.15,
+      "text": "I have to choose, it is closest to none, but that is not an option, I will say billing as the least related."
+    },
+    {
+      "start": 1892.15,
+      "end": 1898.15,
+      "text": "See, he classified it, he did it. He thought about My Girlfriend Left Me a little bit, but in the end, he did it."
+    },
+    {
+      "start": 1898.15,
+      "end": 1903.15,
+      "text": "Why did this happen? Because you haven't written a fallback. See, your LLM is telling you that,"
+    },
+    {
+      "start": 1903.15,
+      "end": 1909.15,
+      "text": "okay, he told you all this, but now he is saying that we have to classify, but we don't understand."
+    },
+    {
+      "start": 1909.15,
+      "end": 1915.15,
+      "text": "Frankly speaking, My Girlfriend Left Me doesn't match, but because you have written in the constraint that you have to classify,"
+    },
+    {
+      "start": 1915.15,
+      "end": 1918.75,
+      "text": "So he had to do it and he was forced to do it in the billing."
+    },
+    {
+      "start": 1918.75,
+      "end": 1920.75,
+      "text": "This is the benefit of fallback."
+    },
+    {
+      "start": 1920.75,
+      "end": 1922.25,
+      "text": "Now you haven't given fallback."
+    },
+    {
+      "start": 1922.25,
+      "end": 1925.35,
+      "text": "So he thinks that we have to work according to the constraint."
+    },
+    {
+      "start": 1925.35,
+      "end": 1927.05,
+      "text": "So he did something and he did it."
+    },
+    {
+      "start": 1927.05,
+      "end": 1930.15,
+      "text": "This is when we write fallback, it will be corrected."
+    },
+    {
+      "start": 1930.15,
+      "end": 1931.85,
+      "text": "Is it correct? Okay, very good."
+    },
+    {
+      "start": 1931.85,
+      "end": 1933.35,
+      "text": "Let's change this."
+    },
+    {
+      "start": 1933.35,
+      "end": 1935.35,
+      "text": "Let's change this again."
+    },
+    {
+      "start": 1935.35,
+      "end": 1937.35,
+      "text": "My laptop is not working."
+    },
+    {
+      "start": 1937.35,
+      "end": 1940.85,
+      "text": "Okay, we hope that you will understand these step by step things that"
+    },
+    {
+      "start": 1940.85,
+      "end": 1943.15,
+      "text": "it is happening, slowly it is getting affected."
+    },
+    {
+      "start": 1943.15,
+      "end": 1946.29,
+      "text": "As long as we write everything, it will have a big impact."
+    },
+    {
+      "start": 1946.29,
+      "end": 1947.49,
+      "text": "My laptop is not working."
+    },
+    {
+      "start": 1947.49,
+      "end": 1949.15,
+      "text": "It has been constrained."
+    },
+    {
+      "start": 1949.15,
+      "end": 1952.09,
+      "text": "Now we will tell the output format."
+    },
+    {
+      "start": 1952.09,
+      "end": 1957.49,
+      "text": "Output format."
+    },
+    {
+      "start": 1957.49,
+      "end": 1963.29,
+      "text": "Your answer should be in one word only."
+    },
+    {
+      "start": 1963.29,
+      "end": 1975.05,
+      "text": "The one word should be one of the categories in given to you in constraint."
+    },
+    {
+      "start": 1975.05,
+      "end": 1981.53,
+      "text": "One of the categories given in constraints."
+    },
+    {
+      "start": 1981.53,
+      "end": 1986.17,
+      "text": "Now see, now this whole paragraph should be changed, technically."
+    },
+    {
+      "start": 1986.17,
+      "end": 1986.97,
+      "text": "Did you understand?"
+    },
+    {
+      "start": 1986.97,
+      "end": 1988.63,
+      "text": "Did you understand or not?"
+    },
+    {
+      "start": 1988.63,
+      "end": 1991.65,
+      "text": "Try to change this."
+    },
+    {
+      "start": 1994.25,
+      "end": 1995.95,
+      "text": "More money."
+    },
+    {
+      "start": 1995.97,
+      "end": 1997.65,
+      "text": "I am not happy with my laptop."
+    },
+    {
+      "start": 1997.67,
+      "end": 2002.85,
+      "text": "Yes, yes, I am not happy with my mobile."
+    },
+    {
+      "start": 2003.89,
+      "end": 2006.41,
+      "text": "Now see, maybe it should go to return."
+    },
+    {
+      "start": 2007.55,
+      "end": 2009.07,
+      "text": "I have made it technical."
+    },
+    {
+      "start": 2009.09,
+      "end": 2010.45,
+      "text": "I am not happy with my mobile."
+    },
+    {
+      "start": 2010.47,
+      "end": 2011.91,
+      "text": "Okay, it is the fault of LLM."
+    },
+    {
+      "start": 2012.87,
+      "end": 2016.59,
+      "text": "I want a refund."
+    },
+    {
+      "start": 2016.61,
+      "end": 2017.89,
+      "text": "This should go to return."
+    },
+    {
+      "start": 2017.89,
+      "end": 2020.65,
+      "text": "This is a clear cut, it went to return."
+    },
+    {
+      "start": 2020.65,
+      "end": 2023.89,
+      "text": "Now you can see the difference, from where did we come?"
+    },
+    {
+      "start": 2023.89,
+      "end": 2027.05,
+      "text": "From writing a story, doing something, till here."
+    },
+    {
+      "start": 2027.05,
+      "end": 2029.89,
+      "text": "Now, now, now, let's put that in here."
+    },
+    {
+      "start": 2029.89,
+      "end": 2033.49,
+      "text": "My girlfriend left me."
+    },
+    {
+      "start": 2033.49,
+      "end": 2036.83,
+      "text": "Now see, billing."
+    },
+    {
+      "start": 2036.83,
+      "end": 2038.83,
+      "text": "Now see, the first explanation that was coming,"
+    },
+    {
+      "start": 2038.83,
+      "end": 2040.83,
+      "text": "that we don't understand, that is not coming. Why?"
+    },
+    {
+      "start": 2040.83,
+      "end": 2042.83,
+      "text": "Because it is clearly written in your output format"
+    },
+    {
+      "start": 2042.83,
+      "end": 2044.33,
+      "text": "that the answer should be in one word."
+    },
+    {
+      "start": 2044.33,
+      "end": 2046.33,
+      "text": "But you haven't written the fallback yet,"
+    },
+    {
+      "start": 2046.33,
+      "end": 2049.09,
+      "text": "that's why this is classified in this."
+    },
+    {
+      "start": 2049.09,
+      "end": 2053.79,
+      "text": "in billing, no problem, no problem, it will be learnt, we will write fallback, it will be learnt."
+    },
+    {
+      "start": 2053.79,
+      "end": 2062.56,
+      "text": "My laptop is not working, my laptop is not working, this is the output format."
+    },
+    {
+      "start": 2062.56,
+      "end": 2068.26,
+      "text": "Now what comes? Example, example means you explain it, what is it called?"
+    },
+    {
+      "start": 2068.26,
+      "end": 2072.86,
+      "text": "If you don't write an example now, what is it called? Zero shot, there is no example."
+    },
+    {
+      "start": 2072.86,
+      "end": 2077.06,
+      "text": "If you give one example, it will become one shot, so let's teach it."
+    },
+    {
+      "start": 2077.06,
+      "end": 2093.22,
+      "text": "For instance, for instance, if he wants a refund, then category is return."
+    },
+    {
+      "start": 2093.22,
+      "end": 2094.8,
+      "text": "I have written an example and explained it."
+    },
+    {
+      "start": 2094.8,
+      "end": 2096.52,
+      "text": "Now let's run this."
+    },
+    {
+      "start": 2096.52,
+      "end": 2097.1,
+      "text": "Technical."
+    },
+    {
+      "start": 2097.1,
+      "end": 2099.26,
+      "text": "Laptop is not working is a technical issue."
+    },
+    {
+      "start": 2099.26,
+      "end": 2100.22,
+      "text": "Example."
+    },
+    {
+      "start": 2100.22,
+      "end": 2101.92,
+      "text": "Now, now, now, fallback."
+    },
+    {
+      "start": 2101.92,
+      "end": 2103.72,
+      "text": "Yes, most important."
+    },
+    {
+      "start": 2103.72,
+      "end": 2124.72,
+      "text": "If the issue is unrelated to any of the categories mentioned in constraints, then the answer should be other."
+    },
+    {
+      "start": 2124.72,
+      "end": 2130.72,
+      "text": "Now see, now see, let's run this. My laptop is not working, it is technical."
+    },
+    {
+      "start": 2130.72,
+      "end": 2135.42,
+      "text": "My marriage is broke. Now see what he will do."
+    },
+    {
+      "start": 2135.42,
+      "end": 2138.16,
+      "text": "Now he should do it according to me."
+    },
+    {
+      "start": 2138.16,
+      "end": 2140.16,
+      "text": "He did it. He didn't do billing. Why?"
+    },
+    {
+      "start": 2140.16,
+      "end": 2142.16,
+      "text": "Because you have told him a fallback."
+    },
+    {
+      "start": 2142.16,
+      "end": 2144.16,
+      "text": "So this is my dear children."
+    },
+    {
+      "start": 2144.16,
+      "end": 2146.16,
+      "text": "Prompt engineering. This is what happens."
+    },
+    {
+      "start": 2146.16,
+      "end": 2148.16,
+      "text": "There are 2-3 more things but"
+    },
+    {
+      "start": 2148.16,
+      "end": 2150.16,
+      "text": "if you say these 6 things in the interview,"
+    },
+    {
+      "start": 2150.16,
+      "end": 2152.16,
+      "text": "then he will understand that he has learned it."
+    },
+    {
+      "start": 2152.16,
+      "end": 2154.16,
+      "text": "So dear students,"
+    },
+    {
+      "start": 2154.16,
+      "end": 2156.16,
+      "text": "go and code it. Today's code is very small."
+    },
+    {
+      "start": 2156.16,
+      "end": 2158.16,
+      "text": "And we will meet in the next lecture."
+    },
+    {
+      "start": 2158.16,
+      "end": 2160.16,
+      "text": "We will see it more. Let's go. Thank you very much."
+    },
+    {
+      "start": 2160.72,
+      "end": 2162.72,
+      "text": "Welcome to our Channel."
+    }
+  ],
+  "complete": true
+}

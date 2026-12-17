@@ -1,0 +1,1565 @@
+{
+  "lecture": 16,
+  "video_id": "hSDo59FppOU",
+  "title": "How I Automated My Entire Job Search | SBKI JOB LGEGI",
+  "playlist_id": "PLW4OpyGE0RdY",
+  "model": "large-v3",
+  "source_language": "hi",
+  "language": "en",
+  "task": "translate",
+  "sample_only": false,
+  "duration": 902.336,
+  "segments": [
+    {
+      "start": 0.37,
+      "end": 2.37,
+      "text": "Let's automate your job search process."
+    },
+    {
+      "start": 2.37,
+      "end": 5.37,
+      "text": "You will get this email every day."
+    },
+    {
+      "start": 5.37,
+      "end": 7.37,
+      "text": "According to your resume,"
+    },
+    {
+      "start": 7.37,
+      "end": 10.37,
+      "text": "the job search that is most likely to be selected"
+    },
+    {
+      "start": 10.37,
+      "end": 12.37,
+      "text": "and matches your profile"
+    },
+    {
+      "start": 12.37,
+      "end": 14.37,
+      "text": "you will get this email every day."
+    },
+    {
+      "start": 14.37,
+      "end": 16.37,
+      "text": "You will also get the link to apply."
+    },
+    {
+      "start": 16.37,
+      "end": 18.37,
+      "text": "You have to open it and apply comfortably."
+    },
+    {
+      "start": 18.37,
+      "end": 21.37,
+      "text": "This does not mean that you have to do the job search"
+    },
+    {
+      "start": 21.37,
+      "end": 23.37,
+      "text": "completely on this."
+    },
+    {
+      "start": 23.37,
+      "end": 25.37,
+      "text": "Do the rest of the work."
+    },
+    {
+      "start": 25.37,
+      "end": 26.37,
+      "text": "Do cold emails."
+    },
+    {
+      "start": 26.37,
+      "end": 28.37,
+      "text": "Apply normally."
+    },
+    {
+      "start": 28.37,
+      "end": 29.37,
+      "text": "But do this for sure."
+    },
+    {
+      "start": 29.37,
+      "end": 34.37,
+      "text": "this work should be done first in the evening"
+    },
+    {
+      "start": 34.37,
+      "end": 37.37,
+      "text": "in 10 lines we will teach you how to run it"
+    },
+    {
+      "start": 37.37,
+      "end": 40.37,
+      "text": "we have written the code, you don't need to understand anything"
+    },
+    {
+      "start": 40.37,
+      "end": 43.37,
+      "text": "you don't need to know anything, if you have a laptop or a git"
+    },
+    {
+      "start": 43.37,
+      "end": 45.37,
+      "text": "we will teach you how to run it"
+    },
+    {
+      "start": 45.37,
+      "end": 47.37,
+      "text": "now how does it work?"
+    },
+    {
+      "start": 47.37,
+      "end": 49.37,
+      "text": "a lot of people will tell you that I have made a cloud"
+    },
+    {
+      "start": 49.37,
+      "end": 51.37,
+      "text": "which works on LinkedIn and Naukri"
+    },
+    {
+      "start": 51.37,
+      "end": 53.37,
+      "text": "no, it is making a board work"
+    },
+    {
+      "start": 53.37,
+      "end": 55.37,
+      "text": "LinkedIn and Naukri is a marketplace of jobs"
+    },
+    {
+      "start": 55.37,
+      "end": 56.37,
+      "text": "it is like Instagram"
+    },
+    {
+      "start": 56.37,
+      "end": 61.77,
+      "text": "If Claude is not allowed to enter there, he can't read anything, so it's just a matter of making a good work."
+    },
+    {
+      "start": 61.77,
+      "end": 65.13,
+      "text": "From where are we taking the job? LinkedIn job is a marketplace."
+    },
+    {
+      "start": 65.13,
+      "end": 72.21,
+      "text": "The software ATS, the applicant tracking system website, like Greenhouse is a website that is applied in the real world."
+    },
+    {
+      "start": 72.21,
+      "end": 76.05,
+      "text": "Where do you go from LinkedIn? Apply here. Where do you go after apply here?"
+    },
+    {
+      "start": 76.05,
+      "end": 78.81,
+      "text": "Are you taking a job from there or are you scraping a job from there?"
+    },
+    {
+      "start": 78.81,
+      "end": 85.01,
+      "text": "According to your resume, you are getting the best job, that's why the link of apply is not opening in LinkedIn job."
+    },
+    {
+      "start": 85.01,
+      "end": 88.01,
+      "text": "Directly where the company is, like we show you where it is opening."
+    },
+    {
+      "start": 88.01,
+      "end": 91.01,
+      "text": "Look at this Greenhouse, what is Greenhouse? It is an ATS website."
+    },
+    {
+      "start": 91.01,
+      "end": 94.01,
+      "text": "Scraping is done here, there is no scrapping on LinkedIn."
+    },
+    {
+      "start": 94.01,
+      "end": 97.01,
+      "text": "When you are told that don't make a mess on LinkedIn."
+    },
+    {
+      "start": 97.01,
+      "end": 100.01,
+      "text": "Look, what you have to do, we will tell you what to do step by step."
+    },
+    {
+      "start": 100.01,
+      "end": 103.01,
+      "text": "The whole step is written in the doc, but we will show you once."
+    },
+    {
+      "start": 103.01,
+      "end": 107.01,
+      "text": "See, the whole step is written in the doc, but we will run it for you."
+    },
+    {
+      "start": 107.01,
+      "end": 111.01,
+      "text": "First of all, this is my code, forget about it, if you want to understand, it is according to you."
+    },
+    {
+      "start": 111.01,
+      "end": 114.01,
+      "text": "First of all, go to your desktop and create a new folder."
+    },
+    {
+      "start": 114.01,
+      "end": 116.01,
+      "text": "Go to your desktop and create a folder."
+    },
+    {
+      "start": 116.01,
+      "end": 118.01,
+      "text": "Let's call it jobdemo."
+    },
+    {
+      "start": 118.01,
+      "end": 120.01,
+      "text": "What do we call it? Jobdemo."
+    },
+    {
+      "start": 120.01,
+      "end": 122.01,
+      "text": "After that, what do we have to do? We have come to VS Code."
+    },
+    {
+      "start": 122.01,
+      "end": 126.01,
+      "text": "Open a new window in VS Code and open your jobdemo."
+    },
+    {
+      "start": 126.01,
+      "end": 127.01,
+      "text": "So, jobhunt."
+    },
+    {
+      "start": 127.01,
+      "end": 129.01,
+      "text": "Where is it? Where is it?"
+    },
+    {
+      "start": 129.01,
+      "end": 130.01,
+      "text": "Open folder."
+    },
+    {
+      "start": 130.01,
+      "end": 132.01,
+      "text": "And it must have opened on my desktop."
+    },
+    {
+      "start": 132.01,
+      "end": 133.01,
+      "text": "Jobdemo."
+    },
+    {
+      "start": 133.01,
+      "end": 134.01,
+      "text": "Open it."
+    },
+    {
+      "start": 134.01,
+      "end": 135.01,
+      "text": "Open it on your VS Code."
+    },
+    {
+      "start": 135.01,
+      "end": 136.01,
+      "text": "Come here."
+    },
+    {
+      "start": 136.01,
+      "end": 137.01,
+      "text": "Okay."
+    },
+    {
+      "start": 137.01,
+      "end": 138.01,
+      "text": "Now let's start."
+    },
+    {
+      "start": 138.01,
+      "end": 140.01,
+      "text": "Now we will start telling you what you have to do."
+    },
+    {
+      "start": 140.01,
+      "end": 169.01,
+      "text": "Now see there is nothing in this, no file, no code, nothing, now see what happens, first of all open your terminal, let's make it a little bigger, after that clone it directly from my git, run this exact command, this is also written in the setup, clone it directly from my git, see the whole folder will be made, see if you make a pwp folder, everything is there in this, see everything is there in this, everything is there in this, very good, after that what you have to do in this folder, do cd, what to do in this folder, do cd, come here, after that, first of all see if there is python or not,"
+    },
+    {
+      "start": 169.01,
+      "end": 179.01,
+      "text": "Python version, whether you have Python or not, we are assuming that if you are a software engineer, you should have Python, if not, then install it, download it and you should have Python, everything is in Python,"
+    },
+    {
+      "start": 179.01,
+      "end": 188.01,
+      "text": "after that what you have to do, you have to do VENV, virtual environment, those who are following the AI series, they will know what virtual environment is, do this, once there is an error, run it again,"
+    },
+    {
+      "start": 188.01,
+      "end": 216.31,
+      "text": "I don't know why my error comes once, you will run it again, it will be done, after that activate your venv, after that activate your venv, how to activate, it is done like this, activate.ps1, we are telling this in windows, it is activated, see here venv came, means it is activated, after that what to do, after that see what to do, what is written in the next step, where is the next step, what is written in the next step, venv is activated, yes, python venv, do this work, do this,"
+    },
+    {
+      "start": 216.31,
+      "end": 220.55,
+      "text": "Ok, this was already done."
+    },
+    {
+      "start": 220.55,
+      "end": 222.55,
+      "text": "Ok, this was already done. No problem."
+    },
+    {
+      "start": 222.55,
+      "end": 223.55,
+      "text": "What is the next step?"
+    },
+    {
+      "start": 223.55,
+      "end": 225.55,
+      "text": "The next step is to install the requirement."
+    },
+    {
+      "start": 225.55,
+      "end": 226.55,
+      "text": "You will write one line."
+    },
+    {
+      "start": 226.55,
+      "end": 228.55,
+      "text": "All the requirements will be installed."
+    },
+    {
+      "start": 228.55,
+      "end": 230.55,
+      "text": "Whatever I have, whatever was in my laptop,"
+    },
+    {
+      "start": 230.55,
+      "end": 231.55,
+      "text": "will come in your laptop."
+    },
+    {
+      "start": 231.55,
+      "end": 232.55,
+      "text": "As soon as you write one line."
+    },
+    {
+      "start": 232.55,
+      "end": 233.55,
+      "text": "Ok."
+    },
+    {
+      "start": 233.55,
+      "end": 234.55,
+      "text": "Requirement is done."
+    },
+    {
+      "start": 234.55,
+      "end": 235.55,
+      "text": "Remove this."
+    },
+    {
+      "start": 235.55,
+      "end": 236.55,
+      "text": "Remove this."
+    },
+    {
+      "start": 236.55,
+      "end": 237.55,
+      "text": "What is the next step?"
+    },
+    {
+      "start": 237.55,
+      "end": 240.55,
+      "text": "The next step is to open your resume."
+    },
+    {
+      "start": 240.55,
+      "end": 241.55,
+      "text": "Open your resume."
+    },
+    {
+      "start": 241.55,
+      "end": 242.55,
+      "text": "Where is your resume?"
+    },
+    {
+      "start": 242.55,
+      "end": 243.55,
+      "text": "Like this is my resume."
+    },
+    {
+      "start": 243.55,
+      "end": 244.55,
+      "text": "Copy this."
+    },
+    {
+      "start": 244.55,
+      "end": 245.55,
+      "text": "Go to your folder."
+    },
+    {
+      "start": 245.55,
+      "end": 247.55,
+      "text": "Go to this folder and paste the resume."
+    },
+    {
+      "start": 247.55,
+      "end": 250.55,
+      "text": "and paste it in resume pwp very good"
+    },
+    {
+      "start": 250.55,
+      "end": 253.55,
+      "text": "come back now run this and see"
+    },
+    {
+      "start": 253.55,
+      "end": 256.55,
+      "text": "is it working or not if it works then everything will work"
+    },
+    {
+      "start": 256.55,
+      "end": 259.55,
+      "text": "if it doesn't work then there is some error in python"
+    },
+    {
+      "start": 259.55,
+      "end": 262.55,
+      "text": "see it worked"
+    },
+    {
+      "start": 262.55,
+      "end": 265.55,
+      "text": "this is a demo not a mock"
+    },
+    {
+      "start": 265.55,
+      "end": 268.55,
+      "text": "to see if everything is working or not"
+    },
+    {
+      "start": 268.55,
+      "end": 271.55,
+      "text": "now what you have to do"
+    },
+    {
+      "start": 271.55,
+      "end": 274.55,
+      "text": "you can use any llm"
+    },
+    {
+      "start": 274.55,
+      "end": 277.55,
+      "text": "but free plan is available in gemini"
+    },
+    {
+      "start": 277.55,
+      "end": 297.55,
+      "text": "Next you have to go to this website and go to Gemini, now you can see my API key, we can't show you the API key in the video, but you have to do create API key from here, after that you will get a key, you will get a very big string, you have to copy it from somewhere, it is called the Gemini key."
+    },
+    {
+      "start": 297.55,
+      "end": 300.55,
+      "text": "click on it and API key will be created"
+    },
+    {
+      "start": 300.55,
+      "end": 303.55,
+      "text": "now this step is also finished"
+    },
+    {
+      "start": 303.55,
+      "end": 306.55,
+      "text": "now generate API is created"
+    },
+    {
+      "start": 306.55,
+      "end": 309.55,
+      "text": "now you have to run this command"
+    },
+    {
+      "start": 309.55,
+      "end": 312.55,
+      "text": "now your ENV file is created"
+    },
+    {
+      "start": 312.55,
+      "end": 315.55,
+      "text": "now we will show you our ENV file"
+    },
+    {
+      "start": 315.55,
+      "end": 318.55,
+      "text": "now in this ENV file"
+    },
+    {
+      "start": 318.55,
+      "end": 321.55,
+      "text": "there are two things"
+    },
+    {
+      "start": 321.55,
+      "end": 324.55,
+      "text": "you don't have to change anything"
+    },
+    {
+      "start": 324.55,
+      "end": 354.53,
+      "text": "so you have to paste the key you have got and now we will tell you about the email, but you have to paste the Gemini you have got here, we can't show you by pasting, your key is like your password, so it can't be shown, so whatever you get from there, we will paste it here, now stop about that, what to do next, the next thing you have to do is that you have to do your email, now you are looking at another section, SMTP, so how will this email come, on which email will it come, so for that you have to have a Google password, we will show you how to make it,"
+    },
+    {
+      "start": 354.53,
+      "end": 368.53,
+      "text": "First of all, go to this link, if you go here, then its password is not your Gmail password, this is the password of my Google account, it is a different password, it is a 16-digit password."
+    },
+    {
+      "start": 368.53,
+      "end": 377.53,
+      "text": "So first of all, go here and log in, whatever your Gmail password is, log in, there you will go, there you will be told by Google that this is your password or your 16-digit password."
+    },
+    {
+      "start": 377.53,
+      "end": 379.53,
+      "text": "what you have to do in that is"
+    },
+    {
+      "start": 379.53,
+      "end": 381.53,
+      "text": "as it is"
+    },
+    {
+      "start": 381.53,
+      "end": 382.53,
+      "text": "host as it is"
+    },
+    {
+      "start": 382.53,
+      "end": 383.53,
+      "text": "here"
+    },
+    {
+      "start": 383.53,
+      "end": 384.53,
+      "text": "do your email"
+    },
+    {
+      "start": 384.53,
+      "end": 385.53,
+      "text": "here whatever is at the red"
+    },
+    {
+      "start": 385.53,
+      "end": 386.53,
+      "text": "gmail.com"
+    },
+    {
+      "start": 386.53,
+      "end": 387.53,
+      "text": "or whatever you want"
+    },
+    {
+      "start": 387.53,
+      "end": 389.53,
+      "text": "here do your gmail"
+    },
+    {
+      "start": 389.53,
+      "end": 390.53,
+      "text": "on smtp user"
+    },
+    {
+      "start": 390.53,
+      "end": 391.53,
+      "text": "same thing"
+    },
+    {
+      "start": 391.53,
+      "end": 392.53,
+      "text": "do it in mail2"
+    },
+    {
+      "start": 392.53,
+      "end": 393.53,
+      "text": "mail2"
+    },
+    {
+      "start": 393.53,
+      "end": 394.53,
+      "text": "do it"
+    },
+    {
+      "start": 394.53,
+      "end": 395.53,
+      "text": "here"
+    },
+    {
+      "start": 395.53,
+      "end": 396.53,
+      "text": "the 16 digit password"
+    },
+    {
+      "start": 396.53,
+      "end": 397.53,
+      "text": "you will get"
+    },
+    {
+      "start": 397.53,
+      "end": 398.53,
+      "text": "what"
+    },
+    {
+      "start": 398.53,
+      "end": 399.53,
+      "text": "16 digit password"
+    },
+    {
+      "start": 399.53,
+      "end": 400.53,
+      "text": "you will get from there"
+    },
+    {
+      "start": 400.53,
+      "end": 401.53,
+      "text": "you have to paste it here"
+    },
+    {
+      "start": 401.53,
+      "end": 402.53,
+      "text": "so in env file"
+    },
+    {
+      "start": 402.53,
+      "end": 403.53,
+      "text": "all these changes should be there"
+    },
+    {
+      "start": 403.53,
+      "end": 404.53,
+      "text": "what should be there"
+    },
+    {
+      "start": 404.53,
+      "end": 405.53,
+      "text": "gemini key should be there"
+    },
+    {
+      "start": 405.53,
+      "end": 406.53,
+      "text": "after that"
+    },
+    {
+      "start": 406.53,
+      "end": 414.53,
+      "text": "you have to change it here and here and if you log in with that link, then you will get the password of 16 digits like a credit card."
+    },
+    {
+      "start": 414.53,
+      "end": 422.53,
+      "text": "So do all this work, we will meet you, we will do our own, we will show you later, we will show you later, come in the next part."
+    },
+    {
+      "start": 422.53,
+      "end": 428.53,
+      "text": "Once it is done, we have done our own on ENV, we hope that you will also do it, now come in this, see this page companies.yml"
+    },
+    {
+      "start": 428.53,
+      "end": 435.53,
+      "text": "Now see in this, you must be seeing 15 companies, Stripe, Databricks, OpenAI, Linear, Venta, all these companies have been done."
+    },
+    {
+      "start": 435.53,
+      "end": 438.53,
+      "text": "But this company is according to me and according to you it will be another company."
+    },
+    {
+      "start": 438.53,
+      "end": 443.53,
+      "text": "Now how will you know that this is Greenhouse, Stripe, Cloudflare?"
+    },
+    {
+      "start": 443.53,
+      "end": 444.53,
+      "text": "How will you know this?"
+    },
+    {
+      "start": 444.53,
+      "end": 447.53,
+      "text": "So to know this, a prompt is written here."
+    },
+    {
+      "start": 447.53,
+      "end": 448.53,
+      "text": "See this."
+    },
+    {
+      "start": 448.53,
+      "end": 450.53,
+      "text": "Start copying the prompt from here."
+    },
+    {
+      "start": 450.53,
+      "end": 451.53,
+      "text": "I have uploaded my resume."
+    },
+    {
+      "start": 451.53,
+      "end": 453.53,
+      "text": "So and so, so and so."
+    },
+    {
+      "start": 453.53,
+      "end": 454.53,
+      "text": "Here each house."
+    },
+    {
+      "start": 454.53,
+      "end": 456.53,
+      "text": "Do this."
+    },
+    {
+      "start": 456.53,
+      "end": 457.53,
+      "text": "Do this."
+    },
+    {
+      "start": 457.53,
+      "end": 458.53,
+      "text": "This."
+    },
+    {
+      "start": 458.53,
+      "end": 459.53,
+      "text": "Copy this prompt."
+    },
+    {
+      "start": 459.53,
+      "end": 461.53,
+      "text": "Paste it in ChartGPT."
+    },
+    {
+      "start": 461.53,
+      "end": 463.53,
+      "text": "Upload your resume in ChartGPT."
+    },
+    {
+      "start": 463.53,
+      "end": 470.53,
+      "text": "and upload it to chat GPT and send it to chat GPT"
+    },
+    {
+      "start": 470.53,
+      "end": 474.53,
+      "text": "see it is being uploaded so send it"
+    },
+    {
+      "start": 474.53,
+      "end": 479.53,
+      "text": "chat GPT will do all the work because you don't know all this"
+    },
+    {
+      "start": 479.53,
+      "end": 482.53,
+      "text": "you don't know where open AI is working"
+    },
+    {
+      "start": 482.53,
+      "end": 486.53,
+      "text": "open AI is on green house or liver or HBP"
+    },
+    {
+      "start": 486.53,
+      "end": 488.53,
+      "text": "these are all ATS websites"
+    },
+    {
+      "start": 488.53,
+      "end": 492.53,
+      "text": "which company is where and which company is appropriate for you"
+    },
+    {
+      "start": 492.53,
+      "end": 495.53,
+      "text": "If you don't have any company on all three, then how will you apply on that?"
+    },
+    {
+      "start": 495.53,
+      "end": 498.53,
+      "text": "So all this work will be done by ChatGPT."
+    },
+    {
+      "start": 498.53,
+      "end": 500.53,
+      "text": "So all this work will be done by ChatGPT."
+    },
+    {
+      "start": 500.53,
+      "end": 501.53,
+      "text": "We will show you."
+    },
+    {
+      "start": 501.53,
+      "end": 502.53,
+      "text": "Searching three websites."
+    },
+    {
+      "start": 502.53,
+      "end": 504.53,
+      "text": "Because we are using only three websites."
+    },
+    {
+      "start": 504.53,
+      "end": 506.53,
+      "text": "Greenhouse, Lever and Ashby."
+    },
+    {
+      "start": 506.53,
+      "end": 507.53,
+      "text": "Now let this happen."
+    },
+    {
+      "start": 507.53,
+      "end": 509.53,
+      "text": "Till then let's see what is the next step."
+    },
+    {
+      "start": 509.53,
+      "end": 510.53,
+      "text": "This is done."
+    },
+    {
+      "start": 510.53,
+      "end": 511.53,
+      "text": "Company is prompted."
+    },
+    {
+      "start": 511.53,
+      "end": 512.53,
+      "text": "Config."
+    },
+    {
+      "start": 512.53,
+      "end": 513.53,
+      "text": "Till then we will explain you what is config."
+    },
+    {
+      "start": 513.53,
+      "end": 515.53,
+      "text": "See this is config.yaml."
+    },
+    {
+      "start": 515.53,
+      "end": 518.53,
+      "text": "Now here write which title job you are interested in."
+    },
+    {
+      "start": 518.53,
+      "end": 521.53,
+      "text": "See in software, backend, server, platform, infrastructure."
+    },
+    {
+      "start": 521.53,
+      "end": 526.53,
+      "text": "Form, Infrastructure, Site Reliability, Engineer, Member of Technical Staff"
+    },
+    {
+      "start": 526.53,
+      "end": 528.53,
+      "text": "So all this means that what are you interested in?"
+    },
+    {
+      "start": 528.53,
+      "end": 533.53,
+      "text": "Interest in SDE, Software Development Engineer, Software Test"
+    },
+    {
+      "start": 533.53,
+      "end": 535.53,
+      "text": "So change all that from here"
+    },
+    {
+      "start": 535.53,
+      "end": 537.53,
+      "text": "Okay, what is all this?"
+    },
+    {
+      "start": 537.53,
+      "end": 539.53,
+      "text": "There is more, means whatever you want to add in it"
+    },
+    {
+      "start": 539.53,
+      "end": 541.53,
+      "text": "If you give this to ChatGPT, he will make it for you"
+    },
+    {
+      "start": 541.53,
+      "end": 543.53,
+      "text": "That this is according to you"
+    },
+    {
+      "start": 543.53,
+      "end": 546.53,
+      "text": "Now Exclude Titles, like we don't want a job of Director level"
+    },
+    {
+      "start": 546.53,
+      "end": 548.53,
+      "text": "We don't want a job of Vice President"
+    },
+    {
+      "start": 548.53,
+      "end": 550.53,
+      "text": "We don't want an Intern, we don't want an Internship"
+    },
+    {
+      "start": 550.53,
+      "end": 553.53,
+      "text": "we don't need apprentice, we don't need front-end job"
+    },
+    {
+      "start": 553.53,
+      "end": 556.53,
+      "text": "if you don't need ML job, we don't need mobile app"
+    },
+    {
+      "start": 556.53,
+      "end": 559.53,
+      "text": "we don't need all these jobs"
+    },
+    {
+      "start": 559.53,
+      "end": 562.53,
+      "text": "then don't send us to apply here"
+    },
+    {
+      "start": 562.53,
+      "end": 565.53,
+      "text": "in location, we need Bangalore, some people write Bangalore"
+    },
+    {
+      "start": 565.53,
+      "end": 568.53,
+      "text": "and we need India, if you want Hyderabad, Delhi"
+    },
+    {
+      "start": 568.53,
+      "end": 571.53,
+      "text": "then write anything, then you will see the job"
+    },
+    {
+      "start": 571.53,
+      "end": 574.53,
+      "text": "allow remote, if you have interest in remote job"
+    },
+    {
+      "start": 574.53,
+      "end": 577.53,
+      "text": "then I have interest, if you have interest then do this"
+    },
+    {
+      "start": 577.53,
+      "end": 582.53,
+      "text": "Max age days means the same job that is 30 days old, leave it as it is."
+    },
+    {
+      "start": 582.53,
+      "end": 585.53,
+      "text": "Rest, leave everything as it is for now."
+    },
+    {
+      "start": 585.53,
+      "end": 587.53,
+      "text": "Score threshold, what does score mean?"
+    },
+    {
+      "start": 587.53,
+      "end": 589.53,
+      "text": "When we made the resume, a score used to come."
+    },
+    {
+      "start": 589.53,
+      "end": 590.53,
+      "text": "How much matching do you have?"
+    },
+    {
+      "start": 590.53,
+      "end": 593.53,
+      "text": "Assume that your matching is 60% from Google's job."
+    },
+    {
+      "start": 593.53,
+      "end": 594.53,
+      "text": "Its score will be 6."
+    },
+    {
+      "start": 594.53,
+      "end": 595.53,
+      "text": "So will it send you that?"
+    },
+    {
+      "start": 595.53,
+      "end": 596.53,
+      "text": "No."
+    },
+    {
+      "start": 596.53,
+      "end": 597.53,
+      "text": "Because what is our threshold?"
+    },
+    {
+      "start": 597.53,
+      "end": 598.53,
+      "text": "7."
+    },
+    {
+      "start": 598.53,
+      "end": 599.53,
+      "text": "Sending above 7."
+    },
+    {
+      "start": 599.53,
+      "end": 602.53,
+      "text": "So if you are not getting a call, then reduce it a little."
+    },
+    {
+      "start": 602.53,
+      "end": 603.53,
+      "text": "Make it 5."
+    },
+    {
+      "start": 603.53,
+      "end": 606.53,
+      "text": "If you are getting a little more specific that no, we need a very specific thing."
+    },
+    {
+      "start": 606.53,
+      "end": 608.53,
+      "text": "so pick it up and nine it"
+    },
+    {
+      "start": 608.53,
+      "end": 610.53,
+      "text": "so just tick it and don't tick anything else"
+    },
+    {
+      "start": 610.53,
+      "end": 612.53,
+      "text": "change them"
+    },
+    {
+      "start": 612.53,
+      "end": 614.53,
+      "text": "change according to what you want"
+    },
+    {
+      "start": 614.53,
+      "end": 616.53,
+      "text": "but this is general, you don't need to tick it"
+    },
+    {
+      "start": 616.53,
+      "end": 618.53,
+      "text": "don't tick anything else"
+    },
+    {
+      "start": 618.53,
+      "end": 620.53,
+      "text": "ok let's see"
+    },
+    {
+      "start": 620.53,
+      "end": 622.53,
+      "text": "if chat GPT works or not"
+    },
+    {
+      "start": 622.53,
+      "end": 624.53,
+      "text": "still searching"
+    },
+    {
+      "start": 624.53,
+      "end": 626.53,
+      "text": "ok it will give you"
+    },
+    {
+      "start": 626.53,
+      "end": 628.53,
+      "text": "it will give you 15 lines"
+    },
+    {
+      "start": 628.53,
+      "end": 630.53,
+      "text": "in companies.yaml"
+    },
+    {
+      "start": 630.53,
+      "end": 632.53,
+      "text": "it will give you all these 15 lines"
+    },
+    {
+      "start": 632.53,
+      "end": 634.53,
+      "text": "pick it up and paste it here"
+    },
+    {
+      "start": 634.53,
+      "end": 636.03,
+      "text": "Let's see what is the next step."
+    },
+    {
+      "start": 636.03,
+      "end": 638.53,
+      "text": "Once this work is done, then what is the next step?"
+    },
+    {
+      "start": 638.53,
+      "end": 640.03,
+      "text": "After that, set the config."
+    },
+    {
+      "start": 640.03,
+      "end": 641.53,
+      "text": "After that, you have to run this."
+    },
+    {
+      "start": 641.53,
+      "end": 644.03,
+      "text": "After that, you have to run this in one line."
+    },
+    {
+      "start": 644.03,
+      "end": 646.34,
+      "text": "Look at this."
+    },
+    {
+      "start": 646.34,
+      "end": 648.84,
+      "text": "Okay, isn't profile.json done?"
+    },
+    {
+      "start": 648.84,
+      "end": 651.34,
+      "text": "Current quota exceeded."
+    },
+    {
+      "start": 651.34,
+      "end": 656.07,
+      "text": "Profile extraction failed."
+    },
+    {
+      "start": 656.07,
+      "end": 657.57,
+      "text": "Okay, we are using too much."
+    },
+    {
+      "start": 657.57,
+      "end": 658.57,
+      "text": "That's why it failed."
+    },
+    {
+      "start": 658.57,
+      "end": 660.57,
+      "text": "Wait, we have to do something about this."
+    },
+    {
+      "start": 660.57,
+      "end": 662.07,
+      "text": "We have to do something about this."
+    },
+    {
+      "start": 662.07,
+      "end": 663.57,
+      "text": "Okay, we have changed our model."
+    },
+    {
+      "start": 663.57,
+      "end": 665.57,
+      "text": "You don't have to do this in ENV."
+    },
+    {
+      "start": 665.57,
+      "end": 666.07,
+      "text": "Now what to do?"
+    },
+    {
+      "start": 666.07,
+      "end": 667.07,
+      "text": "We have changed our model."
+    },
+    {
+      "start": 667.07,
+      "end": 674.47,
+      "text": "So let's run this one, it will first convert your resume to profile.json"
+    },
+    {
+      "start": 674.47,
+      "end": 678.87,
+      "text": "It will convert it to profile.json, see it started reading, why did this happen?"
+    },
+    {
+      "start": 678.87,
+      "end": 682.27,
+      "text": "Because we have been doing this since morning, we have done this many times, errors used to come"
+    },
+    {
+      "start": 682.27,
+      "end": 687.77,
+      "text": "Now see it has converted your resume to a profile, go and check once if it is right or not"
+    },
+    {
+      "start": 687.77,
+      "end": 690.27,
+      "text": "It will do the right thing, it will not do anything wrong in it"
+    },
+    {
+      "start": 690.27,
+      "end": 693.37,
+      "text": "What is the next step? Check profile.json"
+    },
+    {
+      "start": 693.37,
+      "end": 697.57,
+      "text": "Yes, now you might have a file named scene.json, let me show you what it is."
+    },
+    {
+      "start": 697.57,
+      "end": 702.57,
+      "text": "Scene.json is a file, look at this, this came from my run, this was my job,"
+    },
+    {
+      "start": 702.57,
+      "end": 705.87,
+      "text": "now what is scene.json, it will send you only one job every day,"
+    },
+    {
+      "start": 705.87,
+      "end": 708.67,
+      "text": "that apply it again and again, so what does scene.json do,"
+    },
+    {
+      "start": 708.67,
+      "end": 711.37,
+      "text": "if it has sent it in one, then it will ignore it."
+    },
+    {
+      "start": 711.37,
+      "end": 716.87,
+      "text": "For now, by pressing Ctrl A, do this in this, do this in this, okay?"
+    },
+    {
+      "start": 716.87,
+      "end": 719.67,
+      "text": "In this, what is S-Array doing?"
+    },
+    {
+      "start": 719.67,
+      "end": 723.37,
+      "text": "Do this and save it."
+    },
+    {
+      "start": 723.37,
+      "end": 726.17,
+      "text": "Remember to save it or else you won't get an email."
+    },
+    {
+      "start": 726.17,
+      "end": 728.17,
+      "text": "So do scene.json like this."
+    },
+    {
+      "start": 728.17,
+      "end": 730.17,
+      "text": "Now let's run it."
+    },
+    {
+      "start": 730.17,
+      "end": 734.17,
+      "text": "Now let's run it."
+    },
+    {
+      "start": 734.17,
+      "end": 736.17,
+      "text": "Or let's run this first."
+    },
+    {
+      "start": 736.17,
+      "end": 738.17,
+      "text": "Let's see, run this."
+    },
+    {
+      "start": 738.17,
+      "end": 740.17,
+      "text": "Now see, the whole game has started."
+    },
+    {
+      "start": 740.17,
+      "end": 742.17,
+      "text": "The whole system has started."
+    },
+    {
+      "start": 742.17,
+      "end": 744.17,
+      "text": "Going here and there on stripe,"
+    },
+    {
+      "start": 744.17,
+      "end": 747.43,
+      "text": "It is analyzing all the jobs and taking out the jobs according to you."
+    },
+    {
+      "start": 747.43,
+      "end": 750.43,
+      "text": "It doesn't take much time to run it."
+    },
+    {
+      "start": 750.43,
+      "end": 751.93,
+      "text": "So, there are 5 steps in this."
+    },
+    {
+      "start": 751.93,
+      "end": 756.39,
+      "text": "1, 2, it will filter the job, then it will send you, show you, etc."
+    },
+    {
+      "start": 756.39,
+      "end": 757.39,
+      "text": "It will do something."
+    },
+    {
+      "start": 757.39,
+      "end": 759.39,
+      "text": "So, see what will be generated in this at last."
+    },
+    {
+      "start": 759.39,
+      "end": 760.39,
+      "text": "Now, the email command will not be generated."
+    },
+    {
+      "start": 760.39,
+      "end": 761.39,
+      "text": "The email command has not been run yet."
+    },
+    {
+      "start": 761.39,
+      "end": 763.39,
+      "text": "At last, we will tell you 3 commands."
+    },
+    {
+      "start": 763.39,
+      "end": 765.39,
+      "text": "You have to run the same 3 commands every time you wake up."
+    },
+    {
+      "start": 765.39,
+      "end": 767.39,
+      "text": "We are just explaining you what is what and how."
+    },
+    {
+      "start": 767.39,
+      "end": 768.39,
+      "text": "So, let it be run."
+    },
+    {
+      "start": 768.39,
+      "end": 769.39,
+      "text": "4 by 5 is done."
+    },
+    {
+      "start": 769.39,
+      "end": 772.8,
+      "text": "It is a good thing."
+    },
+    {
+      "start": 772.8,
+      "end": 774.8,
+      "text": "It is a good thing."
+    },
+    {
+      "start": 774.8,
+      "end": 804.78,
+      "text": "Okay, one job, two jobs, and my threshold is also more, my threshold is 7, so I have to find it, and in networking, see, it's done, 5 by 5, it's finished, now see, now the email will not go, but now it will write digest.html, how will it come in your email, to go to your email, you just have to run this, this command, this is email, hashtag send, now see, before this, what do we do, we empty scene.json again, before this, we empty scene.json, see, we did it, run this, now see, same work,"
+    },
+    {
+      "start": 804.78,
+      "end": 834.76,
+      "text": "but it is possible that we will get an email, we are hoping that we will get an email, let it be run, the same is happening, what used to happen with the upper one, the email did not come, you will have to go to an HTML page, you will have to go there and see, the email will come here, the email is more beneficial, you can open it from the mobile, it means that the email is good, okay, so let it be 4 by 5, let's see if you can send an email or not, you should send it, okay, you don't have to change the model, we are telling you that it will happen to you, it runs only once a day, it will happen, so mine, because it was running many times, that's why,"
+    },
+    {
+      "start": 834.76,
+      "end": 838.76,
+      "text": "So you don't have to worry about it."
+    },
+    {
+      "start": 838.76,
+      "end": 840.76,
+      "text": "Let's see."
+    },
+    {
+      "start": 840.76,
+      "end": 842.76,
+      "text": "Three jobs are done."
+    },
+    {
+      "start": 842.76,
+      "end": 843.76,
+      "text": "Will the email come or not?"
+    },
+    {
+      "start": 843.76,
+      "end": 844.76,
+      "text": "That's the final thing."
+    },
+    {
+      "start": 844.76,
+      "end": 845.76,
+      "text": "What you have to do is"
+    },
+    {
+      "start": 845.76,
+      "end": 846.76,
+      "text": "you have to run the three commands"
+    },
+    {
+      "start": 846.76,
+      "end": 847.76,
+      "text": "every morning at 9 o'clock."
+    },
+    {
+      "start": 847.76,
+      "end": 848.76,
+      "text": "It will run."
+    },
+    {
+      "start": 848.76,
+      "end": 849.76,
+      "text": "The email will come."
+    },
+    {
+      "start": 849.76,
+      "end": 850.76,
+      "text": "Apply it."
+    },
+    {
+      "start": 850.76,
+      "end": 852.76,
+      "text": "Touch scene.json once after today."
+    },
+    {
+      "start": 852.76,
+      "end": 853.76,
+      "text": "I mean in me."
+    },
+    {
+      "start": 853.76,
+      "end": 854.76,
+      "text": "And after that,"
+    },
+    {
+      "start": 854.76,
+      "end": 855.76,
+      "text": "don't touch it again and again."
+    },
+    {
+      "start": 855.76,
+      "end": 856.76,
+      "text": "Because what will happen is"
+    },
+    {
+      "start": 856.76,
+      "end": 858.76,
+      "text": "you will get the same job again and again."
+    },
+    {
+      "start": 858.76,
+      "end": 859.76,
+      "text": "You will say,"
+    },
+    {
+      "start": 859.76,
+      "end": 860.76,
+      "text": "we did it in this."
+    },
+    {
+      "start": 860.76,
+      "end": 861.76,
+      "text": "It came."
+    },
+    {
+      "start": 861.76,
+      "end": 862.76,
+      "text": "Look, the email has come."
+    },
+    {
+      "start": 862.76,
+      "end": 863.76,
+      "text": "Let me show you the email."
+    },
+    {
+      "start": 863.76,
+      "end": 874.77,
+      "text": "You will get such email everyday."
+    },
+    {
+      "start": 874.77,
+      "end": 879.77,
+      "text": "You have to do this every morning."
+    },
+    {
+      "start": 879.77,
+      "end": 883.77,
+      "text": "Activate in one line and send in another line."
+    },
+    {
+      "start": 883.77,
+      "end": 886.77,
+      "text": "If you don't get any job that day, you won't get any email."
+    },
+    {
+      "start": 886.77,
+      "end": 890.77,
+      "text": "This is very easy."
+    },
+    {
+      "start": 890.77,
+      "end": 893.77,
+      "text": "Those who are interested, go and read the code."
+    },
+    {
+      "start": 893.77,
+      "end": 895.77,
+      "text": "You can also write it as a project."
+    },
+    {
+      "start": 895.77,
+      "end": 897.77,
+      "text": "So, see you in the next video."
+    },
+    {
+      "start": 897.77,
+      "end": 899.77,
+      "text": "Use it for sure."
+    },
+    {
+      "start": 899.77,
+      "end": 901.77,
+      "text": "It is an interesting thing from my side."
+    }
+  ],
+  "complete": true
+}

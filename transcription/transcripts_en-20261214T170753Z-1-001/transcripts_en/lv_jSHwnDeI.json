@@ -1,0 +1,4055 @@
+{
+  "lecture": 30,
+  "video_id": "lv_jSHwnDeI",
+  "title": "Build Your First LangGraph Agent | AI Engineer Series Mini Project",
+  "playlist_id": "PLW4OpyGE0RdY",
+  "model": "large-v3",
+  "source_language": "hi",
+  "language": "en",
+  "task": "translate",
+  "sample_only": false,
+  "duration": 2829.8026875,
+  "segments": [
+    {
+      "start": 0.37,
+      "end": 2.37,
+      "text": "Those who haven't watched the previous video, please watch the previous one."
+    },
+    {
+      "start": 2.37,
+      "end": 4.37,
+      "text": "You won't understand today's video."
+    },
+    {
+      "start": 4.37,
+      "end": 6.37,
+      "text": "Don't do this. Don't do this."
+    },
+    {
+      "start": 6.37,
+      "end": 8.37,
+      "text": "Today we will make this entire project end-to-end."
+    },
+    {
+      "start": 8.37,
+      "end": 10.37,
+      "text": "You can put this in your resume."
+    },
+    {
+      "start": 10.37,
+      "end": 12.37,
+      "text": "You can put it anywhere. It is a good project."
+    },
+    {
+      "start": 12.37,
+      "end": 14.37,
+      "text": "So in the first part of the video,"
+    },
+    {
+      "start": 14.37,
+      "end": 16.37,
+      "text": "we will explain system architecture."
+    },
+    {
+      "start": 16.37,
+      "end": 18.37,
+      "text": "And in the second part, we will write prompt."
+    },
+    {
+      "start": 18.37,
+      "end": 20.37,
+      "text": "So that Claude can write this code."
+    },
+    {
+      "start": 20.37,
+      "end": 22.37,
+      "text": "You will understand this very deeply."
+    },
+    {
+      "start": 22.37,
+      "end": 24.37,
+      "text": "When we say to make Claude write the code,"
+    },
+    {
+      "start": 24.37,
+      "end": 26.37,
+      "text": "what does it mean? It doesn't mean"
+    },
+    {
+      "start": 26.37,
+      "end": 28.37,
+      "text": "that Claude should go and say, write the code."
+    },
+    {
+      "start": 28.37,
+      "end": 29.87,
+      "text": "No, no, no, that doesn't work, okay?"
+    },
+    {
+      "start": 29.87,
+      "end": 31.87,
+      "text": "People do that failure."
+    },
+    {
+      "start": 31.87,
+      "end": 32.87,
+      "text": "How is it done?"
+    },
+    {
+      "start": 32.87,
+      "end": 33.87,
+      "text": "I will explain it to you very deeply."
+    },
+    {
+      "start": 33.87,
+      "end": 36.87,
+      "text": "So first, in the first part, we will understand what the project is,"
+    },
+    {
+      "start": 36.87,
+      "end": 38.37,
+      "text": "what is in my mind."
+    },
+    {
+      "start": 38.37,
+      "end": 39.87,
+      "text": "In the second part, what is in my mind,"
+    },
+    {
+      "start": 39.87,
+      "end": 41.87,
+      "text": "how to put it in Claude's mind."
+    },
+    {
+      "start": 41.87,
+      "end": 43.37,
+      "text": "So, let's start."
+    },
+    {
+      "start": 43.87,
+      "end": 45.87,
+      "text": "The first step is that"
+    },
+    {
+      "start": 45.87,
+      "end": 48.87,
+      "text": "you can write your system architecture in your copy or not."
+    },
+    {
+      "start": 48.87,
+      "end": 50.87,
+      "text": "What does system architecture mean?"
+    },
+    {
+      "start": 50.87,
+      "end": 52.37,
+      "text": "Don't learn any fancy,"
+    },
+    {
+      "start": 52.37,
+      "end": 53.87,
+      "text": "that you have to do this, high level, low level,"
+    },
+    {
+      "start": 53.87,
+      "end": 54.87,
+      "text": "nothing like that."
+    },
+    {
+      "start": 55.87,
+      "end": 56.87,
+      "text": "Whatever you want to make,"
+    },
+    {
+      "start": 56.87,
+      "end": 58.87,
+      "text": "whether you can understand it or not"
+    },
+    {
+      "start": 58.87,
+      "end": 60.87,
+      "text": "whether you can explain it to someone or not"
+    },
+    {
+      "start": 60.87,
+      "end": 62.87,
+      "text": "whether you can picture it or not"
+    },
+    {
+      "start": 62.87,
+      "end": 64.87,
+      "text": "whether it should be like this or that"
+    },
+    {
+      "start": 64.87,
+      "end": 66.87,
+      "text": "so first of all"
+    },
+    {
+      "start": 66.87,
+      "end": 68.87,
+      "text": "make your system architecture in copy"
+    },
+    {
+      "start": 68.87,
+      "end": 70.87,
+      "text": "after that write it in English"
+    },
+    {
+      "start": 70.87,
+      "end": 72.87,
+      "text": "if you will write it directly then you will forget something"
+    },
+    {
+      "start": 72.87,
+      "end": 74.87,
+      "text": "so according to me what is its architecture"
+    },
+    {
+      "start": 74.87,
+      "end": 76.87,
+      "text": "first of all"
+    },
+    {
+      "start": 76.87,
+      "end": 78.87,
+      "text": "an input of a user will come which we will give"
+    },
+    {
+      "start": 78.87,
+      "end": 80.87,
+      "text": "which we will write in command line"
+    },
+    {
+      "start": 80.87,
+      "end": 82.87,
+      "text": "that we need 2 chicken burger"
+    },
+    {
+      "start": 82.87,
+      "end": 84.87,
+      "text": "and we need 10 pieces of it"
+    },
+    {
+      "start": 84.87,
+      "end": 88.19,
+      "text": "and it needs 10 pieces which means dish and quantity"
+    },
+    {
+      "start": 88.19,
+      "end": 90.75,
+      "text": "this is the request of the user"
+    },
+    {
+      "start": 90.75,
+      "end": 92.45,
+      "text": "like when you order on Zomato"
+    },
+    {
+      "start": 92.45,
+      "end": 94.45,
+      "text": "you should understand that this is the request"
+    },
+    {
+      "start": 94.45,
+      "end": 96.45,
+      "text": "this will go to our LLM"
+    },
+    {
+      "start": 96.45,
+      "end": 100.45,
+      "text": "LLM, your request may be in the paragraph"
+    },
+    {
+      "start": 100.45,
+      "end": 103.45,
+      "text": "that we are very hungry and we want chicken burger"
+    },
+    {
+      "start": 103.45,
+      "end": 105.95,
+      "text": "and because we are very fat, we want 10 pieces"
+    },
+    {
+      "start": 105.95,
+      "end": 107.95,
+      "text": "LLM has to extract from it"
+    },
+    {
+      "start": 107.95,
+      "end": 109.95,
+      "text": "what is this person's order?"
+    },
+    {
+      "start": 109.95,
+      "end": 111.95,
+      "text": "which dish is he asking for?"
+    },
+    {
+      "start": 111.95,
+      "end": 113.95,
+      "text": "how many pieces is he asking for?"
+    },
+    {
+      "start": 113.95,
+      "end": 119.45,
+      "text": "now for simplicity assume that when any person orders then he orders only one dish"
+    },
+    {
+      "start": 119.45,
+      "end": 122.79,
+      "text": "he can also do multiple but for now assume for simplicity"
+    },
+    {
+      "start": 122.79,
+      "end": 126.19,
+      "text": "that when any person orders then he orders only one dish"
+    },
+    {
+      "start": 126.19,
+      "end": 128.61,
+      "text": "apart from this no conversation"
+    },
+    {
+      "start": 128.61,
+      "end": 130.91,
+      "text": "don't entertain the LLM for example"
+    },
+    {
+      "start": 130.91,
+      "end": 133.99,
+      "text": "if any user is saying to the LLM of Zomato"
+    },
+    {
+      "start": 133.99,
+      "end": 136.61,
+      "text": "that give us the code of 3SUM"
+    },
+    {
+      "start": 136.61,
+      "end": 139.61,
+      "text": "then don't entertain him don't give him the code back"
+    },
+    {
+      "start": 139.61,
+      "end": 142.61,
+      "text": "so just consider the quantity and the dish"
+    },
+    {
+      "start": 142.61,
+      "end": 145.93,
+      "text": "when LLM will take out, what will LLM take out from this?"
+    },
+    {
+      "start": 145.93,
+      "end": 150.01,
+      "text": "LLM will take out the dish and quantity of this person"
+    },
+    {
+      "start": 150.01,
+      "end": 152.81,
+      "text": "LLM will take out the dish and quantity of this person"
+    },
+    {
+      "start": 152.81,
+      "end": 154.61,
+      "text": "where will this thing go?"
+    },
+    {
+      "start": 154.61,
+      "end": 158.21,
+      "text": "this thing will go from LLM to an order confirm"
+    },
+    {
+      "start": 158.21,
+      "end": 162.45,
+      "text": "which is our node in Langraph"
+    },
+    {
+      "start": 162.45,
+      "end": 164.11,
+      "text": "here it will go to order confirm"
+    },
+    {
+      "start": 164.11,
+      "end": 165.99,
+      "text": "what will be the work of order confirm?"
+    },
+    {
+      "start": 165.99,
+      "end": 167.85,
+      "text": "the work of order confirm will be"
+    },
+    {
+      "start": 167.85,
+      "end": 171.37,
+      "text": "that it will look at a menu, what will be written in our menu?"
+    },
+    {
+      "start": 171.37,
+      "end": 176.65,
+      "text": "the name of the dish, how many available pieces are there and what is the price of one of them"
+    },
+    {
+      "start": 176.65,
+      "end": 181.41,
+      "text": "meaning there are 20 pieces of chicken burger and the price of one burger is 60 rupees"
+    },
+    {
+      "start": 181.41,
+      "end": 182.81,
+      "text": "so this will be written in the menu"
+    },
+    {
+      "start": 182.81,
+      "end": 185.77,
+      "text": "order confirm, what will the order confirm do?"
+    },
+    {
+      "start": 185.77,
+      "end": 190.17,
+      "text": "what will the order confirm do? if it is available in the menu"
+    },
+    {
+      "start": 190.17,
+      "end": 195.25,
+      "text": "now there can be 3 cases in order confirm"
+    },
+    {
+      "start": 195.25,
+      "end": 201.45,
+      "text": "In case 1, whatever the user is asking for is fully available."
+    },
+    {
+      "start": 201.45,
+      "end": 206.25,
+      "text": "If the user is asking for 2 pieces of burger, then you can give him 2 pieces of burger."
+    },
+    {
+      "start": 206.25,
+      "end": 209.25,
+      "text": "This means it is fully available."
+    },
+    {
+      "start": 209.25,
+      "end": 214.25,
+      "text": "In this case, the user's status will be confirmed."
+    },
+    {
+      "start": 214.25,
+      "end": 220.25,
+      "text": "In case 2, it is partially available."
+    },
+    {
+      "start": 220.25,
+      "end": 222.25,
+      "text": "What does partially available mean?"
+    },
+    {
+      "start": 222.25,
+      "end": 224.25,
+      "text": "User is asking for 5 chicken burgers"
+    },
+    {
+      "start": 224.25,
+      "end": 226.25,
+      "text": "but you can see in your menu that"
+    },
+    {
+      "start": 226.25,
+      "end": 228.25,
+      "text": "I have only 3 chicken burgers."
+    },
+    {
+      "start": 228.25,
+      "end": 230.25,
+      "text": "This means that your order is partially available."
+    },
+    {
+      "start": 230.25,
+      "end": 232.25,
+      "text": "Not fully available."
+    },
+    {
+      "start": 232.25,
+      "end": 234.25,
+      "text": "This is possible."
+    },
+    {
+      "start": 234.25,
+      "end": 236.25,
+      "text": "The third case is not available."
+    },
+    {
+      "start": 236.25,
+      "end": 238.25,
+      "text": "The dish that the user is asking for"
+    },
+    {
+      "start": 238.25,
+      "end": 240.25,
+      "text": "is not available."
+    },
+    {
+      "start": 240.25,
+      "end": 242.25,
+      "text": "How is this possible?"
+    },
+    {
+      "start": 242.25,
+      "end": 244.25,
+      "text": "User is asking for an elephant sandwich"
+    },
+    {
+      "start": 244.25,
+      "end": 246.25,
+      "text": "but I don't have an elephant sandwich."
+    },
+    {
+      "start": 246.25,
+      "end": 248.25,
+      "text": "So not available."
+    },
+    {
+      "start": 248.25,
+      "end": 251.25,
+      "text": "but I don't have a single piece of chicken burger in my menu"
+    },
+    {
+      "start": 251.25,
+      "end": 253.25,
+      "text": "there is zero piece available"
+    },
+    {
+      "start": 253.25,
+      "end": 256.25,
+      "text": "in this case his order cannot be available immediately"
+    },
+    {
+      "start": 256.25,
+      "end": 257.25,
+      "text": "good thing"
+    },
+    {
+      "start": 257.25,
+      "end": 258.25,
+      "text": "these things"
+    },
+    {
+      "start": 258.25,
+      "end": 259.25,
+      "text": "order confirmed"
+    },
+    {
+      "start": 259.25,
+      "end": 261.25,
+      "text": "he will write on any white board or will do anything"
+    },
+    {
+      "start": 261.25,
+      "end": 263.25,
+      "text": "this will go back to LLM"
+    },
+    {
+      "start": 263.25,
+      "end": 264.25,
+      "text": "this will go back to LLM"
+    },
+    {
+      "start": 264.25,
+      "end": 266.25,
+      "text": "now LLM has to take a decision"
+    },
+    {
+      "start": 266.25,
+      "end": 267.25,
+      "text": "if"
+    },
+    {
+      "start": 267.25,
+      "end": 268.25,
+      "text": "if"
+    },
+    {
+      "start": 268.25,
+      "end": 270.25,
+      "text": "the order is confirmed"
+    },
+    {
+      "start": 270.25,
+      "end": 272.25,
+      "text": "if the order is confirmed"
+    },
+    {
+      "start": 272.25,
+      "end": 274.25,
+      "text": "if the order is confirmed"
+    },
+    {
+      "start": 274.25,
+      "end": 275.25,
+      "text": "then what will LLM do"
+    },
+    {
+      "start": 275.25,
+      "end": 277.25,
+      "text": "will call the cook directly"
+    },
+    {
+      "start": 277.25,
+      "end": 281.75,
+      "text": "will directly call the cook and say that the order has been confirmed, make this order."
+    },
+    {
+      "start": 281.75,
+      "end": 286.75,
+      "text": "If the order is partially available,"
+    },
+    {
+      "start": 286.75,
+      "end": 291.25,
+      "text": "means you were asking for 5 burgers, I have only one burger available."
+    },
+    {
+      "start": 291.25,
+      "end": 297.25,
+      "text": "In this case, LLM will have to ask the user again"
+    },
+    {
+      "start": 297.25,
+      "end": 302.25,
+      "text": "and he will have to tell that you asked for 5 burgers, I have only one burger available."
+    },
+    {
+      "start": 302.25,
+      "end": 305.25,
+      "text": "Now what do you have to do? So the user can either say that"
+    },
+    {
+      "start": 305.25,
+      "end": 309.25,
+      "text": "we will give a new order, we don't want a burger, we want to order pizza"
+    },
+    {
+      "start": 309.25,
+      "end": 311.25,
+      "text": "that is one scenario, the second scenario is"
+    },
+    {
+      "start": 311.25,
+      "end": 313.25,
+      "text": "user is saying, leave it, leave it, leave it"
+    },
+    {
+      "start": 313.25,
+      "end": 316.25,
+      "text": "it is partially available, give whatever is available"
+    },
+    {
+      "start": 316.25,
+      "end": 319.25,
+      "text": "two things can happen, if a user asks for 5 burgers"
+    },
+    {
+      "start": 319.25,
+      "end": 321.25,
+      "text": "you are saying that there is only one burger"
+    },
+    {
+      "start": 321.25,
+      "end": 324.25,
+      "text": "then user can say, we don't want a burger, we want to place a new order"
+    },
+    {
+      "start": 324.25,
+      "end": 325.25,
+      "text": "do good things"
+    },
+    {
+      "start": 325.25,
+      "end": 328.25,
+      "text": "if user is saying, no no, give whatever is available"
+    },
+    {
+      "start": 328.25,
+      "end": 329.25,
+      "text": "then there can be two cases"
+    },
+    {
+      "start": 329.25,
+      "end": 333.25,
+      "text": "if user says that we want to place a new order"
+    },
+    {
+      "start": 333.25,
+      "end": 337.79,
+      "text": "then this whole cycle will start again"
+    },
+    {
+      "start": 337.79,
+      "end": 339.19,
+      "text": "and yes third case"
+    },
+    {
+      "start": 339.19,
+      "end": 340.21,
+      "text": "not available"
+    },
+    {
+      "start": 340.21,
+      "end": 341.81,
+      "text": "same thing will happen in not available"
+    },
+    {
+      "start": 341.81,
+      "end": 344.17,
+      "text": "you will ask the user that whatever you are asking is not available"
+    },
+    {
+      "start": 344.17,
+      "end": 345.51,
+      "text": "you place a new order"
+    },
+    {
+      "start": 345.51,
+      "end": 348.43,
+      "text": "so as soon as the user places a new order"
+    },
+    {
+      "start": 348.43,
+      "end": 351.37,
+      "text": "then this whole cycle will start again"
+    },
+    {
+      "start": 351.37,
+      "end": 354.11,
+      "text": "if the user asks to give whatever is available"
+    },
+    {
+      "start": 354.11,
+      "end": 355.67,
+      "text": "or if the order is fully available"
+    },
+    {
+      "start": 355.67,
+      "end": 357.11,
+      "text": "then there is no need to worry"
+    },
+    {
+      "start": 357.11,
+      "end": 358.41,
+      "text": "if this happens"
+    },
+    {
+      "start": 358.41,
+      "end": 360.03,
+      "text": "then it should go to cook"
+    },
+    {
+      "start": 360.03,
+      "end": 362.69,
+      "text": "cook can also have two cases"
+    },
+    {
+      "start": 362.69,
+      "end": 374.13,
+      "text": "Either it gets cooked successfully or due to the mistake of the cook, the oil is over, the masala is over, that cook fails."
+    },
+    {
+      "start": 374.13,
+      "end": 382.25,
+      "text": "Meaning, the chicken burger was available, it went to the cook, now the cook made a mistake, the pan fell, anything happened, the kitchen caught fire, anything can happen, so it failed."
+    },
+    {
+      "start": 382.25,
+      "end": 395.25,
+      "text": "If the cook is successful, then he should update the order status and call it cooked or ready."
+    },
+    {
+      "start": 395.25,
+      "end": 400.25,
+      "text": "If the cook is successful, then he should make the dish ready in the status."
+    },
+    {
+      "start": 400.25,
+      "end": 402.25,
+      "text": "After this, what should be called? Serve."
+    },
+    {
+      "start": 402.25,
+      "end": 404.25,
+      "text": "After this, serve call should be called."
+    },
+    {
+      "start": 404.25,
+      "end": 406.25,
+      "text": "Similarly, there are two cases in serve."
+    },
+    {
+      "start": 406.25,
+      "end": 411.25,
+      "text": "Either he successfully serves the dish to the user, which is a good thing."
+    },
+    {
+      "start": 411.25,
+      "end": 416.25,
+      "text": "In this case, the order status should be completed that the order is completed."
+    },
+    {
+      "start": 416.25,
+      "end": 419.25,
+      "text": "Now it comes here that the serve can also fail."
+    },
+    {
+      "start": 419.25,
+      "end": 420.25,
+      "text": "What does it mean to fail the serve?"
+    },
+    {
+      "start": 420.25,
+      "end": 423.25,
+      "text": "That the waiter left from the kitchen and the plate fell."
+    },
+    {
+      "start": 423.25,
+      "end": 424.25,
+      "text": "Anything can happen."
+    },
+    {
+      "start": 424.25,
+      "end": 428.25,
+      "text": "In Zomato, the order came out in delivery and the delivery man's scooty got spoiled."
+    },
+    {
+      "start": 428.25,
+      "end": 429.25,
+      "text": "So it failed."
+    },
+    {
+      "start": 429.25,
+      "end": 430.25,
+      "text": "Delivery has failed."
+    },
+    {
+      "start": 430.25,
+      "end": 431.25,
+      "text": "Cooking has not failed."
+    },
+    {
+      "start": 431.25,
+      "end": 432.25,
+      "text": "Okay."
+    },
+    {
+      "start": 432.25,
+      "end": 435.25,
+      "text": "So what should happen if the serve fails?"
+    },
+    {
+      "start": 435.25,
+      "end": 438.25,
+      "text": "In this case, we want to call the cook one more time."
+    },
+    {
+      "start": 438.25,
+      "end": 440.25,
+      "text": "call cook one more time"
+    },
+    {
+      "start": 440.25,
+      "end": 442.25,
+      "text": "that I made a mistake in delivery"
+    },
+    {
+      "start": 442.25,
+      "end": 444.25,
+      "text": "you try to cook one more time"
+    },
+    {
+      "start": 444.25,
+      "end": 446.25,
+      "text": "then cook will try to cook one more time"
+    },
+    {
+      "start": 446.25,
+      "end": 448.25,
+      "text": "if that cook is successful"
+    },
+    {
+      "start": 448.25,
+      "end": 450.25,
+      "text": "then serve will be called again"
+    },
+    {
+      "start": 450.25,
+      "end": 452.25,
+      "text": "if cook fails"
+    },
+    {
+      "start": 452.25,
+      "end": 454.25,
+      "text": "then what will happen?"
+    },
+    {
+      "start": 454.25,
+      "end": 456.25,
+      "text": "everything was done but cooking failed"
+    },
+    {
+      "start": 456.25,
+      "end": 458.25,
+      "text": "in this case cook will retry himself"
+    },
+    {
+      "start": 458.25,
+      "end": 460.25,
+      "text": "one more time"
+    },
+    {
+      "start": 460.25,
+      "end": 462.25,
+      "text": "one more retry"
+    },
+    {
+      "start": 462.25,
+      "end": 464.25,
+      "text": "that this time tawa fell down"
+    },
+    {
+      "start": 464.25,
+      "end": 466.25,
+      "text": "we will try one more time"
+    },
+    {
+      "start": 466.25,
+      "end": 475.25,
+      "text": "If it fails, then it should go back to LLM and ask for forgiveness from the user and refund the order."
+    },
+    {
+      "start": 475.25,
+      "end": 480.25,
+      "text": "If cook failed twice, you went to the kitchen, first time you went to make chicken burger,"
+    },
+    {
+      "start": 480.25,
+      "end": 486.25,
+      "text": "the pan fell down, no problem, try again, second time you went to make, oil got over, cook failed again."
+    },
+    {
+      "start": 486.25,
+      "end": 490.25,
+      "text": "In this case, LLM should ask for forgiveness from the user and refund the order."
+    },
+    {
+      "start": 490.25,
+      "end": 495.85,
+      "text": "if the serve fails twice, it means that the delivery guy took the food once and the scooty got spoiled"
+    },
+    {
+      "start": 495.85,
+      "end": 500.45,
+      "text": "no problem, he asked the cook to make it once again, the cook made it once again and gave it to him"
+    },
+    {
+      "start": 500.45,
+      "end": 511.69,
+      "text": "if the scooty fails again, then in this case also, the LLM should apologize to the user"
+    },
+    {
+      "start": 511.69,
+      "end": 515.29,
+      "text": "this is called retry attempt"
+    },
+    {
+      "start": 515.29,
+      "end": 517.79,
+      "text": "this is called retry attempt"
+    },
+    {
+      "start": 517.79,
+      "end": 520.19,
+      "text": "that how many times a node will retry"
+    },
+    {
+      "start": 520.19,
+      "end": 523.09,
+      "text": "it is not possible to retry infinite times"
+    },
+    {
+      "start": 523.09,
+      "end": 525.49,
+      "text": "meaning if the delivery guy is making mistake again and again"
+    },
+    {
+      "start": 525.49,
+      "end": 527.09,
+      "text": "and the cook is making mistake again and again"
+    },
+    {
+      "start": 527.09,
+      "end": 528.19,
+      "text": "then it will be wastage"
+    },
+    {
+      "start": 528.19,
+      "end": 529.99,
+      "text": "so we have to keep a retry limit"
+    },
+    {
+      "start": 529.99,
+      "end": 532.09,
+      "text": "that two mistakes are allowed"
+    },
+    {
+      "start": 532.09,
+      "end": 533.49,
+      "text": "or one mistake is allowed"
+    },
+    {
+      "start": 533.49,
+      "end": 535.89,
+      "text": "similarly in order also"
+    },
+    {
+      "start": 535.89,
+      "end": 539.69,
+      "text": "suppose a user is asking for something which is not there"
+    },
+    {
+      "start": 539.69,
+      "end": 540.89,
+      "text": "which does not exist"
+    },
+    {
+      "start": 540.89,
+      "end": 545.19,
+      "text": "if you want a sandwich made of elephant, then it's a fail, then you can try it one more time"
+    },
+    {
+      "start": 545.19,
+      "end": 548.79,
+      "text": "if you want a sandwich made of horse, then it's a fail, then you can try it one more time"
+    },
+    {
+      "start": 548.79,
+      "end": 550.69,
+      "text": "if you want a sandwich made of cheetah, then it's a fail"
+    },
+    {
+      "start": 550.69,
+      "end": 559.79,
+      "text": "if there are 3 failures in ordering, if there are 3 failures in confirming the order, then what should happen?"
+    },
+    {
+      "start": 559.79,
+      "end": 566.39,
+      "text": "then also you should apologize to the user that we don't have your order, you should go to some other restaurant"
+    },
+    {
+      "start": 566.39,
+      "end": 571.99,
+      "text": "so you have to keep a limit on how many times you will take the order and how many times you will retry"
+    },
+    {
+      "start": 571.99,
+      "end": 577.39,
+      "text": "because if you don't think about all this then it will keep happening"
+    },
+    {
+      "start": 577.39,
+      "end": 583.49,
+      "text": "suppose there is a hacker and he is asking for food which doesn't exist"
+    },
+    {
+      "start": 583.49,
+      "end": 586.19,
+      "text": "he is asking for alien food"
+    },
+    {
+      "start": 586.19,
+      "end": 592.49,
+      "text": "if you keep calling order confirm without retry limit and keep reading LLM"
+    },
+    {
+      "start": 592.49,
+      "end": 594.49,
+      "text": "then your system will be hanged"
+    },
+    {
+      "start": 594.49,
+      "end": 596.49,
+      "text": "that's why in any system there is a retry limit"
+    },
+    {
+      "start": 596.49,
+      "end": 598.49,
+      "text": "that after this retry will not be done"
+    },
+    {
+      "start": 598.49,
+      "end": 600.49,
+      "text": "this is my limit"
+    },
+    {
+      "start": 600.49,
+      "end": 602.49,
+      "text": "so this is a rough architecture"
+    },
+    {
+      "start": 602.49,
+      "end": 604.49,
+      "text": "which is in my mind"
+    },
+    {
+      "start": 604.49,
+      "end": 606.49,
+      "text": "in your mind also"
+    },
+    {
+      "start": 606.49,
+      "end": 608.49,
+      "text": "your architecture is not necessary to be exactly the same"
+    },
+    {
+      "start": 608.49,
+      "end": 610.49,
+      "text": "you do it according to yourself"
+    },
+    {
+      "start": 610.49,
+      "end": 612.49,
+      "text": "you will say that no"
+    },
+    {
+      "start": 612.49,
+      "end": 614.49,
+      "text": "no matter what the order is"
+    },
+    {
+      "start": 614.49,
+      "end": 616.49,
+      "text": "10 retry attempts are allowed in the order"
+    },
+    {
+      "start": 616.49,
+      "end": 618.49,
+      "text": "if cook fails then immediately we will finish it"
+    },
+    {
+      "start": 618.49,
+      "end": 620.49,
+      "text": "we will not even try one more time"
+    },
+    {
+      "start": 620.49,
+      "end": 622.49,
+      "text": "then we will finish it immediately."
+    },
+    {
+      "start": 622.49,
+      "end": 624.49,
+      "text": "Your architecture is your choice"
+    },
+    {
+      "start": 624.49,
+      "end": 626.49,
+      "text": "but your thought process"
+    },
+    {
+      "start": 626.49,
+      "end": 628.49,
+      "text": "should be very clear."
+    },
+    {
+      "start": 628.49,
+      "end": 630.49,
+      "text": "After this, this will happen,"
+    },
+    {
+      "start": 630.49,
+      "end": 632.49,
+      "text": "this will happen, this will happen,"
+    },
+    {
+      "start": 632.49,
+      "end": 634.49,
+      "text": "and you have to tell it very clearly"
+    },
+    {
+      "start": 634.49,
+      "end": 636.49,
+      "text": "to Claude or ChartGPT"
+    },
+    {
+      "start": 636.49,
+      "end": 638.49,
+      "text": "that we want this"
+    },
+    {
+      "start": 638.49,
+      "end": 640.49,
+      "text": "and it should be exactly this."
+    },
+    {
+      "start": 640.49,
+      "end": 642.49,
+      "text": "You don't need to use your brain."
+    },
+    {
+      "start": 642.49,
+      "end": 644.49,
+      "text": "If you don't tell Claude"
+    },
+    {
+      "start": 644.49,
+      "end": 646.49,
+      "text": "in so much detail,"
+    },
+    {
+      "start": 646.49,
+      "end": 648.49,
+      "text": "then Claude will start using his brain"
+    },
+    {
+      "start": 648.49,
+      "end": 651.49,
+      "text": "then you will not be able to understand."
+    },
+    {
+      "start": 651.49,
+      "end": 654.49,
+      "text": "Always remember one thing that people say that"
+    },
+    {
+      "start": 654.49,
+      "end": 657.49,
+      "text": "we will read the code that Claude will write."
+    },
+    {
+      "start": 657.49,
+      "end": 658.49,
+      "text": "This is not possible."
+    },
+    {
+      "start": 658.49,
+      "end": 661.49,
+      "text": "If Claude writes a code of 1000 lines,"
+    },
+    {
+      "start": 661.49,
+      "end": 663.49,
+      "text": "then you will not be able to read the code of 1000 lines."
+    },
+    {
+      "start": 663.49,
+      "end": 665.49,
+      "text": "It will take you 4 days to read it."
+    },
+    {
+      "start": 665.49,
+      "end": 667.49,
+      "text": "So after getting the code written,"
+    },
+    {
+      "start": 667.49,
+      "end": 669.49,
+      "text": "think whether it happened or not according to me."
+    },
+    {
+      "start": 669.49,
+      "end": 673.49,
+      "text": "It is better to tell him in such a clear language"
+    },
+    {
+      "start": 673.49,
+      "end": 675.49,
+      "text": "that he cannot make a mistake."
+    },
+    {
+      "start": 675.49,
+      "end": 677.49,
+      "text": "Consider Claude as a junior engineer"
+    },
+    {
+      "start": 677.49,
+      "end": 680.49,
+      "text": "which you have to give a clear instruction"
+    },
+    {
+      "start": 680.49,
+      "end": 683.49,
+      "text": "that we want such system and exactly"
+    },
+    {
+      "start": 683.49,
+      "end": 686.49,
+      "text": "we want such system. Is it good? Yes."
+    },
+    {
+      "start": 686.49,
+      "end": 688.49,
+      "text": "Once this system architecture is done,"
+    },
+    {
+      "start": 688.49,
+      "end": 690.49,
+      "text": "then we come to state."
+    },
+    {
+      "start": 690.49,
+      "end": 692.49,
+      "text": "In your lang graph, state is there."
+    },
+    {
+      "start": 692.49,
+      "end": 694.49,
+      "text": "State means a white board."
+    },
+    {
+      "start": 694.49,
+      "end": 696.49,
+      "text": "State means a white board."
+    },
+    {
+      "start": 696.49,
+      "end": 699.49,
+      "text": "Now nodes write their update on white board"
+    },
+    {
+      "start": 699.49,
+      "end": 701.49,
+      "text": "that we did this work, after doing this work"
+    },
+    {
+      "start": 701.49,
+      "end": 703.49,
+      "text": "so and so things happened."
+    },
+    {
+      "start": 703.49,
+      "end": 705.49,
+      "text": "So what will you write here?"
+    },
+    {
+      "start": 705.49,
+      "end": 715.49,
+      "text": "First of all, we want the messages between the user and the LLM to be written."
+    },
+    {
+      "start": 715.49,
+      "end": 720.49,
+      "text": "Meaning, what was the request from the user and what was the response from the LLM."
+    },
+    {
+      "start": 720.49,
+      "end": 724.49,
+      "text": "So, we want the message between the user and the LLM to be written on the whiteboard."
+    },
+    {
+      "start": 724.49,
+      "end": 728.49,
+      "text": "Second, order details."
+    },
+    {
+      "start": 728.49,
+      "end": 730.49,
+      "text": "order details means"
+    },
+    {
+      "start": 730.49,
+      "end": 732.49,
+      "text": "the dish requested"
+    },
+    {
+      "start": 732.49,
+      "end": 734.49,
+      "text": "in string form"
+    },
+    {
+      "start": 734.49,
+      "end": 736.49,
+      "text": "the quantity requested by the user"
+    },
+    {
+      "start": 736.49,
+      "end": 738.49,
+      "text": "in string form"
+    },
+    {
+      "start": 738.49,
+      "end": 740.49,
+      "text": "and"
+    },
+    {
+      "start": 740.49,
+      "end": 742.49,
+      "text": "its available quantity"
+    },
+    {
+      "start": 742.49,
+      "end": 744.49,
+      "text": "this is integer"
+    },
+    {
+      "start": 744.49,
+      "end": 746.49,
+      "text": "sorry this is also integer"
+    },
+    {
+      "start": 746.49,
+      "end": 748.49,
+      "text": "what will be the benefit of this"
+    },
+    {
+      "start": 748.49,
+      "end": 750.49,
+      "text": "what will be the benefit of this"
+    },
+    {
+      "start": 750.49,
+      "end": 752.49,
+      "text": "suppose someone asks for burger 10 piece"
+    },
+    {
+      "start": 752.49,
+      "end": 754.49,
+      "text": "then what will be written in order"
+    },
+    {
+      "start": 754.49,
+      "end": 756.49,
+      "text": "that burger is required in dish and quantity is required in 10 piece"
+    },
+    {
+      "start": 756.49,
+      "end": 761.81,
+      "text": "Now, if the order is confirmed and he sees this menu and he knows that there are only 5 pieces of chicken burger,"
+    },
+    {
+      "start": 761.81,
+      "end": 765.13,
+      "text": "then what will this person do? He will not change the dish and quantity."
+    },
+    {
+      "start": 765.13,
+      "end": 769.17,
+      "text": "Instead of Available, he will write that I have 5 pieces. What will be the benefit of this?"
+    },
+    {
+      "start": 769.17,
+      "end": 774.73,
+      "text": "When the response will come from there, then LLM can directly read this state and talk to the user that"
+    },
+    {
+      "start": 774.73,
+      "end": 780.93,
+      "text": "the dish that you asked for is there, the quantity that you asked for is there, but it is partially available."
+    },
+    {
+      "start": 780.93,
+      "end": 786.45,
+      "text": "You were asking for 10 pieces, I have 5 pieces available. You want 5 pieces, this will be the benefit."
+    },
+    {
+      "start": 786.45,
+      "end": 789.45,
+      "text": "the next thing we will write is the status"
+    },
+    {
+      "start": 789.45,
+      "end": 794.45,
+      "text": "every node will update its status when it is working"
+    },
+    {
+      "start": 794.45,
+      "end": 798.45,
+      "text": "for example, if the order is confirmed"
+    },
+    {
+      "start": 798.45,
+      "end": 801.45,
+      "text": "then it will write confirm in the status"
+    },
+    {
+      "start": 801.45,
+      "end": 804.45,
+      "text": "if it is partially confirmed"
+    },
+    {
+      "start": 804.45,
+      "end": 806.45,
+      "text": "then it will write partial in it"
+    },
+    {
+      "start": 806.45,
+      "end": 810.45,
+      "text": "if it is not available"
+    },
+    {
+      "start": 810.45,
+      "end": 814.45,
+      "text": "then it will write something like not available"
+    },
+    {
+      "start": 814.45,
+      "end": 821.25,
+      "text": "Similarly, when the cook goes to the cook, if the cook makes it, then he will write ready in the status."
+    },
+    {
+      "start": 821.45,
+      "end": 826.85,
+      "text": "If the cook is not able to make it even after retry, then he will write cook fail in the status."
+    },
+    {
+      "start": 827.05,
+      "end": 833.85,
+      "text": "Similarly, when the cook goes to the serve, if the serve is successful, then he will write complete in the status."
+    },
+    {
+      "start": 834.05,
+      "end": 841.05,
+      "text": "If there is any mistake in the serve, if the delivery fails, then it is possible that he will write serve fail here."
+    },
+    {
+      "start": 841.05,
+      "end": 842.65,
+      "text": "What is the benefit of this?"
+    },
+    {
+      "start": 842.65,
+      "end": 846.45,
+      "text": "Every person keeps knowing what is happening."
+    },
+    {
+      "start": 846.45,
+      "end": 853.15,
+      "text": "Every person, from LLM to order confirmed to kitchen to delivery boy,"
+    },
+    {
+      "start": 853.15,
+      "end": 856.95,
+      "text": "everyone keeps seeing what is happening and where it is happening."
+    },
+    {
+      "start": 856.95,
+      "end": 859.45,
+      "text": "When you order on Zomato, you can see that"
+    },
+    {
+      "start": 859.45,
+      "end": 863.65,
+      "text": "when you place the order, you can see that the order is placed on the screen."
+    },
+    {
+      "start": 863.65,
+      "end": 865.65,
+      "text": "Then you can see that the order is confirmed."
+    },
+    {
+      "start": 865.65,
+      "end": 868.05,
+      "text": "Then you can see that the order is under preparation."
+    },
+    {
+      "start": 868.05,
+      "end": 870.35,
+      "text": "Then you can see that the order is out for delivery."
+    },
+    {
+      "start": 870.35,
+      "end": 872.65,
+      "text": "At the end, you can see that the order is delivered."
+    },
+    {
+      "start": 872.65,
+      "end": 874.15,
+      "text": "So, what is the benefit of this?"
+    },
+    {
+      "start": 874.15,
+      "end": 877.25,
+      "text": "Every person, every stakeholder, every node"
+    },
+    {
+      "start": 877.25,
+      "end": 881.65,
+      "text": "keeps seeing on the board that this is happening, this is happening, this is happening, this is happening."
+    },
+    {
+      "start": 881.65,
+      "end": 884.65,
+      "text": "So, every person can take a decision according to them."
+    },
+    {
+      "start": 884.65,
+      "end": 887.45,
+      "text": "Okay, what else will we write on this whiteboard?"
+    },
+    {
+      "start": 887.45,
+      "end": 889.25,
+      "text": "Everyone's retry attempts."
+    },
+    {
+      "start": 889.25,
+      "end": 891.75,
+      "text": "First of all, order attempts."
+    },
+    {
+      "start": 891.75,
+      "end": 896.05,
+      "text": "How many orders do you allow before your system gets shut down?"
+    },
+    {
+      "start": 896.05,
+      "end": 899.05,
+      "text": "We say that we will allow it three times."
+    },
+    {
+      "start": 899.05,
+      "end": 905.81,
+      "text": "You can give a wrong order thrice, but if you give a wrong order thrice which will not be possible,"
+    },
+    {
+      "start": 905.81,
+      "end": 908.81,
+      "text": "for example, you say that you want 5 pieces of chicken burger,"
+    },
+    {
+      "start": 908.81,
+      "end": 911.35,
+      "text": "and the response is that you want 2 pieces instead of 5 pieces,"
+    },
+    {
+      "start": 911.35,
+      "end": 914.75,
+      "text": "you say that you will retry the order and you want 2 pieces of pizza,"
+    },
+    {
+      "start": 914.75,
+      "end": 917.65,
+      "text": "and the response is that you don't have pizza available,"
+    },
+    {
+      "start": 917.65,
+      "end": 921.05,
+      "text": "you say that you want 3 plates of noodles,"
+    },
+    {
+      "start": 921.05,
+      "end": 923.55,
+      "text": "and the response is that you don't have 3 plates of noodles, you want 1 plate of noodles,"
+    },
+    {
+      "start": 923.55,
+      "end": 928.35,
+      "text": "even after this, if you are saying that this won't work, we have to do something else,"
+    },
+    {
+      "start": 928.35,
+      "end": 930.95,
+      "text": "then the system will shut down."
+    },
+    {
+      "start": 930.95,
+      "end": 935.55,
+      "text": "Meaning, you will get 3 chances, even if you waste all 3 chances,"
+    },
+    {
+      "start": 935.55,
+      "end": 938.45,
+      "text": "if you don't agree in all 3 chances that we don't want this,"
+    },
+    {
+      "start": 938.45,
+      "end": 942.35,
+      "text": "then your retry attempt will end there and the system will shut down."
+    },
+    {
+      "start": 942.35,
+      "end": 944.65,
+      "text": "Second is, cook attempts."
+    },
+    {
+      "start": 944.65,
+      "end": 947.85,
+      "text": "Cook attempts means, how many times will you try the kitchen."
+    },
+    {
+      "start": 947.85,
+      "end": 949.95,
+      "text": "You got an order from the kitchen, make a chicken burger,"
+    },
+    {
+      "start": 949.95,
+      "end": 953.35,
+      "text": "you tried the kitchen, meaning you tried cooking, but failed."
+    },
+    {
+      "start": 953.35,
+      "end": 957.75,
+      "text": "this is one attempt, this is one attempt, how many attempts? one attempt, okay"
+    },
+    {
+      "start": 957.75,
+      "end": 962.05,
+      "text": "after one attempt, sorry, let's write two here"
+    },
+    {
+      "start": 962.05,
+      "end": 966.39,
+      "text": "this is one attempt and failed, try one more time, try one more time"
+    },
+    {
+      "start": 966.39,
+      "end": 970.41,
+      "text": "if it fails the second time, if it makes a mistake in the kitchen the second time"
+    },
+    {
+      "start": 970.41,
+      "end": 973.11,
+      "text": "close it and tell the user that it won't be able to become yours"
+    },
+    {
+      "start": 973.11,
+      "end": 976.31,
+      "text": "what does this mean? cook will attempt two times, okay"
+    },
+    {
+      "start": 976.31,
+      "end": 980.41,
+      "text": "second, serve attempt, serve attempt, same, two times"
+    },
+    {
+      "start": 980.41,
+      "end": 982.65,
+      "text": "first time delivery boy came out with food"
+    },
+    {
+      "start": 982.65,
+      "end": 985.49,
+      "text": "food fell in the first time and the scooty got spoilt"
+    },
+    {
+      "start": 985.49,
+      "end": 987.01,
+      "text": "no problem, one attempt was done"
+    },
+    {
+      "start": 987.01,
+      "end": 988.41,
+      "text": "when delivery boy came out for the second time"
+    },
+    {
+      "start": 988.41,
+      "end": 990.85,
+      "text": "if delivery boy makes a mistake for the second time"
+    },
+    {
+      "start": 990.85,
+      "end": 992.35,
+      "text": "your system will go to the end"
+    },
+    {
+      "start": 992.35,
+      "end": 993.65,
+      "text": "your system will shut down"
+    },
+    {
+      "start": 993.65,
+      "end": 995.75,
+      "text": "and will say sorry to LLM user"
+    },
+    {
+      "start": 995.75,
+      "end": 997.75,
+      "text": "so this is also the second attempt"
+    },
+    {
+      "start": 997.75,
+      "end": 1000.41,
+      "text": "now for example"
+    },
+    {
+      "start": 1000.41,
+      "end": 1004.65,
+      "text": "it is possible that cook has failed twice"
+    },
+    {
+      "start": 1004.65,
+      "end": 1005.91,
+      "text": "serve also failed"
+    },
+    {
+      "start": 1005.91,
+      "end": 1008.91,
+      "text": "serve again asked cook to make one more"
+    },
+    {
+      "start": 1008.91,
+      "end": 1014.03,
+      "text": "then the cook will say that we have already retried once, now we will not make it, the system will be finished."
+    },
+    {
+      "start": 1014.03,
+      "end": 1015.11,
+      "text": "What does this mean?"
+    },
+    {
+      "start": 1015.11,
+      "end": 1019.03,
+      "text": "Suppose the cook made a mistake once and used his attempt once."
+    },
+    {
+      "start": 1019.03,
+      "end": 1020.33,
+      "text": "Now he gave it to the serve."
+    },
+    {
+      "start": 1020.33,
+      "end": 1023.71,
+      "text": "The serve made a mistake and the serve sent the cook back to make it again."
+    },
+    {
+      "start": 1023.71,
+      "end": 1028.11,
+      "text": "But the cook will say that no, no, no, we have already retried once, it will not be possible."
+    },
+    {
+      "start": 1028.11,
+      "end": 1033.79,
+      "text": "So again he will say that this is your decision, this is not my decision, we have not made any rule that this is how it is done."
+    },
+    {
+      "start": 1033.79,
+      "end": 1035.79,
+      "text": "This is not written in any book that this is how it should be done."
+    },
+    {
+      "start": 1035.79,
+      "end": 1036.99,
+      "text": "This is your decision."
+    },
+    {
+      "start": 1036.99,
+      "end": 1040.59,
+      "text": "When you make a system, you have to take all these decisions."
+    },
+    {
+      "start": 1040.59,
+      "end": 1045.39,
+      "text": "Finally, you will get a result that what happened in the result."
+    },
+    {
+      "start": 1045.39,
+      "end": 1050.59,
+      "text": "Whether the order was complete or whether it was incomplete along with a reason."
+    },
+    {
+      "start": 1050.59,
+      "end": 1053.69,
+      "text": "Along with a reason. What was the reason for this order?"
+    },
+    {
+      "start": 1053.69,
+      "end": 1055.39,
+      "text": "It was completed, which is a very good thing."
+    },
+    {
+      "start": 1055.39,
+      "end": 1057.79,
+      "text": "If it failed, why did it fail?"
+    },
+    {
+      "start": 1057.79,
+      "end": 1059.79,
+      "text": "Cook made a mistake twice and it failed."
+    },
+    {
+      "start": 1059.79,
+      "end": 1062.09,
+      "text": "Order didn't come properly and it failed."
+    },
+    {
+      "start": 1062.09,
+      "end": 1064.79,
+      "text": "Delivery boy made a mistake and it failed."
+    },
+    {
+      "start": 1064.79,
+      "end": 1072.29,
+      "text": "So this will be your state, which will be maintained, which will be visible on the board to every person."
+    },
+    {
+      "start": 1072.29,
+      "end": 1079.69,
+      "text": "Once you make your AI architecture, everything comes to your mind, then you can start writing prompts."
+    },
+    {
+      "start": 1079.69,
+      "end": 1086.69,
+      "text": "Without thinking all this, without writing all this in copy and without understanding all this, if you go to write prompts, then it will be a mistake."
+    },
+    {
+      "start": 1086.69,
+      "end": 1094.49,
+      "text": "After this, when we will write prompts, now we are saying that when he will write the code, I don't have a way to read the code."
+    },
+    {
+      "start": 1094.49,
+      "end": 1097.25,
+      "text": "we will also tell it test cases"
+    },
+    {
+      "start": 1097.25,
+      "end": 1099.25,
+      "text": "test cases means"
+    },
+    {
+      "start": 1099.25,
+      "end": 1100.61,
+      "text": "we will tell it"
+    },
+    {
+      "start": 1100.61,
+      "end": 1104.41,
+      "text": "that we will give you a scenario"
+    },
+    {
+      "start": 1104.41,
+      "end": 1107.49,
+      "text": "this expected result should come"
+    },
+    {
+      "start": 1107.49,
+      "end": 1109.11,
+      "text": "when you write the code"
+    },
+    {
+      "start": 1109.11,
+      "end": 1111.25,
+      "text": "then run my test cases"
+    },
+    {
+      "start": 1111.25,
+      "end": 1113.25,
+      "text": "if all the tests pass"
+    },
+    {
+      "start": 1113.25,
+      "end": 1114.61,
+      "text": "then the code is good"
+    },
+    {
+      "start": 1114.61,
+      "end": 1116.15,
+      "text": "we will push it on the git"
+    },
+    {
+      "start": 1116.15,
+      "end": 1117.83,
+      "text": "if test cases fail"
+    },
+    {
+      "start": 1117.83,
+      "end": 1120.29,
+      "text": "then we will debug it"
+    },
+    {
+      "start": 1120.29,
+      "end": 1122.79,
+      "text": "whenever you write code from LLM"
+    },
+    {
+      "start": 1122.79,
+      "end": 1124.79,
+      "text": "always think about the test cases"
+    },
+    {
+      "start": 1124.79,
+      "end": 1126.79,
+      "text": "test cases means"
+    },
+    {
+      "start": 1126.79,
+      "end": 1128.79,
+      "text": "like the test in the lead code"
+    },
+    {
+      "start": 1128.79,
+      "end": 1130.79,
+      "text": "there should be some output on some input"
+    },
+    {
+      "start": 1130.79,
+      "end": 1132.79,
+      "text": "like this write 3-4 test cases"
+    },
+    {
+      "start": 1132.79,
+      "end": 1134.79,
+      "text": "and think about them"
+    },
+    {
+      "start": 1134.79,
+      "end": 1136.79,
+      "text": "only then you will get to know"
+    },
+    {
+      "start": 1136.79,
+      "end": 1138.79,
+      "text": "whether the code is correct or not"
+    },
+    {
+      "start": 1138.79,
+      "end": 1140.79,
+      "text": "everything looks correct in the code"
+    },
+    {
+      "start": 1140.79,
+      "end": 1142.79,
+      "text": "you will never feel that the code is wrong"
+    },
+    {
+      "start": 1142.79,
+      "end": 1144.79,
+      "text": "you will not be able to read it"
+    },
+    {
+      "start": 1144.79,
+      "end": 1146.79,
+      "text": "but test cases tell you"
+    },
+    {
+      "start": 1146.79,
+      "end": 1148.79,
+      "text": "whether it is correct or wrong"
+    },
+    {
+      "start": 1148.79,
+      "end": 1150.79,
+      "text": "so it is very important to write test cases"
+    },
+    {
+      "start": 1150.79,
+      "end": 1154.79,
+      "text": "Now we will show you how to write a prompt in a laptop."
+    },
+    {
+      "start": 1154.79,
+      "end": 1160.79,
+      "text": "First of all, let's create a folder."
+    },
+    {
+      "start": 1160.79,
+      "end": 1167.79,
+      "text": "In week 4, we will name it restproject."
+    },
+    {
+      "start": 1167.79,
+      "end": 1169.79,
+      "text": "Let's go inside it."
+    },
+    {
+      "start": 1169.79,
+      "end": 1173.79,
+      "text": "Let's start our venv."
+    },
+    {
+      "start": 1173.79,
+      "end": 1175.79,
+      "text": "Python 3.11"
+    },
+    {
+      "start": 1175.79,
+      "end": 1179.79,
+      "text": "Activate it."
+    },
+    {
+      "start": 1179.79,
+      "end": 1182.79,
+      "text": "now we will start writing our prompt"
+    },
+    {
+      "start": 1182.79,
+      "end": 1185.79,
+      "text": "so what we will do is"
+    },
+    {
+      "start": 1185.79,
+      "end": 1188.79,
+      "text": "code prompt dot md"
+    },
+    {
+      "start": 1188.79,
+      "end": 1191.79,
+      "text": "md means markdown file"
+    },
+    {
+      "start": 1191.79,
+      "end": 1194.79,
+      "text": "which you can ask your cloud to write"
+    },
+    {
+      "start": 1194.79,
+      "end": 1197.79,
+      "text": "we will write prompt"
+    },
+    {
+      "start": 1197.79,
+      "end": 1200.79,
+      "text": "we will not write anything magical in prompt"
+    },
+    {
+      "start": 1200.79,
+      "end": 1203.79,
+      "text": "we will write what we know in detail"
+    },
+    {
+      "start": 1203.79,
+      "end": 1206.79,
+      "text": "so see how to write prompt"
+    },
+    {
+      "start": 1206.79,
+      "end": 1214.75,
+      "text": "restaurant order management AI agent system using Langrath spelling mistake"
+    },
+    {
+      "start": 1214.75,
+      "end": 1221.53,
+      "text": "it's intimate here to you both some agenda ticket Langrath I will explain you"
+    },
+    {
+      "start": 1221.53,
+      "end": 1232.89,
+      "text": "very clearly what I want and what is the architecture I will also explain you the"
+    },
+    {
+      "start": 1232.89,
+      "end": 1245.13,
+      "text": "nodes the state and the edges in the end in the end I will give you test cases to"
+    },
+    {
+      "start": 1245.13,
+      "end": 1254.73,
+      "text": "simulate and to tell me whether they pass or not okay"
+    },
+    {
+      "start": 1254.73,
+      "end": 1259.53,
+      "text": "now let's start writing system architecture so the rough architecture"
+    },
+    {
+      "start": 1259.53,
+      "end": 1273.37,
+      "text": "the rough plan is as follows the rough plan is there will be a user when the code runs the user"
+    },
+    {
+      "start": 1273.37,
+      "end": 1290.15,
+      "text": "user will give an order or order this will be taken as an input which I will type this"
+    },
+    {
+      "start": 1290.15,
+      "end": 1304.55,
+      "text": "order should go to the llm the order as of now as of now should contain dish and the"
+    },
+    {
+      "start": 1305.59,
+      "end": 1318.63,
+      "text": "required quantity required quantity uh for simplicity purpose for now we will limit the"
+    },
+    {
+      "start": 1318.63,
+      "end": 1335.87,
+      "text": "order to one particular dish and whatever quantity the user wants, the LLM will have"
+    },
+    {
+      "start": 1335.87,
+      "end": 1347.03,
+      "text": "to extract the order name and the quantity from the user input."
+    },
+    {
+      "start": 1347.03,
+      "end": 1364.27,
+      "text": "If the user input is unrelated to food ordering, the LLM should not process that and tell the"
+    },
+    {
+      "start": 1364.27,
+      "end": 1379.27,
+      "text": "the same thing that it is an AI agent of food ordering and not a general purpose LLM"
+    },
+    {
+      "start": 1379.27,
+      "end": 1384.27,
+      "text": "means chat GPT is a general purpose LLM you can ask anything about chat GPT but if someone"
+    },
+    {
+      "start": 1384.27,
+      "end": 1390.27,
+      "text": "is saying that we have an AI agent of food ordering then he will tell you to order food"
+    },
+    {
+      "start": 1390.27,
+      "end": 1407.87,
+      "text": "once the llm has order dish and quantity it will send that to a node called order confirm"
+    },
+    {
+      "start": 1407.87,
+      "end": 1414.77,
+      "text": "order confirm this is the work of our node this is the name of our node order confirm"
+    },
+    {
+      "start": 1414.77,
+      "end": 1422.35,
+      "text": "The task of this order confirmed is to look at the menu."
+    },
+    {
+      "start": 1422.35,
+      "end": 1427.65,
+      "text": "I will tell you the menu later in this prompt."
+    },
+    {
+      "start": 1427.65,
+      "end": 1428.65,
+      "text": "Okay."
+    },
+    {
+      "start": 1428.65,
+      "end": 1432.15,
+      "text": "Means we will tell you the menu, okay."
+    },
+    {
+      "start": 1432.15,
+      "end": 1439.27,
+      "text": "Then this node will decide one of three cases."
+    },
+    {
+      "start": 1439.27,
+      "end": 1443.47,
+      "text": "The order is available."
+    },
+    {
+      "start": 1443.47,
+      "end": 1455.87,
+      "text": "The order is partially available means quantity is not sufficient, the order is not available"
+    },
+    {
+      "start": 1455.87,
+      "end": 1456.87,
+      "text": "at all."
+    },
+    {
+      "start": 1456.87,
+      "end": 1457.87,
+      "text": "Not available at all."
+    },
+    {
+      "start": 1457.87,
+      "end": 1466.09,
+      "text": "We also explain the case of not available at all, dish being not in the menu or zero"
+    },
+    {
+      "start": 1466.09,
+      "end": 1467.09,
+      "text": "quantity available."
+    },
+    {
+      "start": 1467.09,
+      "end": 1470.47,
+      "text": "It means either it is not in the dish menu or zero quantity available."
+    },
+    {
+      "start": 1470.47,
+      "end": 1473.71,
+      "text": "means there is not even a single piece of burger left, you are asking for only one piece, so I can understand"
+    },
+    {
+      "start": 1473.71,
+      "end": 1475.01,
+      "text": "but there is not even a single piece left"
+    },
+    {
+      "start": 1475.01,
+      "end": 1475.77,
+      "text": "okay"
+    },
+    {
+      "start": 1475.77,
+      "end": 1483.13,
+      "text": "it will put this in the status of the state"
+    },
+    {
+      "start": 1483.13,
+      "end": 1485.29,
+      "text": "okay, we will tell it the state later"
+    },
+    {
+      "start": 1485.29,
+      "end": 1495.89,
+      "text": "I will tell you the exact content of the langraph state as well"
+    },
+    {
+      "start": 1495.89,
+      "end": 1496.39,
+      "text": "okay"
+    },
+    {
+      "start": 1496.39,
+      "end": 1507.99,
+      "text": "okay once the llm receives this if the status is confirmed confirmed meaning full available"
+    },
+    {
+      "start": 1509.99,
+      "end": 1517.75,
+      "text": "it should call it should call another node called cook another node called cook"
+    },
+    {
+      "start": 1517.75,
+      "end": 1531.03,
+      "text": "Now if the status is partial or not available, it should again prompt the user to decide."
+    },
+    {
+      "start": 1531.03,
+      "end": 1546.23,
+      "text": "The user can either place a new order or can confirm if he wants to go ahead with the partial"
+    },
+    {
+      "start": 1546.23,
+      "end": 1547.23,
+      "text": "order."
+    },
+    {
+      "start": 1547.23,
+      "end": 1569.23,
+      "text": "Okay, done. This order retries will be limited to three attempts, meaning if after three attempts the user is not satisfied, the system will come to the end node."
+    },
+    {
+      "start": 1569.23,
+      "end": 1574.23,
+      "text": "even after 3 times if he doesn't understand or doesn't want to then the system will shut down"
+    },
+    {
+      "start": 1574.23,
+      "end": 1581.23,
+      "text": "then he will be told to order from somewhere else, now when the cook node is called"
+    },
+    {
+      "start": 1581.23,
+      "end": 1590.23,
+      "text": "when the cook node is called there can be 2 cases"
+    },
+    {
+      "start": 1590.23,
+      "end": 1602.23,
+      "text": "Either the cook is done then the status will be ready and if the cook fails"
+    },
+    {
+      "start": 1602.23,
+      "end": 1604.23,
+      "text": "Now one thing is that how will we make the cook fail?"
+    },
+    {
+      "start": 1604.23,
+      "end": 1607.23,
+      "text": "This is not a real kitchen that it will fail in real"
+    },
+    {
+      "start": 1607.23,
+      "end": 1610.23,
+      "text": "For this we say that we can use a probability function"
+    },
+    {
+      "start": 1610.23,
+      "end": 1612.23,
+      "text": "What is the function of probability?"
+    },
+    {
+      "start": 1612.23,
+      "end": 1614.23,
+      "text": "That whenever we call any function"
+    },
+    {
+      "start": 1614.23,
+      "end": 1616.23,
+      "text": "If you want multiple results"
+    },
+    {
+      "start": 1616.23,
+      "end": 1619.23,
+      "text": "Now it will be in a real kitchen that it will fail"
+    },
+    {
+      "start": 1619.23,
+      "end": 1623.23,
+      "text": "how will you write in the function that sometimes it will fail and sometimes it will pass"
+    },
+    {
+      "start": 1623.23,
+      "end": 1625.23,
+      "text": "for this we will use probability random function"
+    },
+    {
+      "start": 1625.23,
+      "end": 1627.23,
+      "text": "in this what will happen is that we will go to the cook function"
+    },
+    {
+      "start": 1627.23,
+      "end": 1631.23,
+      "text": "cook will roll a dice of Ludo"
+    },
+    {
+      "start": 1631.23,
+      "end": 1635.23,
+      "text": "now cook will say that if there is 1 or 2 in the dice then cook will fail"
+    },
+    {
+      "start": 1635.23,
+      "end": 1637.23,
+      "text": "if there is 3,4,5,6 then cook will succeed"
+    },
+    {
+      "start": 1637.23,
+      "end": 1642.23,
+      "text": "so what will happen 2 by 6 means 33% chances of fail and 66% chances of failure"
+    },
+    {
+      "start": 1642.23,
+      "end": 1645.23,
+      "text": "we will use a probability function"
+    },
+    {
+      "start": 1645.23,
+      "end": 1656.89,
+      "text": "We will tell it to give 40% chance of fail and 60% chance of success."
+    },
+    {
+      "start": 1656.89,
+      "end": 1657.89,
+      "text": "Cook is done."
+    },
+    {
+      "start": 1657.89,
+      "end": 1671.39,
+      "text": "If the cook fails, there should be one more attempt allowed for cook to succeed."
+    },
+    {
+      "start": 1671.39,
+      "end": 1682.91,
+      "text": "if the cook fails even after these then the llm should issue a apology then the llm should"
+    },
+    {
+      "start": 1683.87,
+      "end": 1693.47,
+      "text": "apology to the user and come to end state come to end state and state okay if the cook succeeds"
+    },
+    {
+      "start": 1693.47,
+      "end": 1709.91,
+      "text": "the the status will be ready and the next node will be called which is sir which is sir similar"
+    },
+    {
+      "start": 1709.91,
+      "end": 1720.59,
+      "text": "to cook this also has two cases serve pass or serve fail my typing is very bad serve"
+    },
+    {
+      "start": 1720.59,
+      "end": 1735.13,
+      "text": "fail ok this also has two retry attempts if the serve fails two times then the llm then"
+    },
+    {
+      "start": 1735.13,
+      "end": 1754.25,
+      "text": "then the llm should end state if the serve succeeds the status should become complete"
+    },
+    {
+      "start": 1754.25,
+      "end": 1768.15,
+      "text": "and the lm should issue a message to the user saying your order is complete if serve fails"
+    },
+    {
+      "start": 1768.15,
+      "end": 1779.85,
+      "text": "then cook should be called one more time to retry retry note that note that if note that"
+    },
+    {
+      "start": 1779.85,
+      "end": 1793.15,
+      "text": "if cook has exhausted its retry attempts means if cook has already retried then it should"
+    },
+    {
+      "start": 1793.15,
+      "end": 1804.35,
+      "text": "not cook again and llm should issue an apology and come to end state ok everything is written"
+    },
+    {
+      "start": 1804.35,
+      "end": 1825.35,
+      "text": "Now the state of LandGraph, there should be an annotated message between user and LLM."
+    },
+    {
+      "start": 1825.35,
+      "end": 1827.35,
+      "text": "So what does annotated mean?"
+    },
+    {
+      "start": 1827.35,
+      "end": 1829.35,
+      "text": "Suppose the user says I want a chicken burger"
+    },
+    {
+      "start": 1829.35,
+      "end": 1832.35,
+      "text": "LLM says ok we have chicken burger"
+    },
+    {
+      "start": 1832.35,
+      "end": 1834.35,
+      "text": "So this whole message will be annotated"
+    },
+    {
+      "start": 1834.35,
+      "end": 1837.35,
+      "text": "Means this whole message will be written one after the other"
+    },
+    {
+      "start": 1837.35,
+      "end": 1840.35,
+      "text": "It won't happen that in order to write"
+    },
+    {
+      "start": 1840.35,
+      "end": 1842.35,
+      "text": "You are writing the user's LLM message on the whiteboard"
+    },
+    {
+      "start": 1842.35,
+      "end": 1845.35,
+      "text": "It won't happen that you will delete the user's message and write the LLM's"
+    },
+    {
+      "start": 1845.35,
+      "end": 1848.35,
+      "text": "No, after that means you have to extend it"
+    },
+    {
+      "start": 1848.35,
+      "end": 1850.35,
+      "text": "You don't have to reset it"
+    },
+    {
+      "start": 1850.35,
+      "end": 1852.35,
+      "text": "Do you understand what annotated means?"
+    },
+    {
+      "start": 1852.35,
+      "end": 1877.35,
+      "text": "there should be an annotated message between LLM and user"
+    },
+    {
+      "start": 1877.35,
+      "end": 1881.35,
+      "text": "and we had to say order details"
+    },
+    {
+      "start": 1881.35,
+      "end": 1885.35,
+      "text": "there should be order details"
+    },
+    {
+      "start": 1885.35,
+      "end": 1889.35,
+      "text": "dish name as string"
+    },
+    {
+      "start": 1889.35,
+      "end": 1893.35,
+      "text": "required quantity as int"
+    },
+    {
+      "start": 1893.35,
+      "end": 1897.35,
+      "text": "available quantity as string"
+    },
+    {
+      "start": 1897.35,
+      "end": 1901.35,
+      "text": "and we will say order confirm"
+    },
+    {
+      "start": 1901.35,
+      "end": 1905.35,
+      "text": "order confirm will write the"
+    },
+    {
+      "start": 1905.35,
+      "end": 1913.11,
+      "text": "available quantity by reading the menu by reading the menu the"
+    },
+    {
+      "start": 1914.79,
+      "end": 1924.71,
+      "text": "llm should get to know the order confirmed status by reading the state"
+    },
+    {
+      "start": 1926.31,
+      "end": 1932.71,
+      "text": "if a dish is not available in the menu if a dish is not available in the menu"
+    },
+    {
+      "start": 1932.71,
+      "end": 1938.77,
+      "text": "then order confirm should write zero as available quantities"
+    },
+    {
+      "start": 1938.77,
+      "end": 1941.57,
+      "text": "means if you are asking for an elephant sandwich"
+    },
+    {
+      "start": 1941.57,
+      "end": 1944.91,
+      "text": "then order confirm will write that elephant sandwich is available zero pieces"
+    },
+    {
+      "start": 1944.91,
+      "end": 1947.77,
+      "text": "so you will understand that zero pieces means not at all possible"
+    },
+    {
+      "start": 1947.77,
+      "end": 1949.57,
+      "text": "good thing"
+    },
+    {
+      "start": 1949.57,
+      "end": 1953.11,
+      "text": "then there should be status"
+    },
+    {
+      "start": 1953.11,
+      "end": 1959.41,
+      "text": "each node will update the status"
+    },
+    {
+      "start": 1959.41,
+      "end": 1967.91,
+      "text": "as specified in the above rules in the above rules status ho gaya aur kya karna hai ha"
+    },
+    {
+      "start": 1967.91,
+      "end": 1981.13,
+      "text": "then order retry attempts which are 3 cook retry attempts which are 2 serve retry attempts"
+    },
+    {
+      "start": 1981.13,
+      "end": 1993.37,
+      "text": "which are two each time a failure happens and a node is retrying and a node is retrying"
+    },
+    {
+      "start": 1993.37,
+      "end": 2007.35,
+      "text": "it should it should decrement the counter if any retry counter becomes zero it means"
+    },
+    {
+      "start": 2007.35,
+      "end": 2037.27,
+      "text": "LLM should understand whether it has to give a retry or issue apology by"
+    },
+    {
+      "start": 2037.27,
+      "end": 2049.43,
+      "text": "reading this counter in the end there should be final result whether order was"
+    },
+    {
+      "start": 2049.43,
+      "end": 2055.91,
+      "text": "completed or not order was completed or not"
+    },
+    {
+      "start": 2055.91,
+      "end": 2066.95,
+      "text": "done prompt test cases are remaining write the code and ask if there are any open"
+    },
+    {
+      "start": 2066.95,
+      "end": 2073.95,
+      "text": "open questions means always call your cloud that if it is not clear to you that there is an open question from your side"
+    },
+    {
+      "start": 2073.95,
+      "end": 2083.95,
+      "text": "then ask I will give you some test scenarios to test later on"
+    },
+    {
+      "start": 2083.95,
+      "end": 2085.95,
+      "text": "is it correct? save it"
+    },
+    {
+      "start": 2085.95,
+      "end": 2087.95,
+      "text": "after this open your cloud"
+    },
+    {
+      "start": 2087.95,
+      "end": 2090.95,
+      "text": "now see open your cloud"
+    },
+    {
+      "start": 2090.95,
+      "end": 2094.95,
+      "text": "ok now see we will tell you to write code"
+    },
+    {
+      "start": 2094.95,
+      "end": 2100.95,
+      "text": "read this prompt.md and write the code"
+    },
+    {
+      "start": 2100.95,
+      "end": 2103.95,
+      "text": "this is the method"
+    },
+    {
+      "start": 2103.95,
+      "end": 2105.95,
+      "text": "now see how many lines are there"
+    },
+    {
+      "start": 2105.95,
+      "end": 2106.95,
+      "text": "70-72 lines of prompt"
+    },
+    {
+      "start": 2106.95,
+      "end": 2107.95,
+      "text": "how does your prompt look like?"
+    },
+    {
+      "start": 2107.95,
+      "end": 2108.95,
+      "text": "2 lines"
+    },
+    {
+      "start": 2108.95,
+      "end": 2109.95,
+      "text": "I am making a restaurant agent"
+    },
+    {
+      "start": 2109.95,
+      "end": 2110.95,
+      "text": "write the code"
+    },
+    {
+      "start": 2110.95,
+      "end": 2112.95,
+      "text": "so obviously it will write a wrong code"
+    },
+    {
+      "start": 2112.95,
+      "end": 2114.95,
+      "text": "the more you explain in detail"
+    },
+    {
+      "start": 2114.95,
+      "end": 2116.95,
+      "text": "the better your cloud will write the code"
+    },
+    {
+      "start": 2116.95,
+      "end": 2117.95,
+      "text": "ok"
+    },
+    {
+      "start": 2117.95,
+      "end": 2119.95,
+      "text": "now see I have started writing the code"
+    },
+    {
+      "start": 2119.95,
+      "end": 2120.95,
+      "text": "wait till I write"
+    },
+    {
+      "start": 2120.95,
+      "end": 2121.95,
+      "text": "let's see how much is there"
+    },
+    {
+      "start": 2121.95,
+      "end": 2122.95,
+      "text": "there is 5"
+    },
+    {
+      "start": 2122.95,
+      "end": 2123.95,
+      "text": "so it will take some time"
+    },
+    {
+      "start": 2123.95,
+      "end": 2128.95,
+      "text": "but what is the way to say that if you write prompt then write like this"
+    },
+    {
+      "start": 2128.95,
+      "end": 2131.95,
+      "text": "this is called prompt"
+    },
+    {
+      "start": 2131.95,
+      "end": 2137.95,
+      "text": "if someone writes this then someone will know that he knows what to do"
+    },
+    {
+      "start": 2137.95,
+      "end": 2139.95,
+      "text": "means he knows everything in his mind"
+    },
+    {
+      "start": 2139.95,
+      "end": 2143.95,
+      "text": "writing code is not a heavy task"
+    },
+    {
+      "start": 2143.95,
+      "end": 2145.95,
+      "text": "if we are sitting then we will write in 2-3 hours"
+    },
+    {
+      "start": 2145.95,
+      "end": 2146.95,
+      "text": "but it is a time waste"
+    },
+    {
+      "start": 2146.95,
+      "end": 2149.95,
+      "text": "when we are able to understand then we will do the code"
+    },
+    {
+      "start": 2149.95,
+      "end": 2152.95,
+      "text": "Supporting is the lowest level of engineering."
+    },
+    {
+      "start": 2152.95,
+      "end": 2155.95,
+      "text": "This is the real engineering, that what you have to do."
+    },
+    {
+      "start": 2155.95,
+      "end": 2156.95,
+      "text": "Did you understand?"
+    },
+    {
+      "start": 2156.95,
+      "end": 2159.95,
+      "text": "Now see, he will do something."
+    },
+    {
+      "start": 2159.95,
+      "end": 2161.95,
+      "text": "Ah, one thing, we made a mistake."
+    },
+    {
+      "start": 2161.95,
+      "end": 2162.95,
+      "text": "What mistake?"
+    },
+    {
+      "start": 2162.95,
+      "end": 2163.95,
+      "text": "Claude will understand."
+    },
+    {
+      "start": 2163.95,
+      "end": 2164.95,
+      "text": "There will be no mistake."
+    },
+    {
+      "start": 2164.95,
+      "end": 2167.95,
+      "text": "We did not tell in this what is the name of LLM?"
+    },
+    {
+      "start": 2167.95,
+      "end": 2168.95,
+      "text": "Which model to use?"
+    },
+    {
+      "start": 2168.95,
+      "end": 2170.95,
+      "text": "OpenAI GPT, did he tell?"
+    },
+    {
+      "start": 2170.95,
+      "end": 2171.95,
+      "text": "No, he didn't tell."
+    },
+    {
+      "start": 2171.95,
+      "end": 2172.95,
+      "text": "But he will understand."
+    },
+    {
+      "start": 2172.95,
+      "end": 2175.95,
+      "text": "You are seeing that he is inspecting the structure."
+    },
+    {
+      "start": 2175.95,
+      "end": 2177.95,
+      "text": "So that structure inspector will understand which model."
+    },
+    {
+      "start": 2177.95,
+      "end": 2184.95,
+      "text": "but we made a mistake, we should have told you that you have to use grok in LLM and the keys of LLM are in my environment"
+    },
+    {
+      "start": 2184.95,
+      "end": 2189.95,
+      "text": "we forgot to tell you that, we should have told you that, but you will understand that there will be no mistake"
+    },
+    {
+      "start": 2189.95,
+      "end": 2198.95,
+      "text": "if you don't understand then we will tell you, I noticed the prompt references in menu that was never actually"
+    },
+    {
+      "start": 2198.95,
+      "end": 2206.95,
+      "text": "we told you here that we will tell you the menu, we will not tell you the menu, we will tell you the menu"
+    },
+    {
+      "start": 2206.95,
+      "end": 2208.95,
+      "text": "Indian"
+    },
+    {
+      "start": 2208.95,
+      "end": 2210.95,
+      "text": "this is the menu"
+    },
+    {
+      "start": 2210.95,
+      "end": 2212.95,
+      "text": "see we made a mistake"
+    },
+    {
+      "start": 2212.95,
+      "end": 2214.95,
+      "text": "that's why we told him that if it's an open question"
+    },
+    {
+      "start": 2214.95,
+      "end": 2216.95,
+      "text": "then tell us"
+    },
+    {
+      "start": 2216.95,
+      "end": 2218.95,
+      "text": "let's make the menu"
+    },
+    {
+      "start": 2218.95,
+      "end": 2220.95,
+      "text": "let's make the menu"
+    },
+    {
+      "start": 2220.95,
+      "end": 2222.95,
+      "text": "burger 10"
+    },
+    {
+      "start": 2222.95,
+      "end": 2224.95,
+      "text": "and pizza"
+    },
+    {
+      "start": 2224.95,
+      "end": 2226.95,
+      "text": "20"
+    },
+    {
+      "start": 2226.95,
+      "end": 2228.95,
+      "text": "and"
+    },
+    {
+      "start": 2228.95,
+      "end": 2230.95,
+      "text": "momos"
+    },
+    {
+      "start": 2230.95,
+      "end": 2232.95,
+      "text": "4"
+    },
+    {
+      "start": 2232.95,
+      "end": 2234.95,
+      "text": "now let him do it"
+    },
+    {
+      "start": 2234.95,
+      "end": 2241.95,
+      "text": "now let's see what code it is writing"
+    },
+    {
+      "start": 2241.95,
+      "end": 2247.95,
+      "text": "let's see what it is writing"
+    },
+    {
+      "start": 2247.95,
+      "end": 2253.29,
+      "text": "it is doing something"
+    },
+    {
+      "start": 2253.29,
+      "end": 2257.29,
+      "text": "ok it is writing something"
+    },
+    {
+      "start": 2257.29,
+      "end": 2265.37,
+      "text": "let's see what is written in main.py"
+    },
+    {
+      "start": 2265.37,
+      "end": 2266.37,
+      "text": "where is it?"
+    },
+    {
+      "start": 2266.37,
+      "end": 2267.37,
+      "text": "main.py"
+    },
+    {
+      "start": 2267.37,
+      "end": 2268.37,
+      "text": "no see this is written"
+    },
+    {
+      "start": 2268.37,
+      "end": 2270.37,
+      "text": "come let's see its code"
+    },
+    {
+      "start": 2270.37,
+      "end": 2272.37,
+      "text": "let's see what is written in its code"
+    },
+    {
+      "start": 2272.37,
+      "end": 2273.37,
+      "text": "is everything done or not"
+    },
+    {
+      "start": 2273.37,
+      "end": 2275.37,
+      "text": "see we said that model will catch it"
+    },
+    {
+      "start": 2275.37,
+      "end": 2276.37,
+      "text": "how did it catch it?"
+    },
+    {
+      "start": 2276.37,
+      "end": 2277.37,
+      "text": "it has already written"
+    },
+    {
+      "start": 2277.37,
+      "end": 2278.37,
+      "text": "this is the same model in every folder"
+    },
+    {
+      "start": 2278.37,
+      "end": 2279.37,
+      "text": "so it has written"
+    },
+    {
+      "start": 2279.37,
+      "end": 2281.37,
+      "text": "llm is equal to this"
+    },
+    {
+      "start": 2281.37,
+      "end": 2282.37,
+      "text": "something something something"
+    },
+    {
+      "start": 2282.37,
+      "end": 2283.37,
+      "text": "it has written"
+    },
+    {
+      "start": 2283.37,
+      "end": 2284.37,
+      "text": "made menu by itself"
+    },
+    {
+      "start": 2284.37,
+      "end": 2285.37,
+      "text": "made menu by itself"
+    },
+    {
+      "start": 2285.37,
+      "end": 2287.37,
+      "text": "ok let me make menu by itself"
+    },
+    {
+      "start": 2287.37,
+      "end": 2288.37,
+      "text": "see"
+    },
+    {
+      "start": 2288.37,
+      "end": 2289.37,
+      "text": "what is this?"
+    },
+    {
+      "start": 2289.37,
+      "end": 2290.37,
+      "text": "order retries"
+    },
+    {
+      "start": 2290.37,
+      "end": 2291.37,
+      "text": "cook retries"
+    },
+    {
+      "start": 2291.37,
+      "end": 2292.37,
+      "text": "serve retries"
+    },
+    {
+      "start": 2292.37,
+      "end": 2293.37,
+      "text": "right?"
+    },
+    {
+      "start": 2293.37,
+      "end": 2294.37,
+      "text": "and probability of success of cook"
+    },
+    {
+      "start": 2294.37,
+      "end": 2296.37,
+      "text": "0.6"
+    },
+    {
+      "start": 2296.37,
+      "end": 2298.37,
+      "text": "and what else"
+    },
+    {
+      "start": 2298.37,
+      "end": 2300.37,
+      "text": "status"
+    },
+    {
+      "start": 2300.37,
+      "end": 2302.37,
+      "text": "state"
+    },
+    {
+      "start": 2302.37,
+      "end": 2304.37,
+      "text": "everything"
+    },
+    {
+      "start": 2304.37,
+      "end": 2306.37,
+      "text": "message, order, status"
+    },
+    {
+      "start": 2306.37,
+      "end": 2308.37,
+      "text": "order retries"
+    },
+    {
+      "start": 2308.37,
+      "end": 2310.37,
+      "text": "final result"
+    },
+    {
+      "start": 2310.37,
+      "end": 2312.37,
+      "text": "initial state"
+    },
+    {
+      "start": 2312.37,
+      "end": 2314.37,
+      "text": "initial state means"
+    },
+    {
+      "start": 2314.37,
+      "end": 2316.37,
+      "text": "how will your whiteboard look in the beginning"
+    },
+    {
+      "start": 2316.37,
+      "end": 2318.37,
+      "text": "in the beginning your whiteboard will be empty"
+    },
+    {
+      "start": 2318.37,
+      "end": 2320.37,
+      "text": "messages will be empty"
+    },
+    {
+      "start": 2320.37,
+      "end": 2322.37,
+      "text": "order retries"
+    },
+    {
+      "start": 2322.37,
+      "end": 2328.37,
+      "text": "LLM helper means what will LLM do to understand it"
+    },
+    {
+      "start": 2328.37,
+      "end": 2331.37,
+      "text": "If you are writing a paragraph then how will dish and quantity come out"
+    },
+    {
+      "start": 2331.37,
+      "end": 2333.37,
+      "text": "Exact prompt is written"
+    },
+    {
+      "start": 2333.37,
+      "end": 2335.37,
+      "text": "Extract order is written"
+    },
+    {
+      "start": 2335.37,
+      "end": 2337.37,
+      "text": "Say is said"
+    },
+    {
+      "start": 2337.37,
+      "end": 2339.37,
+      "text": "After that for user input"
+    },
+    {
+      "start": 2339.37,
+      "end": 2341.37,
+      "text": "For LLM node"
+    },
+    {
+      "start": 2341.37,
+      "end": 2343.37,
+      "text": "This is what I mean"
+    },
+    {
+      "start": 2343.37,
+      "end": 2345.37,
+      "text": "Now you will not think about test case"
+    },
+    {
+      "start": 2345.37,
+      "end": 2347.37,
+      "text": "Now you will say that we will write any code"
+    },
+    {
+      "start": 2347.37,
+      "end": 2349.37,
+      "text": "We will read it"
+    },
+    {
+      "start": 2349.37,
+      "end": 2351.37,
+      "text": "It will take you two days to read"
+    },
+    {
+      "start": 2351.37,
+      "end": 2353.37,
+      "text": "I am not saying that I am a caliphate"
+    },
+    {
+      "start": 2353.37,
+      "end": 2359.37,
+      "text": "this code will take you 2 days to read and know what this code is doing"
+    },
+    {
+      "start": 2359.37,
+      "end": 2361.37,
+      "text": "that is why clarity is very important"
+    },
+    {
+      "start": 2361.37,
+      "end": 2363.37,
+      "text": "that is why you need to confirm the order"
+    },
+    {
+      "start": 2363.37,
+      "end": 2365.37,
+      "text": "see this is a node, why is it a node?"
+    },
+    {
+      "start": 2365.37,
+      "end": 2367.37,
+      "text": "because this state is reading and this is returning the dictionary"
+    },
+    {
+      "start": 2367.37,
+      "end": 2369.37,
+      "text": "the outcome is the same"
+    },
+    {
+      "start": 2369.37,
+      "end": 2371.37,
+      "text": "for 60-40"
+    },
+    {
+      "start": 2371.37,
+      "end": 2373.37,
+      "text": "what is the outcome of cook?"
+    },
+    {
+      "start": 2373.37,
+      "end": 2375.37,
+      "text": "success or fail?"
+    },
+    {
+      "start": 2375.37,
+      "end": 2377.37,
+      "text": "cook is a node, serve is a node"
+    },
+    {
+      "start": 2377.37,
+      "end": 2379.37,
+      "text": "what is in edges?"
+    },
+    {
+      "start": 2379.37,
+      "end": 2381.37,
+      "text": "how to make edges"
+    },
+    {
+      "start": 2381.37,
+      "end": 2383.37,
+      "text": "so edges means"
+    },
+    {
+      "start": 2383.37,
+      "end": 2385.37,
+      "text": "where to go if cook fails"
+    },
+    {
+      "start": 2385.37,
+      "end": 2387.37,
+      "text": "where to go if success"
+    },
+    {
+      "start": 2387.37,
+      "end": 2389.37,
+      "text": "where to go in serve success"
+    },
+    {
+      "start": 2389.37,
+      "end": 2391.37,
+      "text": "where to go if order fails"
+    },
+    {
+      "start": 2391.37,
+      "end": 2393.37,
+      "text": "so that's it"
+    },
+    {
+      "start": 2393.37,
+      "end": 2395.37,
+      "text": "now see here"
+    },
+    {
+      "start": 2395.37,
+      "end": 2397.37,
+      "text": "all node and edges are added"
+    },
+    {
+      "start": 2397.37,
+      "end": 2399.37,
+      "text": "and by doing all this"
+    },
+    {
+      "start": 2399.37,
+      "end": 2401.37,
+      "text": "it will be running"
+    },
+    {
+      "start": 2401.37,
+      "end": 2403.37,
+      "text": "open questions"
+    },
+    {
+      "start": 2403.37,
+      "end": 2405.37,
+      "text": "open questions"
+    },
+    {
+      "start": 2405.37,
+      "end": 2407.37,
+      "text": "menu"
+    },
+    {
+      "start": 2407.37,
+      "end": 2409.67,
+      "text": "I made it to cost one of the three order attempts."
+    },
+    {
+      "start": 2409.67,
+      "end": 2413.15,
+      "text": "Yes, so now see, suppose someone asks you to tell the code of 2sum."
+    },
+    {
+      "start": 2413.15,
+      "end": 2416.99,
+      "text": "LLM will say that this is not my work, but your one order attempt went in it."
+    },
+    {
+      "start": 2416.99,
+      "end": 2418.41,
+      "text": "Now you can do only two more."
+    },
+    {
+      "start": 2418.41,
+      "end": 2419.95,
+      "text": "Okay, we want this."
+    },
+    {
+      "start": 2419.95,
+      "end": 2423.33,
+      "text": "Available quantity you wrote as string but also zero as I used int."
+    },
+    {
+      "start": 2423.33,
+      "end": 2424.53,
+      "text": "Okay, it was my mistake."
+    },
+    {
+      "start": 2424.53,
+      "end": 2427.01,
+      "text": "Available quantity should be int."
+    },
+    {
+      "start": 2427.01,
+      "end": 2428.39,
+      "text": "Serve fail and cook again."
+    },
+    {
+      "start": 2428.39,
+      "end": 2430.77,
+      "text": "Means the recook only consumes a cook retry."
+    },
+    {
+      "start": 2430.77,
+      "end": 2433.85,
+      "text": "If the cook fails, a successful recook is free."
+    },
+    {
+      "start": 2433.85,
+      "end": 2435.77,
+      "text": "Is that the intent?"
+    },
+    {
+      "start": 2435.77,
+      "end": 2436.97,
+      "text": "No, this was not the intent."
+    },
+    {
+      "start": 2436.97,
+      "end": 2441.97,
+      "text": "it is saying that cook retry is consumed in re-cook"
+    },
+    {
+      "start": 2441.97,
+      "end": 2444.97,
+      "text": "now when the server is saying to re-cook the cook"
+    },
+    {
+      "start": 2444.97,
+      "end": 2446.97,
+      "text": "then retry will not be consumed in that"
+    },
+    {
+      "start": 2446.97,
+      "end": 2448.97,
+      "text": "cook retry will be 2 times"
+    },
+    {
+      "start": 2448.97,
+      "end": 2450.97,
+      "text": "now that 2 times will be due to anyone's mistake"
+    },
+    {
+      "start": 2450.97,
+      "end": 2452.97,
+      "text": "cook retry will be due to cook's mistake"
+    },
+    {
+      "start": 2452.97,
+      "end": 2454.97,
+      "text": "yes that will be counted"
+    },
+    {
+      "start": 2454.97,
+      "end": 2456.97,
+      "text": "server retry will also be counted"
+    },
+    {
+      "start": 2456.97,
+      "end": 2458.97,
+      "text": "so we will correct it"
+    },
+    {
+      "start": 2458.97,
+      "end": 2460.97,
+      "text": "so we will tell it"
+    },
+    {
+      "start": 2460.97,
+      "end": 2462.97,
+      "text": "dish matching is exact lowercase match on the"
+    },
+    {
+      "start": 2462.97,
+      "end": 2464.97,
+      "text": "do you want fuzzing matching"
+    },
+    {
+      "start": 2464.97,
+      "end": 2466.41,
+      "text": "What is Fuzzy Matching?"
+    },
+    {
+      "start": 2466.43,
+      "end": 2468.21,
+      "text": "If someone orders Margarita Pizza,"
+    },
+    {
+      "start": 2468.23,
+      "end": 2469.09,
+      "text": "then it means Pizza."
+    },
+    {
+      "start": 2469.11,
+      "end": 2471.37,
+      "text": "We want this. We don't want to be that strict."
+    },
+    {
+      "start": 2471.73,
+      "end": 2473.09,
+      "text": "We say 1 is okay."
+    },
+    {
+      "start": 2473.11,
+      "end": 2474.93,
+      "text": "We agree with your menu."
+    },
+    {
+      "start": 2475.31,
+      "end": 2476.31,
+      "text": "2 is okay."
+    },
+    {
+      "start": 2477.01,
+      "end": 2478.01,
+      "text": "3 is okay."
+    },
+    {
+      "start": 2479.89,
+      "end": 2481.37,
+      "text": "4, no."
+    },
+    {
+      "start": 2481.97,
+      "end": 2483.89,
+      "text": "Cook retry means"
+    },
+    {
+      "start": 2484.55,
+      "end": 2486.55,
+      "text": "over all two attempts."
+    },
+    {
+      "start": 2486.83,
+      "end": 2488.59,
+      "text": "Over all two attempts,"
+    },
+    {
+      "start": 2488.97,
+      "end": 2490.89,
+      "text": "it does not matter"
+    },
+    {
+      "start": 2492.51,
+      "end": 2493.83,
+      "text": "whose mistake it is."
+    },
+    {
+      "start": 2493.83,
+      "end": 2497.21,
+      "text": "means overall 2 retries will happen by any mistake"
+    },
+    {
+      "start": 2497.21,
+      "end": 2501.45,
+      "text": "and in 5 yes i want fuzzy match"
+    },
+    {
+      "start": 2501.45,
+      "end": 2504.95,
+      "text": "now it will fix it"
+    },
+    {
+      "start": 2504.95,
+      "end": 2507.45,
+      "text": "it will fix the open question"
+    },
+    {
+      "start": 2507.45,
+      "end": 2509.07,
+      "text": "now see it will fix it"
+    },
+    {
+      "start": 2509.07,
+      "end": 2511.33,
+      "text": "the token is like a piece of shit"
+    },
+    {
+      "start": 2511.33,
+      "end": 2513.21,
+      "text": "it is all messed up"
+    },
+    {
+      "start": 2513.21,
+      "end": 2516.09,
+      "text": "so now it will fix it"
+    },
+    {
+      "start": 2516.09,
+      "end": 2517.59,
+      "text": "then we will run it and see"
+    },
+    {
+      "start": 2517.59,
+      "end": 2521.09,
+      "text": "and we will ask it to run some test case"
+    },
+    {
+      "start": 2521.09,
+      "end": 2523.09,
+      "text": "and give us its output."
+    },
+    {
+      "start": 2523.09,
+      "end": 2527.09,
+      "text": "We will ask you to run it and tell us its output."
+    },
+    {
+      "start": 2527.09,
+      "end": 2530.09,
+      "text": "Till then we will write our test case."
+    },
+    {
+      "start": 2530.09,
+      "end": 2532.09,
+      "text": "Till then we will write our test case."
+    },
+    {
+      "start": 2532.09,
+      "end": 2535.09,
+      "text": "We will delete the menu because we have already used it."
+    },
+    {
+      "start": 2535.09,
+      "end": 2538.09,
+      "text": "PC1"
+    },
+    {
+      "start": 2538.09,
+      "end": 2543.09,
+      "text": "user asks unrelated question"
+    },
+    {
+      "start": 2543.09,
+      "end": 2546.09,
+      "text": "then"
+    },
+    {
+      "start": 2546.09,
+      "end": 2549.09,
+      "text": "he places an order"
+    },
+    {
+      "start": 2549.09,
+      "end": 2562.23,
+      "text": "which is partial then he rejects the partial and wants to order again again"
+    },
+    {
+      "start": 2562.23,
+      "end": 2575.07,
+      "text": "he orders a again again he order a dish which is not"
+    },
+    {
+      "start": 2575.07,
+      "end": 2583.8,
+      "text": "not available, expected and due to order retry."
+    },
+    {
+      "start": 2583.8,
+      "end": 2586.42,
+      "text": "This means you made a mistake three times."
+    },
+    {
+      "start": 2586.42,
+      "end": 2588.42,
+      "text": "First, you ordered the one that was partial."
+    },
+    {
+      "start": 2588.42,
+      "end": 2590.56,
+      "text": "First, you asked an unrelated question, one attempt."
+    },
+    {
+      "start": 2590.56,
+      "end": 2592.56,
+      "text": "Second, you placed the order as partial."
+    },
+    {
+      "start": 2592.56,
+      "end": 2593.94,
+      "text": "LLM said, do you want this?"
+    },
+    {
+      "start": 2593.94,
+      "end": 2595.34,
+      "text": "You said, no, we will place it again."
+    },
+    {
+      "start": 2595.34,
+      "end": 2596.14,
+      "text": "Two have been placed."
+    },
+    {
+      "start": 2596.14,
+      "end": 2599.14,
+      "text": "Third, you said again, so it's over."
+    },
+    {
+      "start": 2599.14,
+      "end": 2602.34,
+      "text": "After that, let's say a good case in TC2."
+    },
+    {
+      "start": 2602.34,
+      "end": 2616.18,
+      "text": "user places a order which can be available, cook makes it, fails once, cooks again, success,"
+    },
+    {
+      "start": 2616.18,
+      "end": 2628.78,
+      "text": "serve fail once, cook reprises, success, serve does, success, overall success, and let's"
+    },
+    {
+      "start": 2628.78,
+      "end": 2646.62,
+      "text": "Let's say one more thing that user orders partial, does not want partial, orders again"
+    },
+    {
+      "start": 2646.62,
+      "end": 2660.38,
+      "text": "fully available cook makes it fails makes again success serve fails cook retries success"
+    },
+    {
+      "start": 2660.38,
+      "end": 2673.62,
+      "text": "serve fails again cook does not retry due to cook retry exhaust overall fail three test"
+    },
+    {
+      "start": 2673.62,
+      "end": 2688.62,
+      "text": "I have written everything, we will say testscenarios are appended in rom.md, run them and then tell me if they pass."
+    },
+    {
+      "start": 2688.62,
+      "end": 2698.26,
+      "text": "Now it will run the testcase and will tell whether it passed or not."
+    },
+    {
+      "start": 2698.26,
+      "end": 2700.26,
+      "text": "you understood the test case, right?"
+    },
+    {
+      "start": 2700.26,
+      "end": 2701.26,
+      "text": "what is the test case?"
+    },
+    {
+      "start": 2701.26,
+      "end": 2702.26,
+      "text": "we have given 3 types of test case"
+    },
+    {
+      "start": 2702.26,
+      "end": 2704.26,
+      "text": "if you want you can give 7-10 more"
+    },
+    {
+      "start": 2704.26,
+      "end": 2705.26,
+      "text": "as per your wish"
+    },
+    {
+      "start": 2705.26,
+      "end": 2707.26,
+      "text": "do as much complex as you want"
+    },
+    {
+      "start": 2707.26,
+      "end": 2709.26,
+      "text": "do whatever you want"
+    },
+    {
+      "start": 2709.26,
+      "end": 2711.26,
+      "text": "now let's see if it passes or not"
+    },
+    {
+      "start": 2711.26,
+      "end": 2713.26,
+      "text": "ok?"
+    },
+    {
+      "start": 2713.26,
+      "end": 2715.26,
+      "text": "it is doing something"
+    },
+    {
+      "start": 2715.26,
+      "end": 2718.26,
+      "text": "till then let's see if it changed the fuzzy match in the code"
+    },
+    {
+      "start": 2720.26,
+      "end": 2722.26,
+      "text": "changed the fuzzy match"
+    },
+    {
+      "start": 2722.26,
+      "end": 2725.26,
+      "text": "and what has it done about retries"
+    },
+    {
+      "start": 2725.26,
+      "end": 2727.26,
+      "text": "retry counter"
+    },
+    {
+      "start": 2727.26,
+      "end": 2739.2,
+      "text": "Okay, if state cook retries, okay, I realize the retry to first run is three, each rerun"
+    },
+    {
+      "start": 2739.2,
+      "end": 2740.2,
+      "text": "cost retry."
+    },
+    {
+      "start": 2740.2,
+      "end": 2741.2,
+      "text": "Okay, that's the wording."
+    },
+    {
+      "start": 2741.2,
+      "end": 2747.2,
+      "text": "What he is saying is that retry does not take in the first time, retry takes in the second"
+    },
+    {
+      "start": 2747.2,
+      "end": 2748.2,
+      "text": "time."
+    },
+    {
+      "start": 2748.2,
+      "end": 2753.2,
+      "text": "Suppose you say to make cook, then he is making it, if it fails once, then he will retry once"
+    },
+    {
+      "start": 2753.2,
+      "end": 2756.2,
+      "text": "more, then it will be one attempt, it will not be the second attempt, it is one retry."
+    },
+    {
+      "start": 2756.2,
+      "end": 2758.7,
+      "text": "if you fail the second time, it is the second retry"
+    },
+    {
+      "start": 2758.7,
+      "end": 2760.7,
+      "text": "if you fail the third time, it is the second retry"
+    },
+    {
+      "start": 2760.7,
+      "end": 2762.7,
+      "text": "this is the meaning of this"
+    },
+    {
+      "start": 2762.7,
+      "end": 2765.7,
+      "text": "there is no problem in it, you can change it anytime"
+    },
+    {
+      "start": 2765.7,
+      "end": 2767.7,
+      "text": "now you can see"
+    },
+    {
+      "start": 2767.7,
+      "end": 2769.7,
+      "text": "move retry"
+    },
+    {
+      "start": 2769.7,
+      "end": 2771.7,
+      "text": "let it run the test"
+    },
+    {
+      "start": 2771.7,
+      "end": 2773.7,
+      "text": "then we will see what happens"
+    },
+    {
+      "start": 2773.7,
+      "end": 2777.36,
+      "text": "pass is done"
+    },
+    {
+      "start": 2777.36,
+      "end": 2782.36,
+      "text": "TC2 needs 3 cook run to succeed"
+    },
+    {
+      "start": 2782.36,
+      "end": 2784.36,
+      "text": "it is a mismatch of Q3"
+    },
+    {
+      "start": 2784.36,
+      "end": 2786.36,
+      "text": "all 3 tests passed"
+    },
+    {
+      "start": 2786.36,
+      "end": 2789.36,
+      "text": "you can make sure that my code is SANE"
+    },
+    {
+      "start": 2789.36,
+      "end": 2792.36,
+      "text": "it doesn't mean that there is no bug in this code"
+    },
+    {
+      "start": 2792.36,
+      "end": 2794.36,
+      "text": "this code is production ready"
+    },
+    {
+      "start": 2794.36,
+      "end": 2795.36,
+      "text": "no, there will be a bug"
+    },
+    {
+      "start": 2795.36,
+      "end": 2797.36,
+      "text": "but how will you test according to yourself?"
+    },
+    {
+      "start": 2797.36,
+      "end": 2799.36,
+      "text": "you will test according to yourself"
+    },
+    {
+      "start": 2799.36,
+      "end": 2801.36,
+      "text": "if this test would have failed"
+    },
+    {
+      "start": 2801.36,
+      "end": 2803.36,
+      "text": "then it would have fixed it"
+    },
+    {
+      "start": 2803.36,
+      "end": 2805.36,
+      "text": "now the more complex test you write in this"
+    },
+    {
+      "start": 2805.36,
+      "end": 2807.36,
+      "text": "then you will keep knowing that"
+    },
+    {
+      "start": 2807.36,
+      "end": 2809.36,
+      "text": "it holds in this much too"
+    },
+    {
+      "start": 2809.36,
+      "end": 2811.36,
+      "text": "no one can tell whether there is a bug"
+    },
+    {
+      "start": 2811.36,
+      "end": 2813.36,
+      "text": "when there is a bug, you will know that"
+    },
+    {
+      "start": 2813.36,
+      "end": 2814.36,
+      "text": "yes, this also happened"
+    },
+    {
+      "start": 2814.36,
+      "end": 2818.06,
+      "text": "you have to do it according to what you can think"
+    },
+    {
+      "start": 2818.06,
+      "end": 2820.06,
+      "text": "so this was a full project"
+    },
+    {
+      "start": 2820.06,
+      "end": 2823.06,
+      "text": "and this is the method of coding with any LLM"
+    },
+    {
+      "start": 2823.06,
+      "end": 2826.06,
+      "text": "and we hope that it will be clear in your mind"
+    },
+    {
+      "start": 2826.06,
+      "end": 2828.06,
+      "text": "see you in the next video"
+    },
+    {
+      "start": 2828.06,
+      "end": 2830.06,
+      "text": "we will start the next week 5"
+    }
+  ],
+  "complete": true
+}

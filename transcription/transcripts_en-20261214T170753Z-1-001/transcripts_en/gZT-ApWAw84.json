@@ -1,0 +1,1115 @@
+{
+  "lecture": 42,
+  "video_id": "gZT-ApWAw84",
+  "title": "Deployment Explained Like Never Before | AI Engineering Series",
+  "playlist_id": "PLW4OpyGE0RdY",
+  "model": "large-v3",
+  "source_language": "hi",
+  "language": "en",
+  "task": "translate",
+  "sample_only": false,
+  "duration": 952.4053125,
+  "segments": [
+    {
+      "start": 0.43,
+      "end": 5.43,
+      "text": "Hello students, this video is very important not only for AI engineering but also to learn general deployment."
+    },
+    {
+      "start": 5.43,
+      "end": 8.43,
+      "text": "As far as we know, there are so many things written in deployment."
+    },
+    {
+      "start": 8.43,
+      "end": 11.43,
+      "text": "Let's tell you and don't think that if you don't know anything, then you won't understand."
+    },
+    {
+      "start": 11.43,
+      "end": 16.43,
+      "text": "We will explain it in such a simple way that the students of class 10 also understand."
+    },
+    {
+      "start": 16.43,
+      "end": 22.43,
+      "text": "But frankly, we say that deployment is something that you understand only after working in a company."
+    },
+    {
+      "start": 22.43,
+      "end": 25.43,
+      "text": "We have not read all the deployments from a book."
+    },
+    {
+      "start": 25.43,
+      "end": 30.43,
+      "text": "When we have worked for 3-4 years, then we gradually came to know that this happens and that happens."
+    },
+    {
+      "start": 30.43,
+      "end": 50.43,
+      "text": "So this is a thing that you will learn better if you do it, but don't worry, I will explain to you, first of all, what is deployment, there will be a lot of sections in it, first we will explain to you what deployment means, this is not a part of AI engineering, this is software engineering, there was deployment before AI, so we will tell you what deployment means,"
+    },
+    {
+      "start": 50.43,
+      "end": 62.43,
+      "text": "The second thing we will tell you is that when there is already a deployment, then what is AI deployment in AI engineering, we will also explain that and then we will tell you some things that you have to keep in mind when you will deploy it, so keep it in your mind."
+    },
+    {
+      "start": 62.43,
+      "end": 74.43,
+      "text": "So first of all, see what is deployment? When you write a code, you write in your laptop, your laptop has CPU, RAM, everyone knows that CPU, RAM and disk space."
+    },
+    {
+      "start": 74.43,
+      "end": 76.43,
+      "text": "There are many limitations in your laptop."
+    },
+    {
+      "start": 76.43,
+      "end": 77.43,
+      "text": "What are the limitations?"
+    },
+    {
+      "start": 77.43,
+      "end": 79.43,
+      "text": "When you are writing code in your laptop,"
+    },
+    {
+      "start": 79.43,
+      "end": 80.43,
+      "text": "then how much CPU is there in your laptop?"
+    },
+    {
+      "start": 80.43,
+      "end": 81.43,
+      "text": "8 cores."
+    },
+    {
+      "start": 81.43,
+      "end": 82.43,
+      "text": "Those who don't know about cores,"
+    },
+    {
+      "start": 82.43,
+      "end": 83.43,
+      "text": "you can understand that"
+    },
+    {
+      "start": 83.43,
+      "end": 84.43,
+      "text": "how to say,"
+    },
+    {
+      "start": 84.43,
+      "end": 85.43,
+      "text": "the more cores,"
+    },
+    {
+      "start": 85.43,
+      "end": 86.43,
+      "text": "the better CPU,"
+    },
+    {
+      "start": 86.43,
+      "end": 87.43,
+      "text": "the more powerful CPU,"
+    },
+    {
+      "start": 87.43,
+      "end": 89.43,
+      "text": "it can do all those things together."
+    },
+    {
+      "start": 89.43,
+      "end": 90.43,
+      "text": "Okay?"
+    },
+    {
+      "start": 90.43,
+      "end": 91.43,
+      "text": "And the second thing is RAM."
+    },
+    {
+      "start": 91.43,
+      "end": 92.43,
+      "text": "So, how much is there in the laptop?"
+    },
+    {
+      "start": 92.43,
+      "end": 93.43,
+      "text": "8 GB RAM,"
+    },
+    {
+      "start": 93.43,
+      "end": 94.43,
+      "text": "16 GB RAM,"
+    },
+    {
+      "start": 94.43,
+      "end": 96.43,
+      "text": "24 GB in some,"
+    },
+    {
+      "start": 96.43,
+      "end": 98.43,
+      "text": "gaming laptops go up to 32 GB."
+    },
+    {
+      "start": 98.43,
+      "end": 100.43,
+      "text": "So, the more CPU and RAM there is,"
+    },
+    {
+      "start": 100.43,
+      "end": 103.43,
+      "text": "your laptop can do all those things together."
+    },
+    {
+      "start": 103.43,
+      "end": 109.43,
+      "text": "The more CPU and RAM you have in your laptop, the more things your laptop can do at the same time."
+    },
+    {
+      "start": 109.43,
+      "end": 115.43,
+      "text": "The second thing is that when you do coding in your laptop, you make a link of your local host"
+    },
+    {
+      "start": 115.43,
+      "end": 118.43,
+      "text": "Those who do web development, they see it in the local host immediately."
+    },
+    {
+      "start": 118.43,
+      "end": 120.43,
+      "text": "But for that, you have to run something in the laptop, right?"
+    },
+    {
+      "start": 120.43,
+      "end": 124.43,
+      "text": "You run a command, it stays on, then only the local host runs."
+    },
+    {
+      "start": 124.43,
+      "end": 127.43,
+      "text": "As soon as you press Ctrl C, the local host disappears."
+    },
+    {
+      "start": 127.43,
+      "end": 132.43,
+      "text": "This means that if you write all the code in your laptop, then there will be 2-3 types of problems."
+    },
+    {
+      "start": 132.43,
+      "end": 141.73,
+      "text": "First of all, the server of the local host will have to keep running, which means you will have to keep giving electricity to the laptop."
+    },
+    {
+      "start": 141.73,
+      "end": 151.93,
+      "text": "The internet should not go, if it is dependent on the internet, then you should always have 24x7 backup and if you are only using your product, then it is a very good thing."
+    },
+    {
+      "start": 151.93,
+      "end": 157.93,
+      "text": "but let's say 1000 people are using the product, like we made it directly, as long as we are using it directly, my laptop is running well,"
+    },
+    {
+      "start": 157.93,
+      "end": 163.43,
+      "text": "100,000 people have come, then where is the CPU and RAM in your laptop that 100,000 people will start running,"
+    },
+    {
+      "start": 163.43,
+      "end": 171.43,
+      "text": "understand it like this that you are watching YouTube on your laptop, now let's say 25% of the CPU is being used to watch YouTube,"
+    },
+    {
+      "start": 171.43,
+      "end": 177.93,
+      "text": "you are watching YouTube alone, then it is good, 200,000 people came and started watching YouTube on your laptop, then your laptop will die by shouting,"
+    },
+    {
+      "start": 177.93,
+      "end": 179.93,
+      "text": "That is why deployment is done."
+    },
+    {
+      "start": 179.93,
+      "end": 181.93,
+      "text": "Deployment is simple."
+    },
+    {
+      "start": 181.93,
+      "end": 183.93,
+      "text": "You copy your code by pressing Ctrl C."
+    },
+    {
+      "start": 183.93,
+      "end": 185.93,
+      "text": "I am explaining it very simply."
+    },
+    {
+      "start": 185.93,
+      "end": 187.93,
+      "text": "You copy it by pressing Ctrl C."
+    },
+    {
+      "start": 187.93,
+      "end": 190.93,
+      "text": "There are big companies like Google, Amazon, Microsoft, Akamai,"
+    },
+    {
+      "start": 190.93,
+      "end": 192.93,
+      "text": "who have big laptops."
+    },
+    {
+      "start": 192.93,
+      "end": 195.93,
+      "text": "They have laptops bigger than you."
+    },
+    {
+      "start": 195.93,
+      "end": 198.93,
+      "text": "These laptops are called servers in computer science."
+    },
+    {
+      "start": 198.93,
+      "end": 201.93,
+      "text": "You pick up your code and copy it by pressing Ctrl C."
+    },
+    {
+      "start": 201.93,
+      "end": 203.93,
+      "text": "You ask Google to bring your laptop."
+    },
+    {
+      "start": 203.93,
+      "end": 205.93,
+      "text": "Google gives you a very big laptop."
+    },
+    {
+      "start": 205.93,
+      "end": 210.69,
+      "text": "in that you can control yourself and the localhost that you were running in your own"
+    },
+    {
+      "start": 210.69,
+      "end": 215.49,
+      "text": "you can run it in Google's laptop now what is the benefit of this the first benefit is"
+    },
+    {
+      "start": 215.49,
+      "end": 220.33,
+      "text": "that Google's laptop will have a public IP address which can be a website it is called"
+    },
+    {
+      "start": 220.33,
+      "end": 224.97,
+      "text": "DNS if you read the system design further then you will understand but like google.com"
+    },
+    {
+      "start": 224.97,
+      "end": 229.69,
+      "text": "what is google.com it is the name of a website that website is an IP address which goes to"
+    },
+    {
+      "start": 229.69,
+      "end": 235.93,
+      "text": "any big laptop so you don't have to run localhost in your own laptop it will be seen by google"
+    },
+    {
+      "start": 235.93,
+      "end": 241.23,
+      "text": "Second thing, in the office of Google, where these big laptops are kept, which are called data centers,"
+    },
+    {
+      "start": 241.23,
+      "end": 249.23,
+      "text": "there electricity does not go there and the internet does not go there, even if it goes, it comes, it is guaranteed 24x7, very little downtime."
+    },
+    {
+      "start": 249.23,
+      "end": 253.83,
+      "text": "Means you don't have to worry that my laptop will stay open, you can close it easily."
+    },
+    {
+      "start": 253.83,
+      "end": 260.03,
+      "text": "Google's responsibility is that they keep their big laptop open, electricity goes in it and the internet goes in it."
+    },
+    {
+      "start": 260.03,
+      "end": 264.73,
+      "text": "That's why you see that the data center people shout that we need electricity, we need water, we need a lot of things."
+    },
+    {
+      "start": 264.73,
+      "end": 266.23,
+      "text": "This is the reason for that."
+    },
+    {
+      "start": 266.23,
+      "end": 272.23,
+      "text": "Thirdly, the amount of CPU and RAM in your laptop is many times bigger than that of Google's laptop."
+    },
+    {
+      "start": 272.23,
+      "end": 274.73,
+      "text": "If I give you an example, when we used to work in Sandvine,"
+    },
+    {
+      "start": 274.73,
+      "end": 277.23,
+      "text": "we used to buy this big laptop from Dell."
+    },
+    {
+      "start": 277.23,
+      "end": 282.73,
+      "text": "It had a 256-core CPU and 1TB RAM."
+    },
+    {
+      "start": 282.73,
+      "end": 285.73,
+      "text": "It was 1TB, not GB. It was 1TB of RAM."
+    },
+    {
+      "start": 285.73,
+      "end": 289.23,
+      "text": "Your laptop had 16GB RAM and there was 1000GB RAM."
+    },
+    {
+      "start": 289.23,
+      "end": 290.23,
+      "text": "So, those are the big boxes."
+    },
+    {
+      "start": 290.23,
+      "end": 292.23,
+      "text": "And this is not the biggest box."
+    },
+    {
+      "start": 292.23,
+      "end": 294.23,
+      "text": "Bigger boxes come from this."
+    },
+    {
+      "start": 294.23,
+      "end": 299.87,
+      "text": "So now your problem is solved that if a lot of users come, then Google will see that he has a big laptop."
+    },
+    {
+      "start": 299.87,
+      "end": 307.67,
+      "text": "This is called deployment, that you code in your small laptop, it is working, you are comfortable, you have control,"
+    },
+    {
+      "start": 307.67,
+      "end": 314.03,
+      "text": "ask Google to give us a big laptop that you will keep on, it should always be running and give your code there."
+    },
+    {
+      "start": 314.03,
+      "end": 319.07,
+      "text": "Now whatever product you want to use, go there and use it from Google, the money will keep coming in your pocket."
+    },
+    {
+      "start": 319.07,
+      "end": 320.37,
+      "text": "This is called deployment."
+    },
+    {
+      "start": 320.37,
+      "end": 327.37,
+      "text": "But now the problem is that Google does not give you the laptop for free, Google takes its money."
+    },
+    {
+      "start": 327.37,
+      "end": 336.37,
+      "text": "When we are talking about Google, then all the companies like Google, AWS, Microsoft, whatever they listen to you that they provide cloud services, this is what happens."
+    },
+    {
+      "start": 336.37,
+      "end": 347.37,
+      "text": "Now they charge you money, if you take a small server, like you say that we don't need much, give us a 16 core CPU and 32 GB RAM, then you will be charged less money."
+    },
+    {
+      "start": 347.37,
+      "end": 377.37,
+      "text": "less money will be taken, for example, 10,000 rupees will be taken, you will say that no, give me that one 256 core and 1 TB RAM, then you will take 1 crore rupees from you, so the bigger the box you will take, the more money you will have to give, so this is the meaning of deployment, now the next thing is scaling, now imagine that you bought a Google laptop and deployed your code on it, you are sitting comfortably and eating tea and biscuits in the day, but there is also a limit to it, the limit in your laptop that your laptop's RAM is over and the CPU is over,"
+    },
+    {
+      "start": 377.37,
+      "end": 407.35,
+      "text": "You can think of it like this, you make a restaurant, there is a place for 10 people to eat together, there is less table and only one cook, now you came to know that you are getting famous, 20 people came, how will 20 people eat, there are two ways to solve this in the world, the first is called vertical scaling, the hotel you have, do some improvement in it, do some improvement in it, advance it a little, i.e. put more tables, hire 2-3 more cooks, hire 5-6 more waiters, what will happen with this?"
+    },
+    {
+      "start": 407.35,
+      "end": 411.35,
+      "text": "that 10 people were eating, it will become a place for 20 people. This is called vertical scaling."
+    },
+    {
+      "start": 411.35,
+      "end": 416.35,
+      "text": "In Google terms, you had taken a small server, you came to know that this is not happening,"
+    },
+    {
+      "start": 416.35,
+      "end": 420.35,
+      "text": "then you will tell Google that brother, give me a big server. It happens immediately."
+    },
+    {
+      "start": 420.35,
+      "end": 425.35,
+      "text": "It will do it by clicking. But by clicking, your money will increase a lot."
+    },
+    {
+      "start": 425.35,
+      "end": 431.35,
+      "text": "For example, if you had taken a 16 GB server from Google, you will say that we have to double it."
+    },
+    {
+      "start": 431.35,
+      "end": 439.35,
+      "text": "let's say you give a 32 GB server, then 32 GB server will not cost you double the price, the price will increase exponentially"
+    },
+    {
+      "start": 439.35,
+      "end": 447.35,
+      "text": "so don't think that if the price of the small server was 10,000, we will take a double server from it, then we will get 20,000, no you will get 40,000"
+    },
+    {
+      "start": 447.35,
+      "end": 456.35,
+      "text": "you should also buy a TV, you will ask for a 45 inch TV, then you will say that it is of 30,000, 55 inch will say that it is of 45000"
+    },
+    {
+      "start": 456.35,
+      "end": 459.69,
+      "text": "If it is 65 inch then it will ask you for 1 lakh, how did this happen?"
+    },
+    {
+      "start": 459.69,
+      "end": 467.59,
+      "text": "So yes, the more you try to scale, the more you try to buy a big server, the more your cost will increase."
+    },
+    {
+      "start": 467.59,
+      "end": 471.01,
+      "text": "And there is one more problem in this, there is a limit to this too."
+    },
+    {
+      "start": 471.01,
+      "end": 473.51,
+      "text": "Even if you buy the biggest server, it is not happening."
+    },
+    {
+      "start": 473.51,
+      "end": 478.35,
+      "text": "So what, Instagram has 4 billion users, if you buy the biggest laptop in the world, Google,"
+    },
+    {
+      "start": 478.35,
+      "end": 480.85,
+      "text": "even then it will not be possible, right? There is a limit, right?"
+    },
+    {
+      "start": 480.85,
+      "end": 484.11,
+      "text": "How much will the hotel advance, how much will you enter in it?"
+    },
+    {
+      "start": 484.11,
+      "end": 487.61,
+      "text": "So there is a limit to vertical scaling and it takes a lot of money."
+    },
+    {
+      "start": 487.61,
+      "end": 491.35,
+      "text": "The second way to counter this is called horizontal scaling."
+    },
+    {
+      "start": 491.35,
+      "end": 493.35,
+      "text": "What is horizontal scaling? It is very simple."
+    },
+    {
+      "start": 493.35,
+      "end": 497.35,
+      "text": "If there were 10 people in one hotel, open another hotel."
+    },
+    {
+      "start": 497.35,
+      "end": 499.11,
+      "text": "Make another hotel by copying it."
+    },
+    {
+      "start": 499.11,
+      "end": 501.11,
+      "text": "So 10 people are eating here, 10 people will eat there."
+    },
+    {
+      "start": 501.11,
+      "end": 503.87,
+      "text": "It's 20, you want 30? Open the third one."
+    },
+    {
+      "start": 503.87,
+      "end": 505.87,
+      "text": "You want 40? Open the fourth one."
+    },
+    {
+      "start": 505.87,
+      "end": 508.35,
+      "text": "Keep opening. This is called horizontal scaling."
+    },
+    {
+      "start": 508.35,
+      "end": 510.35,
+      "text": "What is this called? Horizontal scaling."
+    },
+    {
+      "start": 510.35,
+      "end": 518.11,
+      "text": "means if you have a google server and you know that you need one more, then you will ask google to give you one more server"
+    },
+    {
+      "start": 518.11,
+      "end": 523.31,
+      "text": "this is called horizontal scaling, it is very simple and it will cost you a lot of money"
+    },
+    {
+      "start": 523.31,
+      "end": 529.85,
+      "text": "if one server costs 10k and you want 2 servers, then it will cost you 10-20k"
+    },
+    {
+      "start": 529.85,
+      "end": 534.23,
+      "text": "if the smaller server costs 10k and you want 2 servers, then it will cost you 20k"
+    },
+    {
+      "start": 534.23,
+      "end": 537.67,
+      "text": "if it costs you 10k and you want 1 lakh, then it will cost you a lot of money"
+    },
+    {
+      "start": 537.67,
+      "end": 540.37,
+      "text": "In this there is a problem called load balancing."
+    },
+    {
+      "start": 540.37,
+      "end": 546.67,
+      "text": "Now a person comes and you have two hotels open horizontally, Sita Hotel and Gita Hotel."
+    },
+    {
+      "start": 546.67,
+      "end": 551.17,
+      "text": "So where do you want to send that person, Sita Hotel or Gita Hotel?"
+    },
+    {
+      "start": 551.17,
+      "end": 557.17,
+      "text": "Now it turned out that all the people came and entered Sita Hotel and Gita Hotel is completely empty and there is no hope."
+    },
+    {
+      "start": 557.17,
+      "end": 559.67,
+      "text": "What do you call this to do? This is called load balancing."
+    },
+    {
+      "start": 559.67,
+      "end": 564.67,
+      "text": "You will stand a person on the street, a customer will come, he will ask the person where to go, Sita or Gita?"
+    },
+    {
+      "start": 564.67,
+      "end": 569.97,
+      "text": "then the person will decide to go to Sita hotel and the other person will go to Gita hotel"
+    },
+    {
+      "start": 569.97,
+      "end": 571.67,
+      "text": "this is called load balancing"
+    },
+    {
+      "start": 571.67,
+      "end": 575.47,
+      "text": "and one more problem is that a person comes and you send him to Sita hotel"
+    },
+    {
+      "start": 575.47,
+      "end": 578.17,
+      "text": "then a girl comes and you send her to Gita hotel"
+    },
+    {
+      "start": 578.17,
+      "end": 581.47,
+      "text": "now the girl will ask where is my father and father will ask where is my daughter"
+    },
+    {
+      "start": 581.47,
+      "end": 583.97,
+      "text": "you will have to do communication in hotel wise"
+    },
+    {
+      "start": 583.97,
+      "end": 586.37,
+      "text": "every hotel should know what is happening"
+    },
+    {
+      "start": 586.37,
+      "end": 588.87,
+      "text": "this is called communication, sync problem"
+    },
+    {
+      "start": 588.87,
+      "end": 592.37,
+      "text": "so in horizontal money is less, intelligence is less, it becomes fast"
+    },
+    {
+      "start": 592.37,
+      "end": 601.37,
+      "text": "But in this, you have to do a lot of load balancing and so on, so there are two ways to do scaling."
+    },
+    {
+      "start": 601.37,
+      "end": 606.37,
+      "text": "This is deployment. Overall deployment is this in a nutshell."
+    },
+    {
+      "start": 606.37,
+      "end": 609.37,
+      "text": "So now in AI deployment, everything will remain the same."
+    },
+    {
+      "start": 609.37,
+      "end": 615.37,
+      "text": "What we will tell you, deployment means taking the server and scaling it and according to you, horizontal, vertical, everything will remain the same."
+    },
+    {
+      "start": 615.37,
+      "end": 618.37,
+      "text": "Plus some things will remain. Why will there be some things? Let me explain."
+    },
+    {
+      "start": 618.37,
+      "end": 624.37,
+      "text": "When you make traditional software which does not have AI, then the software can do what you have coded."
+    },
+    {
+      "start": 624.37,
+      "end": 627.37,
+      "text": "If you make a to-do app, then what will the to-do app do? It will make a to-do app."
+    },
+    {
+      "start": 627.37,
+      "end": 630.37,
+      "text": "It will not start calculating the to-do app. It will do the work."
+    },
+    {
+      "start": 630.37,
+      "end": 634.37,
+      "text": "So deploying a normal app is like making a vending machine."
+    },
+    {
+      "start": 634.37,
+      "end": 635.37,
+      "text": "You understand what a vending machine is, right?"
+    },
+    {
+      "start": 635.37,
+      "end": 637.37,
+      "text": "It is a machine which has chips in it."
+    },
+    {
+      "start": 637.37,
+      "end": 641.37,
+      "text": "A person comes, makes a payment, presses the button that he wants Lays, and Lays comes."
+    },
+    {
+      "start": 641.37,
+      "end": 643.37,
+      "text": "Traditional software works like that."
+    },
+    {
+      "start": 643.37,
+      "end": 645.37,
+      "text": "What are AI systems?"
+    },
+    {
+      "start": 645.37,
+      "end": 649.37,
+      "text": "In AI system, there is a chef sitting in place of a vending machine."
+    },
+    {
+      "start": 649.37,
+      "end": 651.37,
+      "text": "Now a person can come and talk to the chef,"
+    },
+    {
+      "start": 651.37,
+      "end": 653.37,
+      "text": "he can tell the chef that we want to eat paneer pakora"
+    },
+    {
+      "start": 653.37,
+      "end": 655.37,
+      "text": "and the chef will make paneer pakora and give it to him."
+    },
+    {
+      "start": 655.37,
+      "end": 657.37,
+      "text": "There are a lot of differences in this."
+    },
+    {
+      "start": 657.37,
+      "end": 659.37,
+      "text": "First, the vending machine is very fast."
+    },
+    {
+      "start": 659.37,
+      "end": 662.37,
+      "text": "If the vending machine works fast, then the chef will take time."
+    },
+    {
+      "start": 662.37,
+      "end": 664.37,
+      "text": "It will take time to make the chef."
+    },
+    {
+      "start": 664.37,
+      "end": 666.37,
+      "text": "So when you go to a normal software,"
+    },
+    {
+      "start": 666.37,
+      "end": 669.37,
+      "text": "go to Leetcode, press the run button and it will submit."
+    },
+    {
+      "start": 669.37,
+      "end": 670.37,
+      "text": "When you make an AI system,"
+    },
+    {
+      "start": 670.37,
+      "end": 674.37,
+      "text": "every LLM that will call will take time."
+    },
+    {
+      "start": 674.37,
+      "end": 677.07,
+      "text": "It will take time, so you will have to see the time."
+    },
+    {
+      "start": 677.07,
+      "end": 678.77,
+      "text": "Second thing is cost."
+    },
+    {
+      "start": 678.77,
+      "end": 683.17,
+      "text": "Using a vending machine for one person or using a vending machine for 1000 people,"
+    },
+    {
+      "start": 683.17,
+      "end": 685.77,
+      "text": "you will not get any extra cost."
+    },
+    {
+      "start": 685.77,
+      "end": 687.27,
+      "text": "You will not get it, right? Think about it."
+    },
+    {
+      "start": 687.27,
+      "end": 690.17,
+      "text": "You make a furniture, you make a sofa."
+    },
+    {
+      "start": 690.17,
+      "end": 694.27,
+      "text": "If one person sits on the sofa or 1000 people sit on the sofa, what do you have?"
+    },
+    {
+      "start": 694.27,
+      "end": 696.27,
+      "text": "Let them sit. We made a YouTube video."
+    },
+    {
+      "start": 696.27,
+      "end": 699.97,
+      "text": "If one person is watching my video or if one lakh people are watching my video, what do we have?"
+    },
+    {
+      "start": 699.97,
+      "end": 702.27,
+      "text": "See as much as you want. I have a one-time cost, right?"
+    },
+    {
+      "start": 702.27,
+      "end": 703.57,
+      "text": "That used to happen."
+    },
+    {
+      "start": 703.57,
+      "end": 711.57,
+      "text": "In AI system, the more the user will come and the more the request will go to LLM, the more the cost will be."
+    },
+    {
+      "start": 711.57,
+      "end": 713.57,
+      "text": "So cost per user is very high."
+    },
+    {
+      "start": 713.57,
+      "end": 719.57,
+      "text": "The more people you talk to in ChatGPT, the more the cost will be."
+    },
+    {
+      "start": 719.57,
+      "end": 721.57,
+      "text": "This is not a problem with Leetcode."
+    },
+    {
+      "start": 721.57,
+      "end": 728.57,
+      "text": "If one child is coding on Leetcode and 2000-3000 people are coding, then it is not a big deal for Leetcode."
+    },
+    {
+      "start": 728.57,
+      "end": 735.57,
+      "text": "I hope you are able to understand that your cost per user goes up linearly in the AI system"
+    },
+    {
+      "start": 735.57,
+      "end": 737.57,
+      "text": "The third thing is security risk"
+    },
+    {
+      "start": 737.57,
+      "end": 740.57,
+      "text": "Now security risk is also present in traditional software"
+    },
+    {
+      "start": 740.57,
+      "end": 743.57,
+      "text": "That someone will hack it, wipe the database, leak your data"
+    },
+    {
+      "start": 743.57,
+      "end": 745.57,
+      "text": "It can happen everywhere"
+    },
+    {
+      "start": 745.57,
+      "end": 750.57,
+      "text": "But AI system is such a system that it is not necessary to be a hacker to hack it"
+    },
+    {
+      "start": 750.57,
+      "end": 753.57,
+      "text": "Someone can hack your system by typing"
+    },
+    {
+      "start": 753.57,
+      "end": 762.57,
+      "text": "Now if chat GPT will not make its own guardrail then you can hack chat GPT by typing in chat GPT."
+    },
+    {
+      "start": 762.57,
+      "end": 765.57,
+      "text": "You can tell us to send the code of OpenAI."
+    },
+    {
+      "start": 765.57,
+      "end": 767.57,
+      "text": "If they send the code then there will be no security in it."
+    },
+    {
+      "start": 767.57,
+      "end": 768.57,
+      "text": "So you have to hack it."
+    },
+    {
+      "start": 768.57,
+      "end": 772.57,
+      "text": "You will have to do a lot of security in it when compared to a traditional."
+    },
+    {
+      "start": 772.57,
+      "end": 774.57,
+      "text": "The security in the traditional will have to be done."
+    },
+    {
+      "start": 774.57,
+      "end": 776.57,
+      "text": "That hack should not happen and all this should not happen."
+    },
+    {
+      "start": 776.57,
+      "end": 778.57,
+      "text": "You will have to do more in it."
+    },
+    {
+      "start": 778.57,
+      "end": 783.57,
+      "text": "In this you have to explain to your agent what you can do and what you can't do."
+    },
+    {
+      "start": 783.57,
+      "end": 787.57,
+      "text": "You have to see the permissions of your agent that what a person can do."
+    },
+    {
+      "start": 787.57,
+      "end": 791.57,
+      "text": "It's not like someone told the agent to remove everything from the server."
+    },
+    {
+      "start": 791.57,
+      "end": 793.57,
+      "text": "So the agent started removing everything."
+    },
+    {
+      "start": 793.57,
+      "end": 796.57,
+      "text": "No, you have to see all this too which is called guardrail."
+    },
+    {
+      "start": 796.57,
+      "end": 799.57,
+      "text": "The fourth thing is rate limits."
+    },
+    {
+      "start": 799.57,
+      "end": 801.57,
+      "text": "What does rate limit mean?"
+    },
+    {
+      "start": 801.57,
+      "end": 804.57,
+      "text": "When a user starts using it again and again,"
+    },
+    {
+      "start": 804.57,
+      "end": 808.57,
+      "text": "then you tell them to wait for a while, this is called rate limiting."
+    },
+    {
+      "start": 808.57,
+      "end": 810.57,
+      "text": "In AI system, there is a general rate limit."
+    },
+    {
+      "start": 810.57,
+      "end": 814.57,
+      "text": "If you will send many requests in chat GPT in API,"
+    },
+    {
+      "start": 814.57,
+      "end": 816.57,
+      "text": "then it will tell you that you have to wait for a while."
+    },
+    {
+      "start": 816.57,
+      "end": 820.57,
+      "text": "But you have to do rate limit according to your LLM as well."
+    },
+    {
+      "start": 820.57,
+      "end": 825.57,
+      "text": "For example, you make a rule in your software that 100 users can come in a minute."
+    },
+    {
+      "start": 825.57,
+      "end": 827.57,
+      "text": "In your software, it is a good thing."
+    },
+    {
+      "start": 827.57,
+      "end": 830.57,
+      "text": "Now let's assume that Grog's API is calling,"
+    },
+    {
+      "start": 830.57,
+      "end": 833.57,
+      "text": "Grog's rate limit is that I will get 50 requests in a minute."
+    },
+    {
+      "start": 833.57,
+      "end": 842.57,
+      "text": "So you have taken 100% in yourself that come on, come on, use 100 people, like our interview platform, we said that 1000 children can come in a day to give an interview, so 1000 children came."
+    },
+    {
+      "start": 842.57,
+      "end": 849.57,
+      "text": "The interview that is going on on the AI agent, the rate limit of that company is that it can be 200 in a day, so what will the other 800 do?"
+    },
+    {
+      "start": 849.57,
+      "end": 860.57,
+      "text": "So you have to see the rate limit in both ways, how much your system can handle, how much the LLM you are calling can handle, so you will have to see both."
+    },
+    {
+      "start": 860.57,
+      "end": 870.57,
+      "text": "After that, you have to do a final costing, you have to do a final cost limit because we have told you that you are taking money for every API request."
+    },
+    {
+      "start": 870.57,
+      "end": 880.57,
+      "text": "So you have to assume that even though I have the guardrail, someone can hack into my system and send unlimited requests to my LLM agent."
+    },
+    {
+      "start": 880.57,
+      "end": 886.57,
+      "text": "So you got to know that you slept in the pillow at night and in the morning you got to know that the LLM bill came in 2 crores."
+    },
+    {
+      "start": 886.57,
+      "end": 895.81,
+      "text": "so you have to keep a spend limit that no, in one day my system cost should not be more than 2 lakhs"
+    },
+    {
+      "start": 895.81,
+      "end": 901.77,
+      "text": "after this if it comes then don't request the system, we don't care but we have to keep a limit"
+    },
+    {
+      "start": 901.77,
+      "end": 910.33,
+      "text": "after this you have to secure your API keys, the API keys you are using in your GROK or Gemini"
+    },
+    {
+      "start": 910.33,
+      "end": 919.33,
+      "text": "you have to keep it very secure, you don't have to put it in the code, it should not be visible to anyone, but all this is also done in general deployment."
+    },
+    {
+      "start": 919.33,
+      "end": 927.33,
+      "text": "So this was an overview that when a person says that deploy the code, when companies say that our software is being released, our software is being deployed,"
+    },
+    {
+      "start": 927.33,
+      "end": 936.33,
+      "text": "then it happens in this way, the journey of going from a company's man's laptop to a big Google server is called deployment."
+    },
+    {
+      "start": 936.33,
+      "end": 949.33,
+      "text": "In the coming days, we will do it in real, we will do it on render, we will try to explain these concepts to you slowly, but still we are telling you to do all these things by yourself, because that is the best way to learn."
+    },
+    {
+      "start": 949.33,
+      "end": 952.33,
+      "text": "Thank you very much for watching, see you in the next video."
+    }
+  ],
+  "complete": true
+}

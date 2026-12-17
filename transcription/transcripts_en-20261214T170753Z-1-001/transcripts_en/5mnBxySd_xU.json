@@ -1,0 +1,1040 @@
+{
+  "lecture": 37,
+  "video_id": "5mnBxySd_xU",
+  "title": "Week 5 Major Project | Design Your Coding Agent",
+  "playlist_id": "PLW4OpyGE0RdY",
+  "model": "large-v3",
+  "source_language": "hi",
+  "language": "en",
+  "task": "translate",
+  "sample_only": false,
+  "duration": 691.3741875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Hello guys, so today's AI series's most interesting project will be"
+    },
+    {
+      "start": 4.0,
+      "end": 8.0,
+      "text": "you guys will make your own coding agent"
+    },
+    {
+      "start": 8.0,
+      "end": 11.0,
+      "text": "like there is cloud code, codex, gemini"
+    },
+    {
+      "start": 11.0,
+      "end": 14.0,
+      "text": "so you guys will design your own"
+    },
+    {
+      "start": 14.0,
+      "end": 16.0,
+      "text": "so after this project you will understand that"
+    },
+    {
+      "start": 16.0,
+      "end": 19.0,
+      "text": "how this cloud code or codex works in real"
+    },
+    {
+      "start": 19.0,
+      "end": 21.0,
+      "text": "because those who are working in the company"
+    },
+    {
+      "start": 21.0,
+      "end": 22.0,
+      "text": "who are experienced for 4-5 years"
+    },
+    {
+      "start": 22.0,
+      "end": 24.0,
+      "text": "they also don't know how it works"
+    },
+    {
+      "start": 24.0,
+      "end": 25.0,
+      "text": "like you open the cloud code"
+    },
+    {
+      "start": 25.0,
+      "end": 29.0,
+      "text": "and you say that the button of the website we made is not working"
+    },
+    {
+      "start": 29.0,
+      "end": 31.0,
+      "text": "I am not doing this or that"
+    },
+    {
+      "start": 31.0,
+      "end": 33.0,
+      "text": "So what happens in cloud?"
+    },
+    {
+      "start": 33.0,
+      "end": 35.0,
+      "text": "You start opening files, thinking"
+    },
+    {
+      "start": 35.0,
+      "end": 37.0,
+      "text": "It changes, tests"
+    },
+    {
+      "start": 37.0,
+      "end": 39.0,
+      "text": "You just press yes, yes, yes"
+    },
+    {
+      "start": 39.0,
+      "end": 41.0,
+      "text": "But in any interview"
+    },
+    {
+      "start": 41.0,
+      "end": 43.0,
+      "text": "You might be asked that when you use cloud"
+    },
+    {
+      "start": 43.0,
+      "end": 45.0,
+      "text": "How does it work? What does it do?"
+    },
+    {
+      "start": 45.0,
+      "end": 47.0,
+      "text": "Do you understand or not?"
+    },
+    {
+      "start": 47.0,
+      "end": 49.0,
+      "text": "In this project, we will explain the same thing"
+    },
+    {
+      "start": 49.0,
+      "end": 51.0,
+      "text": "In this video, we will"
+    },
+    {
+      "start": 51.0,
+      "end": 53.0,
+      "text": "Explain what is it, what to make"
+    },
+    {
+      "start": 53.0,
+      "end": 55.0,
+      "text": "How to make it work"
+    },
+    {
+      "start": 55.0,
+      "end": 57.0,
+      "text": "Submit it, we will check it on Monday"
+    },
+    {
+      "start": 57.0,
+      "end": 63.0,
+      "text": "so the first thought that comes to your mind is that what is the meaning of a coding agent that we have a code"
+    },
+    {
+      "start": 63.0,
+      "end": 68.0,
+      "text": "and if we ask him to fix this bug or add this function then he will do it"
+    },
+    {
+      "start": 68.0,
+      "end": 73.0,
+      "text": "so the first thought that comes to our mind is that nothing much will happen in this"
+    },
+    {
+      "start": 73.0,
+      "end": 77.0,
+      "text": "we will eat the file and paste it in chatgpt and ask him that it is not working"
+    },
+    {
+      "start": 77.0,
+      "end": 80.0,
+      "text": "no this can work for the function of the lead code"
+    },
+    {
+      "start": 80.0,
+      "end": 84.0,
+      "text": "if you write two sums in the lead code then it is a code of 40 lines and pasted 40 lines"
+    },
+    {
+      "start": 84.0,
+      "end": 88.0,
+      "text": "It will work on a small code basis."
+    },
+    {
+      "start": 88.0,
+      "end": 90.0,
+      "text": "When you will go to a big company,"
+    },
+    {
+      "start": 90.0,
+      "end": 91.0,
+      "text": "For example, if you go to Amazon,"
+    },
+    {
+      "start": 91.0,
+      "end": 93.0,
+      "text": "Amazon has a code of 10 lakh lines,"
+    },
+    {
+      "start": 93.0,
+      "end": 94.0,
+      "text": "5000 files,"
+    },
+    {
+      "start": 94.0,
+      "end": 96.0,
+      "text": "Various git repo,"
+    },
+    {
+      "start": 96.0,
+      "end": 97.0,
+      "text": "How much will you paste?"
+    },
+    {
+      "start": 97.0,
+      "end": 99.0,
+      "text": "There is a context window to paste that much."
+    },
+    {
+      "start": 99.0,
+      "end": 100.0,
+      "text": "When you use it,"
+    },
+    {
+      "start": 100.0,
+      "end": 103.0,
+      "text": "Let's see that its context window is of 1 million tokens."
+    },
+    {
+      "start": 103.0,
+      "end": 104.0,
+      "text": "If the token doesn't explain what it is,"
+    },
+    {
+      "start": 104.0,
+      "end": 106.0,
+      "text": "Then what is the context window?"
+    },
+    {
+      "start": 106.0,
+      "end": 108.0,
+      "text": "How much information can that person take at once?"
+    },
+    {
+      "start": 108.0,
+      "end": 111.0,
+      "text": "How much can your LLM understand at once?"
+    },
+    {
+      "start": 111.0,
+      "end": 113.0,
+      "text": "Now think that you are a human,"
+    },
+    {
+      "start": 113.0,
+      "end": 122.0,
+      "text": "You can only take a limited information, if we make a video of 40 hours and throw it on you for 40 hours, then you will forget what happened before and what happened now."
+    },
+    {
+      "start": 122.0,
+      "end": 123.0,
+      "text": "That is called a context window."
+    },
+    {
+      "start": 123.0,
+      "end": 133.0,
+      "text": "So when you go to a company, then your coding agent cannot work in such a way that you copy the entire code and give it to him and then he will search, this will not work."
+    },
+    {
+      "start": 133.0,
+      "end": 139.0,
+      "text": "So look, the coding agent that is made, you will have to understand how it works and with what motivation it was made."
+    },
+    {
+      "start": 139.0,
+      "end": 143.0,
+      "text": "So this works the same way as an intern works."
+    },
+    {
+      "start": 143.0,
+      "end": 146.0,
+      "text": "When an intern goes to a company, for example if you will get a job tomorrow,"
+    },
+    {
+      "start": 146.0,
+      "end": 149.0,
+      "text": "you will go to a big company, for example you went to Amazon."
+    },
+    {
+      "start": 149.0,
+      "end": 154.0,
+      "text": "Now on the very first day, without any explanation, what companies do is they give you a bug."
+    },
+    {
+      "start": 154.0,
+      "end": 159.0,
+      "text": "Now a senior came and told you that listen, you have to go to Amazon website"
+    },
+    {
+      "start": 159.0,
+      "end": 164.0,
+      "text": "and the discount button of the website, there we have enabled 10% discount"
+    },
+    {
+      "start": 164.0,
+      "end": 171.0,
+      "text": "But we are seeing that instead of 10% there is a 5% discount, this is a bug, solve it."
+    },
+    {
+      "start": 171.0,
+      "end": 178.0,
+      "text": "This will be told to you, neither will it tell you anything, nor will it teach you anything, nor will it tell you anything."
+    },
+    {
+      "start": 178.0,
+      "end": 184.0,
+      "text": "A bug will tell you that listen brother, we thought 10% discount, it is only 5%, fix it quickly and merge it."
+    },
+    {
+      "start": 184.0,
+      "end": 189.0,
+      "text": "Diwali sale is coming. So now you as an intern, as a human, what will you do?"
+    },
+    {
+      "start": 189.0,
+      "end": 192.7,
+      "text": "You will start reading the code of Amazon from the beginning to the end."
+    },
+    {
+      "start": 192.7,
+      "end": 194.4,
+      "text": "No, you won't start reading it because it is not possible."
+    },
+    {
+      "start": 194.4,
+      "end": 196.0,
+      "text": "How much code will you read in the beginning?"
+    },
+    {
+      "start": 196.0,
+      "end": 197.0,
+      "text": "You can't read it."
+    },
+    {
+      "start": 197.5,
+      "end": 198.6,
+      "text": "Why can't you read it?"
+    },
+    {
+      "start": 198.6,
+      "end": 199.9,
+      "text": "Because there is a lot of code."
+    },
+    {
+      "start": 199.9,
+      "end": 201.1,
+      "text": "So what will you and I do?"
+    },
+    {
+      "start": 201.1,
+      "end": 203.1,
+      "text": "We will go to the code base and open the VS code."
+    },
+    {
+      "start": 203.1,
+      "end": 206.4,
+      "text": "And because someone has told us that there is a problem in discount."
+    },
+    {
+      "start": 206.4,
+      "end": 209.5,
+      "text": "So we will search where the discount comes in the code."
+    },
+    {
+      "start": 209.5,
+      "end": 213.1,
+      "text": "So suppose you will know that there is a discount in 20 places in the code."
+    },
+    {
+      "start": 213.1,
+      "end": 216.1,
+      "text": "So you will focus on those 20 places."
+    },
+    {
+      "start": 216.1,
+      "end": 218.0,
+      "text": "There is a lot of code written in Amazon."
+    },
+    {
+      "start": 218.0,
+      "end": 222.0,
+      "text": "there is a code written that when you do this, then what do you have to do with the color change?"
+    },
+    {
+      "start": 222.0,
+      "end": 224.0,
+      "text": "this is the code of the database, what do you have to do with that?"
+    },
+    {
+      "start": 224.0,
+      "end": 230.0,
+      "text": "you have to solve the discount, you have to see why 5% discount is coming instead of 10%, this is your target"
+    },
+    {
+      "start": 230.0,
+      "end": 236.0,
+      "text": "so you will search the discount and you will know that there are 5 files where the discount is happening, there is a variable"
+    },
+    {
+      "start": 236.0,
+      "end": 240.0,
+      "text": "after that you will go to every file, you will again search the discount in every file,"
+    },
+    {
+      "start": 240.0,
+      "end": 246.0,
+      "text": "suppose you go to the file and that file is of 5 lakh line, you don't have to read that much, you don't have to do everything"
+    },
+    {
+      "start": 246.0,
+      "end": 249.5,
+      "text": "Where is the discount happening and where is the discount being calculated?"
+    },
+    {
+      "start": 249.5,
+      "end": 254.0,
+      "text": "If you search for discount again, then you get a function of calculate discount."
+    },
+    {
+      "start": 254.0,
+      "end": 261.3,
+      "text": "There you get to know that it was written there that int discount is equal to 5% of amount."
+    },
+    {
+      "start": 261.3,
+      "end": 262.8,
+      "text": "That should have been 10%."
+    },
+    {
+      "start": 262.8,
+      "end": 267.3,
+      "text": "Suppose you have made a typing mistake or made some error, then there was 5%."
+    },
+    {
+      "start": 267.3,
+      "end": 271.3,
+      "text": "So by doing this, you get the exact place that yes, there is an error here."
+    },
+    {
+      "start": 271.3,
+      "end": 274.3,
+      "text": "Now I am giving a very simple example, it is not that simple."
+    },
+    {
+      "start": 274.3,
+      "end": 278.76,
+      "text": "It is possible that you would have to go to some other function and check it."
+    },
+    {
+      "start": 278.76,
+      "end": 284.5,
+      "text": "So whatever it is, you do that flow and do a pin point that yes, sir, there is a problem because of this line."
+    },
+    {
+      "start": 284.5,
+      "end": 287.3,
+      "text": "See, 10% should have been written in this line."
+    },
+    {
+      "start": 287.3,
+      "end": 291.46,
+      "text": "Here 5% is written, that is why everyone is getting 5% in the Diwali sale."
+    },
+    {
+      "start": 291.46,
+      "end": 293.66,
+      "text": "It's a good thing, so you found your bug."
+    },
+    {
+      "start": 293.66,
+      "end": 296.26,
+      "text": "Now what do you do? Now you will change it."
+    },
+    {
+      "start": 296.26,
+      "end": 297.8,
+      "text": "So what does it mean to change?"
+    },
+    {
+      "start": 297.8,
+      "end": 300.96,
+      "text": "You will not write the entire file by deleting the entire file. No, no, no."
+    },
+    {
+      "start": 300.96,
+      "end": 304.72,
+      "text": "we will backspace that 10 and write 5"
+    },
+    {
+      "start": 304.72,
+      "end": 305.92,
+      "text": "this is very good"
+    },
+    {
+      "start": 305.92,
+      "end": 307.34,
+      "text": "after that what will you do?"
+    },
+    {
+      "start": 307.34,
+      "end": 310.22,
+      "text": "after that you will call your senior and ask him"
+    },
+    {
+      "start": 310.22,
+      "end": 313.14,
+      "text": "this is a problem from my understanding"
+    },
+    {
+      "start": 313.14,
+      "end": 314.88,
+      "text": "we have done this 10"
+    },
+    {
+      "start": 314.88,
+      "end": 316.64,
+      "text": "do you think this is right or not?"
+    },
+    {
+      "start": 316.64,
+      "end": 319.6,
+      "text": "so senior will tell you that yes this is right"
+    },
+    {
+      "start": 319.6,
+      "end": 320.78,
+      "text": "after that what will you do?"
+    },
+    {
+      "start": 320.78,
+      "end": 321.86,
+      "text": "will you merge it directly?"
+    },
+    {
+      "start": 321.86,
+      "end": 322.36,
+      "text": "no"
+    },
+    {
+      "start": 322.36,
+      "end": 323.86,
+      "text": "after that you will run a test"
+    },
+    {
+      "start": 323.86,
+      "end": 325.36,
+      "text": "whatever test of amazon is there"
+    },
+    {
+      "start": 325.36,
+      "end": 326.16,
+      "text": "unit test"
+    },
+    {
+      "start": 326.16,
+      "end": 327.48,
+      "text": "there are various types of tests"
+    },
+    {
+      "start": 327.48,
+      "end": 328.94,
+      "text": "so you will run a test"
+    },
+    {
+      "start": 328.94,
+      "end": 333.44,
+      "text": "that a user is really getting 10% or not, if that test fails,"
+    },
+    {
+      "start": 333.44,
+      "end": 337.24,
+      "text": "means that your solution is still wrong, maybe you have to solve somewhere else,"
+    },
+    {
+      "start": 337.24,
+      "end": 340.14,
+      "text": "then you will go again, if that test passes,"
+    },
+    {
+      "start": 340.14,
+      "end": 344.74,
+      "text": "then you and that senior both become confident that yes, we have solved the bug,"
+    },
+    {
+      "start": 344.74,
+      "end": 346.74,
+      "text": "and you will push it."
+    },
+    {
+      "start": 346.74,
+      "end": 350.14,
+      "text": "This whole journey of an intern or a person,"
+    },
+    {
+      "start": 350.14,
+      "end": 354.14,
+      "text": "coding agent is made exactly to simulate this,"
+    },
+    {
+      "start": 354.14,
+      "end": 357.14,
+      "text": "exactly this you have to implement in your project,"
+    },
+    {
+      "start": 357.14,
+      "end": 362.54,
+      "text": "Coding agent means an LLM who has some tools."
+    },
+    {
+      "start": 362.54,
+      "end": 366.34,
+      "text": "So what did the intern do from step 1 to step 4?"
+    },
+    {
+      "start": 366.34,
+      "end": 370.74,
+      "text": "First of all, your LLM should know that bug in English."
+    },
+    {
+      "start": 370.74,
+      "end": 372.34,
+      "text": "What bug did your senior give you?"
+    },
+    {
+      "start": 372.34,
+      "end": 375.14,
+      "text": "Discount should be 10% and 5% is coming."
+    },
+    {
+      "start": 375.14,
+      "end": 377.94,
+      "text": "So you will send that bug to your LLM in English."
+    },
+    {
+      "start": 377.94,
+      "end": 379.94,
+      "text": "After that, what will your LLM do?"
+    },
+    {
+      "start": 379.94,
+      "end": 384.54,
+      "text": "LLM will read it and as you have decided to search for discount,"
+    },
+    {
+      "start": 384.54,
+      "end": 388.04,
+      "text": "Why did you search for discount? Why did you search for discount? Why didn't you search for Diwali?"
+    },
+    {
+      "start": 388.04,
+      "end": 394.14,
+      "text": "Because your mind says, yes bro, there is a bug in discount, so the name of the variable must have been discount only, right?"
+    },
+    {
+      "start": 394.14,
+      "end": 396.64,
+      "text": "The name of the variable must not have been Pratyush of the discount."
+    },
+    {
+      "start": 396.64,
+      "end": 398.84,
+      "text": "Let's search for discount and then move forward."
+    },
+    {
+      "start": 398.84,
+      "end": 403.94,
+      "text": "In the same way, if you think that there is a bug in discount, then let's search for discount in the code."
+    },
+    {
+      "start": 403.94,
+      "end": 409.84,
+      "text": "Your LLM will also call the same tool which will search for discount in your code base."
+    },
+    {
+      "start": 409.84,
+      "end": 419.84,
+      "text": "and as soon as you get a file of 10 types, your coding tool will also get a file that yes, this is a discount in 10 files, this will go back to your LLM."
+    },
+    {
+      "start": 419.84,
+      "end": 427.84,
+      "text": "LLM will see, now whatever file LLM will like the most, from the time he will feel that yes, the possibility of being in this file is more,"
+    },
+    {
+      "start": 427.84,
+      "end": 433.84,
+      "text": "LLM again in that file, what did you do? By opening the file, you searched for a discount in the file because there are 5 lakh lines in the file,"
+    },
+    {
+      "start": 433.84,
+      "end": 437.84,
+      "text": "You can't do this because you have sent 5 lakh lines to LLM, LLM will be finished."
+    },
+    {
+      "start": 437.84,
+      "end": 441.84,
+      "text": "What will LLM call? Search in the file where the discount is."
+    },
+    {
+      "start": 441.84,
+      "end": 444.84,
+      "text": "Let's assume that there is a discount in 3 places in the file."
+    },
+    {
+      "start": 444.84,
+      "end": 448.84,
+      "text": "Again you will tell your LLM that these 3 lines or these 3 functions have a discount."
+    },
+    {
+      "start": 448.84,
+      "end": 450.84,
+      "text": "Now what to do?"
+    },
+    {
+      "start": 450.84,
+      "end": 454.84,
+      "text": "As you read these 3 lines and you decide that yes, there is a bug here."
+    },
+    {
+      "start": 454.84,
+      "end": 456.84,
+      "text": "Your LLM will do the same."
+    },
+    {
+      "start": 456.84,
+      "end": 462.84,
+      "text": "It will read these lines, read this function and your LLM will decide that yes, there was a mistake in this line."
+    },
+    {
+      "start": 462.84,
+      "end": 467.84,
+      "text": "Now, as you said that we will change the manual here, we will make a small change."
+    },
+    {
+      "start": 467.84,
+      "end": 470.84,
+      "text": "We will not write the entire file by pressing Ctrl A."
+    },
+    {
+      "start": 470.84,
+      "end": 472.84,
+      "text": "We will do whatever we want to change."
+    },
+    {
+      "start": 472.84,
+      "end": 478.84,
+      "text": "Your LLM will also give the exact instruction that in this much file, write this in this line number."
+    },
+    {
+      "start": 478.84,
+      "end": 484.84,
+      "text": "Where int discount is equal to 5% of amount is written, replace that line."
+    },
+    {
+      "start": 484.84,
+      "end": 487.84,
+      "text": "int discount is equal to 10% of amount."
+    },
+    {
+      "start": 487.84,
+      "end": 493.34,
+      "text": "Now this will replace the line number of the entire file"
+    },
+    {
+      "start": 493.34,
+      "end": 495.84,
+      "text": "Because the entire file is of 5 lakh lines"
+    },
+    {
+      "start": 495.84,
+      "end": 498.34,
+      "text": "You just have to replace line number 70"
+    },
+    {
+      "start": 498.34,
+      "end": 499.84,
+      "text": "So why take the entire file?"
+    },
+    {
+      "start": 499.84,
+      "end": 501.84,
+      "text": "So LLM will call exactly this tool"
+    },
+    {
+      "start": 501.84,
+      "end": 504.84,
+      "text": "Which one? Replace this line with this data"
+    },
+    {
+      "start": 504.84,
+      "end": 506.84,
+      "text": "Once it is replaced"
+    },
+    {
+      "start": 506.84,
+      "end": 508.84,
+      "text": "After that what did the intern do?"
+    },
+    {
+      "start": 508.84,
+      "end": 509.84,
+      "text": "He asked his senior"
+    },
+    {
+      "start": 509.84,
+      "end": 511.84,
+      "text": "In the world of LLM and coding agents"
+    },
+    {
+      "start": 511.84,
+      "end": 512.84,
+      "text": "What do they call it?"
+    },
+    {
+      "start": 512.84,
+      "end": 513.84,
+      "text": "Human approval"
+    },
+    {
+      "start": 513.84,
+      "end": 514.84,
+      "text": "When a cloud does something"
+    },
+    {
+      "start": 514.84,
+      "end": 516.84,
+      "text": "Sometimes you have a pop-up"
+    },
+    {
+      "start": 516.84,
+      "end": 520.44,
+      "text": "So this change, choose to accept or reject, you press on accept"
+    },
+    {
+      "start": 520.44,
+      "end": 524.84,
+      "text": "The approval of the senior is that yes, it seems right"
+    },
+    {
+      "start": 524.84,
+      "end": 528.44,
+      "text": "Once this is done, what did the intern do?"
+    },
+    {
+      "start": 528.44,
+      "end": 531.44,
+      "text": "He ran the test, LLM will also do the same"
+    },
+    {
+      "start": 531.44,
+      "end": 535.44,
+      "text": "LLM will call its tool which will run the test on this code"
+    },
+    {
+      "start": 535.44,
+      "end": 538.44,
+      "text": "If that test fails, then what did the intern do?"
+    },
+    {
+      "start": 538.44,
+      "end": 541.44,
+      "text": "He went back, same, if that test fails"
+    },
+    {
+      "start": 541.44,
+      "end": 544.44,
+      "text": "Then you will send to LLM that this test failed"
+    },
+    {
+      "start": 544.44,
+      "end": 550.44,
+      "text": "LLM will watch that conversation again and will feel that they had to change two places"
+    },
+    {
+      "start": 550.44,
+      "end": 552.44,
+      "text": "This will happen again and the test will run again"
+    },
+    {
+      "start": 552.44,
+      "end": 558.44,
+      "text": "When the test will pass, after that your LLM will give you the output that we have fixed it"
+    },
+    {
+      "start": 558.44,
+      "end": 560.44,
+      "text": "So you have to make this exact system"
+    },
+    {
+      "start": 560.44,
+      "end": 561.44,
+      "text": "What system?"
+    },
+    {
+      "start": 561.44,
+      "end": 563.44,
+      "text": "One LLM which is GROW"
+    },
+    {
+      "start": 563.44,
+      "end": 567.44,
+      "text": "And in this you need 4-5 different types of tools"
+    },
+    {
+      "start": 567.44,
+      "end": 568.44,
+      "text": "What is the first tool?"
+    },
+    {
+      "start": 568.44,
+      "end": 573.44,
+      "text": "To search in code base, to find the file, in which file this word is written"
+    },
+    {
+      "start": 573.44,
+      "end": 579.44,
+      "text": "The second tool is to search in the file, search file, in the file, what are the words written on which lines?"
+    },
+    {
+      "start": 579.44,
+      "end": 586.44,
+      "text": "The third tool is to replace the line, in the file server.py, replace the line number 70 and write this thing."
+    },
+    {
+      "start": 586.44,
+      "end": 592.44,
+      "text": "To replace that, never do that that you erase the whole file and are making a new file, it will be wrong."
+    },
+    {
+      "start": 592.44,
+      "end": 594.44,
+      "text": "You have to replace the line."
+    },
+    {
+      "start": 594.44,
+      "end": 599.44,
+      "text": "The fourth one is to ask for human approval, that means you should get a message that do you accept this or not."
+    },
+    {
+      "start": 599.44,
+      "end": 606.44,
+      "text": "once you click on yes, the 5th tool is to run the test of that code base"
+    },
+    {
+      "start": 606.44,
+      "end": 611.44,
+      "text": "so these 4-5 types of tools and an LLM makes a coding agent"
+    },
+    {
+      "start": 611.44,
+      "end": 616.44,
+      "text": "whatever you see nowadays like cloud or codex, obviously they are more complicated than this"
+    },
+    {
+      "start": 616.44,
+      "end": 621.44,
+      "text": "there is mcp server, context management, sandbox and many more things"
+    },
+    {
+      "start": 621.44,
+      "end": 627.44,
+      "text": "but the core idea of how a coding agent should work is based on this core idea"
+    },
+    {
+      "start": 627.44,
+      "end": 631.04,
+      "text": "So if someone asks you in an interview, how does a coding agent work?"
+    },
+    {
+      "start": 631.04,
+      "end": 634.84,
+      "text": "Explain it in the same way as an unexperienced person."
+    },
+    {
+      "start": 634.84,
+      "end": 638.74,
+      "text": "Because LLM doesn't have any knowledge about your codebase."
+    },
+    {
+      "start": 638.74,
+      "end": 641.04,
+      "text": "Just like your intern doesn't have any knowledge."
+    },
+    {
+      "start": 641.04,
+      "end": 644.44,
+      "text": "So just like an intern will solve a code like a kid,"
+    },
+    {
+      "start": 644.44,
+      "end": 647.34,
+      "text": "by searching and reading the lines,"
+    },
+    {
+      "start": 647.34,
+      "end": 649.04,
+      "text": "LLM will solve it the same way."
+    },
+    {
+      "start": 649.04,
+      "end": 652.34,
+      "text": "AI agent doesn't mean that you have uploaded your entire codebase"
+    },
+    {
+      "start": 652.34,
+      "end": 655.04,
+      "text": "and you are asking a lot of questions, it doesn't work like that."
+    },
+    {
+      "start": 655.04,
+      "end": 659.18,
+      "text": "If the work is done, it will be very slow or the work will be stopped."
+    },
+    {
+      "start": 659.18,
+      "end": 666.56,
+      "text": "Make this project, see how it can be done, implement tools, implement LLM, make a file,"
+    },
+    {
+      "start": 666.56,
+      "end": 672.8,
+      "text": "put a bug on it intentionally, you can put a complex bug, you can put a good one, you can put a simple bug,"
+    },
+    {
+      "start": 672.8,
+      "end": 676.8,
+      "text": "and see if your LLM can solve that bug or not."
+    },
+    {
+      "start": 676.8,
+      "end": 681.1,
+      "text": "If it solves it, then you have made your own coding agent, so make it."
+    },
+    {
+      "start": 681.1,
+      "end": 691.34,
+      "text": "If you want, then put the link in the comment, whatever you will make, GitHub or whatever you will make, and on Monday, we will come and show you this code and live, okay, so let's meet in the next video, thank you very much for coming."
+    }
+  ],
+  "complete": true
+}
