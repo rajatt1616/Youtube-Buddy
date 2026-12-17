@@ -1,16 +1,10 @@
-
-
-https://github.com/user-attachments/assets/4582b6a0-4bd4-428e-91be-8129165dc576
-
 # YouTube Buddy
 
 A RAG app for searching YouTube course lectures. It uses Qdrant, a cross-encoder reranker, and Groq to answer questions from transcripts with cited timestamps.
 
 ## Demo
 
-[![YouTube Buddy demo](assets/demo.jpg)](assets/demo.mp4)
-
-Click the preview above to open the 20-second demo (`assets/demo.mp4`).
+https://github.com/user-attachments/assets/4582b6a0-4bd4-428e-91be-8129165dc576
 
 ## How it works
 
@@ -30,9 +24,6 @@ Click the preview above to open the 20-second demo (`assets/demo.mp4`).
 ## Project structure
 
 ```text
-assets/
-  demo.jpg              Demo poster frame
-  demo.mp4              20s showcase video
 chunks/
   chunking.py           Splits raw transcripts into overlapping chunks
   all_chunks.json       1,085 indexed chunks across 40 lectures
