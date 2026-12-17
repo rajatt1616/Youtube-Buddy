@@ -21,7 +21,7 @@ if not GROQ_API_KEY:
     raise ValueError("api key invalid")
 
 client = QdrantClient(url="http://localhost:6333")
-model = SentenceTransformer("all-MiniLM-L6-v2")
+model = SentenceTransformer("intfloat/multilingual-e5-small")
 
 
 groqmodel = "openai/gpt-oss-120b"
@@ -29,7 +29,7 @@ groq_client = Groq(api_key=GROQ_API_KEY)
 reranker = CrossEncoder("cross-encoder/ms-marco-MiniLM-L6-v2")
 
 query = "what is temperature in llm  "
-query_embedding = model.encode(query)
+query_embedding = model.encode(f"query: {query}", normalize_embeddings=True)
 
 # yaha pe hum points ko  retrieve kr re h jo indexing m bnaye th 
 

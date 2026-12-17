@@ -93,7 +93,7 @@ if not GROQ_API_KEY:
 # Keep the models loaded between Streamlit reruns.
 @st.cache_resource
 def load_models():
-    model = SentenceTransformer("all-MiniLM-L6-v2")
+    model = SentenceTransformer("intfloat/multilingual-e5-small")
     reranker = CrossEncoder("cross-encoder/ms-marco-MiniLM-L6-v2")
     return model, reranker
 
@@ -120,7 +120,7 @@ If the excerpts are insufficient, reply only NO_ANSWER without citations."""
 
 def search(query):
     model, reranker = load_models()
-    query_embedding = model.encode(query)
+    query_embedding = model.encode(f"query: {query}", normalize_embeddings=True)
 
     # Lecture numbers refer to the position in the playlist.
     match = re.search(r"\b(?:lecture|lec)\.?\s*(?:number|no\.?)?\s*#?\s*(\d{1,6})\b", query, re.I)

@@ -10,17 +10,18 @@ import sys
 
 
 client = QdrantClient(url="http://localhost:6333")
-model = SentenceTransformer("all-MiniLM-L6-v2")
+model = SentenceTransformer("intfloat/multilingual-e5-small")
 
 print("Connected to LOCAL QDRANT")
 
 
 
-if not client.collection_exists("youtube_rag"):
-    client.create_collection(
-        collection_name="youtube_rag",
-        vectors_config=models.VectorParams(size=384, distance=models.Distance.COSINE),
-    )
+if client.collection_exists("youtube_rag"):
+    client.delete_collection("youtube_rag")
+client.create_collection(
+    collection_name="youtube_rag",
+    vectors_config=models.VectorParams(size=384, distance=models.Distance.COSINE),
+)
 
 
 
@@ -32,12 +33,12 @@ def read():
     knowledge_base = []
 
     for chunk in all_chunks:
-        knowledge_base.append(chunk["text"])
+        knowledge_base.append(f"passage: {chunk['text']}")
     
     return all_chunks, knowledge_base
 
 all_chunks, document = read()
-document_embeddings = model.encode(document)
+document_embeddings = model.encode(document, batch_size=16, normalize_embeddings=True, show_progress_bar=True)
 
 
 points = []
